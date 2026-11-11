@@ -1,0 +1,24 @@
+
+
+Formato de entrada:
+    Partes implicadas: ayuntamiento/empresa, personas fisicas...
+    Objeto de análisis: 
+    Resumen del caso: 
+    Antecedentes temporales : empezó hace mucho tiempo o poco tiempo  
+    Viabilidad de la propuesta : viable/inviable
+    Presupuesto : alto,medio,bajo 
+    Responsable del daño: 
+
+Formato de salida: 
+
+1. Objeto del informe 
+    Es el objetivo del informe, motivo por el que se hace, que se busca ... (1 frase)
+2. Antecedentes
+    Sucesión de hechos importantes antes de la revisión del perito (5 frases)
+3. Informe técnico
+    Análisis de los daños y características del objeto que se analiza (2 párrafos)
+4. Conclusiones (depende del dominio concreto)
+    Propuesta de reparación y costes (1-2 párrafos)
+
+
+
