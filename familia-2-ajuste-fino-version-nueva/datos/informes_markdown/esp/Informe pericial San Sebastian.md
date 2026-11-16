@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 IGNACIO MIGUEL SAN GINES VIZCAINO                                                                      Avda. Cristóbal Murrieta, 30 / 3º izda 
                     ARQUITECTO                                                                                                           48980  SANTURCE / VIZCAYA 
 Tlfno: 944 612 717 
@@ -31,8 +29,6 @@ daños. Los daños en la cafetería fueron causados por
 una bajante deteriorada (ajena a la intervención del 
 Demandado); el perito B. Arana se corrigió a sí mismo 
 (Dic/2020).
-
-## Pagina 2
 
 IGNACIO MIGUEL SAN GINES VIZCAINO                                                                      Avda. Cristóbal Murrieta, 30 / 3º izda 
                     ARQUITECTO                                                                                                           48980  SANTURCE / VIZCAYA 
@@ -62,8 +58,6 @@ Arana se corrigió a sí mismo (Dic/2020). Los daños s/6ºB
 debieron ser reparados por la propia Cdad., con el dinero 
 entregado por el Constructor; no lo hicieron.
 
-## Pagina 3
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º oficin a 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -86,8 +80,6 @@ ARQUITECTO:  BORJA ARANA SAN SEBASTIÁN
 JULIO  2014                                     Ref : 14/028 
 INFORME PERICIAL SOBRE PATOLOGÍAS EN BLOQUE DE VIVIENDAS  
 C/ ABATXOLO Nº 15,  PORTUGALETE - BIZKAIA
-
-## Pagina 4
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -125,8 +117,6 @@ El objeto del presente informe es analizar una serie de  patologías que han apa
 del edificio que nos ocupa tras la realización de las obr as de rehabilitación de las fachadas, 
 señalando su origen y causa. Asimismo se detallarán las accion es necesarias a llevar a cabo para su 
 reparación y se adjuntará una valoración estimativa de l os costos correspondientes.
-
-## Pagina 5
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -166,8 +156,6 @@ Bilbao, julio de 2014
  
 Borja Arana San Sebastián 
 Arquitecto
-
-## Pagina 6
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -212,8 +200,6 @@ En abril del 2014 se realiza una reunión informativa por parte de la administra
 los propietarios comuniquen si sus viviendas presentan algun a patología para proceder a su revisión 
 y recogerlas en el presente informe. Una vez recibidas l as notificaciones de los vecinos se visitaron
 
-## Pagina 7
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -249,8 +235,6 @@ originalmente de doble hoja, están acabadas en plaqueta  cerámica. Cuenta con 
 escaleras y ascensor. 
 Nº 15
 
-## Pagina 8
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -269,8 +253,6 @@ Fachada principal Fachada trasera
     
   
 Fachada lateral derecha Fachada lateral izquierda
-
-## Pagina 9
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -297,8 +279,6 @@ RESUELTA  CON
 SISTEMA AQUAPANEL 
 B 
 A
-
-## Pagina 10
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -332,8 +312,6 @@ Se ha inspeccionado la caja de persiana ya que los propiet arios nos informan qu
 por donde se producen las mayores filtraciones en los días d e lluvia. Se comprueba, como se puede 
 ver en las fotografías, que el cierre en este punto está  compuesto únicamente por una perfilería
 
-## Pagina 11
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -358,8 +336,6 @@ Foto 6: manchas humedad y pintura desprendida Foto 7 : manchas humedad y pintura
      
 Foto 8: tela asfáltica en suelo de terraza  Foto 9 : juntas entre plaquetas deterioradas
 
-## Pagina 12
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -382,8 +358,6 @@ De nuevo se aprecian las sales en el dintel de la ventan a.
   
 Foto 14 : tarima abombada  Foto 15 : desconchado de pintura
 
-## Pagina 13
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -403,8 +377,6 @@ desprendimiento del papel en las paredes.
    
   
 Foto 19 : desprendimiento papel y pintura  Foto 20 : desprendimiento papel y pintura
-
-## Pagina 14
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -438,8 +410,6 @@ Estructura
 de fachada 
 Aislamiento
 
-## Pagina 15
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -465,8 +435,6 @@ sellándolo y se rellenó de agua. En los videos grabados se puede observar como
 inmediatamente el agua comienza a rebosar por las juntas entre plaquetas y al poco tiempo acaba 
 filtrándose por el cabezal de las ventanas inferiores.
 
-## Pagina 16
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -484,8 +452,6 @@ Foto 29 : filtración de agua en techo  Foto 30 : filtraciones de agua
  
  
 Foto 31 : filtración de agua en ventana
-
-## Pagina 17
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -515,8 +481,6 @@ Foto 32 : manchas de humedad en fachada  Foto 33 : manchas de humedad y desconch
   
 Foto 34 : sellados deteriorados en carpinterías  Foto 35 : falso techo retirado en balcón
 
-## Pagina 18
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -543,8 +507,6 @@ de sales. La fachada estaba mojada a pesar de llevar varios días sin llover en 
   
 Foto 38 : manchas de humedad bajo ventana  Foto 39 : fisuras en juntas de plaqueta
 
-## Pagina 19
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -566,8 +528,6 @@ ventanas y en fachada.
    
   
 Foto 44 : humedad en techo de terraza  Foto 45 : manchas de sales
-
-## Pagina 20
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -593,8 +553,6 @@ Foto 48 : condensaciones en pared de dormitorio  Foto 49 : remate de coronación
   
 Foto 50 : sales a la altura del forjado  Foto 51 : sales en fachada
 
-## Pagina 21
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -610,8 +568,6 @@ han producido daños en la pintura. La propiedad indi ca que los días de lluvia
 humedad se intensifican. 
  
 Foto 52 : pintura desconchada en local
-
-## Pagina 22
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -637,8 +593,6 @@ Foto 57 : plaquetas movidas en junta  Foto 58 : material desplazado entre plaque
 Además en toda la fachada hay manchas de sales en las juntas y  éstas están fisuradas y presentan 
 falta de material en muchos puntos.
 
-## Pagina 23
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -659,8 +613,6 @@ abril.
    
 Foto 61 : cata realizada  Foto 62 : cata realizada
 
-## Pagina 24
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -673,8 +625,6 @@ Foto 63 : detalle de la cata realizada  Foto 64 : detalle de la cata realizada
    
   
 Foto 65 : detalle de la cata realizada  Foto 66 : detalle de la cata realizada
-
-## Pagina 25
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -720,8 +670,6 @@ demoliendo la hoja exterior y colocando ésta última según los detalles del si
 detalle de la nueva fachada que se facilita. No se realiza un proyecto modificado ni se adjuntan 
 más detalles constructivos  para resolver los puntos singulares.
 
-## Pagina 26
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -740,8 +688,6 @@ Hoja interior sustituida
 por la hoja de 
 albañilería existente
 
-## Pagina 27
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -757,8 +703,6 @@ acabados exteriores para la fachada pero en todos los casos se  define como un a
 estanqueidad del conjunto. 
  
 Detalles colocación de lámina Tyvek
-
-## Pagina 28
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -791,8 +735,6 @@ impermeabilizante no se puede colocar correctamente, ya qu e las ventanas existe
 desmontan y están colocadas sobre la hoja interior de alb añilería de la fachada original que se 
 mantiene. No existe además una pieza de vierteaguas compl eta, las plaquetas colocadas como tal
 
-## Pagina 29
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -812,8 +754,6 @@ PLAQUETA Y LA VENTANA.
 EL AGUA FILTRA POR LAS 
 JUNTAS EN ALFÉIZAR Y 
 MOCHETAS
-
-## Pagina 30
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -838,8 +778,6 @@ empapando los forjados y tabiques, y hacia el exterior p or las juntas entre pla
     
 AGUA EN CANTO DE FORJADO
 
-## Pagina 31
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -857,8 +795,6 @@ embargo la solución adoptada no se corresponde exactamente con el sistema por l
 justificarse de este modo. Se podría en todo caso acreditar su validez llevando a cabo pruebas de 
 estanqueidad que demuestren su eficacia. En este caso como ya se  ha comentado se realizaron 
 pruebas de estanqueidad y quedó patente que la solució n ejecutada no funciona
-
-## Pagina 32
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -901,8 +837,6 @@ techos. Así mismo deben repararse los trabajos derivados de  las pruebas de est
 realizadas, como la colocación de telas asfálticas en los suelo s de terrazas y la cata realizada en el 
 techo del balcón en el piso 6ºB.
 
-## Pagina 33
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -942,8 +876,6 @@ Bilbao, julio de 2014
 Borja Arana San Sebastián 
 Arquitecto
 
-## Pagina 34
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
@@ -977,8 +909,6 @@ PATOLOGÍAS EN BLOQUE DE VIVIENDAS EN C/ ABATXOLO Nº 15, PORTUGALETE –BIZKAIA
  
  
 ANEXO I VALORACIÓN DE LAS OBRAS A REALIZAR
-
-## Pagina 35
 
 PRESUPUESTO
 REHABILITACIÓN DE FACHADA, C/ ABATXOLO 15, PORTUGALETE          
@@ -1024,8 +954,6 @@ da la superficie anclada al paramento prev io al raseo; incluso p.p. de ejecuci�
 maestras, aplicación y  regleado. Medicion a cinta corrida.
 715,89 20,18 14.446,66
 1
-
-## Pagina 36
 
 PRESUPUESTO
 REHABILITACIÓN DE FACHADA, C/ ABATXOLO 15, PORTUGALETE          
@@ -1073,8 +1001,6 @@ limpieza.
 35,45 16,47 583,86
 TOTAL CAPÍTULO 01 FACHADA LATERAL......................................................................... 133.746,49
 2
-
-## Pagina 37
 
 PRESUPUESTO
 REHABILITACIÓN DE FACHADA, C/ ABATXOLO 15, PORTUGALETE          
@@ -1125,8 +1051,6 @@ piedad; incluso p.p. de limpieza, medios aux iliares y  de seguridad.
 TOTAL CAPÍTULO 02 VIVIENDAS........................................................................................ 16.385,20
 3
 
-## Pagina 38
-
 PRESUPUESTO
 REHABILITACIÓN DE FACHADA, C/ ABATXOLO 15, PORTUGALETE          
 CÓDIGO DESCRIPCIÓN CANTIDAD PRECIO IMPORTE
@@ -1141,8 +1065,6 @@ Código LER 17 09 04
 79,20 24,15 1.912,68
 TOTAL CAPÍTULO 03 GESTIÓN DE RESIDUOS................................................................. 7.809,85
 4
-
-## Pagina 39
 
 PRESUPUESTO
 REHABILITACIÓN DE FACHADA, C/ ABATXOLO 15, PORTUGALETE          
@@ -1169,8 +1091,6 @@ TOTAL CAPÍTULO 04 MEDIOS AUXILIARES............................................
 TOTAL ...................................................................................................................................... 175.780,43
 5
 
-## Pagina 40
-
 RESUMEN DE PRESUPUESTO 
  REHABILITACIÓN DE FACHADA, C/ ABATXOLO 15, 
  PORTUGALETE 
@@ -1185,8 +1105,6 @@ CAPITULO RESUMEN EUROS
  TOTAL PRESUPUESTO CONTRATA 175.780,43  
  10,00 %  GG + BI.............................  17.578,04 
  TOTAL PRESUPUESTO OBRA 193.358,47
-
-## Pagina 41
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -1222,7 +1140,12 @@ PATOLOGÍAS EN BLOQUE DE VIVIENDAS EN C/ ABATXOLO Nº 15, PORTUGALETE –BIZKAIA
  
 ANEXO II FOTOS DE OBRA
 
-## Pagina 42
+ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
+ 
+ 
+ 
+INFORME PERICIAL 
+PATOLOGÍAS EN BLOQUE DE VIVIENDAS EN C/ ABATXOLO Nº 15, PORTUGALETE –BIZKAIA
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
@@ -1231,25 +1154,12 @@ ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici
 INFORME PERICIAL 
 PATOLOGÍAS EN BLOQUE DE VIVIENDAS EN C/ ABATXOLO Nº 15, PORTUGALETE –BIZKAIA
 
-## Pagina 43
-
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  
  
  
 INFORME PERICIAL 
 PATOLOGÍAS EN BLOQUE DE VIVIENDAS EN C/ ABATXOLO Nº 15, PORTUGALETE –BIZKAIA
-
-## Pagina 44
-
-ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
- 
- 
- 
-INFORME PERICIAL 
-PATOLOGÍAS EN BLOQUE DE VIVIENDAS EN C/ ABATXOLO Nº 15, PORTUGALETE –BIZKAIA
-
-## Pagina 45
 
 ARANA SAN SEBASTIÁN ARQUITECTOS S.L.P.                Gran Vía 63BIS 2º ofici na 14. 48011 - BILBAO tlf: 94 441 60 36 
  

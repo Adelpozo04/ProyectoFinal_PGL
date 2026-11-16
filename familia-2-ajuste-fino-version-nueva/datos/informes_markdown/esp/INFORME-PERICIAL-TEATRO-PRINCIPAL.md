@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -27,8 +25,6 @@ Fotografía del PLAN DIRECTOR DE LA RESTAURACIÓN Y REHABILITACIÓN DEL TEATRO
  
 Peritación del inmueble en base a su Plan Director 
 Identificación de deficiencias  ·  Análisis causal  ·  Matriz de prioridades
-
-## Pagina 2
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -84,8 +80,6 @@ José Fco. Zapater _ Arqto Informe Pericial TPV 19, Vlcia   2
 A.  ANEXO I. INFORME DE ACTUACIÓN URGENTE 
 B.  ANEXO II. DOCUMENTACIÓN GRÁFICA Y FOTOGRÁFICA
 
-## Pagina 3
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -132,8 +126,6 @@ Titularidad Pública. Excma. Diputació de València
 Uso Equipamiento cultural. Pública concurrencia (teatro) 
 Tipo arquitectónico Edificación singular. Lenguaje de fachada singular 
 Clase Bien de Interés Cultural, categoría de Monumento
-
-## Pagina 4
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -185,8 +177,6 @@ destructivos, pruebas de laboratorio ni cálculos estructurales de comprobación
 expresamente se indican. 
 – La imposibilidad de acceso a determinadas zonas del inmueble, según se detalla en el apartado 4.7.
 
-## Pagina 5
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -226,8 +216,6 @@ Ninguna afirmación contenida en este informe carece de referencia a su origen. 
 procedentes del Plan Director deberán quedar contrastadas contra el documento original antes de la emisión 
 definitiva del informe, haciendo constar el apartado y la página de la que proceden, por cuanto de ellas se derivan 
 determinaciones con trascendencia sobre la seguridad de las personas y sobre el gasto público.
-
-## Pagina 6
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -278,8 +266,6 @@ Seguridad y salud en la ejecución de los trabajos
 – Real Decreto 2177/2004, en materia de trabajos temporales en altura, de aplicación a las actuaciones 
 mediante técnicas de acceso y posicionamiento por cuerdas propuestas en el Anexo I.
 
-## Pagina 7
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -323,8 +309,6 @@ inserción de una estructura de hormigón armado en la década de 1980 — circu
 diagnóstico, por cuanto explica la coexistencia en el edificio de sistemas constructivos de muy distinta 
 naturaleza, rigidez y comportamiento. Esta heterogeneidad constituye, como se expone en el capítulo 5, la causa 
 primaria de las lesiones estructurales de mayor entidad.
-
-## Pagina 8
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -377,8 +361,6 @@ Grado de certeza Valoración explícita de la fiabilidad del diagnóstico, difer
 La inclusión expresa de los campos de hipótesis alternativas, datos pendientes y grado de certeza responde a una 
 exigencia de rigor: un informe pericial dirigido a una Administración debe permitir distinguir con claridad lo que
 
-## Pagina 9
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -427,8 +409,6 @@ Registro de daños en ornamentación, estucos, dorados y pinturas
 de la sala en herradura. Levantamiento gráfico y cartografía 
 sistemática de lesiones.
 
-## Pagina 10
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -476,8 +456,6 @@ M-01 Madera. Ataques xilófagos, pudrición y deformaciones mecánicas.
 P-01 Patrimonio. Elementos decorativos en situación de riesgo. 
 R-01 Riesgos. Síntesis de prioridades, coloreada por niveles (rojo / naranja / amarillo / verde).
 
-## Pagina 11
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -520,8 +498,6 @@ Limitaciones de acceso:
 No ha resultado posible el acceso, o éste ha sido parcial, a las siguientes zonas, cuyo estado no puede por tanto 
 ser objeto de pronunciamiento:  
 RELACION DE ZONAS NO INSPECCIONADAS Y MOTIVO
-
-## Pagina 12
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -571,8 +547,6 @@ ha sido objeto de una medida de seguridad previa, cuya fecha, motivo y carácter
 definitivo— deben ser documentados. 
 Grado de gravedad ASIGNAR TRAS VERIFICACIÓN — PROPUESTA: GRADO 3
 
-## Pagina 13
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -601,8 +575,6 @@ planta tercera y las secciones que permitan documentar gráficamente la lesión;
 Lo anterior no impide la adopción inmediata de las medidas de seguridad que resulten necesarias. Medida de 
 seguridad y solución definitiva son actuaciones distintas y sucesivas, y la urgencia de la primera no justifica 
 anticipar la segunda.
-
-## Pagina 14
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -658,8 +630,6 @@ Esta pérdida se produce en la zona de máximo esfuerzo cortante y no presenta m
 inferior del elemento, por lo que la ausencia de síntomas aparentes no permite concluir la ausencia de daño. Se 
 considera prioritaria la ejecución de calas en los apoyos documentados en los planos D.9.3 y D.4.
 
-## Pagina 15
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -705,8 +675,6 @@ aislado, sino la manifestación local de un proceso generalizado de degradación
 el alcance de la medida de seguridad procedente: no basta la actuación puntual sobre el antepecho notificado, 
 sino que debe extenderse al reconocimiento y saneado del perímetro completo del edificio.
 
-## Pagina 16
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -748,8 +716,6 @@ Debe subrayarse que esta deficiencia constituye la causa de origen de buena part
 y que su corrección presenta un coste comparativamente reducido. Es, en términos de eficiencia del gasto público, 
 la actuación de mayor rendimiento del conjunto del informe.
 
-## Pagina 17
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -781,8 +747,6 @@ Datos pendientes Cota real del nivel freático y su oscilación estacional.
 Pruebas necesarias Medición de humedad con higrómetro. Determinación de sales solubles. Sondeo del nivel freático. 
 Grado de certeza ALTO respecto al mecanismo. MEDIO respecto a la aportación relativa de cada fuente de agua. 
 Grado de gravedad ASIGNAR TRAS VERIFICACIÓN
-
-## Pagina 18
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -822,8 +786,6 @@ Se advierte expresamente que la restauración de estos elementos no debe acomete
 la causa de su degradación . Asimismo, la fisura de la cúpula pintada debe someterse a seguimiento con testigo 
 antes de cualquier intervención de reintegración, a fin de determinar si el proceso se encuentra activo.
 
-## Pagina 19
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -860,8 +822,6 @@ Esta lesión no figuraba entre las hipótesis derivadas del Plan Director y ha s
 Se considera de comprobación prioritaria: el estado de oxidación observado es avanzado y el elemento se sitúa 
 sobre la sala de público, por lo que la determinación de su función estructural y de su sección residual no admite 
 demora.
-
-## Pagina 20
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -919,8 +879,6 @@ Mantener un edificio de pública concurrencia en funcionamiento con salidas de e
 difícilmente justificable cuando la subsanación es inmediata y de coste nulo, y sitúa la responsabilidad en el ámbito 
 de la gestión ordinaria del inmueble.
 
-## Pagina 21
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -961,8 +919,6 @@ Datos pendientes Comprobación de la naturaleza de las particiones interiores pa
 Pruebas necesarias Catas de comprobación de la resistencia al fuego de particiones y puertas. 
 Hipótesis alternativas Dificultad técnica de implantar vestíbulos de independencia en núcleos históricos sin afectar a la configuración espacial protegida, lo que puede obligar a soluciones alternativas justificadas. 
 Grado de certeza MUY ALTO respecto al incumplimiento normativo actual.
-
-## Pagina 22
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -1006,8 +962,6 @@ Se hace constar que la presente valoración se formula sobre la información con
 sustituye al preceptivo proyecto de adecuación de protección contra incendios , que deberá ser redactado por 
 técnico competente y sometido a la autorización del órgano competente en materia de patrimonio cultural por 
 tratarse de un Bien de Interés Cultural.
-
-## Pagina 23
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -1055,8 +1009,6 @@ cubiertas, conductos, aislamientos de instalaciones y elementos de compartimenta
 de un inventario específico, dado que la presencia confirmada en un elemento hace razonable presumir su empleo 
 en otros de la misma época.
 
-## Pagina 24
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -1100,8 +1052,6 @@ Actuación propuesta Reconstrucción con pendiente inferior al 10 %, previa comp
 Datos pendientes Estudio de detalle de pendientes en las salidas a calles laterales con desnivel (Poeta Querol y Virués). 
 Pruebas necesarias Levantamiento topográfico preciso de todos los niveles de planta baja y de las transiciones a la vía pública.
 
-## Pagina 25
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -1124,8 +1074,6 @@ su definición requiere ponderar la exigencia de accesibilidad frente a la conse
 Dicha ponderación no habilita para no actuar: obliga a justificar técnicamente la solución adoptada y a alcanzar 
 el mayor grado de accesibilidad compatible con la protección del bien, siendo la selección de las escaleras E3 y E4 
 —adiciones de 1906— un criterio de menor lesividad patrimonial que se considera acertado.
-
-## Pagina 26
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -1183,8 +1131,6 @@ reparación definitiva deba proyectarse con posterioridad. Medida de seguridad y
 distintas y sucesivas : la primera se dirige exclusivamente a eliminar el riesgo para las personas y no debe 
 consolidar ni ocultar la lesión, a fin de no comprometer el diagnóstico ni la restauración posterior.
 
-## Pagina 27
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -1221,8 +1167,6 @@ DN-07 Rampa de acceso. C/ de las Barcas  3    4
  
 LAS CELDAS EN BLANCO SOLO SE PUEDEN CUMPLIMENTAR TRAS LA VERIFICACIÓN EN OBRA. LOS VALORES PRECARGADOS 
 CORRESPONDEN A EXTREMOS YA CONSTATADOS.
-
-## Pagina 28
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -1273,8 +1217,6 @@ un perfil metálico es tructural en el espacio bajo cubierta de planta cuarta (P
 público. La determinación de su función estructural y de su sección residual se considera de comprobación 
 prioritaria.
 
-## Pagina 29
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -1303,8 +1245,6 @@ programación por fases del apartado 8.2 responde a este criterio y no a una fra
 Décima.  El presente informe no constituye proyecto de intervención. Las actuaciones propuestas deberán 
 desarrollarse mediante los correspondientes proyectos técnicos, con dirección facultativa y coordinación de 
 seguridad y salud.
-
-## Pagina 30
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -1365,8 +1305,6 @@ revestimiento manteniendo activa la causa de su degradación conduce a la pérdi
 lugar, la intervención estructural del Sector 4 no debe anticiparse al resultado de los estudios de la Fase 2. Y en 
 tercer lugar, la adecuación de protección contra incendios se sitúa en la Fase 1 por afectar de forma permanente 
 a la seguridad de los ocupantes de un edificio en funcionamiento.
-
-## Pagina 31
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -1429,8 +1367,6 @@ ESTÉTICA Y PATRIMONIAL ALTA
 elementos ornamentales. 
 -Intervenciones urbanas y del entorno
 
-## Pagina 32
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN
 INFORME PERICIAL del estado actual
 del Teatro Principal de Valencia
@@ -1448,8 +1384,6 @@ hasta la zona de cornisa, y el consiguiente riesgo de desprendimiento de element
 Las medidas propuestas en dicho informe —actuación mediante técnicas de acceso y posicionamiento por cuerdas 
 para la retirada de los elementos con riesgo de caída y colocación de red de seguridad— tienen la consideración 
 de prioridad P0 (emergencia) conforme a los criterios del apartado 7.1 y se corresponden con la lesión PC-03.
-
-## Pagina 33
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
@@ -1490,8 +1424,6 @@ D.9.3 Daños en planta quinta. Cubierta de platea 1/200
 D.9.4 Daños en planta quinta. Cubierta izquierda 1/200 
 D.10 Daños en planta sexta. Cubierta 1/200
 
-## Pagina 34
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACIÓN 
  
 INFORME PERICIAL del estado actual 
@@ -1528,8 +1460,6 @@ València,  Septiembre de 2026
 Fdo.: JOSÉ FCO. ZAPATER COLOMER 
 Arquitecto 
 ARG ARQUITECTOS
-
-## Pagina 35
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACION 
  
@@ -1570,8 +1500,6 @@ C/ de las Barcas esq. C/ Poeta Querol
  
  
 Fotografía del PLAN DIRECTOR DE LA RESTAURACIÓN Y REHABILITACIÓN DEL TEATRO
-
-## Pagina 36
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACION 
  
@@ -1614,8 +1542,6 @@ Diputacio de Valencia  de un daño grave detectado durante las visitas que se es
 redacción del informe que se nos ha encargado. 
  
 Grieta en un antepecho de la fachada a C/ Poeta Querol
-
-## Pagina 37
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACION 
  
@@ -1660,8 +1586,6 @@ Ver las fotografías adjuntas tomadas durante la visita:
               
 Grietas en la zona interior del antepecho
 
-## Pagina 38
-
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACION 
  
 INFORME  de Daños para realizar 
@@ -1692,8 +1616,6 @@ José Fco. Zapater _ Arqto      Informe DAÑOS TPV 19, Vlcia       4
  
  
 Grietas en el exterior del antepecho y en la cornisa
-
-## Pagina 39
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACION 
  
@@ -1727,8 +1649,6 @@ Planta de Cubierta. Zona del daño en planta
  
  
 Alzado C/ Poeta Querol. Zona del daño en el alzado
-
-## Pagina 40
 
 ASISTENCIA  TÉCNICA  E  INFORMES  PERICIALES  PARA  LA  REHABILITACION 
  

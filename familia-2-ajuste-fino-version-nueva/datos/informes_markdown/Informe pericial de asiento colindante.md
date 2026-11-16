@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 1 
     
      ESTUDIO DE ARQUITECTURA  
@@ -34,8 +32,6 @@ SITUACION:
 SOLICITANTE:  
 PERITO ARQUITECTO SUPERIOR: D. ALFONSO GUTIERREZ MARTIN
 
-## Pagina 2
-
 2 
 INDICE:  
  
@@ -53,8 +49,6 @@ INDICE:
 11.- CONCLUSIONES DE LA LESION Y CUADRO RESUMEN  
 12.-MEDICION Y REPARACION DE DAÑOS.  
 13.-ANEXOS, DOCUMENTACIÓN GRAFICA.
-
-## Pagina 3
 
 3 
  
@@ -105,8 +99,6 @@ altura. En el proyecto de ejecución, se prevé la co ntención de las
 medianeras y la C/Galdopar,  mediante la ejecución de una pantalla 
 de micropilotes, para evitar movimientos en las mismas.
 
-## Pagina 4
-
 4 
  
  En el proyecto de ejecución, viene contemplada la 
@@ -148,8 +140,6 @@ Los propietarios del nº 8 de La Calle Galdopar, man ifiestan
 producido unos daños en su edificación...........”.  De ahí la redacción 
 del presente informe.
 
-## Pagina 5
-
 5 
 ESQUEMA 1.- 
  
@@ -180,8 +170,6 @@ obras en sus inmuebles por un valor de 55.186,20 Euros.
 El solicitante es ASEMAS. 
 3.-LOCALIDAD.  
   Antequera, en la provincia de Málaga.
-
-## Pagina 6
 
 6 
 4.- PERITO Y JURAMENTO:  
@@ -235,8 +223,6 @@ Jesús Pedro Pacheco Orellana para la redacción del proyecto,
 con fecha de Mayo de 2007. Fue encargado por la emp resa 
 Alicar Proyectos  S.L.
 
-## Pagina 7
-
 7 
 - Contrato de la promotora Alicar Proyectos S.l. con  el contratista 
 Comportec. 
@@ -282,8 +268,6 @@ Jesús Pedro Pacheco Orellana hay  fisuración en la edificación sita
 en C/ Galdopar nº 8 , que tiene medianera con la obra sita en 
 C/Galdopar nº 10,12.
 
-## Pagina 8
-
 8 
 ESQUEMA 2 .- 
  
@@ -300,8 +284,6 @@ manifestado con más determinación las fisuraciones .
 La visita para el reconocimiento se hizo con fecha 9-XII-08. 
 Como resultado del reconocimiento realizado manifie sto lo 
 siguiente:
-
-## Pagina 9
 
 9 
 ESQUEMA 4 .- 
@@ -334,8 +316,6 @@ relleno de junta  (poliestireno expandido)  entre a mbos, el
 movimiento que se ha producido por el asiento difer encial, se ha 
 marcado con mayor intensidad en esta zona.
 
-## Pagina 10
-
 10  
 FOTO 1 .- 
  
@@ -345,8 +325,6 @@ Fisura parabólica indicando un asiento diferencial.
  
 FOTO 2 .-  Rotura de fábrica por asentamiento. No se han roto los testigos,  
 deduciendo que se ha estabilizado el movimiento.
-
-## Pagina 11
 
 11  
 FOTO 3 .- Fisura de asiento puntual de muro de carga. 
@@ -358,8 +336,6 @@ FOTO 3 .- Fisura de asiento puntual de muro de carga.
  
  
 FOTO 4 .- Fachada principal edificación sita c/  Galdopar nº 8
-
-## Pagina 12
 
 12  
  
@@ -373,8 +349,6 @@ asiento diferencial que se ha producido en la edificación Nº 8
  
 FOTO 6 .-   Fisuración por el asentamiento diferencial produc ido a la altura del 
 pilar P3 y que se manifiesta en hueco de ventana de la 1ª planta.
-
-## Pagina 13
 
 13  
 9.-METODOLOGÍA:  
@@ -428,8 +402,6 @@ son los siguientes:
   Coef. Poisson=0,3 
   Qadm = 2,00 Kg/m2
 
-## Pagina 14
-
 14  
  
 Con todos los datos anteriores, entiendo que es ace rtada 
@@ -465,8 +437,6 @@ cota -0,15 metros.
 vigas HEB 220, celosía IPN180 y UPN 160 según el es quema 
 adjunto, para la ejecución de los sótanos y forjados del edificio
 
-## Pagina 15
-
 15  
 ESQUEMA 2.- 
  
@@ -485,8 +455,6 @@ el proyecto.
 empujes laterales del terreno junto a la pantalla d e micropilotes, 
 durante la ejecución de los forjados. Una vez ejecutados los forjados 
 del sótano, se queda acodalado todo el sistema.
-
-## Pagina 16
 
 16  
  
@@ -519,8 +487,6 @@ La longitud de los puntales es de unos 6.00 metros.  Además,
 debemos considerar el esfuerzo adicional que puede producirse por 
 cambios térmicos, por lo que aumentamos el valor an terior, en un 
 30%, llegando así a las 13 T.
-
-## Pagina 17
 
 17  
 Admitiendo una pieza simplemente apoyada en sus ext remos 
@@ -574,8 +540,6 @@ Tn/m, en el punto mas desfavorable,  para ver las c ondiciones de
 servicio, se toma la mas desfavorable y en este cas o asciende a 
 30Tn/m .
 
-## Pagina 18
-
 18  
  
 El método utilizado, garantiza la continuidad del p ilote en 
@@ -618,8 +582,6 @@ Teniendo en cuenta la solicitaciones de servicio, que como ya
 hemos dicho son de 300 KN,  y el tope estructural e s de 400 Kn (lo 
 que aguanta el micropilote), se puede ver que estam os del lado de 
 la seguridad.
-
-## Pagina 19
 
 19  
 2.- Comprobamos según la NBE EH-91 (por reducción d e diámetro, 
@@ -668,8 +630,6 @@ Kn.
  
 QL = Qp + 181 Kn, QL = 0 + 181 Kn =181 Kn (del lado  de la 
 seguridad).
-
-## Pagina 20
 
 20  
 Puede considerarse una reducción del 15% en el fust e,  en 
@@ -720,8 +680,6 @@ seguridad. Además ha dado el visto bueno de los cál culos y la
 obra,  la OCT Certum, no se ha realizado reserva té cnica por 
 parte de esta.
 
-## Pagina 21
-
 21  
 El sistema básico para la estabilidad de un edifici o, es la 
 estabilidad de la cimentación y de la estructura del mismo.  
@@ -770,8 +728,6 @@ siniestrado, ha absorbido este esfuerzo debido al asiento diferencial.
  Esta circunstancia hace que lo que cabe ahora es reparar las 
 fisuras, solería,  desprendimiento de alicatado.
 
-## Pagina 22
-
 22  
 ESQUEMA 7 .- 
   Esquema en sección de la deformación que se ha pro ducido en la edificación sita 
@@ -804,8 +760,6 @@ Los criterios Tradicionales sobre asientos admisibl es según
 las recomendaciones de Terzaghi y Peck   en su cuadro 2.10, nos 
 marca una asiento diferencial máximo admisible para arcillas de 40-
 50 mm , en este caso estaremos en este limite.
-
-## Pagina 23
 
 23  
 En el informe geotécnico redactado por la empresa G eomax , 
@@ -854,8 +808,6 @@ alteración del terreno, no provoque un asiento dife rencial
 (movimiento) en la cimentación.  No es necesaria la  realización 
 de una obra, para que se produzca el movimiento.
 
-## Pagina 24
-
 24  
  
 - Tipología y sistema estructural:  El edificio sita en C/Galdopar nº 
@@ -895,16 +847,12 @@ contrata, que la promotora hizo durante la obra.
 fases del proyecto . Este contratiempo ha contribuido a producir 
 un asiento diferencial de la edificación colindante.
 
-## Pagina 25
-
 25  
 ESQUEMA 6 .- 
     ASIENTO DEL TERRENO     
   
  
 ESQUEMA 7 .-
-
-## Pagina 26
 
 26  
  
@@ -958,8 +906,6 @@ en la edificación de al lado, ya se han terminado l os forjados de la
 misma, funcionando a modo de cuña en la edificación , evitando 
 desplazamientos laterales.
 
-## Pagina 27
-
 27  
  
 Los testigo de yeso que se ha colocado por parte de l 
@@ -994,8 +940,6 @@ llegar al limite  ββ ββ=1/100.
 Se ha dejado patente en el análisis realizado a lo largo del 
 presente informe, que no se ha sobrepasado el limit e tolerable de 
 deformación.
-
-## Pagina 28
 
 28  
  
@@ -1034,8 +978,6 @@ CONTRATA EN EL PROCESO CRUCIAL
 DE LA OBRA, CONTENCION DE 
 MEDIANERAS MEDIANTE PANTALLA 
 DE MICROPILOTES.
-
-## Pagina 29
 
 29  
 12.- MEDICION Y PRESUPUESTO DE REPARACION DE DAÑOS.:  
@@ -1089,8 +1031,6 @@ instalación y retirada, medida la unidad terminada.
                                                                             -------------- 
                                                                                 150,00          150,00 Eur.
 
-## Pagina 30
-
 30  
  
  
@@ -1124,8 +1064,6 @@ EUROS CON CINCUENTA Y UN CENTIMOS (9.017,51 EUROS)
                       El Arquitecto  
                              D. Alfonso Gutiérrez Martín 
            Colegiado 642
-
-## Pagina 31
 
 31  
 13.- ANEXO, ANEXO DE CALCULO:  
@@ -1168,8 +1106,6 @@ fcd= 150 kg/cm²  Carga rotura: 7508  Kg/cm²
         
  Nservicio= Nd/1,6  (kg) = 30.878,82 30,88 Tn.
 
-## Pagina 32
-
 32  
 REPORTAJE FOTOGRAFICO.  
  
@@ -1187,8 +1123,6 @@ FOTO 1:  Detalle del forro de ladrillo del pilar metálico.
  
 FOTO 2:  Fisura debida al asiento y deformación .
 
-## Pagina 33
-
 33  
  
  
@@ -1203,8 +1137,6 @@ asiento.
  
 FOTO 4:  Fisuración de asentamiento se manifiesta en el hueco
 
-## Pagina 34
-
 34  
 FOTO 5:  Fisuración del forro de fabrica del pilar metálico. 
  
@@ -1217,8 +1149,6 @@ FOTO 6:  Fisuración en la medianera (junta entre edificaciones) con la vivienda
 de C/Galdopar debido al asiento y no colocación de junta entre ambos edificios, rotura 
 marcando la vigueta.
 
-## Pagina 35
-
 35  
 FOTO 7:   Levantamiento de solería interior de la vivienda. 
  
@@ -1227,8 +1157,6 @@ FOTO 7:   Levantamiento de solería interior de la vivienda.
  
  
 FOTO 8: Levantamiento de solería interior, en primera crujía a la altura de la medianera.
-
-## Pagina 36
 
 36  
  
@@ -1240,8 +1168,6 @@ FOTO 9:  Presencia de humedad en pared medianera.
  
  
 FOTO 10:  Rotura de alicatado en cocina.
-
-## Pagina 37
 
 37  
 FOTO 11:  Marcado de la junta entre las edificaciones de C/Galdopar nº8 y nº6, debido al 

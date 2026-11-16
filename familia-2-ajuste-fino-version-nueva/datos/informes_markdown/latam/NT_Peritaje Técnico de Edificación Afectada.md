@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 INFORME TÉCNICO PERICIAL 
 Evaluación de daños en edificación afectada por obras colindantes 
 Emplazamiento: Avenida Las Gaviotas, urbanización La Campiña, distrito de Chorrillos, 
@@ -43,8 +41,6 @@ Entre las lesiones aparecidas se encontraban fisuras, rajaduras y alteraciones e
 pavimentos, así como manifestaciones de humedad y aparición de salitre en paredes y 
 techos.
 
-## Pagina 2
-
 El propietario manifestó que los daños se habían producido coincidiendo con las 
 actividades desarrolladas en el solar vecino, atribuyendo su aparición a las vibraciones 
 generadas por las excavaciones y los trabajos de construcción. 
@@ -80,8 +76,6 @@ La existencia de dos etapas constructivas diferentes resulta especialmente relev
 el análisis, ya que las juntas entre la construcción original y la ampliación pueden 
 constituir zonas sensibles frente a movimientos diferenciales. 
 4. INSPECCIÓN TÉCNICA Y DESCRIPCIÓN DE LAS PATOLOGÍAS
-
-## Pagina 3
 
 Durante la inspección se identificaron daños en distintos ambientes de la vivienda. Las 
 lesiones se concentraban principalmente en la zona de ampliación, que se encontraba 
@@ -121,8 +115,6 @@ y constituyen daños superficiales que requieren operaciones de limpieza y, cuan
 necesario, reposición de los acabados afectados. 
 4.1.3. Cocina
 
-## Pagina 4
-
 En la cocina se identificaron fisuras en el techo, especialmente sobre los huecos 
 correspondientes a ventanas y puertas. 
 Estas lesiones se localizaban en zonas próximas a los vanos, donde pueden producirse 
@@ -158,8 +150,6 @@ los encuentros constructivos.
 La presencia de salitre constituye un indicio de humedad persistente y requiere localizar 
 previamente el punto de entrada o fuga de agua. 
 4.3.2. Sala de la tercera planta
-
-## Pagina 5
 
 En la sala de la tercera planta se identificaron diferentes fisuras situadas en la zona 
 correspondiente a la junta de construcción entre la parte original de la vivienda y la 
@@ -198,8 +188,6 @@ Las excavaciones profundas pueden modificar las condiciones de confinamiento del
 terreno y producir movimientos del suelo en las zonas próximas a la excavación. 
 Asimismo, los trabajos de ejecución pueden generar vibraciones y variaciones en las 
 condiciones de apoyo de las cimentaciones existentes.
-
-## Pagina 6
 
 Cuando una edificación colindante se encuentra sometida a movimientos diferenciales 
 del terreno, pueden producirse deformaciones que se manifiestan mediante fisuras en 
@@ -241,8 +229,6 @@ Por este motivo, se considera necesario tratar las juntas mediante materiales fl
 que permitan absorber pequeños movimientos sin provocar nuevas fisuras en los 
 acabados.
 
-## Pagina 7
-
 5.4. Aparición de humedad y salitre 
 Las manifestaciones de salitre observadas en los baños de la segunda y tercera planta 
 constituyen otra patología relevante. 
@@ -281,8 +267,6 @@ vivienda, especialmente en las zonas próximas a la construcción colindante.
 Los daños más importantes corresponden a: 
 • Fisuras diagonales y verticales en paredes del comedor. 
 • Deformación e inclinación del pavimento.
-
-## Pagina 8
 
 • Separación entre el suelo y el muro colindante de hasta 1,5 cm. 
 • Descuadre de la mampara corredera. 
@@ -323,8 +307,6 @@ proceso constructivo.
 Séptima. La presencia de salitre en los baños de las plantas segunda y tercera puede 
 estar relacionada con fugas en las instalaciones sanitarias interiores. Se plantea que las
 
-## Pagina 9
-
 vibraciones generadas durante las obras pudieron afectar a las conexiones o tuberías 
 existentes. 
 Octava. El registro fotográfico realizado antes del inicio de las obras no mostraba 
@@ -364,8 +346,6 @@ movimientos.
 Una vez realizadas las reparaciones, se procederá a renovar la pintura de las superficies 
 afectadas.
 
-## Pagina 10
-
 8.3. Tratamiento de salitre en paredes y techos de las plantas segunda y tercera 
 Para solucionar las manifestaciones de humedad y salitre se recomienda localizar 
 previamente el origen de las posibles fugas de agua. 
@@ -403,8 +383,6 @@ confinamiento que garanticen su estabilidad y correcta unión con los elementos
 existentes. 
 Una vez ejecutada la nueva fábrica, se realizarán los trabajos de tarrajeo y pintura 
 correspondientes.
-
-## Pagina 11
 
 En la zona de unión entre las diferentes fases constructivas deberán utilizarse materiales 
 flexibles y sellantes adecuados para impedir la entrada de humedad y permitir pequeños 

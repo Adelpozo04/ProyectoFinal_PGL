@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  1
@@ -27,8 +25,6 @@ LA CALLE ___________ DE BARCELONA
  
  
 PERITO ARQUITECTO TÉCNICO: Pablo Sen Rolduá           Ref.:___________
-
-## Pagina 2
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -59,8 +55,6 @@ comunidad o de contraposición de intereses, no tener amistad íntima o enemista
 manifiesta con ninguna de las partes o con sus Abogados o sus Procuradores, no 
 creyendo exista ninguna otra circunst ancia que le haga desmerecer en el 
 concepto profesional.
-
-## Pagina 3
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -95,8 +89,6 @@ afectado por manchas que denotan haber sufrido la presencia de agua. Las vigas
 de hierro descubiertas también han sido afectadas por la presencia de agua, no 
 puntual sino repetitiva, ya que se encuentran oxidadas.
 
-## Pagina 4
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  4
@@ -109,8 +101,6 @@ Foto 2.- Afectación en pared medianera.
 En la habitación próxima a la fachada se puede observar una mancha de 
 humedad en la pared medianera, junto al falso techo. En este caso, parece 
 corresponderse con una filtración puntual.
-
-## Pagina 5
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -134,8 +124,6 @@ de la entrega de la cubierta de la pé rgola con el paramento vertical.  En la
 siguiente fotografía se pueden observar  la salida de los tubos bajo la pérgola así 
 como el único sumidero.
 
-## Pagina 6
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  6
@@ -146,8 +134,6 @@ La pared medianera en la zona de desagüe se encuentra afectada por la
 presencia de humedad, según se muestra en la siguiente fotografía: 
  
 Foto 5.- Estado deficiente revoco murete-pared medianera.
-
-## Pagina 7
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -184,8 +170,6 @@ donde gotea.
 Por lo tanto, en opinión del perito, dado que el origen de la filtración no ha 
 podido ser determinado y consecuentemente no puede atribuirse a una única
 
-## Pagina 8
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  8
@@ -221,8 +205,6 @@ aparición de la humedad en el piso inferior.
 En la pared medianera (murete doblado por delante pared vecina) se deberá 
 repicar todo el revestimiento y deberá rehacerse con un mortero impermeable. En
 
-## Pagina 9
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  9
@@ -249,8 +231,6 @@ Estas pequeñas actuaciones pueden apreciarse en la fotografía que se adjunta
 en la página siguiente, con diferencia de tonos en las piezas de pavimento y 
 mortero de rejuntado de nueva aportación.
 
-## Pagina 10
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  10
@@ -273,8 +253,6 @@ acceso desde el piso superior. A diferencia de la del piso visitado, se encuentr
 una falta de mantenimiento importante; con presencia de suciedad acumulada, 
 sumideros sin cazoleta para-hojas…
 
-## Pagina 11
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  11
@@ -290,8 +268,6 @@ tareas de mantenimiento propias de una cubierta plana transitable; a fin y efect
 de proporcionar una mayor durabilidad a la misma así como evitar filtraciones y en 
 general patologías relacionadas con la falta de inspección regular y atención 
 necesaria.
-
-## Pagina 12
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  

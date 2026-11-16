@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  1 
@@ -49,8 +47,6 @@ Fecha:   Junio 2015
  
 Pablo Sen, Arq. Técnico/Ing. de Edificación.                                     Ref.: 08-15 Manresa
 
-## Pagina 2
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  2 
@@ -80,8 +76,6 @@ las partes, no haber estado en situación de dependencia o de comunidad o de
 contraposición de intereses, no tener amistad íntima o enemistad manifiesta con 
 ninguna de las partes o con sus Abogados o sus Procuradores,  no creyendo exista 
 ninguna otra circunstancia que le haga desmerecer en el concepto profesional.
-
-## Pagina 3
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -114,8 +108,6 @@ ejecución de obra los trabajos deberían encontrarse finalizados . Quien suscri
 podido comprobar que la obra de reforma interior no está acabada. En las dos visitas 
 que se han realizado al inmueble no había personal trabajando y el aspecto general 
 de la obra denota la inexistencia de actividad.
-
-## Pagina 4
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -158,8 +150,6 @@ certificación:
 0% ejecutada. Se ha comprobado qu e todas las ventanas existentes se encuentran 
 en los huecos arquitectónicos, sin retirar.
 
-## Pagina 5
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  5 
@@ -193,8 +183,6 @@ STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitect
  
  
 100% ejecutada.
-
-## Pagina 6
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -231,8 +219,6 @@ y calidad de las piezas así como del estado y profundidad en la limpieza.
  
 100% ejecutada.
 
-## Pagina 7
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  7 
@@ -264,8 +250,6 @@ STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitect
 puede observarse el estado de las vigas al inicio de la obra así como del 
 reconocimiento en las visitas de inspección puede considerarse que esta partida ha 
 sido ejecutada.
-
-## Pagina 8
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -305,8 +289,6 @@ Así, lo ejecutado asciende a 926,22 euros.
 0% ejecutada. Se ha comprobado que no se ha hecho ninguna actuación. Fotos 1, 
 2, 11, 13, 14 y 62 del Anejo 1.
 
-## Pagina 9
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  9 
@@ -342,8 +324,6 @@ fotos aportadas en el Anejo 1.
  
  
 0% ejecutada. No se ha colocado ningún tipo de escupidor.
-
-## Pagina 10
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -381,8 +361,6 @@ armarios se lleva a cabo cuando la obra está más avanzada.
 0% ejecutada. No hay armarios instalados. Cabe detallar que la fabricación de 
 armarios se lleva a cabo cuando la obra está más avanzada.
 
-## Pagina 11
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  11 
@@ -417,8 +395,6 @@ superficie que debe realizar el industrial y por tratarse de una intervención p
 De esta manera tenemos que el importe pendiente de ejecución es de 21,26 euros.  
  
 Lo ejecutado asciende a 76,38 euros.
-
-## Pagina 12
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -460,8 +436,6 @@ Lo ejecutado asciende a 63,84 euros.
  
 0% ejecutada.
 
-## Pagina 13
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  13 
@@ -493,8 +467,6 @@ STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitect
  
 0% ejecutada.
 
-## Pagina 14
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  14 
@@ -521,8 +493,6 @@ boletín eléctrico. Resulta lógico considerar qu e dentro de un “llaves en m
 encuentren incluidos los citados trabajos ya que de otro modo no puede ponerse en 
 funcionamiento la instalación. Sin embargo, dado que no est á expresado  en el 
 contrato ni en la partida de obra no se tendrá en cuenta en el importe total. Aun así,
-
-## Pagina 15
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -554,8 +524,6 @@ más IVA.
  
 0% ejecutada.
 
-## Pagina 16
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  16 
@@ -580,8 +548,6 @@ Puede considerarse ejecutada al 100%.
 0% ejecutada. Ver foto 17 Anejo 1 . Se ha detectado en la obra un kit de 
 impermeabilización con rejilla. La factura está a nombre de -------------- por lo que no 
 se considera oportuno deducir nada en el importe de esta partida.
-
-## Pagina 17
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -611,8 +577,6 @@ paramentos es prematuro el inicio de los trabajos de pintura.
  
 0% ejecutada.
 
-## Pagina 18
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  18 
@@ -640,8 +604,6 @@ Así, lo realmente ejecutado es:
  
  
 0% ejecutada.
-
-## Pagina 19
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -673,8 +635,6 @@ STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitect
  
 0% ejecutada.
 
-## Pagina 20
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  20 
@@ -698,8 +658,6 @@ STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitect
 85% ejecutada. Falta por gestionar residuo que se generará con la instalación de 
 azulejos, formación de pavimento, formación de falsos techos , material de 
 embalaje…
-
-## Pagina 21
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -730,8 +688,6 @@ Así, obtenemos un total ejecutado (P.E.C) de 14.327,83 euros (13.419,34 x 1,067
 más IVA.   
  A continuación se aporta el listado de partida s e importes donde se obtiene el 
 PEM de 11.276,76 euros.
-
-## Pagina 22
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -773,8 +729,6 @@ Partida Importe   Partida Importe   Partida Importe   Partida Importe
              
            11.276,76 €
 
-## Pagina 23
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  23 
@@ -805,8 +759,6 @@ Inexistencia desagüe bajo alimentación fregadera
 La intervención que ser requiere consiste en retirar una pieza de alicatado para 
 poder practicar una ober tura y así colocar un tubo de desagüe de PVC. Una vez
 
-## Pagina 24
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  24 
@@ -834,8 +786,6 @@ A continuación se aportan fotografías de los hechos descritos.
  
 Foto 4.- Vista general trasdosado fachada lateral comedor.
 
-## Pagina 25
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  25 
@@ -860,8 +810,6 @@ existe un montante
  
  
 Foto 7.- Inexistencia cámara para alojar puerta corredera.
-
-## Pagina 26
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -900,8 +848,6 @@ Papel es un tipo de manta que no está prescri to para colocarlo en v ertical. E
 indicado es en aislamiento de cubiertas ventiladas para la colocación entre tabiques. 
 Al haberlo colocado en vertical la sujeción resulta complicada por el descuelgue y
 
-## Pagina 27
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  27 
@@ -931,8 +877,6 @@ trasdosado realizado durante la reforma no se ha realizado una entrega correcta
 entre éste y la jamba (perímetro hueco) achaflanada existente. Se muestra a 
 continuación el chaflán antes de la reforma.
 
-## Pagina 28
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  28 
@@ -946,8 +890,6 @@ nada tiene que ver con la tipología inicial y comporta que el zócalo de madera
 debe in stalarse no se pueda colocar de forma adecuada porque la madera no 
 puede curvarse. En las siguientes fotografías puede verse como se dibuja la curvatura 
 (se ha colocado en el suelo una pieza de cerámica blanca para poderlo mostrar):
-
-## Pagina 29
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -967,8 +909,6 @@ material de formación de la curvatura  y marcar una junta vertical. Además de
 tratarse de una solución acorde con la tipología original permitirá la colocación 
 correcta del zócalo, donde se tendrá que hacer un cambio de plano en la vertical 
 provocada.
-
-## Pagina 30
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -1012,8 +952,6 @@ Tubo horizontal de desagüe
 Para solucionar el problema deberá repicarse todo el tramo horizontal del tubo, 
 extraerlo y seguidamente repicar de nuevo hasta conseguir la pendiente adecuada.
 
-## Pagina 31
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  31 
@@ -1049,8 +987,6 @@ Foto 17.- Vista regrueso respecto el nivel original.          Foto 18.- Medició
  
 Foto 19.- Estado pavimento y arranque alicatado pared.
 
-## Pagina 32
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  32 
@@ -1075,8 +1011,6 @@ entre 1 y 2 mm. de espesor podríamos aumentar esos 5 mm. de tolerancia hasta lo
 mm. En nuestro caso la falta de planeidad es muy superior por lo que según la citada 
 norma es “Condición de no ac eptación automática”. Se muestra a continuación la 
 página de la citada Norma.
-
-## Pagina 33
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -1109,8 +1043,6 @@ Foto 20.- Zona ubicación estantería e indicación caja.
 Las cajas de mecanismos de la cocina están colocadas rehundidas cuando 
 deberían estar en el plano del alicatado.
 
-## Pagina 34
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  34 
@@ -1129,8 +1061,6 @@ ellos. Esta altura es insuficiente ya que el proyecto contempla zócalos de 20 c
 altura y los radiadores y/o las tuberías de alimentación se encuentran instalados por  
 debajo de esta medida; incidiendo allí donde debe colocarse el zócalo.
 
-## Pagina 35
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  35 
@@ -1146,8 +1076,6 @@ de los estándar que se suministran junto con las cajas.
 En cuanto a la instalación de calefacción deberá modificarse para que la futura 
 colocación de lo s zócalos no interfiera con los radiadores ni con las tuberías de 
 alimentación.
-
-## Pagina 36
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -1203,8 +1131,6 @@ instalaciones eléctricas y calefacción
               
         TOTAL      3.860,29 €
 
-## Pagina 37
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  37 
@@ -1221,8 +1147,6 @@ base de pr ecios BEDEC del Instituto de Tecnología de la Construcción de Catal
 (ITEC). 
 Se aporta a continuación parte de la citada publicación BEC así como la partida 
 que hace referencia a la nivelación del pavimento.
-
-## Pagina 38
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -1267,8 +1191,6 @@ asume técnico así como visitas regulares de control de obra.
 El importe de dirección de obra acordado por la totalidad, según contrato era 
 de 1.394,05 e uros más IVA . Como queda pendiente de ejecución un 74,03%, si
 
-## Pagina 39
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  39 
@@ -1298,8 +1220,6 @@ Se resumen a continuación los importes a los que se ha hecho referencia.
 - Coordinación Seguridad y Salud en las obras: 449,82 euros más IVA 
 - Documentación nuevo expediente y tramitación: 423,50 euros más IVA. 
 TOTA IVA incluido: 3.919,70 euros.
-
-## Pagina 40
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  

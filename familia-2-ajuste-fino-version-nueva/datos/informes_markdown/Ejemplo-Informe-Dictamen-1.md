@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  1
@@ -45,8 +43,6 @@ Procedimiento Ordinario 701/2006. Juzgado 1ª Inst. 29. Barcelona.
  
 PERITO ARQUITECTO TÉCNICO: Pablo Sen Rolduá                                        Ref.: ________
 
-## Pagina 2
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  2
@@ -77,8 +73,6 @@ comunidad o de contraposición de intereses, no tener amistad íntima o enemista
 manifiesta con ninguna de las partes o con sus Abogados o sus Procuradores, no 
 creyendo exista ninguna otra circunst ancia que le haga desmerecer en el 
 concepto profesional.
-
-## Pagina 3
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -123,8 +117,6 @@ En el piso 1º3ª se observan dos piezas de gres de la pared del baño principal
 fisuradas. No existiendo en el resto del edificio piezas de gres fisuradas cabe 
 determinar que el origen de estas fisuras no se corresponde con ningún defecto o
 
-## Pagina 4
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  4
@@ -165,8 +157,6 @@ yeso junto a la puerta de la habitación principal.
 En la habitación principal hay dos fisuras en el paramento de fachada; 
 localizadas en el lateral derecho de la ventana (junta jamba- tabique interior) y en 
 la junta entre el pilar de hormigón y el tabique de la cámara de aire de fachada.
-
-## Pagina 5
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -209,8 +199,6 @@ En este piso se observa una fisura vertical en el encuentro entre la jamba y el
 tabique de la cámara de la fachada, junto a la balconera del salón.  
 Se visitan otras dependencias donde aparecen reflejadas deficiencias en el 
 dictamen de la actora y puede comproba rse que actualmente no existen. Según
-
-## Pagina 6
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -255,8 +243,6 @@ el revestimiento en la junta entre el mortero de agarre y el forjado estructural
 zonas muy concretas se observan pequeñas fisuras en el revestimiento de mortero 
 de la pared.
 
-## Pagina 7
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  7
@@ -300,8 +286,6 @@ determinar que existen dos tipos de defectos que a continuación se detallan:
 Las fisuras observadas en los revestimientos de yeso, revocos, alicatados y obra 
 vista se corresponden con movimientos comunes a todas las edificaciones. El
 
-## Pagina 8
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  8
@@ -343,8 +327,6 @@ actuado directamente sobre al fisura (mediante sellado o repicado y nuevo
 enyesado con malla de refuerzo) ésta se ha vuelto a apreciar ya que tras el 
 repintado, la fisura continuaba existiendo y con un simple cambio de temperatura 
 (cambio de estación o calefacción/aire acondicionado) vuelve a marcarse.
-
-## Pagina 9
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -388,8 +370,6 @@ Para poder determinar qué relación pued e haber tenido la deformación de los
 forjados estructurales con la aparición de las fisuras a continuación se realiza un 
 estudio de estas deformaciones:
 
-## Pagina 10
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  10
@@ -430,8 +410,6 @@ apartado c).
 El canto es de 0,27 mts y la luz máxima entre pilares es de 7,05 mts. (entre pilares 
 2 y 3). La relación canto/luz es por lo tant o de 0,0383 cuando la mínima a utilizar es 
 de 0,0357. De esta manera se cumple el apartado d).
-
-## Pagina 11
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -476,8 +454,6 @@ El pavimento de la cubierta con acceso desde el piso 7º4ª presenta una hilada
 de piezas desprendida del soporte al no existir una junta de dilatación en el sentido 
 en que se levantan las piezas. En el plan o de Planta Cubierta del proyecto aparece
 
-## Pagina 12
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  12
@@ -520,8 +496,6 @@ una delga horizontal (un rehundido) sin material. De esta manera el revestimient
 será continuo y podrán moverse independientemente. 
 Tanto en uno como otro caso deberá acabarse con una mano de pintura de 
 imprimación y dos de acabado.
-
-## Pagina 13
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -566,8 +540,6 @@ ante fisuras de escaso alcance (difíciles de ver a simple vista) o de mayor alc
 continuación se realiza un resumen que pretende aclarar y relacionar el tipo de 
 fisura con la cantidad de fisuras existentes.
 
-## Pagina 14
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  14
@@ -584,8 +556,6 @@ Fisura en esquina
 Foto 2.- Fisuras en esquina tabique. 
     Fisura en esquina y paso de instalaciones.
 
-## Pagina 15
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  15
@@ -595,8 +565,6 @@ Foto 3.- Desconchado yeso en encuentro tabique-carpintería puertas.
 Fisura vertical 
  
 Foto 4.- Fisura vertical en rincón de encuentro tabique-divisoria entre pisos.
-
-## Pagina 16
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -613,8 +581,6 @@ observadas, que son la gran mayoría (un 85% aprox.).
  
 Foto 6.- Fisura vertical en rincón.
 
-## Pagina 17
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  17
@@ -625,8 +591,6 @@ Foto 7.- Fisura vertical encuentro tabique - carpintería madera puerta.
  
  
 Foto 8.- Fisura vertical encuentro tabique cámara - pilar hormigón.
-
-## Pagina 18
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -639,8 +603,6 @@ Foto 9.- Fisuras a 45º en yeso tabique sobre puerta de paso.
  
  
 Foto 10.- Fisura en revestimiento de yeso de techo.
-
-## Pagina 19
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -671,8 +633,6 @@ Foto 11.- Detalle zona muro cubierta.
 Como puede observarse en la fotografía, existen unas manchas verticales de 
 suciedad. Éstas podrían haberse evitado con la limpieza periódica de la pintura y/o 
 con el repintado que según parece no se ha realizado en ninguna ocasión.
-
-## Pagina 20
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -711,8 +671,6 @@ De esta manera, en caso de que se comprobase que existen rebufos en el
 interior del piso 7º4ª, la solución seria sencilla, substituyendo el sombrerete por dos de 
 menores dimensiones bien independizados. Esta actuación se estima con un coste 
 de 445,00 euros + IVA (G.G.O y B.I incluidos).
-
-## Pagina 21
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
@@ -864,8 +822,6 @@ adecuados a este tipo de trabajos ya que la aplicación de precios unitarios, en
 algunos de estos trabajos puntuales, resulta engañosa. Tanto los precios de los 
 jornales como los de las diferentes partidas se han obtenido según el B.E.C (Boletín
 
-## Pagina 22
-
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  
  22
@@ -908,8 +864,6 @@ a emplear. Los importes son alzados sin ju stificación alguna ya que tampoco qu
 claro el alcance de cada intervención valo rada. En el apartado A), simplemente se 
 introduce un importe proporcionado por un a empresa constructora externa, donde 
 tampoco en el presupuesto de esa empr esa queda claro el tipo de actuaciones
-
-## Pagina 23
 
 STE - Servicios Técnicos de Edificación                    Pablo Sen, arquitecto técnico                  Tel.93 3024728  www.tecnicosarquitectos.com   
  

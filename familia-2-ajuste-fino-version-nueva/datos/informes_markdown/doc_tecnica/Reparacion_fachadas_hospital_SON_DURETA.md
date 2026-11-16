@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -94,8 +92,6 @@ cornices.
  
  ISSN 1886-2497
 
-## Pagina 2
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -170,8 +166,6 @@ the upper part
 -  Corrosion of the steel clamping. 
         
  ISSN 1886-2497
-
-## Pagina 3
 
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
@@ -249,8 +243,6 @@ reinforcement, anchoraging them to the
 concrete slab with bolts. 
  ISSN 1886-2497
 
-## Pagina 4
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -325,8 +317,6 @@ stone pieces.
 pieces. 
  ISSN 1886-2497
 
-## Pagina 5
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -386,8 +376,6 @@ to prevent water infiltration
 In order to achieve all this, the following steps 
 were carried out: 
  ISSN 1886-2497
-
-## Pagina 6
 
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
@@ -492,8 +480,6 @@ were performed:
 using polysiloxane coating. 
  ISSN 1886-2497
 
-## Pagina 7
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -532,8 +518,6 @@ Mainly, these failures affected the upper part of
 façades but did not produce detachments. 
  ISSN 1886-2497
 
-## Pagina 8
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -571,8 +555,6 @@ and moisture variation in the mosaic
 Mainly, these failures affected the upper part of 
 façades but did not produce detachments. 
  ISSN 1886-2497
-
-## Pagina 9
 
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
@@ -638,8 +620,6 @@ was applied using:
 - Sealing of panel borders with neutral silicone. 
  
  ISSN 1886-2497
-
-## Pagina 10
 
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
@@ -746,8 +726,6 @@ In both cases the reparation consisted on:
 - Opening new vertical jointing seams 
  ISSN 1886-2497
 
-## Pagina 11
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -846,8 +824,6 @@ mesh and elastic gel coating.
 - Sealing new joints with neutral silicone.
  ISSN 1886-2497
 
-## Pagina 12
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -905,8 +881,6 @@ the column.
 The main reason of these failures was the 
 combination of three processes: 
  ISSN 1886-2497
-
-## Pagina 13
 
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
@@ -1014,8 +988,6 @@ structure with stainless steel laths 60x4
 mm (two per store height). 
  ISSN 1886-2497
 
-## Pagina 14
-
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 
  
@@ -1062,8 +1034,6 @@ like in horizontal cracks.
  
  
  ISSN 1886-2497
-
-## Pagina 15
 
 REVISTA ELECTRÓNICA No. 3  
 SEPTIEMBRE DE 2006 

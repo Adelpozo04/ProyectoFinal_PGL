@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 DICTAMEN PERICIAL Nº 03827 
  
  
@@ -57,8 +55,6 @@ MODELO INFORME
 PERICIAL.  
 Sólo orientativo.  
 Fin publicitario.
-
-## Pagina 2
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -117,8 +113,6 @@ DPcon Reclamación Daños Constructivos
 8.2 ESTUDIO GEOTÉCNICO Y RECOMENDACIONES  ..........................................................................................  
     8.3     Grabación de vídeos de maniobras en las plazas de garaje………………………………………………
 
-## Pagina 3
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -163,8 +157,6 @@ visado ante su colegio profesional de fecha…………. En la que
 certificaban que todo lo ejecutado se corresponde con lo 
 proyectado y bajo su dirección y supervisión.
 
-## Pagina 4
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -182,8 +174,6 @@ DPcon Reclamación Daños Constructivos
 comerciales , zonas comunes , piscina , zonas infantiles y pista de pádel, divididos  en 4 portales , con dos plantas 
 de sótano bajo rasante, con 100 plazas de aparcamiento y trasteros. Proyectado con cimentación de losa armada, 
 y 5 forjados, con tejado a dos aguas, y fachada de ladrillo visto.
-
-## Pagina 5
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -222,8 +212,6 @@ del mármol es su incorrecta adherencia al paramento.
 Las piezas de mármol presentan un peso excesivo para ser tomadas al paramento mediante cuatro simples 
 pelladas de cemento cola.
 
-## Pagina 6
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -256,8 +244,6 @@ primera planta de la vivienda.
 Salón, dormitorio principal y 
 dormitorio secundario.
 
-## Pagina 7
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -285,8 +271,6 @@ elásticas insuficientes en el cerramiento de ladrillo visto (gráfico nº2).
  
  
 Gráfico nº1 Gráfico nº2
-
-## Pagina 8
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -327,8 +311,6 @@ funciona correctamente, creándose condensaciones
 que producen humedades (fotografía nº9), averías en 
 la caldera, y el apagado automático por exceso de 
 monóxido de carbono.
-
-## Pagina 9
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -375,8 +357,6 @@ con la ficha justificativa del cumplimiento de la NBE-CA-88 expuesta en la memor
 presenta antagonismos, y en la realidad no se cumple con la norma de obligado cumplimiento NBE-CA-
 88.
 
-## Pagina 10
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -419,8 +399,6 @@ ISV/1975, en el que hay que tener en cuenta varias
 variables, altura y separación entre elementos, 
 pudiendo incidir en alguna de las variables para 
 superar las recomendaciones.
-
-## Pagina 11
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -490,8 +468,6 @@ MOVIMIENTO ../../..
 3 Dormitorio ppal 3ºA 0,5 mm 0,4 mm 
 4 Cocina 3ºA  0,4 mm 0,8 mm
 
-## Pagina 12
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -521,8 +497,6 @@ ya que en s u interior, a través
 de los muros de hormigón que conforman el resto de 
 perímetro de dicho espacio, siguen existiendo 
 filtraciones.
-
-## Pagina 13
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -554,8 +528,6 @@ tramo de rampa, que finaliza en la planta –2
 (fotografía nº 18), donde se puede apreciar a simple 
 vista, que la pendiente de la misma es excesiva, lo 
 que se confirma con las rozaduras en el pavimento
-
-## Pagina 14
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -597,8 +569,6 @@ humedades y que no ha conseguido erradicarlas;
 oxidando la rejilla de ventilación y creando un puente 
 térmico en la fachada del edificio.
 
-## Pagina 15
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -629,8 +599,6 @@ de la comunidad (véase fotografía nº24).
  
  
 Fotografía nº24
-
-## Pagina 16
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -673,8 +641,6 @@ inexistencia de desagüe directo a la alcantarilla y la falta de la identificaci
 alimentación de cada vivienda, local o servicio existentes en los portales, está en el incumplido de las 
 normativas específicas obligatorias y vigentes en la fecha del visado.
 
-## Pagina 17
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -704,8 +670,6 @@ de los cuadros de maniobras, que denota el
 incorrecto funcionamiento de las placas 
 electrónicas de programación del cuadro de 
 maniobras (fotografía nº28).
-
-## Pagina 18
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -744,8 +708,6 @@ bañistas.
  
 Fotografía nº32
 
-## Pagina 19
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -760,8 +722,6 @@ DPcon Reclamación Daños Constructivos
   
  INCUMPLIMIENTO  
  NORMATIVA ANTIINCENDIOS
-
-## Pagina 20
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -798,8 +758,6 @@ Plaza nº1. Situada entre un pilar y una pared, tiene que salir de la plaza dand
 través de un estrechamiento de 3,56 m que tiene que sobrepasar en giro. Se aprecia que las esquinas de las paredes del 
 estrechamiento están golpeadas y hasta con zonas desprendidas. Se ha realizado prueba de aparcamiento por un profesor 
 de autoescuela, demostrándose la gran cantidad de maniobras que hay que realizar para entrar y salir de la plaza.
-
-## Pagina 21
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -856,8 +814,6 @@ Fotografía 4                                            Fotografía 5          
 del vial de acceso, con un giro excesivamente pronunciado, poca 
 meseta de transición, y demasiada pendiente en el acceso.
 
-## Pagina 22
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -890,8 +846,6 @@ la normativa vigente. En la rampa que asciende hasta la planta analizada, se han
  
                                                                                              
                         Fotografía 45                                                              Fotografía 46
-
-## Pagina 23
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -952,8 +906,6 @@ Fotografía 65                                                                 T
  
 Fotografía 66                 Termografía 3
 
-## Pagina 24
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -992,8 +944,6 @@ EN LOS BLOQUES RESIDENCIALES, TANTO EN EL INTERIOR COMO EN EL EXTERIOR.
  
 Se trata de una patología muy generalizada en la totalidad del complejo residencial, con más 
 intensidad y número, en portal A.
-
-## Pagina 25
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -1034,8 +984,6 @@ todo en el Portal A. A continuación, la planta segunda, en la que la cantidad y
 de forma importante y, finalmente, las plantas tercera y cuarta, en las que apenas se aprecian 
 signos patológicos.
 
-## Pagina 26
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -1073,8 +1021,6 @@ En base a estas hipótesis se puede deducir que, tanto la cimentación de los pi
 como la cimentación del muro intermedio del que nacen los pilares que conforman la tercera crujía, han 
 sufrido un asiento (hundimiento), llamado DIFERENCIAL debido a que no se asienta la totalidad de la 
 cimentación del complejo, sino únicamente una parte de ella. (VER ESQUEMA GRÁFICOS).
-
-## Pagina 27
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -1114,8 +1060,6 @@ micropilotaje bajo dichas zapatas.
  
 Una vez estabilizado el asiento, se procederá a acometer la reparación de los signos patológicos 
 existentes, mediante el saneado de las grietas y fisuras y grapeado y
-
-## Pagina 28
 
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
@@ -1159,8 +1103,6 @@ Aunque el origen de tales filtraciones se encuentre fuera de la propiedad ocupad
 análisis LA ÚNICA CAUSA DE QUE SE PRODUZCAN ES LA DEFECTUOSA EJECUCIÓN DEL MURO 
 DE HORMIGÓN ARMADO QUE SEPARA,
 
-## Pagina 29
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -1202,8 +1144,6 @@ cm. con un filtro de arena en la superficie, tal y como se
 representa en el gráfico. Por último, devolver a su estado 
 original todos los elementos y paramentos afectados.
 
-## Pagina 30
-
 DPcon Reclamación Daños Constructivos 
                                                                                                                       
                                                                                                                             
@@ -1236,8 +1176,6 @@ En base a esto se redacta el presente presupuesto estimativo de costos de repara
 de imprecisión que supone realizar un presupuesto sin el Proyecto en el basarse y sin la dirección de obra 
 efectivamente realizada. Los capítulos y partidas indicados admiten otras obras fundamentales y los 
 trabajos complementarios que sean necesarios para una adecuada ejecución.
-
-## Pagina 31
 
 DPcon Reclamación Daños Constructivos.   
  
@@ -1290,8 +1228,6 @@ TOTAL PRESUPUESTO GENERAL (1+2+3) 286.052,81 €
 El presente presupuesto estimativo de reparación de los daños causados únicamente por defectos de proyecto 
 asciende a DOSCIENTOS OCHENTA Y SEIS MIL CINCUENTA Y DOS EUROS CON OCHENTA Y UN CÉNTIMOS 
 DE EURO (286.052,81 €).
-
-## Pagina 32
 
 DPcon Reclamación Daños Constructivos.   
  
@@ -1356,8 +1292,6 @@ D01ID001      M2  REPARACIÓN DE TECHO
                                         
   _______________  
  TOTAL CAPÍTULO 001 Impermeabilización cubierta de garaje .........................................................  10.750,52
-
-## Pagina 33
 
 DPcon Reclamación Daños Constructivos.   
  
@@ -1427,8 +1361,6 @@ D36HA005      Ud   SUMIDERO PARA AJARDINAMIENTO.
   ________________________________________________  
  32,00 178,56 5.713,92
 
-## Pagina 34
-
 DPcon Reclamación Daños Constructivos.   
  
  
@@ -1460,8 +1392,6 @@ D03AG002      Ml   TUBERÍA PVC 125 mm. COLGADA
  295,00 56,00 16.520,00 
   _______________  
  TOTAL CAPÍTULO 002 Saneamiento cubierta de garaje....................................................................  170.909,39
-
-## Pagina 35
 
 DPcon Reclamación Daños Constructivos.   
  
@@ -1512,8 +1442,6 @@ que determina la aminoración sustancial del precio de una plaza inservible para
 pero utilizable por micro automóviles y vehículos de dos plazas y similares. Además se contempla una indemnización 
 debido a que no van a poder tener los propietarios una plaza en su finca según compraron, y que a la hora de vender 
 casi el 100% de las viviendas se venden con plaza de garaje en la zona, por lo que esta carencia afecta a la baja al
-
-## Pagina 36
 
 DPcon Reclamación Daños Constructivos.   
  
@@ -1566,8 +1494,6 @@ HUMEDADES EN LA RAMPA Y AMBOS NÚCLEOS DE ESCALERAS EXTERIORES
 Los dos núcleos de escaleras de acceso a los aparcamientos y la rampa de peatones situada en el centro del 
 patio común interior, se han construidos totalmente expuestos a la intemperie.
 
-## Pagina 37
-
 DPcon Reclamación Daños Constructivos.   
  
  
@@ -1619,8 +1545,6 @@ En las termografías se ha podido comprobar las humedades se encuentran activas.
 MANCHAS EN ENFOSCADO MONOCAPA 
  
 En el borde del forjado de la planta baja, se está dando un fenómeno denominado carbonatación. Este
-
-## Pagina 38
 
 DPcon Reclamación Daños Constructivos.   
  
@@ -1675,8 +1599,6 @@ sin tener que apoyarse en ellas para pasar de un lado a otro.
  
  
  En definitiva, los defectos existentes en los elementos comunes y privativos (plazas de garaje) indicados en el
-
-## Pagina 39
 
 DPcon Reclamación Daños Constructivos.   
  

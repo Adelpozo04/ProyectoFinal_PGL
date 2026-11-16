@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  1 
@@ -49,8 +47,6 @@ Fecha: Noviembre 2017
  
 Pablo Sen, Arq. Técnico/Ing. de Edificación.                          Ref.: 13-17 Granollers
 
-## Pagina 2
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  2 
@@ -68,8 +64,6 @@ cometido emitiendo la siguiente
  
  
 I N F O R M E  P E R I C I A L
-
-## Pagina 3
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -94,8 +88,6 @@ puntos tratados.
  
  
     Edificación principal     Cuerpo posterior
-
-## Pagina 4
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -132,8 +124,6 @@ medianeras y paredes de esc alera en planta baja. El alcance, según fotos que s
 aportan a continuación, provoca afectación en el material de revestimiento de los 
 muros.
 
-## Pagina 5
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  5 
@@ -147,8 +137,6 @@ solamente incida en el revestimiento de acabado. En planta primera, en la sala q
 da a la fachada, existen dos fisuras verticales más marcadas y con mayor recorrido. 
 El estado ennegrecido denota que se han debido manifestar hace tiempo.
 
-## Pagina 6
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  6 
@@ -160,8 +148,6 @@ intervenciones de reparación en presuntas fisuras.
  
  
 Foto 7.- Parte superior caja escalera
-
-## Pagina 7
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -187,8 +173,6 @@ Fotos 8 y 9.- Vista general vigas techo P1 en patio junto a medianera izquierda
      
 Foto 10.- Detalle estado viga techo P1 en patio           Foto 11.-  Viga techo P1 vista desde bajo-cubierta
 
-## Pagina 8
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  8 
@@ -206,8 +190,6 @@ han colocado en la totalidad de vigas.
    
 Foto 13 y 14.- Vista genera espacio bajo cubierta en zona posterior edificio principal
 
-## Pagina 9
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  9 
@@ -223,8 +205,6 @@ vigas de madera sobre las cuales hay unos listones y mahones cerámicos.
  
  
 Foto 19.- Vista estructura techo PB cuerpo posterior
-
-## Pagina 10
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -250,8 +230,6 @@ Fotos 21 y 22.- Vista general y detalle de junta entre piezas abierta y fisura e
  
 En las vigas de madera del techo de P1 que se han podido observar, no se ha 
 detectado ninguna afectación por ataque xilófago. Sí que se aprecia agrietamiento
-
-## Pagina 11
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -281,8 +259,6 @@ se ejecutó la de la parte posterior, pues las vigas suplementarias colocadas so
 hormigón en vez de metálicas. En esta zona anterior existe afectación visible de 
 carácter moderado.
 
-## Pagina 12
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  12 
@@ -304,8 +280,6 @@ El pavimento existente sobre esta estructura (pavimento P1) está hundido en
 varias zonas. No se ha reconocido la totalidad de la planta ya que debería 
 procederse con el apuntalamiento general de esta para circular con seguridad.
 
-## Pagina 13
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  13 
@@ -318,8 +292,6 @@ Foto 29.- Afectación generalizada por insectos            Foto 30.- Hundimiento
  
 La estructura del techo de Planta Primera del cuerpo posterior no presenta ningún 
 defecto aparente.
-
-## Pagina 14
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -350,8 +322,6 @@ degradado.
      
 Fotos 31 y 32.- Detalle afectación en parte baja balcón y zócalo de piedra natural
 
-## Pagina 15
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  15 
@@ -371,8 +341,6 @@ Fotos 33 y 34.- Vista general y detalles fachada posterior
  
  
 Foto 35.- Detalle degradación mortero revestimiento
-
-## Pagina 16
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -413,8 +381,6 @@ No se ha podido comprobar la red de saneamiento vertical ni horizontal, aunque
 existe un sumidero en el patio posterior que no parece presentar problemas.  
 En cualquier caso, en la calle -------------- se encuentran todos los servicios públicos.
 
-## Pagina 17
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  17 
@@ -447,8 +413,6 @@ provocar filtraciones importantes en caso de incidencia.
 - La situación urbanística del cuerpo posterior probablemente se trate de un 
 “volumen disconforme” por lo que en el caso de acometer la rehabilitación del 
 mismo la administración podría imponer limitaciones para evitar su consolidación.
-
-## Pagina 18
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  

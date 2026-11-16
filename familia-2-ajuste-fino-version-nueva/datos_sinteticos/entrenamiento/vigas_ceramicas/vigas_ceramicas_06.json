@@ -1,0 +1,98 @@
+{
+  "id": "vigas_ceramicas_06",
+  "fuente_id": "vigas_ceramicas",
+  "split": "entrenamiento",
+  "revision_anotacion": "sintetica_pendiente_revision_experta",
+  "entrada": {
+    "secciones_requeridas": [
+      "1. Objeto",
+      "2. Antecedentes",
+      "3. Inspeccion y hallazgos",
+      "4. Analisis tecnico",
+      "5. Conclusiones",
+      "6. Propuesta de reparacion",
+      "7. Limitaciones"
+    ],
+    "secciones_opcionales": [
+      "8. Presupuesto",
+      "9. Viabilidad tecnica y urbanistica"
+    ],
+    "informe_markdown_ruta": "vigas_ceramicas_06.md"
+  },
+  "salida_esperada": {
+    "resumen": "Se detectan alertas textuales; las evidencias justifican las categorias afectadas.",
+    "estructura": {
+      "estado": "correcto",
+      "secciones_requeridas": [
+        "1. Objeto",
+        "2. Antecedentes",
+        "3. Inspeccion y hallazgos",
+        "4. Analisis tecnico",
+        "5. Conclusiones",
+        "6. Propuesta de reparacion",
+        "7. Limitaciones"
+      ],
+      "secciones_opcionales": [
+        "8. Presupuesto",
+        "9. Viabilidad tecnica y urbanistica"
+      ],
+      "secciones_opcionales_presentes": [
+        "8. Presupuesto"
+      ],
+      "secciones_encontradas": [
+        "Informe tecnico pericial",
+        "1. Objeto",
+        "2. Antecedentes",
+        "3. Inspeccion y hallazgos",
+        "4. Analisis tecnico",
+        "5. Conclusiones",
+        "6. Propuesta de reparacion",
+        "7. Limitaciones",
+        "8. Presupuesto"
+      ],
+      "secciones_faltantes": [],
+      "secciones_duplicadas": [],
+      "orden_correcto": true,
+      "hallazgos": []
+    },
+    "coherencia_interna": {
+      "estado": "correcto",
+      "hallazgos": []
+    },
+    "trazabilidad": {
+      "estado": "problema_detectado",
+      "hallazgos": [
+        {
+          "gravedad": "media",
+          "explicacion": "La justificacion declarada depende exclusivamente de un anexo no disponible.",
+          "evidencias": [
+            {
+              "seccion": "5. Conclusiones",
+              "cita": "La eleccion del acabado decorativo se justifica exclusivamente en el anexo A, que no se incluye ni se resume en este documento."
+            }
+          ]
+        }
+      ]
+    },
+    "observaciones_hipotesis": {
+      "estado": "correcto",
+      "hallazgos": []
+    },
+    "coherencia_hallazgos_conclusiones_reparaciones": {
+      "estado": "correcto",
+      "hallazgos": []
+    },
+    "cifras_unidades_presupuesto": {
+      "estado": "correcto",
+      "hallazgos": []
+    },
+    "cronologia": {
+      "estado": "correcto",
+      "hallazgos": []
+    },
+    "limitaciones_y_certeza": {
+      "estado": "correcto",
+      "hallazgos": []
+    }
+  }
+}

@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 Abogados y Técnicos Asociados, S.L. / AYTASA 
 C/ Mª Díaz de Haro, 10 Bis – 7ª planta • Dptos. 13-16 
 48013 BILBAO (Bizkaia) 
@@ -14,8 +12,6 @@ RELATIVO A LA IDENTIFICACIÓN FÍSICA DE ANTIGUOS
 TERRENOS DE LA CASERÍA ERREQUETA EN ERANDIO 
 (BIZKAIA) 
  Enero 2020
-
-## Pagina 2
 
 1 
 Juramento Previo ............................................................................................................................ 3  
@@ -54,8 +50,6 @@ las diferentes denominaciones de los viales a lo largo del tiempo y de los edifi
 colindantes en la actualidad. 
 Í n d i c e
 
-## Pagina 3
-
 2 
 INFORME GRÁFICO 4* .- Identificación catastral en el año 1975 de la Superficie Privativa del 
 ámbito y de los perímetros de las edificaciones de los planos de detalle del catastro. 
@@ -78,8 +72,6 @@ Sur de Altzaga.
 *  En la versión digital se adjuntan estos mapas en pdf con capas, que pueden activarse y 
 desactivarse, de manera que la información resulte más intuitiva.
 
-## Pagina 4
-
 3 
 Juramento Previo 
 DOÑA Mª MERCEDES ALEGRIA GRIJELMO , con DNI 30.558.681 -F, Ingeniero  
@@ -96,8 +88,6 @@ Lo que hago constar a los efectos oportunos firmándolo en prueba de conformidad
  
  
 En Bilbao a 31 de enero de 2020
-
-## Pagina 5
 
 4 
 1. Antecedentes y objeto del 
@@ -127,8 +117,6 @@ Esto es debido a que los servicios municipales concluyen que no existe un estudi
 riguroso acerca de la configuración parcelaria del ámbito siendo causa suficiente para 
 proceder a  la denegación de la aprobación definitiva del proyecto de reparcelación sin que 
 resulte procedente el análisis del resto de las cuestiones planteadas.
-
-## Pagina 6
 
 5 
 Con carácter previo a identificar los aspectos controvertidos de la configuración 
@@ -172,8 +160,6 @@ del proceso constructivo histórico que se ha producido en el ámbito objeto de 
 Por todo ello, se requiere a la mercantil promotora del citado proyecto reparcelatorio 
 para que proceda a la presentación de un “ estudio específico de manera rigurosa y
 
-## Pagina 7
-
 6 
 documentada” acreditativo de la atribución de titularidad de las parcelas que conforman la 
 unidad de ejecución.  
@@ -185,8 +171,6 @@ con los terrenos sobre los que se ubicaron las  antiguas edificaciones identific
 números 5 y 7 de Pagoetabidea y con los números 10, 12, 14 y 16 de Altzaga Goikoa en 
 Erandio, hoy demolidas, así como su correspondencia con la realidad topográfica del 
 terreno.
-
-## Pagina 8
 
 7 
 2. Método de trabajo 
@@ -204,8 +188,6 @@ Por un lado, toda esta información se irá volcando sobre la ortofoto extraída
 Geoeuskadi de la realidad actual.  Y por otro lado, los datos se trabajarán sobre Qgis y/o 
 Autocad, superponiendo y superficiando las áreas para corroborar la correcta identificación.
 
-## Pagina 9
-
 8 
 3. Identificación física 
 Comenzamos por identificar la zona en el ANEXO V-INFORME GRÁFICO 1, en el 
@@ -218,8 +200,6 @@ privativa con aprovechamiento, tal y como se refleja en el ANEXO V-INFORME GRÁF
 La superficie total de la unidad de ejecución comprende 1.815,93 m² de los que 
 1.029,05 m² corresponden con superficie pública del Ayuntamiento de Erandio de la que no
 
-## Pagina 10
-
 9 
 existen dudas sobre su identificación. Por ello, el  terreno objeto de estudio se limita a la  
 superficie privativa de 786,88 m², representada en el ANEXO V-INFORME GRÁFICO 3. En 
@@ -227,8 +207,6 @@ este informe se aprecia el estudio de Detalle y Delimitación de la Unidad de Ej
 Manzana nº 50 de Altzaga Erandio y se indican las diferentes denominaciones de los viales 
 a lo largo del tiempo y de los edificios colindantes en la actualidad. El área de estudio se 
 denominará de ahora en adelante “Superficie privativa”.
-
-## Pagina 11
 
 10 
 4. Identificación Catastral del 
@@ -254,8 +232,6 @@ adjuntándose un plano con medidas detalladas. Figura la fecha de
 construcción de 1872 y corresponde al edificio conocido posteriormente como 
 Pagoetabidea 7
 
-## Pagina 12
-
 11 
  16/22/010, consta como titular la Comunidad de Propietarios Carretera 
 Arriagas 12, con una superficie total de 473 m² (334m² cubiertos y 139m²  
@@ -270,8 +246,6 @@ fichas catastrales. Para ello, se ha trasladado cada
 uno de los planos de D.F.B a un programa de 
 cartografía, según los croquis y  las medidas 
 indicadas en la documentación.
-
-## Pagina 13
 
 12 
 5. Identificación Registral de la 
@@ -305,8 +279,6 @@ los solares donde se construyeron las edificaciones sitas en Pagoetabidea nº 5 
 7 de Erandio. 
 A continuación se identifican las siete fincas segregadas:
 
-## Pagina 14
-
 13 
  1ª Segregación: 
 Año:  1872 
@@ -332,8 +304,6 @@ A continuación se inserta la descripción que se realiza de uno de los
 elementos de cada edificio para su cotejo: 
 Pagoetabidea nº 5:
 
-## Pagina 15
-
 14 
  
 Pagoetabidea nº 7: 
@@ -355,8 +325,6 @@ Finca registral nº  1199
 Superficie:  1.270,70 m² 
 Causa:  Venta a Don Adrián Líbano e Ibarra
 
-## Pagina 16
-
 15 
  6ª Segregación: Nota al margen inscripción 17º 
 Año:  1926 
@@ -376,8 +344,6 @@ construcción que en cada porción se levantó:
  
 A continuación se procede al análisis de las fincas registrales de especial 
 relevancia a efectos del presente informe:
-
-## Pagina 17
 
 16 
 5.2. RESPECTO A LA FINCA REGISTRAL 1199 DE ERANDIO 
@@ -410,8 +376,6 @@ también fueron adquiridas por la citada  mercantil. La parcela resultante de la
 agrupación se corresponde con el solar sobre el que actualmente se ubican los 
 edificios sitos en la calle Pagoetabidea nº 1 y nº 3 de Erandio.
 
-## Pagina 18
-
 17 
 Ortofoto Edificios Pagoetabidea nº 1 y nº 3 de Erandio: 
  
@@ -432,8 +396,6 @@ efectos del presente informe analizar las descripciones que se realizan sobre la
 finca matriz (FR 1686), las tres fincas que se segregan (FR 3.984, FR 3.985 y FR 
 3.986) y las declaraciones de obra nueva de las edificaciones, así como de la finca 
 matriz tras la segregación, que a continuación se transcriben:
-
-## Pagina 19
 
 18 
 Descripción Finca matriz 1.686: 
@@ -477,8 +439,6 @@ centro e izquierda y pisos primero segundo , a derecha e izquierda y
 buhardilla, y linda al Norte o frente, con la calle particular, por el sur o 
 espalda, con terreno de Doña Maria Ayo, por el Este o derecha entrando, con
 
-## Pagina 20
-
 19 
 terreno sobrante propiedad del Señor Palacios y por el Oeste o izquierda, con 
 la  casa número setenta y dos de la misma calle de San Agustín.” 
@@ -516,8 +476,6 @@ tres fincas y queda un resto matriz de 319 m²
 En el año 2002 se procede a la agrupación del citado resto matriz de la finca 
 registral 1199 de Erandio junto con las fincas registrales 1559 y 1773
 
-## Pagina 21
-
 20 
 segregadas de esta última, así como con las fincas registrales 5162, 2013 y 
 15.708 que no pertenecen a la heredad Lubarrie donde actualmente se 
@@ -542,8 +500,6 @@ posteriormente sus descendientes Don Juan Antonio y Don Pedro Maria
 Arieta-Araunabeña e Ibarzabal se vendió a la mercantil “Proyectos y 
 Operaciones Amarbe, S.L. en el año 2005.
 
-## Pagina 22
-
 21 
 Mediante resolución del alcalde presidente número 418/2007 de 28 de febrero 
 de 2007 se aprueba inicialmente el Documento de Innecesaridad de 
@@ -565,8 +521,6 @@ Lindero fijo que según las descripciones registrales también se identifica con
 la calle San Agustín o Carretera del Desierto a la Cama y en la actualidad con 
 Altzaga Goikoa Errepidea.
 
-## Pagina 23
-
 22 
 Ortofoto Carretera Altzaga Goikoa -– Calle San Agustín- Carretera Altzaga 
 Goikoa  
@@ -581,8 +535,6 @@ anteriormente denominado, San Agustín nº 66 o Sendero de Obieta nº5.
  
 Ortofoto Solares Pagoetabidea  
 nº 5- nº 7:
-
-## Pagina 24
 
 23 
  Año 1958: Cuarta Segregación de la Finca registral 1.686 
@@ -615,8 +567,6 @@ GRUPO B
 Tras segregación de la finca 63, una agrupación y otra segregación, se constituye la 
 Finca 1686, que se describe en su origen como:
 
-## Pagina 25
-
 24 
 “Porción de terreno de la heredad y jaro llamado “Lubarri” en jurisdicción de 
 Erandio, que afecta la forma de una trapecio irregular, mide quinientos 
@@ -639,8 +589,6 @@ de este apartado.
 Altzaga Goikoa, nº 10 y 12, tal y como se ha transcrito literalmente al 
 comienzo de este apartado.
 
-## Pagina 26
-
 25 
  
  
@@ -649,8 +597,6 @@ A continuación, se indican los linderos de cada una de las edificaciones sitas
 en la calle San Agustín nº 68, 70 y 72, actualmente Altzaga Goikoa nº 10, 12, 
 14 y 16 que coinciden con linderos de las fincas colindantes, tal y como se ha 
 expuesto con anterioridad.
-
-## Pagina 27
 
 26 
 • Linderos finca regi stral 3.984  – Edificio San Agustín nº 68- Altzaga 
@@ -685,8 +631,6 @@ Expuesto lo anterior, si analizamos las descripciones de las fincas registrales
 declaraciones de obra nueva contenidas en estas últimas se acredita que el 
 edificio identificado con la calle San Agustín nº 68 actualmente Altzaga
 
-## Pagina 28
-
 27 
 Goikoa nº 16 (FR 3.984) linda por el Este o frente con la calle de San Agustín 
 o carretera del Desierto a la Campa y no con calle particular. Sin embargo, los 
@@ -719,8 +663,6 @@ Oeste:  con propiedad de los herederos de Bercedo y Señores de Alegría
 Norte: con resto de donde se segrega. 
 Este: con resto de donde se segrega.
 
-## Pagina 29
-
 28 
 Sur: propiedad Doña Maria Ayo. 
 Oeste:  propiedad de los herederos de Bercedo y Señores de Alegria 
@@ -750,8 +692,6 @@ Don Adolfo de Bercedo adquiere la finca registral 570 de Erandio donde
 posteriormente se construye el edificio sito en calle Pagoetabidea nº 7, 
 anteriormente denominado, San Agustin, nº 66, Sendero de Obieta nº 5.
 
-## Pagina 30
-
 29 
 Y, Don Jorge Alegria adquiere la finca registral 571 de Erandio donde 
 posteriormente se construye el edificio sito en calle Pagoetabidea nº5, 
@@ -771,8 +711,6 @@ finca registral 3.986– Edificio San Agustín nº 72- Altzaga Goikoa nº 10-12
 lindan al este con la calle San Agustín- carretera del Desierto a la campa 
 por lo que dichos linderos se corresponden con la realidad física de las 
 antiguas edificaciones.
-
-## Pagina 31
 
 30 
 2) La calle particular pertenece a la finca registral 3.984 - Edificio San 
@@ -797,8 +735,6 @@ padrón catastral del año 1975 han sido ocupados por las edificaciones
 sitas en Pagoeta nº5 y nº 7 así como Altzaga Goikoa nº 14- 16 desde 
 1873 (Pagoeta nº 7),  1900 (Pagoeta, nº5) y 1953 (Alzaga Goikoa nº 10 -
 12-14 y 16).
-
-## Pagina 32
 
 31 
 6. Comparación entre los datos 
@@ -829,8 +765,6 @@ s. ref 1686 157,27 s.ref   0 +157,27 m²
 s.ref 4440 35,25 s.ref   0 +35,25 m² 
 TOTAL 754,62    739 +15,62 m²
 
-## Pagina 33
-
 32 
 La diferencia entre superficies catastrales y registrales resulta mínima, 15,62m² (2% 
 respecto a la superficie total de 754,62 m²), más aún estando situado el terreno  entre una 
@@ -845,8 +779,6 @@ la posible ubicación de las fincas 4440 y del resto de la finca matriz 1686, se
 y linderos. El hecho de que ambas partan de una unidad r egistral (antes de la última 
 segregación) sólo podría ubicarlas en la zona señalada en naranja, zona que, como ya se 
 ha indicado, ha estado ocupada pacíficamente por los colindantes.
-
-## Pagina 34
 
 33 
 7. Conclusiones 
@@ -878,8 +810,6 @@ Propietarios de Pagoetabidea,5.
  Parcela 2 de 138 ,35m², asociada a antigua Comunidad de 
 Propietarios Pagoetabidea,7.
 
-## Pagina 35
-
 34 
  Parcela 3, de 146,42m² , asociada a la a ntigua Comunidad de 
 Propietarios de Altzaga Goikoa,14. 
@@ -889,13 +819,9 @@ Propietarios de Altzaga Goikoa,16.
 Propietarios de Altzaga Goikoa, 10 y 12. 
 Estas divisiones quedan reflejadas en el ANEXO V-INFORME GRÁFICO 8.
 
-## Pagina 36
-
 35 
 Para finalizar, en el ANEXO V-INFORME GRÁFICO 9 se refleja exclusivamente el 
 nuevo parcelario de la Superficie Privativa.
-
-## Pagina 37
 
 36 
 8. Anexos 

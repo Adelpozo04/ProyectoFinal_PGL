@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 INFORME Y DICTAMEN PERICIAL 
 DE 
 PATOLOGIA 
@@ -18,8 +16,6 @@ Pl:00 Pt:0A
 SOLICITANTE:  XXXXXXX XXXXXXX XXXXXXXX 
 ARQUITECTO: XXXXXX XXXXXXX XXXXXX 
 JULIO DE 2019
-
-## Pagina 2
 
 ANTECEDENTES  
 SON LOS DATOS DE TODOS LOS AGENTES INTERVINIENTES, 
@@ -53,8 +49,6 @@ En dicha inspección visual, se observa que la vivienda se sitúa  en
 planta baja del edificio sito en la CALLE JOSE XXXXXXX 
 XXXXXXXNº5 Es:1 Pl:00 Pt:0A, 46XXX XXXXXXXX [VALENCIA]. 
 Con acceso directo desde la vía pública. Accediendo a un primer  espacio
-
-## Pagina 3
 
 que hace las funciones de recibidor, salón-comedor-cocina-offic e, desde 
 este espacio hay dos pasillos, Uno que da acceso a un dormitori o y a un 
@@ -90,8 +84,6 @@ de diversas líneas a los magnetotérmicos no es correcta puesto que
 existen partes activas de los conductores que no se han introdu cido 
 correctamente en su conexionado. (Quedando el cableado al descu bierto,
 
-## Pagina 4
-
 lo que conlleva un alto riesgo de accidente). Se deberán conexi onar los 
 conductores a las protecciones de forma que no sean vivible par tes 
 activas (cobre) fuera de estas o realizar las conexiones median te 
@@ -126,8 +118,6 @@ para enchufar dichos electrodomésticos a la red. Habiendo dejad o el
 instalador directamente los cables al descubierto, para conecta r 
 directamente dichos electrodomésticos. (Ver foto 21 y 22). Esto  presenta
 
-## Pagina 5
-
 un alto riesgo de accidente eléctrico, debido a que las conexio nes no se 
 han realizados como se indica en la normativa. 
  
@@ -161,8 +151,6 @@ fallo del cableado.
 Por lo que se debería sustituir el protector de 2X16A por el de  
 2x20A.
 
-## Pagina 6
-
 o A continuación se indican las condiciones para considerarse 
 una vivienda como electrificación Básica, en caso de no cumplir  alguna 
 de estas condiciones, se deberá considerar elevada e instalar u n mayor 
@@ -193,8 +181,6 @@ mayor número de circuitos tal y como se indica en el REBT
  
  
 INSTALACION DE FONTANERIA Y SANEAMIENTO
-
-## Pagina 7
 
 En lo referente a la instalación de fontanería y saneamiento, 
 encontramos que, tras la reforma realizada en la vivienda, mult iples 
@@ -229,8 +215,6 @@ humos.
  
 DEFICIENCIAS DIVERSAS:
 
-## Pagina 8
-
 - La puerta de acceso a la vivienda, se encuentra desplomada, lo 
 que ocasiona, que, para la apertura total de la misma, roce con  
 el suelo. Lo que hace necesario su desmontaje, y volver a 
@@ -262,8 +246,6 @@ electrodomésticos bajo bancada.
  
  
 CONCLUSIONES
-
-## Pagina 9
 
 O DICTAMEN PERICIAL ES ASEVERAR DE FORMA SEGURA EL 
 ORIGEN O CAUSA DE LOS DAÑOS ASI COMO SU REPARACIÓN 
@@ -299,8 +281,6 @@ solución del problema. A Julio de 2019.
  
 Fdo : XXXXXXXX XXXXX XXXXX.
 
-## Pagina 10
-
 Arquitecto COL. XXXXX 
  
  
@@ -314,8 +294,6 @@ Arquitecto COL. XXXXX
  
  
 REPORTAJE FOTOGRAFICO
-
-## Pagina 11
 
 FOTO 1: VISTA GENERAL RECIBIDOR-SALON-COMEDOR-COCINA 
  
@@ -331,14 +309,10 @@ FOTO 4: VISTA GENERAL DORMITORIO 2
  
 FOTO 5: VISTA GENERAL DORMITORIO PRINCIPAL
 
-## Pagina 12
-
 FOTO 6: VISTA GENERAL BAÑO PRINCIPAL Y VESTIDOR 
  
  
 FOTO 7: VISTA GENERAL CUADRO GENERAL VIVIENDA
-
-## Pagina 13
 
 FOTO 8: CAJA REGISTRO 
 PASILLO 1 ENCIMA CUADRO 
@@ -362,14 +336,10 @@ PASILLO 1 ENCIMA CUADRO
 GENERAL PARA 
 DISTRIBUCION VIVIENDA
 
-## Pagina 14
-
 FOTO 10: VISTA GENERAL Y DETALLE CAJA DE REGISTRO DE 
 RECIBIDOR 
  
 FOTO 11: VISTA GENERAL COCINA Y DETALLE CAJA REGISTRO
-
-## Pagina 15
 
 FOTO 12: VISTA GENERAL ZONA SALON Y DETALLE CAJA DE 
 REGISTRO 
@@ -378,8 +348,6 @@ REGISTRO
 FOTO 13: VISTA GENERAL PASILLO  1 Y CAJA REGISTRO DE ASEO Y 
 PASILLO
 
-## Pagina 16
-
 FOTO 14: VISTA GENERAL DORMITORIO 1 Y DETALLE CAJA DE 
 REGISTRO 
  
@@ -387,14 +355,10 @@ REGISTRO
 FOTO 15: VISTA GENERAL CAJA Y 
 LAMPAR PASILLO 2
 
-## Pagina 17
-
 FOTO 16: DETALLE CAJA DORMITORIO PRINCIPAL  
  
  
 FOTO 17: CAJA REGISTRO ANTENA EN DORMITORIO PRINCIPAL
-
-## Pagina 18
 
 FOTO 18: VISTA GENERAL ACCESO BAÑO PRINCIPAL Y DETALLE CAJA 
 REGISTRO 
@@ -403,15 +367,11 @@ REGISTRO
 FOTO 19: PRUEBA TESTEO DE DERIVACION DE CORRIENTE EN 
 ENCHUFES DE LA VIVIENDA. DANDO POSITIVO
 
-## Pagina 19
-
 FOTO 20: VISTA GENERAL LANPARAS TECHO COCINA Y DETALLE DE 
 CONEXION 
  
  
 FOTO 21: DETALLE CONEXIÓN ENCIMERA VITRO SIN ENCHUFE
-
-## Pagina 20
 
 FOTO 22: DETALLE CONEXIÓN HO RNO Y MICROONDAS VITRO SIN 
 ENCHUFE 
@@ -419,14 +379,10 @@ ENCHUFE
  
 FOTO 23: DETALLE DE ENCHUFES
 
-## Pagina 21
-
 FOTO 24: DETALLE DE ENCHUFES 
  
  
 FOTO 25: VISTA GENERAL LLAVES DE CORTE DE ASEO Y BAÑO
-
-## Pagina 22
 
 FOTO 26: VISTA GENERAL 
 JUNTA DE MAMPARA SIN 
@@ -446,8 +402,6 @@ SELLAR EN ASEO 1
  
 FOTO 27: DETALLE PARTE 
 INFERIOR MAMPARA
-
-## Pagina 23
 
 FOTO 28: VISTA JUNTA SIN SELLAR MAMPARA ASEO 2 
  
@@ -483,12 +437,8 @@ DESPLAMADA
 FOTO 30: DETALLE DE 
 DESPLOME
 
-## Pagina 24
-
 FOTO 31: APERTURA EN FALSO 
 TECHO ZONA CON HUMEDAD
-
-## Pagina 25
 
 FOTO 32: RECOGIDA AGUAS PLUVIALES EN PATINILLO  
  

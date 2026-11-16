@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 PROCU"DURiAGENERAL DE LA NAC]ÓN-|-              --                                          =T         .+        \r--`         \      iii`       --i                            i             iii-
 CQLOMBIA
 Dependencia:    PROCURADURIA REGIONAL DE INSTRUCClÓN DEL
@@ -48,8 +46,6 @@ seguimiento adecuado a  la ejecuc¡Ón  del  contrato de consultoría  No.  006 
 seguimiento      y      recibo      del      mencionado     contrato      por     parie      deI
 supervisor/¡nteiventor del contrato.
 
-## Pagina 2
-
 PROCU"DURI-AG=NERAL DE  I.A HACIÓN---------'---=   _       =L           -               ----         J:
 COLOMB!A
 Determinar que  ¡ncidencia  ha ten¡do las situac¡ones evidenciadas en
@@ -87,8 +83,6 @@ Apoderado: Jhon Edison Triv¡ño Giraldo J'hontr¡vinog¡raldo@outlook.com
 ING.  PABLO CESAR HERRERA pehcivi!@h®tmail.com
 2
 
-## Pagina 3
-
 PRO¬umDuRÍAG=HERAL DE  LA NA¬[ÓN-                      J?       '                    -                    '         t
 COLOMB!A
 TERCERO:  Por  la  SECRETARÍA  de  este  despacho  se  dejarán  las  constanc¡as
@@ -99,8 +93,6 @@ NOTIFIQUESE Y CUMPLASE
 REVISO YAPROBO:  L.B-PRIQ
 PROYECTO:  LMA-PUG17
 3
-
-## Pagina 4
 
 I
 L    l'`¥::_::- I  :
@@ -122,8 +114,6 @@ CUADERNO:                    I)ictamen  Pei'iciaI             CONTIENE:
 Enterado  de  la  vjnculac¡Ón  el  investigado,  y su  defensor sí  lo tuviere,
 ndrá   la   obligación   procesal   de   señalar   la   direcc¡Ón   en   la   cual
 ecibirán  las  comunicaciones  y de  infomar  cualquier  cambio  de  ella"
-
-## Pagina 5
 
 \FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES- Fecha 19/12/2024ESPECIALES
@@ -161,8 +151,6 @@ Determ¡nar  que  incidencia  ha  (sic)  ten¡do  las  s¡tuaciones  ev¡denciad
 proyecto para la adecuación de los  rec¡ntos gastronómicos,  artesanales y experienciales en el municipio de Montenegro"
 Verifique que ésta  es la vers¡Ón correcta antes de utilizar el documento
 Página  l  de 14
-
-## Pagina 6
 
 i+T+ FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024
@@ -212,8 +200,6 @@ Página 2 de 14
 ®
 ®
 
-## Pagina 7
-
 fV
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECCIÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALES
@@ -244,8 +230,6 @@ de' proyecto FNTP-184-2020".  Este estudio, estuvo acompañado de unos ensayos d
 arrojaron una resistencia representa{iva para el concre{o de la estructura existente de 17,5 Mpa, lo que
 Verjfique que ésta es  la versión correcta antes de uti'izar el documento
 Página  3 de 14
-
-## Pagina 8
 
 -=±--'   `-`    +i?ffiüEÜffiÜÜñññ#Rffi#ffiHffiffl
 FORMATO:  DICTAMEN  PERICIAL Versión 1
@@ -301,8 +285,6 @@ Pág¡na 4 de 14
 O
 O
 
-## Pagina 9
-
 h
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALES
@@ -356,8 +338,6 @@ técnica de la  DNIE y lo encontrado en  la revis¡Ón documental.
 Verif¡que que ésta es la versión correcta antes de utilizar el documento
 Pág¡na  5 de 14
 
-## Pagina 10
-
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPEC[ALESPROCESO:DISCIPLINARIO
 Código Dl-F-33
@@ -379,8 +359,6 @@ Ver¡fique que ésta es la versión correcta antes de utilizar el documento
 Pág¡na 6 de 14
 ®
 ®
-
-## Pagina 11
 
 ú_
 FORMATO:  DICTAIVIEN  PERICIAL Versión 1
@@ -425,8 +403,6 @@ de  res¡st¡r temblores pequeños  sin  daño,  temblores  moderados s¡n  dañ
 estructurales, y temblores fuertes sin colapso.
 Ver¡f¡que que ésta  es  la versjón correcta antes de util¡zar e' documento
 Página 7 de 14
-
-## Pagina 12
 
 .!_j-+
 FORMATO:  DICTAMEN  PERICIAL Versión 1
@@ -481,8 +457,6 @@ Verifique que ésta es la versión correcta antes de utilizar el documento
 Página s de 14
 O
 
-## Pagina 13
-
 L`
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALES
@@ -522,8 +496,6 @@ como el máximo cociente obtenído para cualqu¡er elementoosecc¡Óndeéste7ent
 Efapa   9  -   Ut¡lizando   los  desplazamientos   horizontalesobten¡dosenelaná'is¡sdelaEtapa5debenobtenerselasderivasdelaestructura.Como no se  realizó la etapa 5, entonces tampoco la etapa 9.
 Verjfique que ésta es  la versión correcta antes de ut¡lizar el documento
 Págína  g de 14
-
-## Pagina 14
 
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALESPROCESO:DISCIPLINARIO
@@ -567,8 +539,6 @@ arquitecta Claud'ia Stella Cruz, como superv¡sora.
 Verifique que ésta es la versión correcta antes de util¡zar el documento
 Pág¡na  10  de  14
 O
-
-## Pagina 15
 
 \\`=.
 -      El acta de l¡quidac¡Ón del contrato, t¡ene fecha deI 29 de diciembre de 2020, y está firmada por
@@ -614,8 +584,6 @@ urban¡smo,  memor¡a  descriptiva  de  la  intervención  y  lasilustracionesgr
 Verifique que ésta es la versión  correcta antes de utjlizar el documento
 Página  11  de  14
 
-## Pagina 16
-
 Los  planos  t¡enen  fecha  de febrero  de  2O21,  a  pesar de  que  la
 fecha  de  terminac¡Ón  de'  contrato  fue  deI  21   de  diciembre  de
 2020.
@@ -656,8 +624,6 @@ No aplica
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Página  12 de 14
 
-## Pagina 17
-
 t`
 P#EE#ffiBüEffi#ffiiffiffiffi"
 FORMATO:  DICTAMEN  PERICIAL Versión 1
@@ -694,8 +660,6 @@ Págína  13 de 14
 6`zÉ,
 O
 
-## Pagina 18
-
 14|    REVISIÓN ADMINISTRATIVA
 NOMBRE lNG. VICTOR HUGO ARENAS GARZÓN
 CARGO
@@ -707,8 +671,6 @@ FIRMA -       .--=.:-:-.-      :.     `
 Ver¡fique que ésta es la vers¡Ón correcta antes de ut¡lizar el documento
 Página  14 de 14
 ®
-
-## Pagina 19
 
 PRüURABURLA
 GE"DELkNÁ8¡0#
@@ -761,8 +723,6 @@ pBX   O1800094í)808  ExÍ   41153-jc/c?\,,,/,/o@,)prí)Ci,Á,f.1C/;,,ÍJ(?  r:�
 iÍ±wia!J4!:Í2rí2£¿±i!r_¬3_t_}J=!:{KiJ3i±lL{~:t2
 I.h.
 
-## Pagina 20
-
 PROfflRABURIA
 SE"ffiLñffitiffi
 Dirección Nacional de
@@ -774,8 +734,6 @@ Asesor Grado 19
 í|;<`;rr{z:í{2  5;f,  Ít`  No,  -zl9 A`  -30,    P!so  2:  Of¡c,i!ia  2{)5.  Ed¡f¡cio  Cosmos,  Medeili!i  -A!iiiioqu!a
 PSX`  0180C'{`j94O808  Ex{:  4 í 153~ /'t,`/ai_,íj`o@Sp,ocíjrací#rí-a.got,< co
 v!4íJ4íi4!i2!r:9!2JlragC!L{ri¬3.{íOl!±9
-
-## Pagina 21
 
 O\
 PÑüURABÜRtA
@@ -825,8 +783,6 @@ Carrera  56  A  No.  49 A ~  30t   P!so  2`  Oficina  205a  Ec¡¡fíc¡o  Cosmo
 PBX:  01800094 0808  Ext:  41153~ /'c`/av,j'o@píoc#íaíí#ría.gí,v Í,Í,+
 yigvffJp=p2rQ{?.{}m.gíiirÍ:.3LíX3J£_J=_Q.
 
-## Pagina 22
-
 PRüURABURLA
 GE»E" ffi LñNfflO»
 Dirección Nacional de
@@ -845,8 +801,6 @@ D¡i:¢rL;c':;¡(i}f`j  NAC¡ONAL  DE  ¡NvEST!GAC¡ONES  ESPECl,4LES  u  SECC!O
 PBX:  L) 1800094 0808  Ex+i:  ¿¡ 1153~ J,Jc/a`.,íjo@píocí;J,acjíj',fÍ'a.got,Ico
 wwwí.Í2{QEi!rac]Lír¡a,    cjv,cQ
 O
-
-## Pagina 23
 
 Radicación: ]US-E-2025-343492;  !UC-D-2025-40734Ü3
 Origen: Procuraduría Regional de ln§t-Fucción del Qu¡ndío
@@ -881,8 +835,6 @@ consultoría  No.  006  de 2020,  o  si  los producíos -en el componente estrLi
 del contrato cle consLlltoría No. 006 de 2020 roducíos. De no ser así, re¡acioriar ¡as falencias en
 \_/erifiq,Je qL¡e ésta es !a \_,ers¡ór` cQrrec{a an±e_s de iJti!¡zar 9! doc,_Jmento
 "'-',?
-
-## Pagina 24
 
 e¡ seguim¡ento y rec¡bo de¡ mencionado cor,{raio por parte cíei supervisoriiintervenior cje¡ contraioi
 Determinar que  incidencia  ha  {síc}  tenido  las  siluaciDnes  evidenciacías  en  los  puntos  anteriores  en  la
@@ -920,8 +872,6 @@ poder de! abo ado Jhon Edison Triviño Giraldo.
 4.   ANEXOS
 Verifiüue c¡ile ésia es la vers¡ón comec{a antes de u{'i¡izar e! documen{o
 \\
-
-## Pagina 25
 
 SUB-PROCESO íNVESTIGAClÓN TÉCNICO CIENTÍF{CO
 Fecha deAprobac¡ón 7/12/2018

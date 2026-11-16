@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 1 de 19 
  
@@ -34,8 +32,6 @@ Facultativa
  
 Fecha del informe: 2 diciembre 2014
 
-## Pagina 2
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 2 de 19 
 INFORME PERICIAL 
@@ -53,8 +49,6 @@ INDICE
 6 . -  R e f e r e n c i a s          1 7  
 7.- Anexos          18 
        Declaración jurada del perito      19
-
-## Pagina 3
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 3 de 19 
@@ -91,8 +85,6 @@ Los redactores del proyecto son Arturo Franco Taboada y Jose Antonio Franco
 Taboada, y el proyecto tiene un precio tota l de contrato de 12.211.514,00 euros IVA y 
 beneficio industrial incluidos. Según la cláusula tercera de contrato, el precio se 
 abonará contra certificaciones de obra fijando unos límites te mporales. Los tantos por
-
-## Pagina 4
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 4 de 19 
@@ -135,8 +127,6 @@ Constructora / FT ASOC 50 50 50
 IGVS /Carmen Diéguez - 50 50 
 IGVS / Arquidis, S.A. 50 - -
 
-## Pagina 5
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 5 de 19 
 3. CONSIDE RACIONES PREVIAS
@@ -162,8 +152,6 @@ que dispone de dos bajantes. Los faldones tienen una pendiente del 8 % con lo qu
 superficie proyect ada es de 99,68 m 2 por canalón y en caso de instalar un canalón 
 semicircular con pendiente entre 0,5 % y el  1 % sería suficiente con un canalón de 150 
 mm de diámetro (equivalente a 88 cm2 de sección efectiva).
-
-## Pagina 6
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 6 de 19 
@@ -199,8 +187,6 @@ avanzada cuando se realizó el cambio.
  Las partidas de la cubierta, canalones y ba jantes fueron modificadas durante la obra 
 y aparecen reflejadas como las partidas 05.22 y 05.23 en la Ref. 3. La obra realizada, 
 según figura en el plano del Anexo 4, lado izquierdo, implicaba acortar la superficie de
-
-## Pagina 7
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 7 de 19 
@@ -244,8 +230,6 @@ por encima de 1 cm. Esto se puede apreciar en la  foto realizada en mi visita de
 agosto de 2014 (ver foto 1 en Anexo 5) y provoca que después de una lluvia haya un 
 nivel de agua permanente en el canalón,  que no se puede evacuar. Su posterior
 
-## Pagina 8
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 8 de 19 
 evaporación deja los residuos que haya a rrastrado el agua desde la cubierta, 
@@ -281,8 +265,6 @@ canalón   en la   efectiva  equivalente 
 7  6  26,58  58,2 
 8  7  30,76  62,6 
 9  8  50,27  80,0
-
-## Pagina 9
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 9 de 19 
@@ -320,8 +302,6 @@ cubierta al canalón lateral se hace justo en el extremo, que es do nde está la
 este incremento de agua no debe circular por el canalón y no afecta al 
 dimensionamiento del mismo.
 
-## Pagina 10
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 10 de 19 
 Al estar al exterior de la fachada, a lo s canalones se les pudo dar una inclinación de 
@@ -356,8 +336,6 @@ fundamento técnico real.
 3.4.1 De la ley de Ordenación de la Edificación (en adel ante LOE) de la Ref. 6  se 
 puede extraer:
 
-## Pagina 11
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 11 de 19 
 “Artículo 6.2  Recepción de la obra 
@@ -389,8 +367,6 @@ modificaciones del proyecto, que vengan exigidas por la ma rcha de la obra
 siempre que las mismas se adapten  a las disposiciones normativas 
 contempladas y observadas en la redacción del proyecto”.
 
-## Pagina 12
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 12 de 19 
  Es responsabilidad del director/es de obra: Dirigir en los aspectos técnicos , 
@@ -419,8 +395,6 @@ Cuando la dirección de obra se contrate de manera conjunta a más de un técnic
 mismos responderán solidariamente sin pe rjuicio de la distribución que entre 
 ellos corresponda”. 
 La distribución de la responsabilidad vendrá dada por los porcentajes de la Tabla 1.
-
-## Pagina 13
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 13 de 19 
@@ -455,8 +429,6 @@ Los daños se repiten en casi todas las viviendas y son:
 5* Tarima dañada en hall acceso vivienda/salón por entrada de agua 
 6º Tarima con daños por la humedad en hall planta alta / dorm01 /dorm02 / dorm04 
 7* Filtraciones de agua en fachada en dormitorio ppal. Repintado
-
-## Pagina 14
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 14 de 19 
@@ -493,8 +465,6 @@ Como ha quedado demostrado en los apartados 3.1 al 3.3, la modificación respect
 proyecto ni se ha documentado por parte de la dirección facu ltativa, ni cumple con las 
 exigencias del CTE. Si no hubieran estado  de acuerdo con la realización deberían
 
-## Pagina 15
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 15 de 19 
 haber consignado en el lib ro de órdenes sus discrepanc ias y en caso de que el 
@@ -528,8 +498,6 @@ permanente en el canalón incluso con poca intensidad de lluvia.
  La dirección facultativa en informes al IGVS del 17 de febrero de 2014 y 18 de julio 
 de 2014 parece que pretende responsabi lizar de las entradas de agua a 
 manipulaciones en el canalón: “La entrada de agua  puede producirse a través del
-
-## Pagina 16
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 16 de 19 
@@ -567,8 +535,6 @@ dicen sobre los canalones. Todo lo contrario,  textualmente el segundo párrafo 
 dice: “A Dirección da obra expón que as mesmas  foron executadas sensiblemente de 
 acordo co proxecto e as súas modifi cacións aprobadas, tendo en conta tódalas
 
-## Pagina 17
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 17 de 19 
 prescricións en vigor, e que están en condicións de ser recibidas”.  Comprobado que la 
@@ -603,8 +569,6 @@ NOTA FINAL
 Este informe firmado digitalmente en portada y en hoja 19 consta de 19 hojas 
 numeradas, incluida la portada y de 6 anexos (11 hojas).
 
-## Pagina 18
-
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 18 de 19 
 8. ANEXOS  
@@ -615,8 +579,6 @@ Anexo 3.- Plano cubierta
 Anexo 4.- Plano canalón estado actual/propuesta reparación de julio de 2014 
 Anexo 5.- Fotos canalón y embocadura de bajante 
 Anexo 6.- Acta de Recepción de obra del 11 mayo de 2010
-
-## Pagina 19
 
 Informe pericial  sobre entradas de agua en promoción de 160 VPP en Mesoiro 
 Página 19 de 19 
@@ -648,8 +610,6 @@ Infraestructuras, siendo las 16:30  horas del   10 diciembre 2014. Se adelanta c
 formato digital en la fecha del informe. 
  
 Ferrol, 2 de diciembre 2014
-
-## Pagina 21
 
 CONTRATO DE PRESTACION DE SERVICIOS. 
 En La Coruña, a 24 de Julio de 2007. 
@@ -691,8 +651,6 @@ cantidad total de 204.200 € (doscientos cuatro mil doscientos euros), cantidad
 desglosará de la manera siguiente: 
 1
 
-## Pagina 22
-
 • 50% de la Dirección de Obra: 92.100 € (noventa y dos mil cien euros) 
 • 50% de la Dirección de Ejecución: 92.100 € (noventa y dos mil cien 
 euros) 
@@ -733,8 +691,6 @@ En representación de EXISA, En representa ión de F.T. ASOC,
 Fdo.: José Antonio Franco Taboada. 
 2
 
-## Pagina 23
-
 CONTRATO DE PRESTACION DE SERVICIOS. 
 En La Coruña , a 24 de Julio de 2007. 
 ANTECEDENTES : 
@@ -774,8 +730,6 @@ euros)
 porcentajes establecidos en el punto 3.10.2. Pago do prezo de adxudicación, 
 1
 
-## Pagina 24
-
 del Pliego de Cláusulas Administrativas Particulares firmado por el IGVS y 
 EXISA. 
 5. DIÉGUEZ tiene la obligación de llevar a cabo esmeradamente todas las 
@@ -801,8 +755,6 @@ presente contrato en el lugar y día de la fecha arriba indicada.
 En representación de EXISA, 
 Fdo.: Francisco} Luque Benito. Fdo.: Carmen Diéguez Álvarez . 
 2
-
-## Pagina 25
 
 ) - -' -
 .. CONTRATO DE PRESTACION DE SERVICIOS. 
@@ -843,8 +795,6 @@ profesión, cumpliendo el cometido asumido, siempre de acuerdo con los demás
 técnicos nombrados por IGVS. 
 1
 
-## Pagina 26
-
 6. El técnico de ARQDIS queda obligado y asume como obligación propia la 
 observancia y cumplimiento de todas las disposiciones legales vigentes en 
 cada momento. Las establecidas en materia de seguridad y salud en el trabajo 
@@ -868,8 +818,6 @@ presente contrato en el lugar y día de la fecha arriba indicada.
 En representación de EXISA, 
 Fdo.: Francisco d2 uque Benito Fdo.: Arturo Franco Taboada. 
 2
-
-## Pagina 30
 
 1. TITULO 
 INSTITUTO GAi.EGO 

@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 Estudio Técnico de Patologías Constructivas del 
 Edificio del Instituto de Investigación IMDEA 
 Software, Campus Montegancedo s/n, 28223 – 
@@ -13,8 +11,6 @@ Cliente: Gerencia IMDEA Software
 Autor: Javier Cort Arce 
 Arquitecto Superior 
                           Madrid,  2022
-
-## Pagina 2
 
 INDICE 
  
@@ -29,8 +25,6 @@ Análisis de las Causas ........................................................
 Propuesta de reparación ........................................................................................ 20 
 Presupuesto ........................................................................................................... 22 
 Conclusión y firma .................................................................................................. 25
-
-## Pagina 3
 
 Estudio Técnico de Patologías Constructivas del Edificio IMDEA – Campus Montegancedo 
 AOA Informe Técnico 1 
@@ -73,8 +67,6 @@ de 2002, en aplicación de las normas urbanísticas para las Áreas de Planeamie
 (API), establecidas en la revisi ón y adaptación del Plan Genera l de Ordenación Urbana de 
 Pozuelo de Alarcón de 2002.
 
-## Pagina 4
-
 Estudio Técnico de Patologías Constructivas del Edificio IMDEA – Campus Montegancedo 
 AOA Informe Técnico 2 
  
@@ -87,8 +79,6 @@ instalaciones.
  
 MONTAJE PLANO SITUACIÓN LIBRO DEL EDIFICIO Y FOTO AÉREA AÑO 2021. ESC: 1:1000 
 La parcela tiene una edificabilidad del 82% de su superficie, 6 .150m2, que el proyecto agota, y
-
-## Pagina 5
 
 Estudio Técnico de Patologías Constructivas del Edificio IMDEA – Campus Montegancedo 
 AOA Informe Técnico 3 
@@ -120,8 +110,6 @@ aislamiento térmico de lana mineral y trasdosado de cartón yeso . A efectos de
 sitúan unas lamas de vidrio laminar perpendiculares a fachada y  ancladas a los paneles de 
 hormigón prefabricado. Los huecos de fachada se resuelven con c arpinterías de aluminio
 
-## Pagina 6
-
 Estudio Técnico de Patologías Constructivas del Edificio IMDEA – Campus Montegancedo 
 AOA Informe Técnico 4 
 lacado con rotura de puente térmico compuesta por módulos fijos y ventanas practicables. 
@@ -135,8 +123,6 @@ puente térmico compuesta por módulos fijos y ventanas practicables.
  
 VISTA FACHADA SOTANO 1 Y 2 DESDE PATIO, NUCLEO COMUNICACION Y MURO VERDE. 
 Fachadas sur, nordeste y noroeste del edifico triangular (Plantas 1, 2 y 3):
-
-## Pagina 7
 
 Estudio Técnico de Patologías Constructivas del Edificio IMDEA – Campus Montegancedo 
 AOA Informe Técnico 5 
@@ -155,8 +141,6 @@ cubierta.
 VISTA FACHADA INTERIOR CELOSIA NUCLEO COMUNICACIÓN Y MURO VERDE. 
 Además, existen dos acabados específicos más:
 
-## Pagina 8
-
 Estudio Técnico de Patologías Constructivas del Edificio IMDEA – Campus Montegancedo 
 AOA Informe Técnico 6 
 Muros de pilotes: 
@@ -173,8 +157,6 @@ El tratamiento de las cubiertas se cuidará en el mismo grado que las fachadas. 
 vistas inferiores se tratarán paisajísticamente como zonas ajar dinadas y pavimentadas, y la 
 cubierta del edificio triangular se reserva para la ubicación c ontrolada y semioculta de las 
 instalaciones de climatización.
-
-## Pagina 9
 
 Estudio Técnico de Patologías Constructivas del Edificio IMDEA – Campus Montegancedo 
 AOA Informe Técnico 7 
@@ -195,8 +177,6 @@ HM-25 N/mm2. Tmax.20 mm, de 20 cm. de espesor, armado con malla zo de acero B-50
 15x15x6, colocada sobre doble aislamiento de aglomerado de corcho expandido antivibratorio 
 de 5 cm. de espesor (total 10 cm).
 
-## Pagina 10
-
 Estudio Técnico de Patologías Constructivas del Edificio IMDEA – Campus Montegancedo 
 AOA Informe Técnico 8 
 VISITAS REALIZADAS: 
@@ -215,8 +195,6 @@ en la introducción del presente informe.
 Esta separación permite la gestión de cada parte de manera inde pendiente conforme a las 
 necesidades administrativas que pudieran derivarse de las concl usiones obtenidas en cada una 
 de ellas.
-
-## Pagina 11
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 1 
@@ -249,12 +227,8 @@ estancias a las que pertenecen y afectan. Además, se ha indicad o mediante nume
 correlativa los espacios cuyas imágenes se incluyen seguidament e para permitir una 
 comprensión más completa de los mismos y de la extensión de la deficiencia analizada.
 
-## Pagina 12
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 2
-
-## Pagina 13
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 3 
@@ -263,8 +237,6 @@ ZONA 1 – PASILLO CUARTOS DE ALMACENES
  
 ZONA 2 – CUARTO INSTALACIONES Y AGUA FRÍA SANITARIA.
 
-## Pagina 14
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 4 
  
@@ -272,21 +244,15 @@ ZONA 3_1 – CUARTO ALMACENAJE.
  
 ZONA 3_2 – CUARTO ALMACENAJE.
 
-## Pagina 15
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 5 
  
 ZONA 3_3 – CUARTO ALMACENAJE.
 
-## Pagina 16
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 6 
  
 ZONA 3_4 – CUARTO ALMACENAJE.
-
-## Pagina 17
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 7 
@@ -295,14 +261,10 @@ ZONA 4_1 – CUARTO ALMACENAJE CAFETERIA.
  
 ZONA 4_2 – CUARTO ALMACENAJE CAFETERIA.
 
-## Pagina 18
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 8 
  
 ZONA 4_3 – CUARTO ALMACENAJE CAFETERIA.
-
-## Pagina 19
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 9 
@@ -311,8 +273,6 @@ ZONA 5_1 – CUARTO PREPARACION CUARTO FRIO.
  
 ZONA 5_2 – CUARTO PREPARACION CUARTO FRIO.
 
-## Pagina 20
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 10 
  
@@ -320,21 +280,15 @@ ZONA 5_3 – CUARTO PREPARACION CUARTO FRIO.
  
 ZONA 6_1 – PATIO COCINA E INSTALACIONES.
 
-## Pagina 21
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 11 
  
 ZONA 6_2 – PATIO COCINA E INSTALACIONES.
 
-## Pagina 22
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 12 
  
 ZONA 7 –AUTOSERVICIO.
-
-## Pagina 23
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 13 
@@ -364,8 +318,6 @@ autoservicio.
 Una parte del solado inmediato a los muros más notoriamente afe ctados (ZONA 4_2 CUARTO 
 ALMACÉN CAFETERÍA) presenta colmatación de humedad en la lechada de sus juntas, lo que
 
-## Pagina 24
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 14 
 indica que la humedad del trasdós está extendiéndose también a través de la capa superior del 
@@ -392,8 +344,6 @@ geotécnicas del terreno.
 Originalmente, según se puede comprobar en la documentación grá fica y escrita del proyecto 
 de ejecución, se planteó una única solución constructiva para r esolver la cámara bufa de los 
 dos tipos de pantallas de pilotes existentes:
-
-## Pagina 25
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 15 
@@ -429,8 +379,6 @@ m.  y   -6  m. desde  la  cota  de  expl anación),  totalmente  terminado  seg�
 proyecto  y pliego de condiciones. 
 Sin embargo, al realizar el calado y apertura del tabique de la  cámara bufa en el cuarto de
 
-## Pagina 26
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 16 
 Almacenaje del sótano 2, se ha podido comprobar que la solución  ejecutada no corresponde 
@@ -451,14 +399,10 @@ A l  c a m b i a r  l a  s o l u c i ó n  o r i g i n a l  d e  p r o y e c t o
 del terreno. De esta manera, las tierras se pueden desprender y  d e s l i z a r  a r r a st r a d o  p o r  e l 
 agua a través de los huecos existentes entre pilotes contiguos.
 
-## Pagina 27
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 17 
  
 ZONA 3 – LATERAL IZQUIERDO DE LA CALA DEL TABIQUE DE CÁMARA BUFA
-
-## Pagina 28
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 18 
@@ -470,8 +414,6 @@ huecos existentes, deslizándose por el trasdós de las láminas d renantes hast
 canaleta de recogida del agua drenada de la cámara bufa. 
 Todas estas tierras acumuladas, retienen a su vez el agua drena d a  d e l  t e r r e n o  q u e  d e b e r í a  
 c i r c u l a r  p o r  l a  c a n a l e t a  h a s t a  l a s  a r q u e t a s  d e  c o n e x i ó n  y  e v a c uación del sistema de
-
-## Pagina 29
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 19 
@@ -522,8 +464,6 @@ Hay que tener en cuenta que la cota topográfica media del nivel  freático alca
 m.s.n.m. y la cota de apoyo de solera del sótano 2, los 707,75 m.s.n.m., con lo que quedan 
 separadas por poco más de dos metros de distancia que es la dis tancia mínima de separación 
 que señala el DB HS1 para considerar baja la presencia de agua en el terreno.
-
-## Pagina 30
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 20 
@@ -577,8 +517,6 @@ para ambas opciones.
 Al mismo tiempo, en términos de coste económico, el gunitado de  hormigón del intradós es 
 casi tres veces más económico que la estabilización del terreno de trasdós.
 
-## Pagina 31
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 21 
 Por todo lo anteriormente expuesto, se considera como la mejor opción técnica y económica 
@@ -627,13 +565,9 @@ Este esquema de ejecución de obra es la base sobre la que se ha  desarrollado e
 que completa el análisis, la determinación de las causas y la p ropuesta de reparación de las 
 humedades detectadas en el muro de la cámara bufa del sótano 2.
 
-## Pagina 32
-
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 22 
 PRESUPUESTO
-
-## Pagina 33
 
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
@@ -688,8 +622,6 @@ Patio -1 8,25 1,00 -8,25
 399,26Rampa garaje -1 19,00 1,00 -19,00 48,75
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 23
-
-## Pagina 34
 
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
@@ -747,8 +679,6 @@ AOA Informe Técnico 24
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 24
 
-## Pagina 35
-
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
 CÓDIGO RESUMEN UDS LONGITUD ANCHURA ALTURA PARCIALES CANTIDAD PRECIO IMPORTE
@@ -774,8 +704,6 @@ Revestimientos 75 7,50 0.1
 TOTAL 01.................................................................................................................................................... 32.265,65
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 25
-
-## Pagina 36
 
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
@@ -821,8 +749,6 @@ nidad de Madrid. Precio particularizado para el Área 1.
 TOTAL 02.................................................................................................................................................... 29.565,73
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 26
-
-## Pagina 37
 
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
@@ -881,8 +807,6 @@ Restitución de depósito de agua en instalación existente por uno nuevo de Pol
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 27
 
-## Pagina 38
-
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
 CÓDIGO RESUMEN UDS LONGITUD ANCHURA ALTURA PARCIALES CANTIDAD PRECIO IMPORTE
@@ -916,8 +840,6 @@ Muro cámara bufa 1 76,00 3,50 266,00
 TOTAL 03.................................................................................................................................................... 14.101,76
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 28
-
-## Pagina 39
 
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
@@ -973,8 +895,6 @@ sorción de agua conforme a UNE 67027:1984 y UNE-EN 771-1:2011. Base de precios 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico 29
 
-## Pagina 40
-
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
 CÓDIGO RESUMEN UDS LONGITUD ANCHURA ALTURA PARCIALES CANTIDAD PRECIO IMPORTE
@@ -995,8 +915,6 @@ TOTAL 04........................................................................
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico                                                                          30
 
-## Pagina 41
-
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
 CÓDIGO RESUMEN UDS LONGITUD ANCHURA ALTURA PARCIALES CANTIDAD PRECIO IMPORTE
@@ -1013,8 +931,6 @@ de Madrid. Base de precios de la Construcción de la Comunidad de Madrid. Precio
 TOTAL 05.................................................................................................................................................... 2.266,40
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico                                                         31
-
-## Pagina 42
 
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
@@ -1068,8 +984,6 @@ precios de la Construcción de la Comunidad de Madrid. Precio particularizado pa
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico                                                                      32
 
-## Pagina 43
-
 MEDICIONES Y PRESUPUESTO REPARACION CAMARA BUFA
 EDIFICIO IMDEA SOFTWARE
 CÓDIGO RESUMEN UDS LONGITUD ANCHURA ALTURA PARCIALES CANTIDAD PRECIO IMPORTE
@@ -1116,8 +1030,6 @@ TOTAL...........................................................................
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico                                                                33
 
-## Pagina 44
-
 RESUMEN DE PRESUPUESTO
 EDIFICIO IMDEA SOFTWARE
 CAPÍTULO RESUMEN IMPORTE %
@@ -1139,8 +1051,6 @@ Y NUEVE CÉNTIMOS
 , Julio 2022.
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico                                             34
-
-## Pagina 45
 
 Separata 1 – Análisis Humedades Muro Cámara Bufa Planta Sótano 2 
 AOA Informe Técnico                                                                  35 

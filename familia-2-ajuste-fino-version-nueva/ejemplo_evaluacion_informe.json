@@ -15,11 +15,7 @@
     "secciones_opcionales": [
       "8. Presupuesto",
       "9. Viabilidad técnica y urbanística"
-    ],
-    "metadatos_extraccion": {
-      "estado": "revisada",
-      "observaciones": []
-    }
+    ]
   },
   "salida_esperada": {
     "resumen": "El informe contiene todas las secciones requeridas, pero presenta alertas de coherencia en la altura de humedad, la fecha de inspección, el grado de certeza causal y la suma del presupuesto.",
@@ -143,11 +139,6 @@
           "explicacion": "El informe declara que no hubo ensayos confirmatorios, pero formula la causa como confirmada."
         }
       ]
-    },
-    "extraccion_pdf": {
-      "estado": "correcto",
-      "hallazgos": [],
-      "nota": "El ejemplo supone que una persona revisó la extracción; este estado no se puede deducir únicamente del Markdown."
     }
   },
   "fuente_id": "demo_sintetica_humedades"

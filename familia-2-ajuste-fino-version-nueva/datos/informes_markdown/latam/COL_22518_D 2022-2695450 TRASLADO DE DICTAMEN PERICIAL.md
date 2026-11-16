@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 m»uNm
 PROCURADURIA PROVINCIAL DE INSTRUCClÓN  DE  PEREIRA
 NOTIFICACION  POR ESTADO
@@ -18,8 +16,6 @@ en la página web de la P.G.N.  Se deja constancia en el proceso de la notificac
 Secretar¡a
 Cr¡stina/
 mcbohorquez@procuraduria.go¥_:_cQ
-
-## Pagina 2
 
 ®
 Oficio  D.N.l.E.    S.A   O95
@@ -54,8 +50,6 @@ _._1
 // 1#  +,Á~ri4&  ~,¿,  ¡
 PROCURADURÍA GENERAL DE LA NACIóN
 DNIE SECCIONAL ANTIOQUIA. CARRERA 56A # 49A-30,  PISO 2O.  PBX 6040294 EXT. 41119   41504
-
-## Pagina 3
 
 st
 :É.¿:#,l"illl-t"i
@@ -100,8 +94,6 @@ infomes presentados e intervenciones real¡zadas durante la ejecución del contr
 1  Auto del Os de octubre de 2024,  proferido por la Procuraduría Provinc¡al de lnstrucción de Pereira
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Pág¡na l  de 34
-
-## Pagina 4
 
 : ,ÉA-h :PffiU""ffi
 FORMATO:  DICTAMEN PERICIAL Versión 1
@@ -159,8 +151,6 @@ lUC-D-2022-2695450.
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Pág¡na 2 de 34
 ®
-
-## Pagina 5
 
 85
 : ¿¥::Ü :ffiUüHffi
@@ -220,8 +210,6 @@ respectivamente,  sobre  el  aplazamiento  de  la  diligencia  programada  a  lo
 Verifique que ésta es la versión correcta antes de ut¡lizar el documento
 Página 3 de 34
 
-## Pagina 6
-
 :1yá.S :fflffl"
 FORIVIATO:  DICTAMEN  PERICIAL Versión 1
 DIRECCIÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALES
@@ -275,8 +263,6 @@ IUC-D-2022-269545O.
 Ws5EOOQ?e=laBeBa
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Págim4de34
-
-## Pagina 7
 
 af;
 : ,á:Í, :m&U""ffi
@@ -350,8 +336,6 @@ lNVÍAS
 Ver¡f¡que que ésta es la versión correcta antes de utilizar el documento
 Pág¡na 5 de 34
 
-## Pagina 8
-
 :,á(i,:ffiu"""
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN NAClONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALESPROCESO:DISCIPLINARIO
@@ -402,8 +386,6 @@ Verifique que ésta es la vers¡ón correcta antes de utilizar el documento
 Página 6 de 34
 ®
 
-## Pagina 9
-
 C_=_+
 : ,á:.-^á, :PffiU""ffi
 FORMATO:  DICTAMEN  PERICIAL Versión 1
@@ -449,8 +431,6 @@ correspondiente a dicho pago, se dejó anotado:
 21  Acta de pago correspondiente a  'a  Etapa  1.  Ajustes a estudios y diseños
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Página 7 de 34
-
-## Pagina 10
 
 :,É,ifflÜ«Wffl
 FORMATO:  DICTAMEN PERICIAL Versión 1
@@ -515,8 +495,6 @@ APROBADOS  EN  EL ACUERDO  11  DE  2018  DEL  OCAD  PAZ,  FINANCIADOS  CON
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Página s de 34
 
-## Pagina 11
-
 t3tdl
 :;zíriffiüffiflü
 FORMATO:  DICTAIVIEN  PERICIAL Versión 1
@@ -574,8 +552,6 @@ JARDINCITO Tramo 1 Placa   huella   km   O1+424   al      km   O1+606.70   en   
 Ver¡fique que ésta es la vers¡Ón correcta antes de utilizar el documento
 Página g de 34
 
-## Pagina 12
-
 F.','t!¡,!'[#,#
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClóN NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALESPROCESO:DISCIPLINARIO
@@ -628,8 +604,6 @@ e  3O metros;  tramo  no funcional  faltan  cunetas  K4+529 al  K4+524  longitud
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Página  lO de 34
 ®
-
-## Pagina 13
 
 gí
 ONTRATO DE INTERVENTOR¡A NO.1769 DE 2019
@@ -692,8 +666,6 @@ puede verse en la tabla No. 2 del presente dictamen pericial (valor pagado).
 Verifique que ésta es  la versión correcta antes de utilizar el documento
 Página  11  de 34
 
-## Pagina 14
-
 :,#£    :I]lliI>¡:ll,'Hl
 FORMATO:  DICTAMEN PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALESPROCESO:DISCIPLINARIO
@@ -749,8 +721,6 @@ Verifique que ésta es la vers¡Ón correcta antes de utilizar el documento
 Página 12 de 34
 ®
 
-## Pagina 15
-
 cíO
 I
 ®
@@ -801,8 +771,6 @@ estudios  y  diseños,   mencionándose  que,   al  momento  de  iniciar  dichas
 encontró que en  los estudios y d¡seños  realizados  por el  municip¡o  no  se  contaba  con  levantam¡ento
 Verifique que ésta es la versión correcta antes de utilizar e' documento
 Página  13 de 34
-
-## Pagina 16
 
 : ,áiri9 :P##U"""
 FORIVIATO:  DICTAMEN  PER'CIAL Versión 1
@@ -861,8 +829,6 @@ Página 14 de 34
 ®
 ®
 
-## Pagina 17
-
 ql
 ®
 ®
@@ -918,8 +884,6 @@ encontraba sin  ¡nic¡o de actividades.
 Verifique que ésta es la versión correcta antes de ut¡lizar el documento
 Págjna15de34
 
-## Pagina 18
-
 De  la  misma  forma,  a  través  de  oficio  No.  lNT-lNVIAS-1769-2019-459  del  14  de  agosto  de  2020,  la
 interventoría manifestó ante el munic¡p¡o de Mistrató, la inconformidad y contrariedad por la suscripción
 del otrosÍ No. 003 firmado para el contrato de obra No. 006 de 2019 (prórroga de 90 días), indI-cándose
@@ -973,8 +937,6 @@ Página  16 de 34
 ®
 t
 
-## Pagina 19
-
 qZ
 A  través  de  oficio  No.  S.P.120-360  deI  O6  de  octubre  de  2021,  el  mun¡cipio  de  Mistrató  solicitó  a  la
 interventoría  realizar vis¡ta técnica  a  los sectores  intervenidos,  con  el fin de establecer las  longitudes
@@ -1027,8 +989,6 @@ lNVIAS-1769-2019494 de' 31  de agosto de 2020,  oficio No.  INT-lNVIAS-1769-2019
 No.  lNT-lNVIAS-1769-2019-624 del 24 de octubre de 2020.
 Verifique que ésta es  la versión correcta antes de utilizar el documento
 Pág¡na  17 de 34
-
-## Pagina 20
 
 :   lÉ.-*,   :IH'i':¡illíii'    i,l\
 FORMATO:  DICTAMEN  PERICIAL Versión 1
@@ -1087,8 +1047,6 @@ lUC-D-2022-2695450.
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Página  18 de 34
 
-## Pagina 21
-
 -lJ
 ##l"I"  '.ll
 FORMATO:  DICTAMEN  PERICIALDIRECClóNNACIONALDEINVESTIGACIONESVersión 1
@@ -1131,8 +1089,6 @@ obstruyen  las cunetas;  no obstante, se observó transitab¡lidad de vehículos
 Verifique que ésta es la versión correcta antes de utilizar el documento
 Página 19 de 34
 
-## Pagina 22
-
 : á#,:#fiU""ffi
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALESPROCESO:DISCIPLINARIO
@@ -1169,8 +1125,6 @@ Página 20 de 34
 ®
 ®
 
-## Pagina 23
-
 ct4
 ®
 ®
@@ -1181,8 +1135,6 @@ Fotos  11  y  12.  Tramo  2  vereda  Jard¡ncito.  Se  observó  trayecto  en  b
 desgaste  normal en la estructura de placa huella debido al t¡empo transcurrido desde la construcc¡ón (5 años aprox.).
 Verifique que ésta es la vers¡ón correcta antes de utilizar e' documento
 Págjna  21  de 34
-
-## Pagina 24
 
 :,£,Áá :ffl"ffi
 FORMATO:  DICTAMEN  PERICIAL Versión 1
@@ -1198,8 +1150,6 @@ Verifique que ésta es la versión correcta antes de utilizar el documento
 Pág¡na 22 de 34
 ®
 ®
-
-## Pagina 25
 
 i5
 |      DOSQUEBRADAS-ELCAUCHO:
@@ -1262,8 +1212,6 @@ debido al tiempo transcurrido desde la construcción (5 años aprox.).
 Ver¡fique que ésta es la versión correcta antes de utilizar el documento
 Página 23 de 34
 
-## Pagina 26
-
 :4ffi?#í:P#uffi
 FORMATO:  DICTAMEN PERICIAL Versión 1
 DIRECCIÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALES
@@ -1278,8 +1226,6 @@ Página 24 de 34
 ®
 ®
 
-## Pagina 27
-
 cÍ6
 ®
 ®
@@ -1291,8 +1237,6 @@ Fotos 31  y 32. Tramo 7 vereda  E' Caucho.  Desgaste con pérdida de material ce
 en concreto de huellas y entrerr¡el. Tramo no utlizado en la actualidad por desvío de vía debido a desl¡zamiento
 Verifique que ésta es la versión correcta antes de uti'izar el documento
 Página 25 de 34
-
-## Pagina 28
 
 FORIVIATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES
@@ -1322,8 +1266,6 @@ Verifique que ésta es la versión correcta antes de utilizar el documento
 Página 26 de 34
 ®
 ®
-
-## Pagina 29
 
 i¡ii
 ##t,'.,',#
@@ -1390,8 +1332,6 @@ No.  006 de 209  Municip¡o de  Mistrató"
 Ver¡fique que ésta es la vers¡Ón correcta antes de utilizar el documento
 Página 27 de 34
 
-## Pagina 30
-
 :,#:#],I",l"l
 FORMATO:  DICTAMEN PERICIAL Versión 1
 DIRECClÓN NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALESPROCESO:DISCIPLINARIO
@@ -1453,8 +1393,6 @@ Página 28 de 34
 ®
 ®
 
-## Pagina 31
-
 cí8
 ®
 ®
@@ -1512,8 +1450,6 @@ folio 82 del cuaderno de Apoyo Técnico -DNIE,  correspondiente al expediente co
 2025".
 Verifique que ésta es la vers¡Ón correcta antes de ut¡lizar el documento
 Página 29 de 34
-
-## Pagina 32
 
 Asimismo,  en  acta  procedente  de visita  técnica  de  inspección  disciplinaria  quedaron  registrados  los
 siguientes compromisos para ser entregados por la interventoría a más tardar el martes 25 de febrero
@@ -1573,8 +1509,6 @@ Pág¡na 30 de 34
 ®
 ®
 
-## Pagina 33
-
 : jÉ:-S, :',]'t,#'  ;#,
 FORMATO:  DICTAMEN PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALESPROCESO:DISCIPLINARIO
@@ -1627,8 +1561,6 @@ técnico y 274,81  m sin observac¡ones. Asim¡smo, se pudo ev¡denciar que medi
 Nacional de Vías -INVÍAS
 Verifique que ésta es  la vers¡ón correcta antes de utilizar el documento
 Página  31  de 34
-
-## Pagina 34
 
 :jñ:j:P#fflffi
 FORIVIATO:  DICTAMEN  PERICIAL Versión 1
@@ -1687,8 +1619,6 @@ Página 32 de 34
 ®
 ®
 
-## Pagina 35
-
 LOC
 :,,^,-;,:Pffi"
 FORMATO:  DICTAMEN  PERICIAL Versión 1
@@ -1743,8 +1673,6 @@ Ninguna
 Verifique que ésta es la versión correcta antes de ut¡lizar el documento
 Página 33 de 34
 
-## Pagina 36
-
 : ¿ñ-:É :ffimU"#ffi
 FORMATO:  DICTAMEN  PERICIAL Versión 1
 DIRECClÓN  NACIONAL DE INVESTIGACIONES Fecha 19/12/2024ESPECIALES
@@ -1780,8 +1708,6 @@ Verifique que ésta es la versión correcta antes de utilizar el documento
 Página 34 de 34
 ®
 t
-
-## Pagina 37
 
 44
 FORMATO.i ACTA DE  POSESION Y JURAMENTO  DE

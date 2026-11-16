@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 INFORME TÉCNICO PERICIAL 
 CASO 1. DAÑOS POR FILTRACIONES DE AGUA EN DESPACHO PROFESIONAL 
 Fecha del informe: 26 de noviembre de 2013. 
@@ -41,8 +39,6 @@ con la absorción de humedad por parte del material.
 La propiedad manifiesta que los daños se han producido como consecuencia de una fuga 
 de agua procedente del baño de la vivienda superior. Sin embargo, el origen exacto de la 
 fuga no puede comprobarse directamente durante la primera inspección.
-
-## Pagina 2
 
 Como documentación complementaria se toma como referencia un acta notarial 
 levantada por un notario, cuya fecha y datos personales aparecen ocultos en la 
@@ -82,8 +78,6 @@ acabados pueden deteriorarse considerablemente cuando existe humedad persistente
 3.3. Pavimento de parquet flotante laminado 
 El suelo del despacho dispone de un pavimento flotante laminado.
 
-## Pagina 3
-
 Este tipo de pavimento está compuesto por un soporte derivado de madera, formado por 
 partículas o fibras aglomeradas mediante resinas, y una capa superficial decorativa que 
 reproduce el aspecto de la madera. 
@@ -122,8 +116,6 @@ las placas presentan daños importantes.
 El tabique que separa el distribuidor del archivo está construido mediante placas de yeso 
 laminado sobre perfilería metálica.
 
-## Pagina 4
-
 Durante la inspección se identifica una acumulación importante de humedad y moho en 
 la zona interior del archivo. 
 También se observan daños en las estanterías existentes, ejecutadas con materiales 
@@ -160,8 +152,6 @@ La humedad absorbida por las placas de escayola ha provocado la pérdida de sus
 condiciones originales, llegando a producirse roturas en algunos puntos. 
 Debido al estado de conservación del elemento, se considera necesaria la retirada de la 
 zona afectada y su sustitución por un nuevo falso techo.
-
-## Pagina 5
 
 La reparación deberá incluir la reposición de los acabados y la adaptación de los 
 elementos de iluminación existentes. 
@@ -200,8 +190,6 @@ los daños observados en el despacho.
 En los paramentos tradicionales que presentan daños superficiales se recomienda lijar 
 las zonas afectadas para eliminar los restos de pintura deteriorada.
 
-## Pagina 6
-
 Posteriormente deberá prepararse la superficie y aplicar nuevamente pintura, 
 recuperando el acabado original de los paramentos. 
 Esta actuación será suficiente siempre que el revestimiento de yeso mantenga su 
@@ -238,8 +226,6 @@ la luminaria tipo downlight situada en la zona donde se concentra el deterioro.
 Los materiales retirados durante las operaciones de demolición deberán gestionarse 
 adecuadamente.
 
-## Pagina 7
-
 El presupuesto contempla el transporte de residuos inertes de construcción y demolición 
 mediante contenedor de 7 m³ hasta una instalación autorizada de tratamiento o 
 eliminación. 
@@ -273,8 +259,6 @@ Total revestimientos: 688,96 €.
 Se contempla el transporte de residuos inertes procedentes de las demoliciones 
 mediante un contenedor de 7 m³. 
 Total gestión de residuos: 122,55 €.
-
-## Pagina 8
 
 7.5. Licencias y permisos 
 Se contempla una partida destinada a las licencias y permisos necesarios para la 
@@ -311,8 +295,6 @@ presenta un deterioro más importante debido a la acumulación de humedad y moho
 lo que se recomienda su demolición y sustitución. 
 Séptima. El parquet flotante laminado presenta deformaciones y abombamientos 
 compatibles con la absorción de agua por parte del soporte derivado de madera.
-
-## Pagina 9
 
 Octava. Se recomienda levantar únicamente la zona afectada del pavimento y sustituir las 
 piezas deterioradas, resolviendo las juntas mediante perfiles metálicos de transición. 

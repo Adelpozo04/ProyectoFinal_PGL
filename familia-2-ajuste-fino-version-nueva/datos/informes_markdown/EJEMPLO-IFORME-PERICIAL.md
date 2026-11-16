@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 INFORME PERICIAL DE DAÑOS  
  
  
@@ -39,8 +37,6 @@ Arquitecto Técnico
 Colegiado nº 102.530  
 FECHA:  Diciembre 2016
 
-## Pagina 2
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
@@ -68,8 +64,6 @@ INDICE
 7. VALORACIÓN 
  
 8. ANEXO
-
-## Pagina 3
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
@@ -106,8 +100,6 @@ abogados.
 - No creer que exista ninguna otra circunstancia qu e le haga desmerecer en el concepto 
 profesional, y estar perfectamente facultado como p rofesional competente para la 
 redacción del presente informe.
-
-## Pagina 4
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
@@ -150,8 +142,6 @@ entrando con casa 37 del señor Marqués de Vallejo, actual nº 35 de la misma c
 testero, con casas y patio de la Travesía de las Be atas de Don Manuel Díaz y D. Baltasar Castillo, y 
 por la izquierda, con casa de D. José Hípola, actual nº 29 de la misma calle.
 
-## Pagina 5
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
@@ -179,8 +169,6 @@ lluvias, por lo que su propietaria comunicó los daños a su aseguradora, Santa 
 En el mes de abril de 2016 acude profesional de la mencionada entidad, determinando su causa en 
 filtraciones de agua de lluvia a través del suelo de las terrazas de las viviendas superiores 6º A y 6º B, 
 encontrándose el solado de la terraza 6º B deshecho.
-
-## Pagina 6
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
@@ -229,8 +217,6 @@ Apreciamos en la fachada del inmueble, la distribuc ión de carpinterías centra
 correspondiendo al salón y dormitorio de la viviend a 5ºB, coincidiendo con la localización de 
 separación de terrazas superior.
 
-## Pagina 7
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
@@ -270,8 +256,6 @@ En el sumidero de evacuación de la terraza se local iza punto de vegetación cr
 evidente falta de limpieza en la zona con su consec uente eliminación en objeto de evitar posibles 
 patologías como la que nos ocupa.
 
-## Pagina 8
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
@@ -298,8 +282,6 @@ Se aprecia el solado con diferentes zonas con creci miento de plantación, y por
 interiores, con fisuración perimetral en elementos singulares, tales como rodapié o encuentro bajo 
 puerta de paso.
 
-## Pagina 9
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
@@ -307,8 +289,6 @@ c/  Las Naves, 12. Local (28005) Madrid
 Actuación puntual e irregular de relleno de encuent ro de rodapié con fachada, remates inferiores 
 con fisuración, desprendimiento de paramento base, crecimiento de vegetación y florecimiento de 
 salitre entre juntas de plaquetas.
-
-## Pagina 10
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
@@ -351,8 +331,6 @@ en la zona de encuentro entre paramentos .
  
 Deterioro en zona coincidente con localización de daños inferior
 
-## Pagina 11
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
@@ -386,8 +364,6 @@ ni crecimiento de vegetación entre juntas de
 solado o elementos singulares, no 
 favoreciendo la aparición de puntos de 
 filtración de agua.
-
-## Pagina 12
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
@@ -427,8 +403,6 @@ puntuales bajo zona singular, no siendo un escalón de estructura, sino aparecid
 cota de los espesores del suelo de acabado de las t errazas 6ºA y 6ºB, muy posiblemente en los 
 trabajos de solado por la propiedad de la terraza 6 ºA, bien con material con más recrecido de base, 
 bien, por solarse directamente sobre el originario.
-
-## Pagina 13
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
@@ -475,8 +449,6 @@ de reposición completa, previa comprobación mediante prueba de estanqueidad.
  
 Y para que así conste y surta los efectos oportunos , emitimos y firmamos el presente Informe 
 Pericial, según mi leal saber y entender, en Madrid a siete de diciembre del año dos mil dieciséis.
-
-## Pagina 14
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
@@ -544,8 +516,6 @@ recubrimiento.
    
   02  1 1.029,88  1.029,88
 
-## Pagina 15
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
@@ -592,8 +562,6 @@ Aníbal Fernández del Pilar
          Arquitecto Técnico 
 Colegiado nº 102.530
 
-## Pagina 16
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
@@ -604,14 +572,10 @@ c/  Las Naves, 12. Local (28005) Madrid
 ANEXO 1.- EXTRACTO LINDEROS FINCA DE ESCRITURA DECLARA CIÓN DE OBRA NUEVA Y 
 DIVISIÓN HORIZONTAL
 
-## Pagina 17
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
 16
-
-## Pagina 18
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
@@ -622,14 +586,10 @@ ANEXO 2.-
  
 ANEXO 1.- EXTRACTO ESCRITURA DECLARACIÓN DE OBRA NUEVA Y DIVISIÓN HORIZONTAL
 
-## Pagina 19
-
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   
 c/  Las Naves, 12. Local (28005) Madrid 
 18
-
-## Pagina 20
 
 INFORME PERICIAL   -   Expediente: 16290 
 Aníbal Fernández del Pilar      -       e-mail: anibaldelpilar@grupoadn.es   

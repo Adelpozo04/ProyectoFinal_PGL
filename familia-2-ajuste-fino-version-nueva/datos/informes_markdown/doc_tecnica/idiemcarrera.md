@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 INSPECCIÓN POST-SISMO 
  
 Página 1 de 6 
@@ -46,8 +44,6 @@ IDIEM REF.:  VERSION 0  EJEMPLAR Nº:1 Nº DE PÁGINAS: 6
 ELABORADO POR: REVISADO POR: APROBADO POR: DESTINATARIO: 
 IDIEM Fabián González Fernando Yáñez MINVU 
 FECHA : 03 Marzo 2010 FECHA : 03 Marzo 2010 FECHA : 03 Marzo 2010 FECHA : 03 Marzo 2010
-
-## Pagina 2
 
 INSPECCIÓN POST-SISMO 
  
@@ -97,8 +93,6 @@ A nivel de planta y de pisos, su distribución espacial y de cargas es homogéne
 La materialidad es de hormigón armado y su estructura a nivel de zócalo es en base 
 a machones y muros, y en los niveles superiores a muros.
 
-## Pagina 3
-
 INSPECCIÓN POST-SISMO 
  
 Página 3 de 6 
@@ -129,8 +123,6 @@ Planta
  
  
 Elevación
-
-## Pagina 4
 
 INSPECCIÓN POST-SISMO 
  
@@ -182,8 +174,6 @@ Cornisa No aplica
 Balcones No aplica 
 Otros No aplica
 
-## Pagina 5
-
 INSPECCIÓN POST-SISMO 
  
 Página 5 de 6 
@@ -191,8 +181,6 @@ Página 5 de 6
 Levantamiento fotográfico de lesiones Bloque poniente:  
  
 Levantamiento fotográfico de lesiones Bloque Oriente:
-
-## Pagina 6
 
 INSPECCIÓN POST-SISMO 
  

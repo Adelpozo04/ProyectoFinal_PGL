@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 2
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -45,8 +43,6 @@ Ayuntamiento proceda a la recepción de los sectores  incluidos en la sentencia
 (W3, W4, W5 y W10), al objeto de que se pueda pedir  posteriormente la 
 licencia de obras correspondiente.
 
-## Pagina 3
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -84,8 +80,6 @@ de 2020.
 a la actuación y subsanación de deficiencias para l a recepción de los sectores 
 objeto de esta pericial, resumiendo o sintetizando las actuaciones a realizar, de 
 fecha 20 de Mayo de 2021.
-
-## Pagina 4
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -127,8 +121,6 @@ la solicitud de la pericial.
 Con fecha 28 de Abril de 2.022 concierto una visita  al Ayuntamiento de 
 la localidad, con su Arquitecto Municipal y el Alca lde, para recabar la 
 documentación y poder así realizar la pericia encargada.
-
-## Pagina 5
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -172,8 +164,6 @@ contratados la comunidad de propietarios a lo largo  de estos casi 3 años desde
 el primer informe pericial que realicé y que dio lu gar a las distintas visitas a la 
 misma. Tampoco consta en los archivos municipales p royectos redactados, de
 
-## Pagina 6
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -215,8 +205,6 @@ arterias principales de acceso actual a los mismos,  la calle Azucenas y la
 Avenida Campo Charro, poseen un estado general defi ciente ya que son las 
 vías por las que actualmente se accede a la Urbaniz ación Campo Charro y por
 
-## Pagina 7
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -245,8 +233,6 @@ algunos tramos”.
 Plano de las actuaciones de repavimentación a realizar 
 (al final del informe se adjuntan en formato grande)
 
-## Pagina 8
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -274,8 +260,6 @@ funcionamiento de la red e incluso preguntado a alg unos vecinos de la
 urbanización sobre el estado de la misma y no parec e que haya incidencias al 
 respecto.
 
-## Pagina 9
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -287,16 +271,12 @@ Ignacio Lora Mouriz, Arquitecto
 Plano del esquema de la red, marcando las llaves a sustituir en el mismo 
 (al final del informe se adjuntan en formato grande)
 
-## Pagina 10
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
  
 ————————————————————————————————————————————————————— 
                                                                  Página 9
-
-## Pagina 11
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -305,16 +285,12 @@ Ignacio Lora Mouriz, Arquitecto
 ————————————————————————————————————————————————————— 
                                                                  Página 10
 
-## Pagina 12
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
  
 ————————————————————————————————————————————————————— 
                                                                  Página 11
-
-## Pagina 13
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -338,16 +314,12 @@ bombas para la circulación de la red de saneamiento  que evacúa por gravedad
 como hemos indicado, y lo hace sin mayor dificultad  como así se ha observado 
 en los distintos pozos.
 
-## Pagina 14
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
  
 ————————————————————————————————————————————————————— 
                                                                  Página 13
-
-## Pagina 15
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -358,8 +330,6 @@ Ignacio Lora Mouriz, Arquitecto
  
  
 Fotografía de algunos de los pozos revisados
-
-## Pagina 16
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -389,8 +359,6 @@ reducido lo que permite un ahorro significativo y una mejor eficiencia.
 Se adjunta un plano donde se muestran los báculos d e las farolas a pintar y las 
 farolas que se deben sustituir completamente.
 
-## Pagina 17
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -402,8 +370,6 @@ Ignacio Lora Mouriz, Arquitecto
 Plano de las actuaciones de puntos de luz a sustituir o reparar 
 (al final del informe se adjuntan en formato grande)
 
-## Pagina 18
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -413,8 +379,6 @@ Ignacio Lora Mouriz, Arquitecto
  
  
 Fotografía de uno de los báculos de la farola a reparar y pintar
-
-## Pagina 19
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -427,8 +391,6 @@ Ignacio Lora Mouriz, Arquitecto
 Fotografía de un de las farolas a sustituir completamente 
  
 Fotografía de una de las farolas del sector W5
-
-## Pagina 20
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -455,8 +417,6 @@ conforme al planeamiento y normativa de la época, y  por tanto, no se trata de
 realizar de nuevo las obras de urbanización entendi das como una 
 reconfiguración de los sectores. Lo que se plantea es, que dado el tiempo 
 transcurrido desde la finalización de las obras de urbanización de los mismos, y
-
-## Pagina 21
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -499,8 +459,6 @@ recepción de acuerdo a lo indicado en los artículos 206 y 207 de RUCYL.
 4-) Si previo examen de los informes emitidos por e l Arquitecto Municipal 
 de fechas 20 de Octubre 2020 y 20 de Mayo de 2021 ( docs. Nº 2 y 6,
 
-## Pagina 22
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -542,8 +500,6 @@ consumo humano, estando los distintos indicadores d e calidad del agua
 dentro de los parámetros normales para dicho consumo. Se ha realizado 
 consulta a la página web del mismo, que se aporta a  este informe, y se
 
-## Pagina 23
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -584,8 +540,6 @@ concreto su Ordenanza de Aguas, con el fin de garan tizar que se cumpla lo allí
 establecido por ésta para que los consumos sean efi cientes, estables y 
 sostenibles para la Entidad Local.
 
-## Pagina 24
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -618,8 +572,6 @@ urbanización, no se dice lo contrario en los inform es municipales, y en el
 análisis que se muestra en el SINAC aparece que cum ple con todos los 
 parámetros para su consumo.
 
-## Pagina 25
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -631,8 +583,6 @@ Ignacio Lora Mouriz, Arquitecto
  
  
 Análisis oficiales mediante consulta al SINAC de la Urbanización Campo Charro
-
-## Pagina 26
 
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
@@ -675,8 +625,6 @@ consumo humano cumple su función, teniendo el Ayuntamiento la capacidad de
 restringir los usos de la misma que no crea oportun os. También considero que 
 es interesante establecer convenios urbanísticos de  gestión de alguno de los
 
-## Pagina 27
-
 INFORME TÉCNICO PERICIAL RELATIVO A LA EJECUCIÓN DE  SENTENCIA EN LA URBANIZACIÓN DE LA COMUNIDAD DE PROPIETARIOS FORMADA POR LOS SEC TORES W3, W4, W5, W9 Y W10, DE 
 GALI NDO Y PERAHUY ( Salamanca ).  
 Ignacio Lora Mouriz, Arquitecto 
@@ -715,8 +663,6 @@ En Salamanca, a 20 de Mayo de 2.022
  
 Fdo. IGNACIO LORA MOURIZ, Arquitecto 
                                         Colegiado n º 3.816
-
-## Pagina 28
 
 PRESUPUESTO Y MEDICIONES 
 Partidas para desarrollar el Fallo de la Sentencia 00101/2020   
@@ -766,8 +712,6 @@ Aceras 1 165,020000 165,020000
 TOTAL CAPÍTULO 01 PAVIMENTACION ................................................... ................................................... ......... 181.122,522 
 Página 1
 
-## Pagina 29
-
 PRESUPUESTO Y MEDICIONES 
 Partidas para desarrollar el Fallo de la Sentencia 00101/2020   
 CÓDIGO RESUMEN UDS LONGITUD ANCHURA ALTURA PARCIALES CANTI DAD PRECIO IMPORTE 
@@ -793,8 +737,6 @@ Llav es de corte 7 7,000000
 7,000 241,4650 1.690,255 
 TOTAL CAPÍTULO 02 LLAVES ................................................... ................................................... ........................ 5.023,991 
 Página 2
-
-## Pagina 30
 
 PRESUPUESTO Y MEDICIONES 
 Partidas para desarrollar el Fallo de la Sentencia 00101/2020   
@@ -822,8 +764,6 @@ Farolas a pintar 152 0,500000 3,000000 228,000000
 TOTAL CAPÍTULO 03 ELECTRICIDAD ................................................... ................................................... ........... 28.201,352 
 Página 3
 
-## Pagina 31
-
 PRESUPUESTO Y MEDICIONES 
 Partidas para desarrollar el Fallo de la Sentencia 00101/2020   
 CÓDIGO RESUMEN UDS LONGITUD ANCHURA ALTURA PARCIALES CANTI DAD PRECIO IMPORTE 
@@ -836,8 +776,6 @@ tudio de Seguridad y Salud de proyecto.
 TOTAL CAPÍTULO 04 SEGURIDAD Y SALUD ................................................... ................................................... 2.152,220 
 Página 4
 
-## Pagina 32
-
 PRESUPUESTO Y MEDICIONES 
 Partidas para desarrollar el Fallo de la Sentencia 00101/2020   
 CÓDIGO RESUMEN UDS LONGITUD ANCHURA ALTURA PARCIALES CANTI DAD PRECIO IMPORTE 
@@ -849,8 +787,6 @@ y a las indicaciones de la Dirección Facultativa.
 1,000 2.162,3300 2.162,330 
 TOTAL CAPÍTULO 05 GESTION DE RESIDUOS ................................................... ............................................... 2.162,330 
 Página 5
-
-## Pagina 33
 
 PRESUPUESTO Y MEDICIONES 
 Partidas para desarrollar el Fallo de la Sentencia 00101/2020   
@@ -866,8 +802,6 @@ correspondientes cuando proceda.
 TOTAL CAPÍTULO 06 CONTROL DE CALIDAD ................................................... ................................................. 1.232,220 
 TOTAL................................................................................................. ................................................... .................. 219.894,635 
 Página 6
-
-## Pagina 34
 
 RESUMEN DE PRESUPUESTO 
 Partidas para desarrollar el Fallo de la Sentencia 00101/2020   
@@ -889,8 +823,6 @@ Asciende el presupuesto general a la expresada cantidad de TRESCIENTOS DIECISEIS
 CÉNTIMOS 
 Salamanca, a May o de 2022. 
 Página 1
-
-## Pagina 35
 
 Actuación puntual de acerasy reposición completa del pavimento
 Actuación de aceras

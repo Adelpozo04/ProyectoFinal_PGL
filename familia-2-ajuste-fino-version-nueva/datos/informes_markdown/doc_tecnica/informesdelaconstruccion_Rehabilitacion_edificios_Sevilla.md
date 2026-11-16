@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 Un estudio de caso: Rehabilitación singular de edificios de viviendas en la
 barriada del Parque Alcosa, análisis de daños constructivos comunes y
 propuesta de intervención
@@ -57,8 +55,6 @@ OBJETIVO DEL ESTUDIO
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 1/22
 
-## Pagina 2
-
 FUENTES DE LA INFORMACIÓN
 CONTEXTO SOCIAL Y URBANO
 METODOLOGÍA
@@ -91,8 +87,6 @@ requisitos del programa de Rehabilitación al que se acogen las obras, pudieran 
 comunidad de propietarios, buscando de este modo el equilibrio entre idoneidad técnica y sostenibilidad económica de las obras.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 2/22
-
-## Pagina 3
 
 2. FUENTES DE LA INFORMACIÓN Top
 La información recopilada para la confección de este artículo proviene en su mayor parte de la obtenida a raíz de la redacción de los
@@ -143,8 +137,6 @@ dimensiones 76,00 m de largo × 22,58 m de ancho.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 3/22
 
-## Pagina 4
-
 El bloque aislado está formada por dos modelos de edificación reflejados en la Figura 2 como A y B. El bloque tipo A se ubica en los
 extremos de la manzana, consta de dos viviendas por planta de 74 m2 construidos y está constituido estructuralmente por dos
 crujías paralelas a vial. El tipo B se sitúa en el interior de la manzana, sumando un total de 4 bloques en H con 4 viviendas por
@@ -152,17 +144,11 @@ planta de 76 m2, y está definido por cuatro crujías, dos paralelas a la fachad
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 4/22
 
-## Pagina 5
-
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 5/22
 
-## Pagina 6
-
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 6/22
-
-## Pagina 7
 
 Figura 2.  Esquema planta tipo de manzana.
 En total cada manzana consta de una superficie construida de 11.856 m2, en una parcela de 1.976 m2, donde se ubican un total de
@@ -179,8 +165,6 @@ caso de las cajas de escalera se resuelven mediante piezas en «U» de hormigón
 forjados son en todos los casos unidireccionales de viguetas pretensadas.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 7/22
-
-## Pagina 8
 
 Los patios interiores carecen de cimentación, haciéndose uso de una solera apoyada directamente en un relleno compactado de
 tierras procedentes de las propias obras de excavación del edificio.
@@ -215,8 +199,6 @@ metros de profundidad y cuya presión de hinchamiento se aproxima a 1,5 Kp/cm2, 
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 8/22
 
-## Pagina 9
-
 expansividad elevado[1].
 En base a las cargas empleadas por normativa comprobamos que los pozos de cimentación transmiten una carga aproximada al
 terreno de 2,55 Kp/cm2 en el caso de las crujías intermedias, y de 1,85 Kp/cm2 en el caso de las ubicadas en fachadas exteriores e
@@ -239,8 +221,6 @@ Figura 5.  Esquema gráfico de las grietas.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 9/22
 
-## Pagina 10
-
 Figura 6.  Grietas en caja de escalera C/ Ciudad de Onteniente 4.
 5.2. Humedad capilar en suelos y paramentos de planta baja
 Comprobamos la existencia de humedad capilar en muros de carga y cerramientos de la planta baja del edificio, así como en la
@@ -252,8 +232,6 @@ fachadas interiores y exteriores del edificio, tal como puede extraerse de la Fi
 Ciudad de Onteniente 4.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 10/22
-
-## Pagina 11
 
 Figura 8.  Humedad capilar en planta baja del edificio sito en C/ Ciudad
 de Onteniente 4.
@@ -269,8 +247,6 @@ Filtración de agua pluvial desde el encuentro del acerado con la fachada delant
 Filtración de agua pluvial o de riego filtrada al terreno desde las zonas ajardinadas anexas a las manzanas.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 11/22
-
-## Pagina 12
 
 Figura 9.  Embalsamiento de agua en la cámara bajo el forjado sanitario.
 6.1.1. Filtraciones desde las redes de saneamiento horizontal
@@ -306,8 +282,6 @@ de la albañilería, correspondiente a la unión de la caja de escalera con la f
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 12/22
 
-## Pagina 13
-
 deducir de la nivelación topográfica de la Figura 10.
 Figura 10. Nivelación topográfica del edificio sito en C/ Ciudad de
 Onteniente 4.
@@ -319,8 +293,6 @@ del edificio C/ Ciudad de Onteniente 4, se comprueba que las piezas en U de horm
 estructuralmente independiente del nervio de borde reflejado en la Figura 11.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 13/22
-
-## Pagina 14
 
 Figura 11.  Axonometría de escalera. Correspondencia: 1. Nervio de
 borde sin armar; 2 Jácena de HA; 3. Zanca de escalera a salta caballo; 4
@@ -352,8 +324,6 @@ y transversalmente el edificio, y que permite una ventilación cruzada mediante 
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 14/22
 
-## Pagina 15
-
 fachada delantera y trasera, y la disposición de un conductor de extracción en cada patio interior, según Figura 12.
 Figura 12.  Conducto de extracción ubicado en el patio interior
 intercomunitario.
@@ -363,8 +333,6 @@ red drenante de recogida de aguas de Ø 160 mm cubierta con un geotextil y una c
 13.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 15/22
-
-## Pagina 16
 
 Figura 13.  Detalle constructivo de calle de ventilación. Correspondencia:
 1) malla metálica exagonal de 1,5 cm de espesor. 2) Ø 12 cada 50 cm. 3)
@@ -376,15 +344,11 @@ independientemente de su procedencia, según la Figura 14.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 16/22
 
-## Pagina 17
-
 Figura 14.  Esquema en planta de calles ventilación y red drenante.
 Para garantizar la estabilización de la presencia de agua en el terreno y la contención del terreno excavado, se dispone una malla de
 gallinero hexagonal de 1,5 cm anclada mediante tochos en la cabeza del talud, según se extrae de la Figura 15.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 17/22
-
-## Pagina 18
 
 Figura 15.  Disposición de red drenante.
 Una vez ejecutadas las calles se procede a la sustitución de la red de saneamiento existente, por una instalación flexible de PVC
@@ -397,17 +361,11 @@ de propietarios según Figura 16.
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 18/22
 
-## Pagina 19
-
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 19/22
 
-## Pagina 20
-
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 20/22
-
-## Pagina 21
 
 Figura 16.  Calles de ventilación en manzana.
 9. CÁLCULOS DE LA VENTILACIÓN Top
@@ -447,8 +405,6 @@ saneamiento H
 10.399,44€
 12/11/26, 15:54 informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt…
 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/3245/3649?utm_source=chatgpt.com 21/22
-
-## Pagina 22
 
 Calles de
 ventilación

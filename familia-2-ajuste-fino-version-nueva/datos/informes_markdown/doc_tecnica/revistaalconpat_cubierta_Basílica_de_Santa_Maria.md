@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 
 Caso de estudio https://doi.org/10.21041/ra.v12i1.567
 Estudio termográfico de las manifestaciones
@@ -47,8 +45,6 @@ For the analysis of the efflorescence observed, an analysis of the constructive
 typology is carried out, as well as a visual analysis of the state of the same,
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 1/13
-
-## Pagina 2
 
 describing the existing pathological manifestations, both in the exterior area of the
 roofs, as well as in the interior area of the rooms under them. For the technical
@@ -95,8 +91,6 @@ a compresión es de 6.1 MPa. Por otro lado, en relación al coeficiente de absor
 se muestran valores comprendidos entre el 6% y el 15%. En este sentido es
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 2/13
-
-## Pagina 3
 
 importante destacar el elevado valor de los mismos en comparación con otras
 piedras tipo caliza o margas, con valores entre 0.56% y 2.05% (Thomas et al.
@@ -160,8 +154,6 @@ fuera sin estar sometido a ningún proceso de barrera. Por lo tanto, los problem
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 3/13
 
-## Pagina 4
-
 habituales de este tipo de construcciones al enfrentarse contra la humedad en su
 concepción original era el de intentar eliminar los excesos de vapor generados en
 el interior de las salas debidas a la respiración y transpiración humanas, con el
@@ -213,8 +205,6 @@ Vista inferior de la cubierta zona
 próxima a fachada exterior, f) Vista
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 4/13
-
-## Pagina 5
 
 inferior de la cubierta en contacto
 con el cuerpo de la iglesia. Figuras
@@ -275,8 +265,6 @@ encontrar en (Barreira et al, 2021).
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 5/13
 
-## Pagina 6
-
 En relación al análisis del flujo de agua durante la prueba de estanquidad, los
 resultados muestran como para el caso de la cubierta 1, la zona superior canaliza
 perimetralmente el agua hacia el canalón a través de las pendientes establecidas.
@@ -331,8 +319,6 @@ ausencia de dicho detalle constructivo en diversas partes del faldón inferior.
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 6/13
 
-## Pagina 7
-
 
 Figura 3. Termografía cubierta 1: a)
 Vista general zona superior, b)
@@ -372,8 +358,6 @@ imágenes con cámara digital de las zonas analizadas mediante imagen térmica. 
 comparativa entre sí de dichas imágenes permiten observar los beneficios del uso
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 7/13
-
-## Pagina 8
 
 de la termografía en la detección de patologías, siendo esta una técnica de apoyo
 a la inspección visual.
@@ -415,8 +399,6 @@ cubierta ligeramente más fría que la otra, debida principalmente al efecto de 
 acumulación de agua durante la realización del ensayo.
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 8/13
-
-## Pagina 9
 
 Figura 4. Termografía cubierta 2: a)
 Deterioro de junta perimetral, b)
@@ -460,8 +442,6 @@ descritos para la sala anterior, con la diferencia de la mayor temperatura del
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 9/13
 
-## Pagina 10
-
 arranque de los arcos. Debe destacarse que el análisis de dichos puntos se ha
 realizado sin la presencia de fuentes de luz próximas ni antes ni durante la
 prueba, por lo que la distribución térmica es la debida al equilibrio higrotérmico
@@ -504,8 +484,6 @@ pudiendo ser un signo de falta de estanquidad del mismo.
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 10/13
 
-## Pagina 11
-
 
 Figura 7. Termografía sala bajo
 cubierta 2: a) zona de ventana y
@@ -547,8 +525,6 @@ vista. Además, mediante el uso de esta técnica es posible acotar de forma más
 precisa las superficies de reparación desde el punto de vista de una futura
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 11/13
-
-## Pagina 12
 
 intervención en comparación con un análisis visual directo sin termografía tal y
 como comenta Barbosa (Barbosa et al, 2021).
@@ -601,8 +577,6 @@ Silva,G. P.,Batista, P. I. B.,Povóas,Y. V. (2019), “Uso de termografía infra
 estudiar el desempeño térmico de paredes: una revisión bibliográfica”,
 12/11/26, 15:50 revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com
 https://revistaalconpat.org/index.php/RA/article/download/567/2257?utm_source=chatgpt.com 12/13
-
-## Pagina 13
 
 Revista ALCONPAT, 9(2), pp. 117 -129, DOI:
 http://dx.doi.org/10.21041/ra.v9i2.341

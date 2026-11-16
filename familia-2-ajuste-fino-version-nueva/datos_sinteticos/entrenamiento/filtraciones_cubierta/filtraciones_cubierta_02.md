@@ -1,0 +1,29 @@
+# Informe tecnico pericial
+
+## 1. Objeto
+
+Analizar filtraciones desde una cubierta hacia la vivienda inferior.
+
+## 2. Antecedentes
+
+No se conservan fechas de visita o firma en este resumen; no se puede reconstruir su secuencia.
+
+## 3. Inspeccion y hallazgos
+
+Se observan manchas, deterioro del falso techo y oxidacion de vigas visibles junto al patio. Otra dependencia proxima a fachada presenta una mancha puntual.
+
+## 4. Analisis tecnico
+
+Un defecto en la evacuacion junto al sumidero podria explicar parte de las filtraciones. Es una hipotesis no confirmada por ensayos. La valoracion se basa en los hallazgos descritos en el apartado 3.
+
+## 5. Conclusiones
+
+Los danos visibles justifican ampliar la investigacion; no se confirma una causa unica.
+
+## 6. Propuesta de reparacion
+
+Se propone investigar el entorno del sumidero bajo supervision tecnica, decidir la intervencion segun los resultados y reparar los interiores despues de comprobar que han cesado las filtraciones.
+
+## 7. Limitaciones
+
+El origen exacto no se ha determinado. No se realizaron ensayos confirmatorios ni se aportan fotografias o anexos en esta version resumida. Las conclusiones se limitan a lo observado y no certifican el estado de elementos no inspeccionados.

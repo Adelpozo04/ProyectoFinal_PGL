@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  1 
@@ -50,8 +48,6 @@ Fecha: Enero 2017
 Pablo Sen, Arq. Técnico/Ing. de Edificación.                        Ref.: 01-17 Rector Ubach, 15 
 8.082
 
-## Pagina 2
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  2 
@@ -69,8 +65,6 @@ a cumplir su cometido emitiendo la siguiente
  
  
 I N F O R M E  T É C N I C O
-
-## Pagina 3
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -116,8 +110,6 @@ El resto tienen un aspecto aparente normal.
 A continuación se aportan fotografías de la estancia desde la cual se ha realizado 
 el reconocimiento así como detalle de las lesiones expuestas.
 
-## Pagina 4
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  4 
@@ -139,8 +131,6 @@ dos vigas por lo que el origen debe responder a la afectación por humedad o
 filtración en esa zona concreta.  
 Existe un bajante de recogida de aguas situado entre las dos vigas afectada s y 
 en la planta superior, según se desprende de la visita realizada al piso existente y a la
-
-## Pagina 5
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -179,8 +169,6 @@ estructural afectado.  Así, no se considera necesario la incorporación de perf
 metálicos complementarios.      
  
 Finalmente deberá rehacerse el falso techo y acabado de pintura general.
-
-## Pagina 6
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -222,8 +210,6 @@ macizado con el mismo mortero.
 Part. 8.- 3 m2. Suministro y colocación de placa de falso techo de cartón-yeso 
 de 15 mm. de espesor . Encintado y empastado de juntas y transición con 
 placa existente dejándolo listo para ser pintado.
-
-## Pagina 7
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  

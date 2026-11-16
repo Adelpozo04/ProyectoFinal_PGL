@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 Audiencia Provincial Civil nº 16, nº 340/2024, de 27/06/2024,
 Rec 440/2022
 Tiempo de lectura: 78 min
@@ -42,8 +40,6 @@ Pagos por transferencia bancaria: IBAN ES55 0049 3569 9200 0500 1274.
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 1/22
 
-## Pagina 2
-
 Beneficiario: Sección nº 16 de la Audiencia Provincial de Barcelona. Civil
 Concepto: 0662000012044022
 Parte recurrente/Solicitante: Rogelio, Reyes, Romualdo
@@ -73,8 +69,6 @@ SEGUNDO.- Contra la anterior sentencia se interpuso recurso de apelación por Ro
 y Romualdo mediante su escrito motivado, dándose traslado a la parte contraria que se opuso en
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 2/22
-
-## Pagina 3
 
 tiempo y forma legal. Elevados los autos a esta Audiencia Provincial se procedió a dar el trámite
 pertinente señalándose para votación y fallo el día 30/05/2024.
@@ -114,8 +108,6 @@ guardar ciertas cautelas al adquirir una vivienda, especialmente cuando se trata
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 3/22
 
-## Pagina 4
-
 supuesto de autos, de la adquisición de una finca para reformar construida en el año 1935.
 Sostenían los demandados que los compradores aceptaron el desperfecto por humedades por
 medio de una reducción del precio de la finca en consideración a su estado. Asimismo los
@@ -154,8 +146,6 @@ que los compradores quisieran hacer una reforma interior de la casa para rehacer
 cocina, pintura y decoración. Y finalmente en su recurso los compradores demandantes
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 4/22
-
-## Pagina 5
 
 efectuaban alegaciones en cuanto a la condena en costas para los supuestos de desestimación de
 la demanda interpuesta o estimación sustancial de la misma.
@@ -197,8 +187,6 @@ el Libro VI del Codi Civil de Catalunya, relativo a las obligaciones y los contr
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 5/22
 
-## Pagina 6
-
 la Llei 3/2017, de 15 de febrero, el cual contiene una regulación integral del contrato de
 compraventa, cuya aplicación es preferente conforme a lo dispuesto en los artículos 111-3
 CCCat. (principio de territorialidad) y art. 10.5 CC, que en relación a los contratos relativos a
@@ -239,8 +227,6 @@ En particular, és d'aplicació la regulació originària de la compravenda apro
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 6/22
 
-## Pagina 7
-
 contractes, que va entrar en vigor l'1 de gener del 2018, atès que la seva disposició transitòria
 primera disposa que les normes del llibre sisè relatives al contracte de compravenda "s'apliquen
 als contractes conclosos a partir de l'entrada en vigor d'aquesta llei".
@@ -279,8 +265,6 @@ En igual sentido puede citarse la SAP Barcelona (Sección 13ª) de fecha 29 de s
 2023 que al determinar la normativa aplicable a la pretensión actora establece:
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 7/22
-
-## Pagina 8
 
 "Así pues, al amparo del derecho catalán, el comprador puede recurrir a los remedios generales
 propios de la falta de conformidad, esto es, del incumplimiento, que recoge el art. 621-37 CCCat
@@ -321,8 +305,6 @@ disponibilidad, composición, riesgos y beneficios, etc.).
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 8/22
 
-## Pagina 9
-
 Se trata de una información sobre las características del bien, entendido éste en sentido general,
 dado el ámbito de aplicación del precepto, esto es, y por lo que ahora interesa, el precepto no
 contempla otros deberes jurídicos del vendedor que pudieran estar contemplados en normativa
@@ -362,8 +344,6 @@ l'abandó del model romanista de la compravenda amb l'eliminació del règim del
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 9/22
 
-## Pagina 10
-
 Codi civil espanyol, substituït per les obligacions de conformitat material i jurídica del bé i per
 un marc de remeis generals a disposició del comprador en cas d'incompliment."
 Pues bien, las principales obligaciones del vendedor son la de entregar el bien, en el tiempo,
@@ -399,8 +379,6 @@ Y, finalmente, el artículo 621- 42 del CCCat . es el que regula la reducción d
 reducción del precio.
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 10/22
-
-## Pagina 11
 
 2. La reducción del precio debe ser proporcional a la diferencia entre el valor del bien en el
 momento de su entrega y el que tendría si fuera conforme al contrato.
@@ -442,8 +420,6 @@ cognitio plena del asunto que es sometido a su jurisdicción, e implicaría la c
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 11/22
 
-## Pagina 12
-
 recurso ordinario, como es la apelación, en extraordinario, con el carácter restrictivo propio de
 los de esta clase (entre otras, SSTS, Sala 1ª, 15 octubre 1991 , 21 diciembre 2009 y 10 febrero
 2011 ).
@@ -482,8 +458,6 @@ posesión del inmueble. Así lo pusieron de manifiesto a la parte vendedora a tr
 Erica, persona de la inmobiliaria encargada de la gestión de la venta. Los correos aportados
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 12/22
-
-## Pagina 13
 
 junto a la demanda del mes de septiembre de 2020 constatan las quejas de Don Romualdo por
 goteras provenientes del tejado, así como la entrada de agua por las claraboyas. Ambos peritos
@@ -527,8 +501,6 @@ hay que actuar sobre los mismos para garantizar la impermeabilización de los su
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 13/22
 
-## Pagina 14
-
 cubierta, la actuación propuesta es, por tanto, puntual. Por su parte el perito Sr. Juan Francisco
 manifestó ignorar el punto o los puntos exactos de entrada del agua, considerando por ello que
 lo más factible es proceder a rehabilitar toda la cubierta plana pues, como explicó en el acto de
@@ -569,8 +541,6 @@ perito Sr. Juan Francisco. La afectación es muy puntual, y al tiempo de la visi
 Adriano no había constancia de humedad alguna, lo que le permite concluir al perito que la
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 14/22
-
-## Pagina 15
 
 reparación acometida fue suficiente para garantizar la estanqueidad de la cubierta. No se ha
 acreditado que tras esta reparación en el canal de recogida de aguas la vivienda haya sufrido más
@@ -615,8 +585,6 @@ y 106,02 euros por el sellado del lucernario).
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 15/22
 
-## Pagina 16
-
 En lo que respecta al defectuoso funcionamiento del sistema radial de calefacción instalado en el
 inmueble, ambos peritos constataron que la misma no funcionaba adecuadamente. El perito Sr.
 Juan Francisco describía en su informe que la calefacción por suelo radiante no funcionaba
@@ -660,8 +628,6 @@ expresamente la conformidad.
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 16/22
 
-## Pagina 17
-
 Con la demanda se aportan correos electrónicos, que también adjuntan los demandados,
 referentes a las comunicaciones habidas entre el comprador Sr. Romualdo y la Sra. Erica, quien
 en nombre de la inmobiliaria intermediaba entre las partes, y en los que la parte compradora, en
@@ -704,8 +670,6 @@ bastante dispar. Ante la falta de una mayor aclaración sobre su coste, y especi
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 17/22
 
-## Pagina 18
-
 del perito Sr. Juan Francisco que incluye alguna partida más costosa sin que haya explicación
 detallada sobre ello, y atendiendo también a que la parte compradora ha efectuado
 voluntariamente trabajos de reforma en el interior de la vivienda, se acogerá en este punto la
@@ -746,8 +710,6 @@ minoris, se refiere a "rebajar una cantidad proporcional del precio, a juicio de
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 18/22
 
-## Pagina 19
-
 que el artículo 621-42 CCCat. dispone que "la reducción del precio tiene que ser proporcional a
 la diferencia entre el valor del bien en el momento de su entrega y el que tendría si fuera
 conforme al contrato". De ambos preceptos se desprende que lo se pretende es que se devuelva a
@@ -783,8 +745,6 @@ Cubierta plana: Rehabilitación cubierta plana, 8.397,90 euros.
 Sustitución del lucernario, 675 euros.
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 19/22
-
-## Pagina 20
 
 Cubierta plana: Reparación púlpito de lucernario: 758,47 euros.
 Cubierta plana: Sellado de lucernario existente: 106,02 euros.
@@ -823,8 +783,6 @@ demandados a satisfacer a la parte actora la cantidad de 15.732,45 euros más el
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 20/22
 
-## Pagina 21
-
 aplicable en concepto de reducción del precio de la compraventa celebrada entre las partes en
 fecha 18 de junio de 2020.
 SÉPTIMO.- Costas.
@@ -861,8 +819,6 @@ partes en fecha 18 de junio de 2020. Todo ello sin imposición de las costas pro
 primera instancia.
 12/11/26, 15:28 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-audiencia-provincial-civil-n-16-27-6-24-48620121 21/22
-
-## Pagina 22
 
 No se hace especial pronunciamiento respecto de las costas de esta alzada.
 Con devolución del depósito constituído por la apelante de conformidad con lo establecido en

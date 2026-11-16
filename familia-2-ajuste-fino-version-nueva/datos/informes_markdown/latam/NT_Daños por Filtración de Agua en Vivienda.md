@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 INFORME TÉCNICO PERICIAL 
 VALORACIÓN DE DAÑOS EN VIVIENDA POR FILTRACIÓN DE AGUA PLUVIAL 
 PROCEDENTE DE UNA PROPIEDAD COLINDANTE 
@@ -41,8 +39,6 @@ Además, se identificó la presencia de residuos sólidos y restos de mortero en
 la canaleta, circunstancia que dificulta el paso del agua y favorece su desbordamiento. 
 El agua que rebosa de la canaleta termina acumulándose en un pasadizo situado entre 
 ambas propiedades, desde donde se filtra hacia la vivienda afectada.
-
-## Pagina 2
 
 Los propietarios habían solicitado reiteradamente al vecino la instalación de un sistema 
 adecuado de recogida y evacuación del agua de lluvia, proponiendo que las aguas fueran 
@@ -82,8 +78,6 @@ La estructura del edificio corresponde a un sistema mixto formado por albañiler
 confinada y elementos de hormigón armado. 
 Entre los elementos constructivos identificados se encuentran:
 
-## Pagina 3
-
 • Columnas de hormigón armado. 
 • Vigas planas y vigas de canto. 
 • Elementos estructurales verticales de hormigón armado. 
@@ -119,8 +113,6 @@ Se estima que aproximadamente la mitad de la superficie de la cubierta dirige el
 lluvia hacia la zona próxima a la cimentación de la vivienda afectada. 
 La instalación dispone de una canaleta pluvial que recoge parte del agua procedente de la 
 cubierta.
-
-## Pagina 4
 
 Sin embargo, la canaleta presenta problemas de capacidad y mantenimiento. 
 Durante la inspección se observaron residuos sólidos y restos de mortero de construcción 
@@ -158,8 +150,6 @@ Las lesiones presentaban una distribución predominantemente horizontal.
 La zona afectada tenía unas dimensiones aproximadas de 1,50 metros de altura y 4 
 metros de longitud.
 
-## Pagina 5
-
 Aunque algunas manchas se encontraban secas en el momento de la inspección, los 
 revestimientos presentaban signos de deterioro compatibles con una exposición 
 prolongada a la humedad. 
@@ -195,8 +185,6 @@ El informe describe también fisuras que comienzan desde la base del nivel de pa
 terminado y ascienden verticalmente por los paramentos. 
 La fisura lateral alcanza aproximadamente 2 metros de altura. 
 La fisura situada en la parte posterior alcanza una altura aproximada de 2,20 metros.
-
-## Pagina 6
 
 Estas lesiones se consideran compatibles con un posible movimiento diferencial de los 
 elementos de apoyo, aunque para confirmar su origen sería necesario realizar un estudio 
@@ -236,8 +224,6 @@ penetrando por las fisuras existentes en la base de la edificación.
 Las discontinuidades observadas en la unión entre el pasadizo y la base de la vivienda 
 facilitan la entrada del agua hacia las capas inferiores del terreno.
 
-## Pagina 7
-
 Estas fisuras constituyen puntos vulnerables frente a la acción del agua. 
 La ausencia de un sellado adecuado y de un sistema de drenaje permite que las 
 filtraciones se mantengan durante periodos prolongados. 
@@ -274,8 +260,6 @@ También puede deteriorar los pavimentos y otros elementos de acabado.
 6.3. Aparición de moho y hongos 
 La humedad persistente favorece el crecimiento de microorganismos en paredes y 
 superficies interiores.
-
-## Pagina 8
 
 La aparición de moho puede afectar a las condiciones de salubridad de los espacios y 
 generar problemas para las personas que ocupan la vivienda. 
@@ -315,8 +299,6 @@ autorizada.
 El sistema deberá dimensionarse teniendo en cuenta la superficie de cubierta que vierte 
 hacia el pasadizo y las precipitaciones características de la zona.
 
-## Pagina 9
-
 La instalación deberá evitar que el agua continúe acumulándose junto a la cimentación 
 de la vivienda afectada. 
 8.2. Reparación y mantenimiento de la canaleta de cubierta 
@@ -353,8 +335,6 @@ superficies han dejado de recibir humedad.
 8.5. Evaluación de las fisuras estructurales 
 Se recomienda realizar una inspección estructural complementaria para determinar el 
 origen y la evolución de las fisuras localizadas en el primer nivel.
-
-## Pagina 10
 
 Deberá comprobarse el estado de los muros, columnas, vigas y cimentación próxima a la 
 zona afectada. 
@@ -395,8 +375,6 @@ Sexta. En la vivienda afectada se observaron manchas de humedad en una pared
 posterior del primer nivel, con una superficie aproximada de 1,50 metros de altura y 4 
 metros de longitud.
 
-## Pagina 11
-
 Séptima. Los revestimientos de las zonas afectadas presentan desprendimientos de 
 pintura y deterioro del mortero, compatibles con una exposición prolongada a la 
 humedad. 
@@ -436,8 +414,6 @@ La reparación debe comenzar por eliminar la entrada de agua y garantizar su cor
 evacuación. 
 Posteriormente será necesario evaluar el comportamiento de la cimentación y reparar los 
 elementos constructivos afectados.
-
-## Pagina 12
 
 La ejecución de reparaciones superficiales sin solucionar previamente el problema de 
 drenaje podría provocar la reaparición de las lesiones. 

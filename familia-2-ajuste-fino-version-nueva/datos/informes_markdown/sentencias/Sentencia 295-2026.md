@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 TS, Sala de lo Civil, nº 295/2026, de 24/02/2026, Rec
 2107/2021
 Tiempo de lectura: 215 min
@@ -43,8 +41,6 @@ Procedencia: Audiencia Provincial de Málaga, Sección 4.ª
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 1/66
 
-## Pagina 2
-
 Letrado de la Administración de Justicia: Ilmo. Sr. D. Juan Manuel Ávila de Encío
 Transcrito por: ACV
 Nota:
@@ -74,8 +70,6 @@ letrada de D. Enrique Javier Domínguez Fernández.
 Ha sido ponente el Excmo. Sr. D. Manuel Almenar Belenguer.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 2/66
-
-## Pagina 3
 
 PRIMERO. Tramitación en primera instancia.
 1.-La procuradora D.ª María Eugenia Farré Bustamante, en nombre y representación de D.ª Justa
@@ -115,8 +109,6 @@ parte dispositiva es como sigue:
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 3/66
 
-## Pagina 4
-
 «Que desestimando la demanda interpuesta por el procurador Sra. Farre Bustamante en nombre
 y representación de D. Darío y Dª Justa frente a D. Agapito y Dª Delia debo absolver y absuelvo
 a los demandadas (sic) de las pretensiones de la demanda; todo ello con imposición de las costas
@@ -153,8 +145,6 @@ Por lo que se refiere al recurso de casación, se articula sobre los siguientes 
 como permanentes, en lugar de continuados. Infracción de los arts. 1968 2º y 1969 del Código
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 4/66
-
-## Pagina 5
 
 Civil
 »Motivo segundo.- Infracción de la jurisprudencia del Tribunal Supremo en cuanto a la
@@ -193,8 +183,6 @@ i) En virtud de escritura pública de aportación a gananciales y compraventa de
 octubre de 2003, D. Darío y D.ª Justa adquirieron la finca urbana que se describe como «Casa
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 5/66
-
-## Pagina 6
 
 situada en la DIRECCION000 del municipio de Sedella (Málaga), compuesta de planta baja y
 alta, con una superficie de solar de treinta y cuatro metros cuadrados, y con una superficie total
@@ -235,8 +223,6 @@ sobre todo, la reparación de la causa originadora de los mismos, incluido un ac
 en el Juzgado de Paz de Sedella, han resultado infructuosas.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 6/66
-
-## Pagina 7
 
 2.-La parte demandada se opone a la demanda y solicita su íntegra desestimación, con
 imposición de costas.
@@ -279,8 +265,6 @@ demanda, sin que desde entonces hayan vuelto a producirse.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 7/66
 
-## Pagina 8
-
 3.-La sentencia de primera instancia desestima la demanda al acoger la prescripción de la acción
 de responsabilidad extracontractual ejercitada.
 La sentencia trae a colación la doctrina jurisprudencial fijada en torno a los daños permanentes y
@@ -320,8 +304,6 @@ continuados, a los efectos de determinar el dies a quoen el cómputo del plazo d
 establecido en el art. 1968 CC, toda vez que:
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 8/66
-
-## Pagina 9
 
 «Siendo los daños continuados, calificación con la que coincide la sala, ya que se producen por
 filtraciones, debe estarse, para fijar el "dies a quo", a la fecha en que los mismos cesan, pues es
@@ -364,8 +346,6 @@ alegan aquellos al oponerse a la demanda, y añade que la piscina carece de pare
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 9/66
 
-## Pagina 10
-
 colindancia con la vivienda, adosándose al muro de la vivienda propiedad de los demandantes,
 dejando en medio una junta, de modo que cuando llueve o se usa la piscina vierte agua sobre la
 pared de la vivienda, lo que podría evitarse construyendo una pared propia impermeabilizada en
@@ -403,8 +383,6 @@ en el art. 316 LEC, ya que la sentencia no decide conforme a los hechos aportado
 por las partes, sino con base en hechos nuevos.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 10/66
-
-## Pagina 11
 
 En el desarrollo del recurso, se alega que la sentencia ahora recurrida hace suyo el relato fáctico
 de la parte actora sin tener en cuenta que la justificación de cómo se producen los daños por
@@ -445,8 +423,6 @@ judicial a las peticiones formuladas por las partes, de manera que su decisión 
 congruente con las mismas, sin que pueda otorgar cosa distinta a la solicitada, ni más de lo
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 11/66
-
-## Pagina 12
 
 pedido, ni menos de lo resistido, a salvo las excepciones legalmente previstas o
 jurisprudencialmente admitida en virtud de intereses superiores, como puede ocurrir en materia
@@ -489,8 +465,6 @@ medianería Oeste, desde el solar vecino, para dejar completamente libre dicha p
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 12/66
 
-## Pagina 13
-
 impermeabilización de la medianería, para dotarla de la estanqueidad necesaria, con ejecución
 de tubo drenante y relleno del mismo con material granuloso y geotextil».
 Quiere esto decir que, como se desprende de la propia demanda, del informe pericial y de las
@@ -529,8 +503,6 @@ Tal calificación se entiende errónea porque, en un caso como el que nos ocupa,
 daños no se producen por una causa no aparente ni debidos al desgaste o deterioro normal de los
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 13/66
-
-## Pagina 14
 
 materiales, sino por una causa tan aparente como la construcción de una vivienda, terraza y
 piscina totalmente nuevas en la propiedad colindante (según se desprende del propio relato
@@ -572,8 +544,6 @@ modificaciones en la propiedad de los demandados, consistentes en la retirada de
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 14/66
 
-## Pagina 15
-
 en febrero de 2016 un técnico visita la propiedad de los actores y realiza un informe de
 patologías.
 Estos hechos demostrarían que existen «etapas diferentes o hechos diferenciados en la serie
@@ -612,8 +582,6 @@ inmisiones ( art. 590 CC, en la interpretación flexible mantenida por la jurisp
 están sujetas a plazos de prescripción más amplios. Mas el principio de congruencia al que antes
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 15/66
-
-## Pagina 16
 
 se aludía obliga a estar a la concreta acción deducida, sujeta al plazo de prescripción de un año,
 conforme al art. 1968 2.º CC.
@@ -654,8 +622,6 @@ continuados y no permanentes:
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 16/66
 
-## Pagina 17
-
 «En primer lugar, como se sostiene en el único motivo de casación, la consideración de los
 daños como permanentes ("que se mantienen en el tiempo") o continuados ("que no sólo se
 mantienen, sino que se van agravando en cuanto su causa productora no cesa"), no es una mera
@@ -694,8 +660,6 @@ producción del resultado definitivo.
 en otras posteriores ( sentencias del Pleno 544/2015, de 20 de octubre; 589/2015, de 14 de
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 17/66
-
-## Pagina 18
 
 diciembre; y 391/2022, de 10 de mayo; y 1264/2024, de 7 de octubre), distingue entre daño
 continuado y daño duradero o permanente:
@@ -737,8 +701,6 @@ prescripción, distinguiendo entre los distintos supuestos que se han planteado 
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 18/66
 
-## Pagina 19
-
 «El día inicial, para el ejercicio de la acción civil, es aquel en que puede ejercitarse ( art. 1969
 CC) , según el principio actio nondum nata non praescribitur[la acción que todavía no ha nacido
 no puede prescribir]; en este sentido, las SSTS 340/2010, de 24 de mayo; 896/2011, de 12 de
@@ -775,8 +737,6 @@ protección del derecho al honor es el momento en que el legitimado pudo ejercit
 principio, es el momento de la publicación en Internet".
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 19/66
-
-## Pagina 20
 
 »En el supuesto de reclamación por daños causados por productos farmacéuticos, se
 consideraron los daños como permanentes en la STS del pleno 544/2015, de 20 de octubre, en el
@@ -815,8 +775,6 @@ jurisprudencia sobre la materia precisó, con respecto a la distinción entre da
 permanentes, lo siguiente:
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 20/66
-
-## Pagina 21
 
 »"A tales efectos, este tribunal ha venido admitiendo la diferencia entre daños continuados y
 permanentes. Y, de esta manera, en la sentencia 28/2014, de 29 de enero, hemos declarado que:
@@ -858,8 +816,6 @@ experto», en este último sentido podemos citar las SSTS 190/2008, de 11 de mar
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 21/66
 
-## Pagina 22
-
 de 29 de junio; 454/2016, de 4 de julio; 604/2017, de 10 de noviembre; 602/2021, de 14 de
 septiembre, entre otras, las cuales destacan la importancia de contar con tales informes.
 »Ahora bien, el inicio del plazo de prescripción no puede demorarse al antojo del perjudicado
@@ -897,8 +853,6 @@ consisten en obras de impermeabilización de la medianería, a la altura de la p
 depuradora, lo que deja de suponer un reconocimiento por parte de los demandados.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 22/66
-
-## Pagina 23
 
 Sin embargo, las filtraciones continúan, lo que implica que la causa no fue subsanada, bien
 porque no fuera esa o porque las obras no se ejecutaran correctamente, lo que se considera un
@@ -940,8 +894,6 @@ desplegado la diligencia debida en la constatación de los hechos y sus causas. 
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 23/66
 
-## Pagina 24
-
 trataron de resolver el problema con la colaboración de los demandados, y, ante su negativa
 sobrevenida, acudieron sucesivamente al acto de conciliación y a recabar el asesoramiento de
 dos profesionales, con apoyo en cuyos informes se planteó la demanda dentro del plazo de un
@@ -975,8 +927,6 @@ y D. Darío, interpuso demanda de juicio ordinario, contra D.ª Delia y D. Agapi
 solicitaba se dictara sentencia por la que:
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 24/66
-
-## Pagina 25
 
 «SE CONDENE a don Agapito y doña Delia, a llevar a cabo, en forma inmediata, en la parcela
 de su propiedad, las obras y reparaciones necesarias a que se refiere el informe pericial que se
@@ -1016,8 +966,6 @@ causadas a la parte actora.».
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 25/66
 
-## Pagina 26
-
 SEGUNDO. Tramitación en segunda instancia.
 1.-La sentencia de primera instancia fue recurrida en apelación por la representación de D.ª Justa
 y de D. Darío. La representación de D.ª Delia y de D. Agapito se opuso al recurso.
@@ -1053,8 +1001,6 @@ Civil
 determinación del Dies a Quo para el comienzo del plazo de prescripción cuando es posible
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 26/66
-
-## Pagina 27
 
 fraccionar en etapas diferentes o hechos diferenciados la serie proseguida. Infracción del art.
 1968 2º del Código Civil
@@ -1094,8 +1040,6 @@ construida de sesenta y ocho metros»,
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 27/66
 
-## Pagina 28
-
 ii) El anterior propietario había llevado a cabo en el citado inmueble obras consistentes en la
 reforma de la casa originaria, que respetó los gruesos muros de cal y piedra existentes en planta
 baja, y la elevación de una planta alta de nueva construcción, con paredes de cerramiento de
@@ -1134,8 +1078,6 @@ en el Juzgado de Paz de Sedella, han resultado infructuosas.
 imposición de costas.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 28/66
-
-## Pagina 29
 
 Con carácter previo se alega la excepción de prescripción de la acción, al haber transcurrido con
 exceso el plazo de un año previsto en el art, 1968 CC para el ejercicio de las acciones ex art.
@@ -1178,8 +1120,6 @@ de responsabilidad extracontractual ejercitada.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 29/66
 
-## Pagina 30
-
 La sentencia trae a colación la doctrina jurisprudencial fijada en torno a los daños permanentes y
 continuados, a la luz de la cual considera que nos encontramos ante un supuesto de daños
 continuados, puesto que las humedades se han producido de forma continuada e ininterrumpida
@@ -1219,8 +1159,6 @@ establecido en el art. 1968 CC, toda vez que:
 filtraciones, debe estarse, para fijar el "dies a quo", a la fecha en que los mismos cesan, pues es
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 30/66
-
-## Pagina 31
 
 entonces cuando se concreta su alcance definitivo, y aunque pueda anticiparse, siguiendo la
 doctrina del Tribunal Supremo anteriormente expuesta, al momento en que el se conozca el daño
@@ -1263,8 +1201,6 @@ dejando en medio una junta, de modo que cuando llueve o se usa la piscina vierte
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 31/66
 
-## Pagina 32
-
 pared de la vivienda, lo que podría evitarse construyendo una pared propia impermeabilizada en
 la propiedad de los demandados que impida esa entrada de agua.
 »La contundencia de dicho informe contrasta con las conclusiones, vagas e imprecisas, del
@@ -1302,8 +1238,6 @@ En el desarrollo del recurso, se alega que la sentencia ahora recurrida hace suy
 de la parte actora sin tener en cuenta que la justificación de cómo se producen los daños por
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 32/66
-
-## Pagina 33
 
 humedades -que presuntamente se deben a defectos de construcción en la propiedad de los
 recurrentes- no es la misma en la demanda que la que se ofrece en la vista principal del juicio.
@@ -1344,8 +1278,6 @@ pedido, ni menos de lo resistido, a salvo las excepciones legalmente previstas o
 jurisprudencialmente admitida en virtud de intereses superiores, como puede ocurrir en materia
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 33/66
-
-## Pagina 34
 
 de familia (guarda y custodia, visitas o alimentos de menores). Por ello, ya la sentencia
 795/2010, de 29 de noviembre, recordó la correlación entre el principio de justicia rogada ( art.
@@ -1388,8 +1320,6 @@ de tubo drenante y relleno del mismo con material granuloso y geotextil».
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 34/66
 
-## Pagina 35
-
 Quiere esto decir que, como se desprende de la propia demanda, del informe pericial y de las
 explicaciones ofrecidas por el perito en el acto del juicio, la causa de las filtraciones no se fija en
 el relleno en sí, sino en que la construcción de la plataforma de la terraza y la piscina se realizara
@@ -1428,8 +1358,6 @@ materiales, sino por una causa tan aparente como la construcción de una viviend
 piscina totalmente nuevas en la propiedad colindante (según se desprende del propio relato
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 35/66
-
-## Pagina 36
 
 fáctico de los actores), habría de calificarse los daños como permanentes, ya que surgen de un
 solo hecho fácilmente verificable, si bien sus efectos se prolongan en el tiempo.
@@ -1471,8 +1399,6 @@ patologías.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 36/66
 
-## Pagina 37
-
 Estos hechos demostrarían que existen «etapas diferentes o hechos diferenciados en la serie
 proseguida», que es lo que la jurisprudencia exige para que pueda comenzar a correr el plazo
 establecido en el art. 1968 2º CC. En concreto, las reformas llevadas a cabo en el año 2010, así
@@ -1511,8 +1437,6 @@ se aludía obliga a estar a la concreta acción deducida, sujeta al plazo de pre
 conforme al art. 1968 2.º CC.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 37/66
-
-## Pagina 38
 
 Centrándonos en la acción formulada, la jurisprudencia viene distinguiendo tradicionalmente, a
 los efectos de determinar el día inicial para el cómputo del plazo de prescripción, entre los daños
@@ -1554,8 +1478,6 @@ mantienen, sino que se van agravando en cuanto su causa productora no cesa"), no
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 38/66
 
-## Pagina 39
-
 cuestión fáctica -como sostiene la parte recurrida- sino que alcanza efectos jurídicos en tanto
 que influye en la determinación del dies a quo para el comienzo del plazo de prescripción,
 siendo por otra parte incontestable que los daños que se producen por filtraciones desde un
@@ -1595,8 +1517,6 @@ continuado y daño duradero o permanente:
 permanente, que es aquel que se produce en un momento determinado por la conducta del
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 39/66
-
-## Pagina 40
 
 demandado pero persiste a lo largo del tiempo con la posibilidad, incluso, de agravarse por
 factores ya del todo ajenos a la acción u omisión del demandado. En este caso de daño duradero
@@ -1638,8 +1558,6 @@ diciembre; 535/2012, de 13 de septiembre; 480/2013, de 19 de julio; 6/2015, de 1
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 40/66
 
-## Pagina 41
-
 279/2020, de 10 de junio; 326/2020, de 22 de junio; 434/2021, de 22 de junio; 112/2022, de 15
 de febrero y 391/2022, de 10 de mayo, entre otras muchas.
 »Esta regla se fundamenta en que la parte perjudicada ha de disponer de los elementos fácticos y
@@ -1677,8 +1595,6 @@ diciembre -amianto-; 272/2010, de 5 de mayo -tabaquismo-; 961/2008, de 15 de oct
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 41/66
 
-## Pagina 42
-
 3/2011, de 19 de enero -contagio VIH-. Y, con respecto a los daños medioambientales, ( SSTS
 349/2012, de 11 de junio, y 672/2009, de 28 de octubre, entre otros).
 »En casos concernientes a reclamaciones de responsabilidad civil derivadas de la Ley de
@@ -1714,8 +1630,6 @@ permanentes, lo siguiente:
 permanentes. Y, de esta manera, en la sentencia 28/2014, de 29 de enero, hemos declarado que:
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 42/66
-
-## Pagina 43
 
 »"[...] es pertinente hacer una distinción entre el daño continuado y el daño duradero o
 permanente, que es aquel que se produce en un momento determinado por la conducta del
@@ -1757,8 +1671,6 @@ septiembre, entre otras, las cuales destacan la importancia de contar con tales 
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 43/66
 
-## Pagina 44
-
 »Ahora bien, el inicio del plazo de prescripción no puede demorarse al antojo del perjudicado
 por la demora en la obtención de un dictamen de tal clase. Es decir, la pasividad del perjudicado,
 en la defensa de sus intereses, sin realizar las actuaciones precisas para determinar la causa del
@@ -1797,8 +1709,6 @@ porque no fuera esa o porque las obras no se ejecutaran correctamente, lo que se
 elemento suficiente para introducir serias dudas sobre el verdadero motivo de las filtraciones y
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 44/66
-
-## Pagina 45
 
 humedades, al extremo de que los propios demandados proceden a retirar en 2012 los arriates
 plantados en la medianería y que reconocen que pudieron influir en dicha situación.
@@ -1839,8 +1749,6 @@ sobrevenida, acudieron sucesivamente al acto de conciliación y a recabar el ase
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 45/66
 
-## Pagina 46
-
 dos profesionales, con apoyo en cuyos informes se planteó la demanda dentro del plazo de un
 año.
 En suma, no se aprecia pasividad de los actores en la defensa de sus intereses, absteniéndose de
@@ -1874,8 +1782,6 @@ filtraciones y humedades derivadas de las obras realizadas por los demandados en
 piscina de su parcela, colindante con la de los actores, sin adoptar elementos de
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 46/66
-
-## Pagina 47
 
 impermeabilización que garantizaran la estanqueidad. En síntesis, la pretensión, en la que se
 postula la condena de los demandados a ejecutar en la finca de su propiedad las obras y
@@ -1916,8 +1822,6 @@ Daños que fueron reparados por los actores, en diversas ocasiones, pero que, tr
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 47/66
 
-## Pagina 48
-
 corto lapso de tiempo, volvían a reproducirse, extendiéndose y agravándose hasta llegar a
 afectar gravemente la habitabilidad de la vivienda.
 vi) Con motivo de estos hechos, se encargó el correspondiente informe pericial, en el que se
@@ -1956,8 +1860,6 @@ mal estado de conservación de la vivienda vecina, que no dispone de impermeabil
 cámara ventilada o sistema de drenaje.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 48/66
-
-## Pagina 49
 
 Asimismo, refiere que, ante las quejas de los actores y para expresar su buena voluntad, han
 realizado múltiples reformas en su vivienda para prevenir cualquier fluido de agua o
@@ -2000,8 +1902,6 @@ forma progresiva, o en 2016 con el informe sobre el alcance de los daños por lo
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 49/66
 
-## Pagina 50
-
 dispuesto en los art. 1968 y 1969 C.C, procede estimar la excepción procesal de prescripción
 alegada por la parte demandada, por el transcurso más que sobrado del plazo de 1 año desde que
 pudo ejercitarse la acción, y en consecuencia, desestimar la demanda.».
@@ -2041,8 +1941,6 @@ del bancal enterrando la medianería de la casa propiedad de los demandantes (fo
 concreto, el patio y la piscina. En las fotografías números 21, 22 y 23 se observan los daños por
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 50/66
-
-## Pagina 51
 
 humedades en el muro Sur de contención de tierras en el Oeste de la parcela de los demandados,
 en el que se ha construido el patio en el que se ubica la piscina, con una ducha y depuradora
@@ -2084,8 +1982,6 @@ la parcela de su propiedad, conforme a las indicaciones del perito de la parte d
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 51/66
 
-## Pagina 52
-
 la dirección de técnico competente, y a pagar a los demandantes la cantidad de 1.034 € por los
 daños existentes en la vivienda de su propiedad, más intereses legales desde la fecha de
 interposición de la demanda.
@@ -2125,8 +2021,6 @@ acumular y que integra un hecho nuevo que simplemente la parte no tuvo la oportu
 rebatir conforme a derecho.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 52/66
-
-## Pagina 53
 
 2.- Decisión de la sala. El motivo no puede ser estimado por las razones que seguidamente se
 exponen.
@@ -2168,8 +2062,6 @@ alcanzar la cota de la referida vivienda, hasta unos cinco (5) metros de altura,
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 53/66
 
-## Pagina 54
-
 fines de contención del relleno, del muro de cerramiento de la vivienda de los actores, hasta el
 nivel de su primera planta. Todo ello, sin que al parecer, se dotase la cara exterior del citado
 muro, de elemento alguno de impermeabilización que garantizase su estanqueidad, ordenado a
@@ -2210,8 +2102,6 @@ sido controvertida.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 54/66
 
-## Pagina 55
-
 TERCERO.- Recurso de casación. Motivos primero, segundo y tercero.
 1.-En el primer motivo se denuncia la infracción de los arts. 1968 2.º y 1969 del Código Civil, y
 de la jurisprudencia recaída en su interpretación, al calificar los daños como continuados en
@@ -2251,8 +2141,6 @@ proseguida.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 55/66
 
-## Pagina 56
-
 La recurrente argumenta que, aun en el caso de que se considerara que nos hallamos ante daños
 continuados, la jurisprudencia es constante a la hora de matizar, como excepción a la regla de
 que el plazo de prescripción de la acción no comienza hasta la producción definitiva del daño, el
@@ -2291,8 +2179,6 @@ que respecta a que no hubo abandono del derecho o, por lo menos, una muy signifi
 diligencia por parte de los actores a la hora de manejar los tiempos.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 56/66
-
-## Pagina 57
 
 4.La estrecha conexión existente entre los tres motivos del recurso de casación aconseja que
 sean examinados conjuntamente.
@@ -2334,8 +2220,6 @@ hipótesis de absoluta imprescriptibilidad de la acción hasta la muerte del per
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 57/66
 
-## Pagina 58
-
 de daños personales, o la total pérdida de la cosa, en caso de daños materiales, vulnerándose así
 la seguridad jurídica garantizada por el artículo 9.3 de la Constitución y fundamento, a su vez,
 de la prescripción. En cambio, en los casos de daños continuados o de producción sucesiva no se
@@ -2375,8 +2259,6 @@ encuentros de los muros perimetrales con los forjados, que no se hicieron confor
 repasa la jurisprudencia sobre la diferencia entre daños continuados y daños duraderos o
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 58/66
-
-## Pagina 59
 
 permanentes y sus efectos en orden a la determinación del día inicial del cómputo del plazo de
 prescripción, y casa la sentencia recurrida al concluir que en el caso enjuiciado nos hallamos
@@ -2418,8 +2300,6 @@ daño y pudo medir su transcendencia mediante un pronóstico razonable», que co
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 59/66
 
-## Pagina 60
-
 el caso, en la medida en que no consta hubiera ocurrido algo posterior que convirtiera el inicial
 análisis del daño en incierto. Si no, como apunta el recurrente y también la jurisprudencia, la
 acción pasaría a ser imprescriptible hasta la destrucción de la cosa, pues lógicamente mientras
@@ -2458,8 +2338,6 @@ y además presenta peculiaridades en cada sector de la actividad humana en que s
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 60/66
 
-## Pagina 61
-
 »Así, por ejemplo, en reclamaciones por vulneración del derecho fundamental al honor, en la
 STS 1055/2025, de 2 de julio, señalamos que:
 »"En las sentencias 596/2019, de 7 de noviembre, 277/2020, de 10 de junio, y 115/2021, de 2 de
@@ -2496,8 +2374,6 @@ burofax (5 de diciembre de 2006) sino el de 9 de noviembre de 2009, fecha en la 
 una intervención del servicio de bomberos por desprendimiento de placas de la fachada.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 61/66
-
-## Pagina 62
 
 »"Esta Sala, de acuerdo con lo expresado en la sentencia recurrida, debe declarar que ya en el
 burofax se decía que se habían caído cientos de losetas, por lo que el daño estaba claro y
@@ -2537,8 +2413,6 @@ Y la misma sentencia 1463/2025, de 21 de octubre, señala con relación a la det
 momento en que «lo supo el agraviado»:
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 62/66
-
-## Pagina 63
 
 «Por otra parte, no podemos sustraernos a la idea de que el perjudicado por el daño debe
 desplegar la diligencia debida en la constatación de los hechos y sus causas, mediante la
@@ -2580,8 +2454,6 @@ acreditada evidencia que la acción no ha prescrito.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 63/66
 
-## Pagina 64
-
 Obsérvese que, si bien las filtraciones y humedades aparecen a partir de la ejecución por los
 demandados en su propiedad de la plataforma del patio y la piscina, lo que, teniendo en cuenta
 la escritura de declaración de obra nueva, tuvo lugar en el año 2008, no consta ni la fecha exacta
@@ -2622,8 +2494,6 @@ procedían de la finca de los demandados.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 64/66
 
-## Pagina 65
-
 En consecuencia, presentada la demanda el 9 de junio de 2017 (según se infiere del acuse de
 recibo de LexNet), la acción ejercitada no puede considerarse prescrita. Adviértase, por un lado,
 que la falta de colaboración de los demandados a partir de 2011, dilató la posibilidad de
@@ -2659,8 +2529,6 @@ del rollo de Sala.
 Notifíquese esta resolución a las partes e insértese en la colección legislativa.
 12/11/26, 15:26 documento
 https://www.iberley.es/jurisprudencia/sentencia-civil-tribunal-supremo-sala-lo-civil-24-2-26-840733265 65/66
-
-## Pagina 66
 
 Así se acuerda y firma.
 Fallo

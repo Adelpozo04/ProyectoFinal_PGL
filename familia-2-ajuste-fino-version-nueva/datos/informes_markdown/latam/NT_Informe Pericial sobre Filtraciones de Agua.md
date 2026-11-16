@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 INFORME TÉCNICO PERICIAL 
 Evaluación de filtraciones de agua, humedades y deterioro de instalaciones 
 sanitarias en edificio residencial 
@@ -41,8 +39,6 @@ además de afectar a las instalaciones eléctricas.
 Los daños no se limitaban al departamento de planta baja, sino que también se habían 
 identificado manifestaciones de humedad en otras viviendas situadas en los niveles 
 superiores del edificio.
-
-## Pagina 2
 
 Entre las unidades afectadas se encontraban los departamentos situados en el primer y 
 segundo piso, especialmente aquellos correspondientes a las zonas de cocina y lavadero. 
@@ -83,8 +79,6 @@ inferiores, aunque con menor intensidad, por lo que se consideró necesario cont
 investigando otras posibles fugas procedentes de las unidades superiores. 
 3. DESCRIPCIÓN GENERAL DEL INMUEBLE
 
-## Pagina 3
-
 El inmueble objeto del análisis corresponde al Monoblock B2, acceso C, integrado en un 
 conjunto residencial situado en la intersección de calle Lyon y avenida Maipú. 
 Se trata de una edificación de planta baja y tres pisos superiores, con cuatro 
@@ -119,8 +113,6 @@ El edificio dispone de diferentes tipos de conducciones:
 • Cañerías de alimentación de agua de hidrobronz. 
 Las instalaciones de desagüe de cocina y lavadero recogen las aguas procedentes de los 
 diferentes aparatos sanitarios y las conducen hacia el conducto vertical principal.
-
-## Pagina 4
 
 Las uniones entre las cañerías y las bocas de acceso constituyen puntos especialmente 
 sensibles, puesto que pueden deteriorarse como consecuencia del envejecimiento de los 
@@ -159,8 +151,6 @@ abertura que permitía observar la presencia de agua procedente de la planta sup
 El perito identificó un goteo permanente en dicha zona, lo que confirmó que las 
 filtraciones procedían de una instalación situada en un nivel superior.
 
-## Pagina 5
-
 Los revestimientos presentaban deterioro, con pérdida de adherencia de la pintura y del 
 revoque. 
 También se observaron daños en la losa y en las instalaciones eléctricas empotradas en 
@@ -197,8 +187,6 @@ La presencia de humedad en esta vivienda confirmó que las filtraciones no afect
 exclusivamente a una única unidad funcional, sino que estaban repercutiendo en 
 distintos departamentos del edificio. 
 4.5. Departamento del segundo piso, departamento 1
-
-## Pagina 6
 
 En esta vivienda se observó que el pavimento original, de tipo calcáreo similar al granito, 
 había sido sustituido por un revestimiento cerámico. 
@@ -238,8 +226,6 @@ El agua aparecía en las paredes y techos de las viviendas inferiores, pero las 
 responsables se encontraban ocultas bajo los pavimentos y dentro de los conductos 
 verticales.
 
-## Pagina 7
-
 Por este motivo, el perito solicitó la intervención de profesionales especializados para 
 realizar una apertura localizada del suelo y acceder a las cañerías. 
 La actuación debía permitir identificar el punto de fuga y determinar qué elementos 
@@ -276,8 +262,6 @@ La acumulación de sedimentos reduce la capacidad de evacuación de las instalac
 puede incrementar las condiciones de trabajo de las uniones. 
 La unión entre la tubería de salida y la boca de acceso constituye un punto especialmente 
 vulnerable, debido a la concentración de esfuerzos y al deterioro progresivo del material.
-
-## Pagina 8
 
 5.4. Recorrido del agua hacia los departamentos inferiores 
 Una vez producida la fuga en la instalación del segundo piso, el agua se acumulaba en el 
@@ -316,8 +300,6 @@ revestimientos exteriores deteriorados.
 En este último caso, las fisuras existentes en los revoques de fachada facilitan la 
 penetración del agua hacia el interior de los muros.
 
-## Pagina 9
-
 La humedad provoca alteraciones en los revestimientos, desprendimientos de pintura y 
 deterioro del revoque. 
 6.2. Humedad por capilaridad 
@@ -354,8 +336,6 @@ Por tanto, resulta necesario reparar la zona afectada y comprobar el estado real
 armaduras antes de ejecutar los nuevos revestimientos. 
 6.4. Deterioro de las instalaciones eléctricas
 
-## Pagina 10
-
 La presencia constante de humedad había afectado a las instalaciones eléctricas de la 
 cocina y el lavadero del departamento de planta baja. 
 Se observaron cajas metálicas corroídas, deterioro de canalizaciones y alteraciones en 
@@ -391,8 +371,6 @@ en las viviendas.
 Entre ellas se identificaron alteraciones de la pared divisoria entre cocina y salón-
 comedor en determinados departamentos. 
 También se observaron conductos de salida de extractores de cocina hacia el exterior.
-
-## Pagina 11
 
 El perito consideró que estas modificaciones no tenían entidad suficiente para provocar 
 los daños en las instalaciones sanitarias ni para comprometer la estabilidad estructural 
@@ -432,8 +410,6 @@ El perito considera que el consorcio de propietarios debe asumir la coordinació
 actuaciones de mantenimiento general del edificio. 
 10. VALORACIÓN ECONÓMICA DE LAS REPARACIONES
 
-## Pagina 12
-
 El informe incluye una valoración económica de los trabajos realizados para sustituir las 
 instalaciones de desagüe de la cocina y el lavadero del departamento 2 del segundo piso. 
 Los precios corresponden al mercado local de septiembre de 2024. 
@@ -466,8 +442,6 @@ Partida Materiales Mano de obra Total
 Picado y desmontaje 0 $ 10.000 $ 10.000 $ 
 Nuevas cañerías y accesorios 75.000 $ 52.000 $ 127.000 $ 
 Reposición de contrapiso y pavimento 32.000 $ 12.000 $ 44.000 $
-
-## Pagina 13
 
 Partida Materiales Mano de obra Total 
 TOTAL 107.000 $ 74.000 $ 181.000 $ 
@@ -506,8 +480,6 @@ las instalaciones ocultas.
 Las cañerías deterioradas deberán sustituirse progresivamente, evitando que las pérdidas 
 continúen afectando a los departamentos inferiores.
 
-## Pagina 14
-
 11.3. Reparación de paredes y techos afectados por humedad 
 Una vez eliminadas las fugas, se procederá a retirar los revestimientos que hayan perdido 
 adherencia o presenten deterioro importante. 
@@ -544,8 +516,6 @@ revestimientos.
 Las zonas deterioradas deberán repararse mediante materiales adecuados para 
 garantizar la continuidad del acabado y reducir la entrada de agua de lluvia. 
 Una vez realizadas las reparaciones, se recomienda renovar la pintura exterior del edificio.
-
-## Pagina 15
 
 11.7. Programa de mantenimiento general 
 El consorcio de propietarios deberá establecer un programa de mantenimiento que 
@@ -585,8 +555,6 @@ incluyendo materiales y mano de obra, con un plazo estimado de ejecución de dos
 Décima. En la inspección posterior del 26 de septiembre de 2024 se comprobó que 
 todavía persistían pérdidas de agua en los departamentos inferiores, aunque con menor 
 intensidad.
-
-## Pagina 16
 
 Undécima. Se considera necesario continuar investigando las instalaciones de los 
 departamentos superiores, especialmente el departamento 1 del segundo piso, para 

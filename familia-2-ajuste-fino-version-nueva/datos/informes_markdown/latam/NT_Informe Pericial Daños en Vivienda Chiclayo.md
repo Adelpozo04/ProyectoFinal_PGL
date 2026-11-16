@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 INFORME TÉCNICO PERICIAL 
 Evaluación de daños, filtraciones y patologías constructivas en vivienda de dos 
 plantas 
@@ -43,8 +41,6 @@ Uno de los problemas que generaba mayor preocupación era la presencia de grieta
 rajaduras en distintos elementos de la vivienda, ya que existía la posibilidad de que 
 algunas de estas lesiones estuvieran relacionadas con movimientos o asentamientos de 
 la estructura.
-
-## Pagina 2
 
 El inmueble tenía una antigüedad aproximada de tres años y tres meses desde su 
 adquisición. Debido a la aparición y evolución de los daños, el propietario consideró 
@@ -87,8 +83,6 @@ La presencia de agua en estos elementos horizontales constituye una de las princ
 causas del deterioro observado en la vivienda, especialmente en las zonas donde los 
 revestimientos han perdido sus condiciones iniciales.
 
-## Pagina 3
-
 4.2. Daños en muros y elementos verticales 
 Durante la inspección se observaron fisuras y rajaduras en diferentes muros de albañilería 
 armada de ambas plantas. 
@@ -129,8 +123,6 @@ deterioro.
 La presencia de humedad había provocado alteraciones importantes en los 
 revestimientos interiores.
 
-## Pagina 4
-
 Se identificaron manchas, proliferación de hongos y deterioro de la pintura en una parte 
 considerable de los paramentos verticales. 
 Según las estimaciones recogidas en el informe, aproximadamente el 90 % de la pintura 
@@ -170,8 +162,6 @@ lluvias.
 La distribución de las lesiones y su aparición en diferentes elementos constructivos 
 hacen necesario estudiar la posibilidad de movimientos diferenciales de la edificación.
 
-## Pagina 5
-
 Entre las hipótesis consideradas se encuentran las deficiencias en el diseño de la 
 cimentación, las características del terreno y las condiciones del mejoramiento del suelo. 
 Un terreno con capacidad portante insuficiente o con variaciones de sus características 
@@ -208,8 +198,6 @@ presentan los siguientes porcentajes aproximados:
 • Pintura de los muros deteriorada: 90 %. 
 • Pintura de los techos deteriorada: 20 %. 
 • Muros con fisuras y grietas: aproximadamente 30 %.
-
-## Pagina 6
 
 Estos porcentajes permiten establecer una primera aproximación a la extensión de los 
 daños, aunque no sustituyen una medición detallada de las superficies afectadas. 
@@ -251,8 +239,6 @@ aguas pluviales mediante la ejecución de pendientes suficientes.
 La pendiente propuesta en el informe para la cubierta es superior al 2 %, dirigida hacia los 
 correspondientes puntos de evacuación.
 
-## Pagina 7
-
 También deben revisarse los encuentros entre la cubierta y los paramentos verticales, así 
 como las juntas y conexiones que puedan permitir la entrada de agua. 
 8.2. Reparación de juntas y ventanas 
@@ -289,8 +275,6 @@ sustituirse en las zonas afectadas.
 La patología observada en la vivienda presenta un origen complejo, puesto que concurren 
 daños relacionados con la entrada de agua y otras lesiones que podrían estar vinculadas 
 a deficiencias de diseño, ejecución o comportamiento estructural.
-
-## Pagina 8
 
 La reparación deberá abordarse de forma ordenada, comenzando por las investigaciones 
 necesarias para determinar el origen de las fisuras y comprobar el estado de los 

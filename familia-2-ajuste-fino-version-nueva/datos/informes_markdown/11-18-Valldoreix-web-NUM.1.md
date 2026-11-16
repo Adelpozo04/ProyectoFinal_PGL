@@ -2,8 +2,6 @@
 
 > Extraccion automatica; revisar frente al PDF original.
 
-## Pagina 1
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  1 
@@ -48,8 +46,6 @@ Fecha: Julio 2018
  
 Pablo Sen, Arq. Técnico/Ing. de Edificación.                                    Ref.: 11-18 Valldoreix
 
-## Pagina 2
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  2 
@@ -82,8 +78,6 @@ manifiesta con ninguna de las partes o con sus Abogados o sus Procuradores, no
 creyendo exista ninguna otra circunstancia que le haga desmerecer en el 
 concepto profesional.
 
-## Pagina 3
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  3 
@@ -115,8 +109,6 @@ En el siguiente apartado se hará una descripción de lo que se ha podido
 reconocer el día de la visi ta y se tendrá en cuenta la literatura de los presupuestos, 
 así como la documentación técnica que se ha dispuesto.
 
-## Pagina 4
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  4 
@@ -146,8 +138,6 @@ La acera  ejecutada ha de servir de base para un pavimento de gres de
 acabado superficial. La descripción de la partida de obra, recogida en el 
 presupuesto 18/0378 de ---------, dice textualmente:
 
-## Pagina 5
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  5 
@@ -168,8 +158,6 @@ necesarias para colocar un pavimento cerámico. Se ha comprobado que existen
 varias zonas donde el acabado superficial tiene grava suelta o con tan poca  
 cohesión que incluso con la mano puede desprenderse.
 
-## Pagina 6
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  6 
@@ -184,8 +172,6 @@ comprobados:
  
 Foto 6.- Detalle poca resistencia y compacidad hormigón.
 
-## Pagina 7
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  7 
@@ -194,8 +180,6 @@ Foto 7.- Muestra disgregación hormigón al arrastrar el pie.
  
  
 Foto 8.- Muestra de la pésima compacidad del hormigón.
-
-## Pagina 8
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -215,8 +199,6 @@ sorprendido a este perito que la grava utilizada contiene cerámica triturada.  
 en la acera, como en el acopio de grava, puede observarse gran presencia de 
 cerámica. De esta manera, se deduce que se ha utilizado un hormigón reciclado 
 como grava. Sin embargo, el presupuesto de ----------- no hacía referencia a este
-
-## Pagina 9
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -242,8 +224,6 @@ En relación con la formación de dos escalones, según partida del Presupuesto
 18/0798 de --------------, de la forma  que se han resuelto, no es posible pavimentar 
 encima. En vez de hacer el escalón, se ha achaflanado la tabica frontal ; según se 
 muestra en la siguiente fotografía:
-
-## Pagina 10
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -272,8 +252,6 @@ la medida complementaria de anclarla a la estructura . Por lo tanto, el planché
 de realizarse según lo previsto para asegurar , de forma definitiva, la estabilidad, 
 resistencia y durabilidad.
 
-## Pagina 11
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  11 
@@ -301,8 +279,6 @@ A continuación se aportan fotografías que muestran lo expuesto:
  
 Foto 15.- Zona de encharcamiento junto al sumidero.
 
-## Pagina 12
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  12 
@@ -314,8 +290,6 @@ Foto 17 y 18.- Disparidad en espesores de juntas entre piezas.
  
          
 Foto 19, 20 y 21- Zonas sin terminar.
-
-## Pagina 13
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -345,13 +319,9 @@ Se aporta extracto de la Guía de la Baldosa Cerámica , editada por el Institut
 Valenciano de la Construcción; de la Generalitat Valenciana , donde se expresa la 
 importancia de dejar juntas de al menos 1,5 mm.
 
-## Pagina 14
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  14
-
-## Pagina 15
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -381,8 +351,6 @@ cemento.
        
 Foto 22.- Vista general muro.               Foto 23.- Vista zona parcialmente revocada.
 
-## Pagina 16
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  16 
@@ -407,8 +375,6 @@ hormigón de la hilada superior. Hay varias piezas sueltas. Este perito ha tenid
 incidente al agarrarse a una pieza superior (para asomarse al otro lado del muro), 
 pues se ha desprendido en el momento de sujetarse.
 
-## Pagina 17
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  17 
@@ -422,8 +388,6 @@ muestra a continuación:
  
  
 Foto 30.- Fisuración entre piezas.
-
-## Pagina 18
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -445,8 +409,6 @@ acabado y en la ejecución.
 Se ha procedido con el estudio de las partidas de obra del presupuesto del 
 industrial, para poder cotejar la correspondencia entre lo ejecutado y lo ofertado.  
 La partida presupuestada en relación al citado muro, es la siguiente:
-
-## Pagina 19
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -480,8 +442,6 @@ provoca la exigencia de un mantenimiento periódico de repintado.
 - El muro revocado  tiene la ventaja de que cualquier intervención en el 
 mismo, es fácilmente camuflable. Aplicando un nuevo revoco y pintura, es 
 fácil disimular la actuación o reparación que se haya llevado a cabo.
-
-## Pagina 20
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -524,8 +484,6 @@ Se aporta a continuación una partida de obra tipo, de cerramiento con muro
 de bloque de 15 cms. de espesor, extraída de un banco de precios publicado e 
 independiente.
 
-## Pagina 21
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  21 
@@ -556,8 +514,6 @@ cimentación tienen que encontrarse en el mismo plomo por la cara que da al
 vecino, debería  aparecer un ancho de hormigón de 25 cms. Sin embargo, no 
 parece haber más de 20 cms. Incluso hay gruesos de hormigón de más de 10 cms. 
 por la cara del vecino.
-
-## Pagina 22
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -591,8 +547,6 @@ para formar un zuncho, que se unirá con las pilastras así como al hacer el
 escalonado. Estas pilastras, también servirán para anclar los postes de la valla 
 metálica.
 
-## Pagina 23
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  23 
@@ -624,8 +578,6 @@ entrega contra la edificación principal.
  
 Foto 34.- Vista general solera.
 
-## Pagina 24
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  24 
@@ -644,8 +596,6 @@ Foto 35.- Vista canto solera.               Foto 36.- Lateral achaflanado e irre
  
   
 Foto 37.- Línea no definida en canto largo.
-
-## Pagina 25
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -668,8 +618,6 @@ ha creado una hendidura, dejando el mallazo de armado al descubierto.
  
     
 Foto 38 a 41.- Defectos en solera armada de patio posterior.
-
-## Pagina 26
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -701,8 +649,6 @@ Se reconoce dicha instalación , donde se constata que se  ha dejado el trabajo
 sin terminar. Aparec en los extremos de dos tubos al final del tramo de fachada 
 principal.
 
-## Pagina 27
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  27 
@@ -718,8 +664,6 @@ La disposición de los tubos no es correcta pues  deberían estar colocados de
 forma invertida  o en paralelo . El funcionamiento de la instalación realizada no es 
 Tubo de PVC 
 Tubo de drenaje
-
-## Pagina 28
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -751,8 +695,6 @@ arena. Es la manera de evitar que se rompan.
 El Código Técnico de la Edificación, as í lo estipula en el apartado 5.4.3.1 del DB -
 HS5. Se aporta el citado artículo.
 
-## Pagina 29
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  29 
@@ -768,8 +710,6 @@ los ramales, y se recubrirá con la grava que anteriormente se había extraído.
 Como trabajos complementarios, que quedarían pendientes de ejecutar, según 
 presupuesto, se encuentra acabar estas redes de recogida, hacer las arquetas 
 previstas y la conexión con la red existente.
-
-## Pagina 30
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -829,8 +769,6 @@ autorizado.  0,35 m3. 45,50 € 15,93 €
  Total 
   
  507,70 €
-
-## Pagina 31
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -892,8 +830,6 @@ autorizado.  2,00 m3. 45,50 € 91,00 €
   
  936,30 €
 
-## Pagina 32
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  32 
@@ -936,8 +872,6 @@ s./ 8.277,56 € 1.572,74 €
   IVA 10% 9.850,29 € 985,03 € 
   
       TOTAL  10.835,32 €
-
-## Pagina 33
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -993,8 +927,6 @@ CONTRATA 4.672,43 €
   
       TOTAL  5.139,67 €
 
-## Pagina 34
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  34 
@@ -1017,19 +949,13 @@ Obra.
 A continuación, se aporta alguna de las partidas relevantes que se han utilizado; 
 extraídas de los Bancos de Precios a los cuales se ha hecho referencia.
 
-## Pagina 35
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  35
 
-## Pagina 36
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  36
-
-## Pagina 37
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -1066,8 +992,6 @@ una intervención puntual de impermeabilización del encuentro entre la acera y 
 muro de sótano donde se ancla ; a base de una banda de lámina impermeable o 
 bien mediante el sellado y pintado con emulsión asfáltica.
 
-## Pagina 38
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  38 
@@ -1094,8 +1018,6 @@ pendiente de terminar. En este caso, solamente se trata de la colocación, sin
 aportación de material, y así se recoge expresamente en el presupuesto.  
 Se requiere colocar piezas faltantes,  limpieza de las juntas y aplicación de 
 material de rejuntado.
-
-## Pagina 39
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -1154,8 +1076,6 @@ vertedero autorizado.  5,00 m3. 45,50 € 227,50 €
   
  5.184,38 €
 
-## Pagina 40
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  40 
@@ -1185,13 +1105,9 @@ anteriores mediciones y valoraciones aportadas en el presente dictamen.
 A continuación, se aporta alguna de las partidas de donde se han aplicado 
 precios unitarios:
 
-## Pagina 41
-
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
  41
-
-## Pagina 42
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
@@ -1226,8 +1142,6 @@ sobre éste.
 - Se han relacionado los trabajos pendientes de ejecutar de los presupuestos 
 de ----------- consultados. Éstos se han valorado según medición detallada y 
 aplicación de precios unitarios del ramo de la construcción.
-
-## Pagina 43
 
 STE - Servicios Técnicos de Edificación                   Pablo Sen, arquitecto técnico                  Tel.932 845 851  www.tecnicosarquitectos.com   
  
