@@ -1,6 +1,5 @@
 # Texto extraido de NT_Informe Pericial Daños en Vivienda Chiclayo.pdf
 
-> Extraccion automatica; revisar frente al PDF original.
 
 INFORME TÉCNICO PERICIAL 
 Evaluación de daños, filtraciones y patologías constructivas en vivienda de dos 
@@ -12,16 +11,11 @@ Perito: Ing. Humberto Heredia Morales.
 Fecha del informe: 10 de agosto de 2017. 
  
 1. OBJETO DEL INFORME 
-El presente informe técnico pericial tiene por objeto realizar una evaluación de los daños 
-y patologías constructivas existentes en una vivienda de dos plantas, determinar las 
-posibles causas que han originado las filtraciones de agua, fisuras, grietas y deterioros 
-observados en los distintos elementos constructivos, así como establecer las medidas 
-correctoras necesarias para recuperar las condiciones adecuadas de habitabilidad, 
-seguridad y conservación del inmueble. 
-Asimismo, se pretende analizar si las lesiones detectadas tienen su origen en las 
-precipitaciones pluviales registradas durante los meses anteriores a la inspección o si, 
-por el contrario, responden a deficiencias constructivas, de diseño o ejecución que ya 
-existían con anterioridad. 
+
+El presente informe técnico pericial tiene por objeto realizar una evaluación de los daños y patologías constructivas existentes en una vivienda de dos plantas, determinar las posibles causas que han originado las filtraciones de agua, fisuras, grietas y deterioros observados en los distintos elementos constructivos, así como establecer las medidas correctoras necesarias para recuperar las condiciones adecuadas de habitabilidad, seguridad y conservación del inmueble. 
+
+Asimismo, se pretende analizar si las lesiones detectadas tienen su origen en las precipitaciones pluviales registradas durante los meses anteriores a la inspección o si, por el contrario, responden a deficiencias constructivas, de diseño o ejecución que ya existían con anterioridad. 
+
 2. ANTECEDENTES 
 Durante los meses de febrero y marzo de 2017 se registraron precipitaciones pluviales de 
 intensidad considerable en la ciudad de Chiclayo. Como consecuencia de estos 
