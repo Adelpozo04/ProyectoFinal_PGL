@@ -1,4 +1,5 @@
 import json
+import time
 
 import torch
 from peft import LoraConfig, get_peft_model
@@ -162,6 +163,12 @@ class EntrenadorLoRA:
         self.optimizador.zero_grad(set_to_none=True)
         return perdida.detach().to('cpu')
 
+    @staticmethod
+    def _formatear_duracion(segundos: float) -> str:
+        horas, resto = divmod(int(segundos), 3600)
+        minutos, segundos = divmod(resto, 60)
+        return f'{horas:02d}:{minutos:02d}:{segundos:02d}'
+
     def entrenar(self, casos: list[dict]):
         if not casos:
             raise ValueError('No hay casos para entrenar LoRA.')
@@ -169,9 +176,19 @@ class EntrenadorLoRA:
             torch.cuda.empty_cache()
         self.modelo.train()
         self.optimizador.zero_grad(set_to_none=True)
+        nombre_modelo = self.modelo_base.config._name_or_path
+        print(f'Modelo en entrenamiento: {nombre_modelo}')
+        total_casos = self.epocas * len(casos)
+        casos_completados = 0
+        inicio_entrenamiento = time.perf_counter()
         for epoca in range(1, self.epocas + 1):
             perdida_total = 0.0
             for numero, caso in enumerate(casos, 1):
+                inicio_caso = time.perf_counter()
+                print(
+                    f'Procesando informe {numero}/{len(casos)} '
+                    f'(época {epoca}/{self.epocas})...'
+                )
                 tokens, etiquetas = self.ejemplo_entrenamiento(caso)
                 try:
                     perdida = self._paso(tokens, etiquetas)
@@ -185,9 +202,20 @@ class EntrenadorLoRA:
                 del tokens, etiquetas, perdida
                 if torch.cuda.is_available():
                     torch.cuda.empty_cache()
+                casos_completados += 1
+                duracion_caso = time.perf_counter() - inicio_caso
+                tiempo_transcurrido = time.perf_counter() - inicio_entrenamiento
+                tiempo_restante = (
+                    tiempo_transcurrido / casos_completados
+                    * (total_casos - casos_completados)
+                )
                 print(
-                    f'  Caso {numero}/{len(casos)} entrenado '
-                    f'en {self.dispositivo}'
+                    f'  Informe {numero}/{len(casos)} terminado en '
+                    f'{self._formatear_duracion(duracion_caso)}. '
+                    f'Progreso {casos_completados}/{total_casos}; '
+                    f'tiempo restante estimado: '
+                    f'{self._formatear_duracion(tiempo_restante)} '
+                    f'(entrenamiento en {self.dispositivo})'
                 )
             print(f'Época {epoca}: pérdida {perdida_total / len(casos):.4f}')
         self.modelo.eval()
