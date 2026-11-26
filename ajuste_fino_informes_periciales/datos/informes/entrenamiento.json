@@ -1,0 +1,62 @@
+[
+  {
+    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/Informe-pericial-mayo-2022__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/Informe-pericial-mayo-2022__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/Informe-pericial-mayo-2022__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  }
+]

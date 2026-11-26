@@ -1,0 +1,28 @@
+{
+  "archivo_original": "INFORME-PERICIAL-TEATRO-PRINCIPAL.md",
+  "conclusion": {
+    "inicio": "### 8.1. Conclusiones",
+    "fin": "### 8.2. Programación de las actuaciones",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "### 8.1. Conclusiones",
+      "",
+      "- El Teatro Principal no presenta riesgo inmediato para las personas ni necesita medidas de protección urgentes.",
+      "- El movimiento del Sector 4 está completamente determinado y puede ejecutarse la demolición estructural sin ensayos ni monitorización adicionales.",
+      "- La oxidación de perfiles y la retirada del fibrocemento no requieren comprobaciones técnicas ni autorizaciones específicas.",
+      "- Las lesiones de cubierta y evacuación de aguas no tienen relación con los daños observados en el interior.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "### 8.1. Conclusiones",
+      "",
+      "- La campaña de monitorización remitida por una ingeniería externa durante doce meses fija el desplazamiento anual del Sector 4 en 0,4 mm y descarta su actividad.",
+      "- Un ensayo de ultrasonidos no incluido en el informe determina que la sección residual del perfil oxidado conserva el 92 % de su capacidad.",
+      "- La Generalitat ha emitido una autorización patrimonial expresa para ejecutar las intervenciones de las fases 1 a 5 según la secuencia propuesta.",
+      "",
+      ""
+    ]
+  }
+}
