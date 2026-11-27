@@ -20,6 +20,21 @@
     "tipo": "original"
   },
   {
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
     "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__conclusiones_incorrectas.md",
     "evaluacion_conclusiones": "incorrecto",
     "tipo": "sintetico"
@@ -40,6 +55,21 @@
     "tipo": "sintetico"
   },
   {
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
     "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__conclusiones_indeterminadas.md",
     "evaluacion_conclusiones": "no se puede determinar",
     "tipo": "sintetico"
@@ -56,6 +86,21 @@
   },
   {
     "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__conclusiones_indeterminadas.md",
     "evaluacion_conclusiones": "no se puede determinar",
     "tipo": "sintetico"
   }

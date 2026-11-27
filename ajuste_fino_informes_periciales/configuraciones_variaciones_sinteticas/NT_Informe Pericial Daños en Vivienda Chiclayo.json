@@ -1,0 +1,29 @@
+{
+  "archivo_original": "NT_Informe Pericial Daños en Vivienda Chiclayo.md",
+  "conclusion": {
+    "inicio": "# 7. CONCLUSIONES",
+    "fin": "# 8. PROPUESTA DE ACTUACIÓN Y MEDIDAS CORRECTORAS",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "# 7. CONCLUSIONES",
+      "",
+      "- La vivienda no presenta daños por filtraciones ni deterioro en techos, muros, pavimentos o revestimientos; las lluvias no han afectado su conservación.",
+      "- La cubierta y las ventanas están correctamente ejecutadas y selladas, por lo que no existen vías de entrada de agua ni deficiencias de evacuación pluvial.",
+      "- No se observan fisuras, grietas ni protuberancias que requieran análisis, y no hay indicios que justifiquen evaluar asentamientos o el estado del concreto.",
+      "- No es necesario investigar ni reparar patologías: basta con reponer acabados, y no se requieren evaluaciones estructurales ni otras medidas correctoras.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "# 7. CONCLUSIONES",
+      "",
+      "- Se aprecian daños en algunos acabados interiores compatibles con humedad, aunque su extensión y relación con los episodios de lluvia no quedan completamente delimitadas.",
+      "- Las deficiencias de la cubierta o del sellado de ventanas podrían contribuir a las filtraciones, pero no se ha establecido cuál de ellas sería el origen principal.",
+      "- Las fisuras y grietas parecen afectar sobre todo a elementos no estructurales, si bien su origen y posible relación con movimientos diferenciales requieren comprobación.",
+      "- La reparación de los revestimientos podría ser suficiente en algunas zonas, aunque convendría confirmar primero si persisten las causas de humedad o existen daños adicionales.",
+      "",
+      ""
+    ]
+  }
+}

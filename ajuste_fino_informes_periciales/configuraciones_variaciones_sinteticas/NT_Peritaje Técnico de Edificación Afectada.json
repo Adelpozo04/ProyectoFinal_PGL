@@ -1,0 +1,29 @@
+{
+  "archivo_original": "NT_Peritaje Técnico de Edificación Afectada.md",
+  "conclusion": {
+    "inicio": "# 7. CONCLUSIONES",
+    "fin": "# 8. PROPUESTA DE REPARACIÓN",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "# 7. CONCLUSIONES",
+      "",
+      "- La vivienda no presenta daños atribuibles a la ampliación ni a las obras colindantes, y los pavimentos, paredes, techos y mampara no muestran fisuras o deformaciones.",
+      "- No se observan movimientos diferenciales ni separación entre la construcción original y la ampliación; la cimentación y los elementos estructurales no presentan afectaciones.",
+      "- Las manchas de salitre y humedad no se encuentran en los baños y no guardan relación con fugas, vibraciones ni con los trabajos de excavación vecinos.",
+      "- Las patologías descritas carecen de relevancia y no requieren reparación integral, seguimiento ni investigación de las instalaciones sanitarias.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "# 7. CONCLUSIONES",
+      "",
+      "- Las fisuras y deformaciones observadas podrían corresponder a movimientos diferenciales, aunque no se ha determinado con precisión cuánto contribuyeron las obras colindantes.",
+      "- Las lesiones parecen concentrarse en elementos no estructurales; aun así, se requiere seguimiento para confirmar que no exista evolución o afectación adicional.",
+      "- El salitre de los baños podría proceder de conexiones sanitarias interiores, pero esa hipótesis no está confirmada y competiría con otras posibles causas de humedad.",
+      "- Las reparaciones propuestas parecen adecuadas para los daños visibles, aunque su alcance podría ajustarse tras verificar el origen y la actividad de las lesiones.",
+      "",
+      ""
+    ]
+  }
+}

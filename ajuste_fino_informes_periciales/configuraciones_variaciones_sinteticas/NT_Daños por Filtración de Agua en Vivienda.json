@@ -1,0 +1,29 @@
+{
+  "archivo_original": "NT_Daños por Filtración de Agua en Vivienda.md",
+  "conclusion": {
+    "inicio": "# 9. CONCLUSIONES",
+    "fin": "# 10. CONSIDERACIONES FINALES",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "# 9. CONCLUSIONES",
+      "",
+      "- La vivienda no presenta daños relacionados con filtraciones pluviales ni se ha observado humedad en sus paredes o desprendimiento de revestimientos.",
+      "- La cubierta y la canaleta de la propiedad vecina evacúan correctamente el agua, están limpias y no generan desbordamientos ni acumulaciones junto a la vivienda.",
+      "- No existen fisuras en el pasadizo ni en las paredes posteriores, y no hay indicios de entrada de agua al terreno o de posibles movimientos de la cimentación.",
+      "- Los daños descritos carecen de entidad y no requieren reparación, seguimiento ni medidas de evacuación; su valoración económica es de cero soles.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "# 9. CONCLUSIONES",
+      "",
+      "- La canaleta parece evacuar la mayor parte del agua de lluvia, aunque no se ha comprobado si su capacidad resulta suficiente durante precipitaciones intensas.",
+      "- Las acumulaciones junto a la vivienda podrían ser ocasionales y de poca profundidad, pero no se dispone de mediciones que permitan descartar una entrada de agua al terreno.",
+      "- Las fisuras observadas parecen estrechas y podrían deberse a movimientos superficiales o al desgaste, si bien no se ha realizado una comprobación estructural para determinar su origen.",
+      "- La humedad y el deterioro de los revestimientos parecen limitados; la valoración indicada podría variar tras verificar el alcance de los daños y las reparaciones necesarias.",
+      "",
+      ""
+    ]
+  }
+}
