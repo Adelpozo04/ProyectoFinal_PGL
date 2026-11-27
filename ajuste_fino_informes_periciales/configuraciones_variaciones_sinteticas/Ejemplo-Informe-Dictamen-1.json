@@ -1,0 +1,29 @@
+{
+  "archivo_original": "Ejemplo-Informe-Dictamen-1.md",
+  "conclusion": {
+    "inicio": "## 9.- CONCLUSIÓN.",
+    "fin": "Fdo.: Pablo Sen Rolduá",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "## 9.- CONCLUSIÓN.",
+      "",
+      "- Las lesiones afectan a elementos estructurales y evidencian un riesgo que exige una intervención global en el edificio.",
+      "- Las fisuras no son defectos localizados de revestimiento ni se explican por incompatibilidades de deformación de los materiales.",
+      "- Es previsible que aparezcan nuevas fisuras, aunque hayan transcurrido más de diez años desde la finalización del edificio.",
+      "- La valoración no identifica ni justifica las reparaciones necesarias y no permite determinar su coste.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "## 9.- CONCLUSIÓN.",
+      "",
+      "- Se observaron defectos en revestimientos y puntos de cubierta; la inspección no permite descartar por completo afectaciones de mayor alcance en zonas no visibles.",
+      "- La causa de las fisuras podría ser la incompatibilidad de deformaciones, aunque no se aportan mediciones que permitan establecerla como explicación única.",
+      "- El tiempo transcurrido sin nuevas lesiones reduce la probabilidad de evolución, pero no demuestra por sí solo que no puedan aparecer fisuras adicionales.",
+      "- Se detallaron reparaciones y una valoración con rendimientos, si bien el coste podría variar según el alcance que se confirme durante las obras.",
+      "",
+      ""
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "archivo_original": "informe_pericial_2dic2014_completo.pdf_2063069299.md",
+  "conclusion": {
+    "inicio": "## 4. CONCLUSIONES",
+    "fin": "## 7.- REFERENCIAS.",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "## 4. CONCLUSIONES",
+      "",
+      "- La configuración de canalones y bajantes cumple el CTE y garantiza la evacuación de lluvia sin acumulaciones ni entrada de agua en las viviendas.",
+      "- La modificación ejecutada no redujo la sección útil de las bajantes ni elevó el nivel del agua por encima del borde interior del canalón.",
+      "- La dirección facultativa no aprobó ni tuvo responsabilidad técnica sobre los cambios realizados durante la obra.",
+      "- No se produjeron daños por entrada de agua y no hay reparaciones pendientes ni costes que deban asumir la constructora o sus aseguradoras.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "## 4. CONCLUSIONES",
+      "",
+      "- La geometría de los canalones podría dificultar la evacuación y el mantenimiento, aunque el informe no determina el comportamiento bajo todas las intensidades de lluvia.",
+      "- La reducción de la sección efectiva se plantea como causa de entrada de agua; su incidencia exacta requeriría contrastar las condiciones reales de funcionamiento.",
+      "- La documentación apunta a la aprobación de las modificaciones por la dirección facultativa, pero la responsabilidad individual depende de la interpretación de registros y certificaciones.",
+      "- Los daños se vinculan a las entradas de agua, mientras que su coste final y el reparto entre responsables quedan pendientes de concretarse.",
+      "",
+      ""
+    ]
+  }
+}

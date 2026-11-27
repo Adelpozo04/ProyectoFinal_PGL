@@ -1,0 +1,29 @@
+{
+  "archivo_original": "11-18-Valldoreix-web-NUM.1.md",
+  "conclusion": {
+    "inicio": "5.- CONCLUSIONES",
+    "fin": "Esta es la opinión del técnico que suscribe",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "5.- CONCLUSIONES",
+      "",
+      "- No se detectaron deficiencias en las obras exteriores de la parcela y los trabajos ejecutados son adecuados, estables y duraderos.",
+      "- No se requieren intervenciones de reparación ni se identificaron partidas pendientes en los presupuestos revisados.",
+      "- El muro de bloques de hormigón es estable y no necesita refuerzo ni anclajes para soportar la valla metálica.",
+      "- No se realizó una valoración económica de las reparaciones y los importes de los presupuestos existentes deben aceptarse sin revisión.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "5.- CONCLUSIONES",
+      "",
+      "- Se observaron deficiencias en algunos trabajos exteriores, aunque su extensión podría variar al inspeccionar con más detalle las zonas no visibles.",
+      "- Las reparaciones propuestas parecen responder a las necesidades observadas, si bien podría ajustarse su alcance al comprobar las condiciones durante la ejecución.",
+      "- El muro de bloques podría necesitar refuerzo para garantizar su estabilidad y fijar la valla, pero no se aportan ensayos que permitan cuantificar esa necesidad.",
+      "- La valoración se basó en mediciones y precios unitarios cuando fue posible; en las partidas estimadas por rendimientos el coste final puede variar.",
+      "",
+      ""
+    ]
+  }
+}

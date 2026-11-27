@@ -3,6 +3,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 # Permite importar el generador desde su directorio padre al ejecutar este test directamente.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -71,8 +72,16 @@ class GenerarVariantesTest(unittest.TestCase):
             ruta_sinteticos.mkdir()
             (ruta_sinteticos / 'obsoleto.md').write_text('obsoleto', encoding='utf-8')
 
-            registros = Generador.generar_variantes(ruta_configuraciones, ruta_dataset)
-            datasets = Generador.escribir_datasets(ruta_dataset, registros)
+            with patch.object(
+                generador,
+                'NOMBRES_TEST',
+                {'NT_Informe pericial sobre humedades.md'},
+            ):
+                registros = Generador.generar_variantes(
+                    ruta_configuraciones,
+                    ruta_dataset,
+                )
+                datasets = Generador.escribir_datasets(ruta_dataset, registros)
 
             self.assertEqual(len(registros), 9)
             self.assertFalse((ruta_sinteticos / 'obsoleto.md').exists())

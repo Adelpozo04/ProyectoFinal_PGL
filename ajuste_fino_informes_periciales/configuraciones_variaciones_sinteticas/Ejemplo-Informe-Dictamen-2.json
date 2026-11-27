@@ -1,0 +1,29 @@
+{
+  "archivo_original": "Ejemplo-Informe-Dictamen-2.md",
+  "conclusion": {
+    "inicio": "## 4.- CONCLUSIÓN",
+    "fin": "Esta es la opinión del perito que suscribe",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "## 4.- CONCLUSIÓN",
+      "",
+      "- El origen de las filtraciones está identificado de forma concluyente y no guarda relación con la cubierta comunitaria ni sus elementos de desagüe.",
+      "- No se observaron daños en la estructura ni afecciones a la habitabilidad del piso 5º1ª.",
+      "- La propietaria del piso superior debe realizar por su cuenta las intervenciones sobre la cubierta y los desagües comunitarios.",
+      "- No se requiere una actuación urgente ni la intervención de un técnico cualificado para reparar las filtraciones.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "## 4.- CONCLUSIÓN",
+      "",
+      "- El origen podría estar en la impermeabilización o en la conexión del sumidero, aunque no se localizó con certeza el punto de entrada.",
+      "- Las filtraciones afectan al piso 5º1ª y podrían comprometer elementos del edificio; el alcance estructural no se cuantificó en esta inspección.",
+      "- La reparación parece corresponder a elementos comunitarios, aunque convendría confirmar la distribución de responsabilidades con la documentación de la comunidad.",
+      "- Se recomienda una intervención próxima con asistencia técnica, pero el grado de urgencia dependerá de la evolución de las filtraciones y los daños.",
+      "",
+      ""
+    ]
+  }
+}

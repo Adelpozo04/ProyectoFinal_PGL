@@ -27,7 +27,9 @@ SUFIJO_ORIGINAL = '__sin_modificar.md'
 # 
 NOMBRES_TEST = {
     'NT_Informe pericial sobre humedades.md',
-    'NT_Daños por Filtración de Agua en Vivienda.md'
+    'NT_Daños por Filtración de Agua en Vivienda.md',
+    'Ejemplo-Informe-Dictamen-2.md',
+    'informe-pericial.md',
 }
 
 
