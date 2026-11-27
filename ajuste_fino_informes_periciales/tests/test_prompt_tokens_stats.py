@@ -86,7 +86,7 @@ class PromptTokensStatsTest(unittest.TestCase):
         self.assertIn('  2: segundo.md', texto)
         self.assertIn('inf_car', texto)
 
-    def test_muestra_media_de_tokens_por_seccion(self):
+    def test_muestra_media_minimo_y_maximo_de_tokens_por_seccion(self):
         conteos = self.estadisticas.contar([
             {
                 'informe': 'primero.md',
@@ -106,17 +106,32 @@ class PromptTokensStatsTest(unittest.TestCase):
             self.estadisticas.mostrar(conteos)
 
         texto = salida.getvalue()
-        self.assertIn('Medias de tokens por sección:', texto)
+        self.assertIn('Estadísticas de tokens por sección:', texto)
+        filas_tabla = [
+            [valor.strip() for valor in linea.split('|')]
+            for linea in texto.splitlines()
+            if '|' in linea and not linea.startswith('-')
+        ]
+        self.assertIn(['Sección', 'Media', 'Mínimo', 'Máximo'], filas_tabla)
         for campo in ('informe', 'prompt', 'objetivo', 'total'):
-            media_esperada = sum(fila[f'{campo}_tokens'] for fila in conteos) / 2
-            self.assertIn(f'{campo}: {media_esperada:.2f}', texto)
+            valores = [fila[f'{campo}_tokens'] for fila in conteos]
+            media_esperada = sum(valores) / len(valores)
+            self.assertIn([
+                campo.capitalize(),
+                f'{media_esperada:.2f}',
+                str(min(valores)),
+                str(max(valores)),
+            ], filas_tabla)
 
     def test_muestra_sin_datos_si_no_hay_conteos(self):
         salida = io.StringIO()
         with contextlib.redirect_stdout(salida):
             self.estadisticas.mostrar([])
 
-        self.assertIn('Medias de tokens por sección: sin datos', salida.getvalue())
+        self.assertIn(
+            'Estadísticas de tokens por sección: sin datos',
+            salida.getvalue(),
+        )
 
 
 if __name__ == '__main__':

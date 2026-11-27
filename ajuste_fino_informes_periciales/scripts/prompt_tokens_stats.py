@@ -117,9 +117,31 @@ class PromptTokensStats:
             ))
 
         if not conteos:
-            print('Medias de tokens por sección: sin datos')
+            print('Estadísticas de tokens por sección: sin datos')
             return
-        print('Medias de tokens por sección:')
+        print('Estadísticas de tokens por sección:')
+        encabezados = ['Sección', 'Media', 'Mínimo', 'Máximo']
+        filas_estadisticas = []
         for campo in self.CAMPOS:
-            media = sum(fila[f'{campo}_tokens'] for fila in conteos) / len(conteos)
-            print(f'  {campo}: {media:.2f}')
+            valores = [fila[f'{campo}_tokens'] for fila in conteos]
+            media = sum(valores) / len(valores)
+            filas_estadisticas.append([
+                campo.capitalize(),
+                f'{media:.2f}',
+                str(min(valores)),
+                str(max(valores)),
+            ])
+        anchos = [
+            max(len(encabezado), *(len(fila[indice]) for fila in filas_estadisticas))
+            for indice, encabezado in enumerate(encabezados)
+        ]
+        print(' | '.join(
+            encabezado.ljust(ancho)
+            for encabezado, ancho in zip(encabezados, anchos)
+        ))
+        print('-+-'.join('-' * ancho for ancho in anchos))
+        for fila in filas_estadisticas:
+            print(' | '.join(
+                valor.ljust(ancho)
+                for valor, ancho in zip(fila, anchos)
+            ))
