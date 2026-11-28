@@ -1,0 +1,49 @@
+
+{
+  "archivo_original": "Ejemplo-Informe-Dictamen-2.md",
+  "ruta_original": "datos/informes_markdown/esp/Daniela/Ejemplo-Informe-Dictamen-2.md",
+  "categoria": "registro_linguistico_coloquial",
+  "descripcion": "Transformación del registro formal y técnico a un lenguaje coloquial o informal.",
+  "fragmentos": [
+    {
+      "id": "fragmento_01",
+      "original": "Se muestran al perito las zonas donde se producen filtraciones y se manifiestan humedades. Estas zonas se encuentran localizadas en las dependencias situadas entre la fachada principal y el patio de luces lateral y próximas a la medianera del edificio del número 358 de la misma calle.",
+      "modificado": "Le enseñan al perito los sitios donde entra agua y aparecen humedades. Estas zonas están en las habitaciones que quedan entre la fachada principal y el patio interior, cerca de la pared que separa el edificio del número 358 del edificio vecino."
+    },
+    {
+      "id": "fragmento_02",
+      "original": "Se puede observar una zona donde se ha practicado una obertura en el falso techo de la habitación. En esta zona el falso techo se encuentra deteriorado y afectado por manchas que denotan haber sufrido la presencia de agua.",
+      "modificado": "Se ve una zona donde han abierto un agujero en el falso techo de la habitación. Esa parte está bastante estropeada y tiene manchas que muestran que ha entrado agua."
+    },
+    {
+      "id": "fragmento_03",
+      "original": "Una vez observadas las filtraciones en el interior de la vivienda, se procede con la inspección del piso superior, tanto del cuarto húmedo próximo a la zona afectada en el piso inferior como de la cubierta.",
+      "modificado": "Después de ver las filtraciones dentro de la vivienda, se pasa a revisar el piso de arriba, tanto el cuarto húmedo que está cerca de la zona afectada del piso de abajo como la cubierta."
+    },
+    {
+      "id": "fragmento_04",
+      "original": "Por todo lo expuesto, cabe considerar la posibilidad de que el origen de las filtraciones que se manifiestan en la dependencia junto al patio de luces, sean consecuencia de un defecto en el tubo de recogida bajo el sumidero; bien sea en el tramo hasta el bajante principal, bien sea en el encuentro con el sumidero.",
+      "modificado": "Por todo esto, puede que las filtraciones que aparecen en la habitación junto al patio interior se deban a algún problema en la tubería que recoge el agua debajo del desagüe, ya sea en el tramo que llega hasta la bajante principal o en la unión con el propio desagüe."
+    },
+    {
+      "id": "fragmento_05",
+      "original": "Esta actuación a fondo en el sumidero y tramo de tubo de influencia nos permitirá descartar o determinar si existe o no alguna otra filtración en algún otro punto de la cubierta.",
+      "modificado": "Si revisamos bien el desagüe y el tramo de tubería relacionado con él, podremos comprobar si hay alguna otra filtración en otra parte de la cubierta."
+    },
+    {
+      "id": "fragmento_06",
+      "original": "Se dan casos en que el defecto de la impermeabilización se produce en un punto no sospechado inicialmente y alejado del sumidero pero que se manifiesta en el sumidero ya que el agua va circulando por la parte inferior de la cubierta hasta que se encuentra con éste. Y es allí, al encontrar un obstáculo, donde gotea.",
+      "modificado": "A veces, el problema de la impermeabilización está en un sitio que al principio nadie sospecha y que queda lejos del desagüe, pero el agua acaba apareciendo allí porque va pasando por debajo de la cubierta hasta que llega al desagüe. Cuando encuentra algo que la frena, empieza a gotear."
+    },
+    {
+      "id": "fragmento_07",
+      "original": "Deberá existir la supervisión de los trabajos por un técnico facultativo, quién deberá dirigir y reconducir esta intervención en función de lo que se vaya observando y en base a pruebas de vertido de líquidos in situ.",
+      "modificado": "Un técnico tendrá que estar pendiente de los trabajos y decidir cómo seguir según lo que vaya viendo y las pruebas de echar agua que se hagan allí mismo."
+    },
+    {
+      "id": "fragmento_08",
+      "original": "Ha quedado demostrado que estas actuaciones de reparación fueron en vano y por lo tanto, la intervención debe ser de mayor alcance,",
+      "modificado": "Está claro que esos arreglos no sirvieron de nada y que, por eso, hace falta una reparación más completa,"
+    }
+  ]
+}

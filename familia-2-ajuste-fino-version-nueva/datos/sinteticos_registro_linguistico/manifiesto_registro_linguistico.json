@@ -1,0 +1,82 @@
+{
+    "fuente": "datos\\informes_markdown\\esp\\Daniela\\Ejemplo-Informe-Dictamen-2.md",
+    "categoria": "registro_linguistico_coloquial",
+    "descripcion": "Transformación del registro formal y técnico a un lenguaje coloquial o informal.",
+    "documentos_generados": [
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_correcto.md",
+            "categoria": "correcto",
+            "fragmentos_modificados": []
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_fragmento_01.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_01"
+            ]
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_fragmento_02.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_02"
+            ]
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_fragmento_03.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_03"
+            ]
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_fragmento_04.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_04"
+            ]
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_fragmento_05.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_05"
+            ]
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_fragmento_06.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_06"
+            ]
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_fragmento_07.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_07"
+            ]
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_fragmento_08.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_08"
+            ]
+        },
+        {
+            "archivo": "Ejemplo-Informe-Dictamen-2__registro_coloquial_completo.md",
+            "categoria": "registro_linguistico_coloquial",
+            "fragmentos_modificados": [
+                "fragmento_01",
+                "fragmento_02",
+                "fragmento_03",
+                "fragmento_04",
+                "fragmento_05",
+                "fragmento_06",
+                "fragmento_07",
+                "fragmento_08"
+            ]
+        }
+    ]
+}
