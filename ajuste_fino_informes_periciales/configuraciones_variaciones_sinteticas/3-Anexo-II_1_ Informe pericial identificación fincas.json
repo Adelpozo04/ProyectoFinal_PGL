@@ -1,0 +1,29 @@
+{
+  "archivo_original": "3-Anexo-II_1_ Informe pericial identificación fincas.md",
+  "conclusion": {
+    "inicio": "7. Conclusiones",
+    "fin": "8. Anexos",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "7. Conclusiones",
+      "",
+      "- El resto matriz de la finca registral 1686 existe físicamente y puede identificarse sobre el terreno con los datos registrales disponibles.",
+      "- Las superficies registrales y catastrales coinciden plenamente, sin defectos de cabida ni discrepancias relevantes.",
+      "- Las construcciones colindantes no ocupan terrenos atribuibles a las fincas 1686 y 4440 y no consta posesión continuada sobre esos espacios.",
+      "- La información histórica, catastral y física confirma la delimitación del Proyecto de Reparcelación y descarta la subdivisión propuesta para la superficie privativa.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "7. Conclusiones",
+      "",
+      "- La documentación registral parece apuntar a un resto matriz de la finca 1686, aunque su ubicación material no queda establecida de forma concluyente.",
+      "- Las diferencias entre superficies registrales y catastrales parecen reducidas, pero su relevancia depende de la precisión de las fuentes y mediciones disponibles.",
+      "- La ocupación histórica de las zonas por construcciones colindantes podría ser compatible con la delimitación propuesta, aunque no permite por sí sola fijar la titularidad.",
+      "- La división en cinco parcelas se apoya en el análisis histórico y catastral, pero su ajuste definitivo requeriría contrastar los límites sobre el terreno.",
+      "",
+      ""
+    ]
+  }
+}

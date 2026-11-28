@@ -1,0 +1,145 @@
+{
+  "id": "ejemplo_sintetico_humedades",
+  "split": "ejemplo",
+  "entrada": {
+    "informe_markdown": "# Informe técnico pericial\n\n## 1. Objeto\nRevisar las humedades observadas en el sótano 2 de un edificio.\n\n## 2. Antecedentes\nSe realizó una única visita de inspección el 12/04/2022. El encargo solicita identificar las posibles causas y proponer una reparación.\n\n## 3. Inspección y hallazgos\nEn el almacén se observó humedad en el paramento hasta 1,50 m de altura. En el resto de las estancias la altura no superaba 0,60 m. También se observó tierra acumulada y una canaleta obstruida en la cámara bufa. No se hicieron mediciones instrumentales de humedad.\n\n## 4. Análisis técnico\nLa acumulación de tierra y la obstrucción de la canaleta podrían dificultar la evacuación del agua. La relación causal es una hipótesis; no se realizaron ensayos para confirmarla.\n\n## 5. Conclusiones\nLa humedad no superaba 0,60 m en ninguna estancia. La causa queda confirmada como entrada de agua por la cámara bufa. La inspección tuvo lugar el 18/05/2022.\n\n## 6. Propuesta de reparación\nSe propone limpiar la canaleta, retirar las tierras acumuladas, restituir los acabados afectados y comprobar el drenaje. Se estima un subtotal de 10.000 EUR, IVA (21 %) de 2.100 EUR y total de 14.100 EUR.\n\n## 7. Limitaciones\nNo se realizaron mediciones instrumentales ni ensayos para confirmar el origen del agua. El documento no aporta planos de detalle del drenaje.",
+    "secciones_requeridas": [
+      "1. Objeto",
+      "2. Antecedentes",
+      "3. Inspección y hallazgos",
+      "4. Análisis técnico",
+      "5. Conclusiones",
+      "6. Propuesta de reparación",
+      "7. Limitaciones"
+    ],
+    "secciones_opcionales": [
+      "8. Presupuesto",
+      "9. Viabilidad técnica y urbanística"
+    ]
+  },
+  "salida_esperada": {
+    "resumen": "El informe contiene todas las secciones requeridas, pero presenta alertas de coherencia en la altura de humedad, la fecha de inspección, el grado de certeza causal y la suma del presupuesto.",
+    "estructura": {
+      "estado": "correcto",
+      "secciones_requeridas": [
+        "1. Objeto",
+        "2. Antecedentes",
+        "3. Inspección y hallazgos",
+        "4. Análisis técnico",
+        "5. Conclusiones",
+        "6. Propuesta de reparación",
+        "7. Limitaciones"
+      ],
+      "secciones_encontradas": [
+        "1. Objeto",
+        "2. Antecedentes",
+        "3. Inspección y hallazgos",
+        "4. Análisis técnico",
+        "5. Conclusiones",
+        "6. Propuesta de reparación",
+        "7. Limitaciones"
+      ],
+      "secciones_opcionales": [
+        "8. Presupuesto",
+        "9. Viabilidad técnica y urbanística"
+      ],
+      "secciones_opcionales_presentes": [],
+      "secciones_faltantes": [],
+      "secciones_duplicadas": [],
+      "orden_correcto": true
+    },
+    "coherencia_interna": {
+      "estado": "problema_detectado",
+      "hallazgos": [
+        {
+          "tipo": "medida_incompatible",
+          "gravedad": "media",
+          "evidencias": [
+            {
+              "seccion": "3. Inspección y hallazgos",
+              "cita": "En el almacén se observó humedad en el paramento hasta 1,50 m de altura."
+            },
+            {
+              "seccion": "5. Conclusiones",
+              "cita": "La humedad no superaba 0,60 m en ninguna estancia."
+            }
+          ],
+          "explicacion": "La conclusión contradice la altura de 1,50 m documentada para el almacén."
+        },
+        {
+          "tipo": "fecha_incompatible",
+          "gravedad": "media",
+          "evidencias": [
+            {
+              "seccion": "2. Antecedentes",
+              "cita": "Se realizó una única visita de inspección el 12/04/2022."
+            },
+            {
+              "seccion": "5. Conclusiones",
+              "cita": "La inspección tuvo lugar el 18/05/2022."
+            }
+          ],
+          "explicacion": "El informe identifica fechas diferentes para la única visita."
+        }
+      ]
+    },
+    "trazabilidad": {
+      "estado": "problema_detectado",
+      "hallazgos": [
+        {
+          "gravedad": "media",
+          "afirmacion": "La causa queda confirmada como entrada de agua por la cámara bufa.",
+          "evidencia_o_limite": "El análisis califica la relación causal como hipótesis y declara que no hubo ensayos confirmatorios.",
+          "explicacion": "La conclusión no identifica evidencia adicional que permita pasar de hipótesis a causa confirmada."
+        }
+      ]
+    },
+    "observaciones_hipotesis": {
+      "estado": "problema_detectado",
+      "hallazgos": [
+        {
+          "gravedad": "media",
+          "cita": "La causa queda confirmada como entrada de agua por la cámara bufa.",
+          "explicacion": "Se presenta como confirmada una causa que el análisis describe como hipótesis no ensayada."
+        }
+      ]
+    },
+    "coherencia_hallazgos_conclusiones_reparaciones": {
+      "estado": "correcto",
+      "hallazgos": []
+    },
+    "cifras_unidades_presupuesto": {
+      "estado": "problema_detectado",
+      "hallazgos": [
+        {
+          "gravedad": "media",
+          "cita": "Se estima un subtotal de 10.000 EUR, IVA (21 %) de 2.100 EUR y total de 14.100 EUR.",
+          "explicacion": "10.000 + 2.100 = 12.100 EUR; el total indicado no coincide con la suma."
+        }
+      ]
+    },
+    "cronologia": {
+      "estado": "problema_detectado",
+      "hallazgos": [
+        {
+          "gravedad": "media",
+          "explicacion": "La fecha de la única visita no coincide entre antecedentes y conclusiones.",
+          "evidencias": [
+            "12/04/2022",
+            "18/05/2022"
+          ]
+        }
+      ]
+    },
+    "limitaciones_y_certeza": {
+      "estado": "problema_detectado",
+      "hallazgos": [
+        {
+          "gravedad": "media",
+          "explicacion": "El informe declara que no hubo ensayos confirmatorios, pero formula la causa como confirmada."
+        }
+      ]
+    }
+  },
+  "fuente_id": "demo_sintetica_humedades"
+}

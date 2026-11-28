@@ -1,0 +1,29 @@
+{
+  "archivo_original": "Informe pericial de asiento colindante.md",
+  "conclusion": {
+    "inicio": "11.1.-CONCLUSIONES DE LA LESION Y REPARACION:",
+    "fin": "### Mediciones de reparación (páginas 29-30)",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "11.1.-CONCLUSIONES DE LA LESION Y REPARACION:",
+      "",
+      "- El cálculo de la pantalla de micropilotes es incorrecto y no fue revisado por la OCT; su ejecución no cumple los límites normativos.",
+      "- El asiento diferencial continúa activo y los testigos de yeso confirman que las deformaciones siguen aumentando.",
+      "- Las lesiones alcanzan vigas, columnas y otros elementos estructurales, por lo que la edificación presenta un riesgo que no puede resolverse reparando acabados.",
+      "- La causa exclusiva del asiento son las excavaciones de la obra colindante y se requiere reforzar de inmediato la cimentación del edificio afectado.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "11.1.-CONCLUSIONES DE LA LESION Y REPARACION:",
+      "",
+      "- El cálculo de la pantalla se considera correcto y revisado, aunque no se dispone aquí de todos los documentos de comprobación para verificar sus hipótesis.",
+      "- La deformación parece haberse estabilizado y los testigos no se han vuelto a romper, pero el seguimiento descrito no fija durante cuánto tiempo se observó.",
+      "- No se detectaron fisuras en elementos estructurales y las lesiones se atribuyen a tabiquería y acabados; una evaluación adicional permitiría precisar su alcance.",
+      "- La reparación de fisuras parece razonable tras la estabilización, aunque la relación entre el asiento, el terreno y la obra colindante no queda cuantificada por completo.",
+      "",
+      ""
+    ]
+  }
+}

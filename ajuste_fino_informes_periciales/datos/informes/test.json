@@ -1,0 +1,62 @@
+[
+  {
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/informe-pericial__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/NT_Informe pericial sobre humedades__sin_modificar.md",
+    "evaluacion_conclusiones": "correcto",
+    "tipo": "original"
+  },
+  {
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/informe-pericial__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Informe pericial sobre humedades__conclusiones_incorrectas.md",
+    "evaluacion_conclusiones": "incorrecto",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/informe-pericial__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  },
+  {
+    "path": "sinteticos/NT_Informe pericial sobre humedades__conclusiones_indeterminadas.md",
+    "evaluacion_conclusiones": "no se puede determinar",
+    "tipo": "sintetico"
+  }
+]

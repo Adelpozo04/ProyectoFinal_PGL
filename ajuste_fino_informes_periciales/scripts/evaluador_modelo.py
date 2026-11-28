@@ -1,0 +1,73 @@
+import json
+
+import torch
+
+from scripts.cargador_informes import CargadorInformes
+
+
+class EvaluadorModelo:
+    """Ejecuta inferencias y valida las respuestas del modelo para un conjunto de informes."""
+
+    def __init__(
+        self,
+        modelo,
+        tokenizador,
+        constructor_prompt,
+        dispositivo: str,
+        max_tokens_salida: int = 12,
+    ):
+        self.modelo = modelo
+        self.tokenizador = tokenizador
+        self.constructor_prompt = constructor_prompt
+        self.dispositivo = dispositivo
+        self.max_tokens_salida = max_tokens_salida
+
+    def responder(
+        self,
+        informe_markdown: str,
+        prompt_engineering: bool = False,
+    ) -> tuple[str, dict | None, str | None]:
+        entrada = self.tokenizador.apply_chat_template(
+            self.constructor_prompt.mensajes(
+                informe_markdown,
+                prompt_engineering=prompt_engineering,
+            ),
+            add_generation_prompt=True,
+            return_tensors='pt',
+            return_dict=True,
+        ).to(self.dispositivo)
+        with torch.inference_mode():
+            salida = self.modelo.generate(
+                **entrada,
+                max_new_tokens=self.max_tokens_salida,
+                do_sample=False,
+                pad_token_id=self.tokenizador.pad_token_id,
+            )
+        texto = self.tokenizador.decode(
+            salida[0][entrada['input_ids'].shape[1]:],
+            skip_special_tokens=True,
+        ).strip()
+        try:
+            return texto, self.constructor_prompt.parsear(texto), None
+        except (json.JSONDecodeError, TypeError, ValueError) as error:
+            return texto, None, str(error)
+
+    def evaluar_conjunto(
+        self,
+        casos: list[dict],
+        prompt_engineering: bool = False,
+    ) -> list[dict]:
+        resultados = []
+        for caso in casos:
+            texto, evaluacion, error = self.responder(
+                caso['markdown'],
+                prompt_engineering=prompt_engineering,
+            )
+            resultados.append({
+                'id': caso['path'],
+                'esperada': caso['salida'][CargadorInformes.CLAVE_EVALUACION],
+                'texto': texto,
+                'evaluacion': evaluacion,
+                'error': error,
+            })
+        return resultados

@@ -1,0 +1,29 @@
+{
+  "archivo_original": "Informe pericial San Sebastian.md",
+  "conclusion": {
+    "inicio": "## 8. CONCLUSIONES Y PROPUESTA DE SOLUCIÓN",
+    "fin": "## 9. VALORACIÓN ECONÓMICA",
+    "categoria_original": "correcto",
+    "correcta": "",
+    "incorrecta": [
+      "## 8. CONCLUSIONES Y PROPUESTA DE SOLUCIÓN",
+      "",
+      "- El sistema de fachada ejecutado es adecuado y no presenta defectos de proyecto ni de ejecución que expliquen las entradas de agua.",
+      "- Las pruebas realizadas acreditan que los remates de ventanas y las juntas de plaquetas son estancos y que no existe deterioro de armaduras.",
+      "- No es necesario demoler ni reconstruir la fachada; las reparaciones puntuales descritas no están justificadas por las patologías observadas.",
+      "- No se requiere reparar los daños interiores ni actuar a corto plazo, y el presupuesto de 173.465,43 euros no corresponde a trabajos necesarios.",
+      "",
+      ""
+    ],
+    "indeterminada": [
+      "## 8. CONCLUSIONES Y PROPUESTA DE SOLUCIÓN",
+      "",
+      "- Las entradas de agua podrían relacionarse con los remates de fachada y ventanas, aunque el peso de cada defecto en las patologías no está cuantificado.",
+      "- Las pruebas de estanqueidad señalan fallos en puntos concretos, pero no permiten por sí solas establecer el comportamiento de toda la fachada.",
+      "- La demolición y reconstrucción del sistema se plantea como solución, si bien la alternativa más adecuada dependería de comprobaciones técnicas y de las condiciones de la obra.",
+      "- El presupuesto estimado asciende a 173.465,43 euros, aunque el coste total podría cambiar al precisar honorarios, licencias y alcance definitivo.",
+      "",
+      ""
+    ]
+  }
+}
