@@ -1,0 +1,81 @@
+[build-system]
+requires = [
+  "setuptools>=75.3.3",
+  "wheel>=0.45.1",
+  "setuptools-git-versioning>=2.0",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ajuste-fino-informes-periciales"
+description = "Evaluacion y ajuste LoRA/QLoRA de conclusiones en informes periciales."
+authors = [{ name = "mcruzlo" }]
+requires-python = ">=3.10,<3.13"
+dynamic = ["version"]
+dependencies = [
+  # --- Build and configuration ---
+  "python-dotenv>=1.0.1",
+  "pydantic>=2.0.0,<3.0.0",
+  "pydantic-settings>=2.1.0,<3.0.0",
+  "PyYAML>=6.0,<7.0",
+
+  # --- Model loading and fine-tuning ---
+  "accelerate>=1.2.0,<2.0.0",
+  "bitsandbytes>=0.45.0,<1.0.0",
+  "peft>=0.14.0,<1.0.0",
+  "torch>=2.5.0,<3.0.0",
+  "transformers>=4.47.0,<6.0.0",
+
+  # --- Evaluation ---
+  "scikit-learn>=1.5.0,<2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0,<9.0.0",
+  "pytest-cov>=4.0.0",
+  "pytest-mock>=3.12.0",
+  "black>=24.0.0",
+  "isort>=5.13.0",
+  "mypy>=1.10.0",
+]
+
+[project.scripts]
+train-lora = "ajuste_fino_informes_periciales.train:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ajuste_fino_informes_periciales*"]
+
+[tool.setuptools-git-versioning]
+enabled = true
+version_file = "VERSION.txt"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+markers = [
+  "unit: Unit tests",
+  "integration: Integration tests",
+  "slow: Slow tests",
+]
