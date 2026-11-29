@@ -1,0 +1,24 @@
+## Formato que siguen los JSON
+
+- path: ruta relativa en la que se encuentra el informe que sirve como dato de entrada
+- evaluacion_conclusiones: salida que debe predecir el modelo. Marca el estado del documento respecto a las conclusiones
+    - correcto: valor que indica que todo esta bien
+    - incorrecto: valor que indica que hay algun problema en las conclusiones
+    - no se puede determinar: valor que indica que por falta de información no se puede determinar si hay un fallo o no
+- evaluacion_fechas: salida que debe predecir el modelo. Marca el estado de las fechas en el documento
+    - correcto: valor que indica que las fechas son coherentes entre si
+    - incorrecto: valor que indica que hay alguna fecha que se aleja de lo discutido
+    - no se puede determinar: valor que indica que por ambiguedad en los datos temporales no se puede saber si las fechas son coherentes o no
+    - no hay fechas: valor que indica que no hay registros temporales en el informe
+- evaluacion_indices: salida que debe predecir el modelo. Marca si el orden de los indices es coherente en el documento
+    - correcto: valor que indica que el orden de los indices tiene sentido.
+    - incorrecto: valor que indica que algun indice o cierta información del documento esta adelantada o atrasada, rompiendo la coherencia de este
+- evaluacion_tono: salida que debe predecir el modelo.---
+    - correcto:---
+    - incorrecto:---
+    - no se puede determinar:---
+- evaluacion_antecedentes: salida que debe predecir el modelo.---
+    - correcto:---
+    - incorrecto:---
+    - no se puede determinar:---
+- tipo: indica si el informe de la ruta es original o si por el contrario esta creado por nosotros

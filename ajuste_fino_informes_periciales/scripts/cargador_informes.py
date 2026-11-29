@@ -9,18 +9,34 @@ class CargadorInformes:
     """Prepara los datasets de informes y los carga como casos listos para evaluar.
     """
     # indicador de lo que estamos evaluando
+    # TODO HACER QUE SEA UN SET
     DIMENSION_ACTUAL = 'coherencia_conclusiones'
 
     # clave en los json de entrenamiento y test
+    # TODO HACER QUE SEA UN SET
     CLAVE_EVALUACION = 'evaluacion_conclusiones'
     VALORES_PERMITIDOS = set(generador_informes.CATEGORIAS_CONCLUSION)
 
     def __init__(self, ruta_dataset: Path):
-        """Inicializa las rutas del dataset y de sus manifiestos."""
+        """Inicializa las rutas del dataset y de sus manifiestos.
+
+        Parámetros:
+            ruta_dataset: ruta sobre la que se almacenaran los distintos informes que se generen
+        """
+
+        #Primero transformamos una ruta relativa a absoluta y la almacenamos como variable de la clase
         self.ruta_dataset = ruta_dataset.resolve()
+
+        #Obtenemos la raiz del proyecto mediante navegacion sobre la ruta en la que se encuentra, basicamente asumimos que la raiz del
+        # proyecto esta en dos directorios anteriores al que nos encontramos
+        #TODO Cambiar esta navegacion de rutas por una ruta fija sobre la que basarse ya que esto es muy sensible a cambios
         raiz_proyecto = Path(__file__).resolve().parents[1]
+
+        #Obtenemos el directorio donde estan los distintos cambios que queremos aplicar a nuestros informes para obtener los sinteticos
         self.ruta_configuraciones = raiz_proyecto / 'configuraciones_variaciones_sinteticas'
+        #Obtenemos el archivo con los informes de entrenamiento
         self.ruta_entrenamiento = self.ruta_dataset / 'entrenamiento.json'
+        #Obtenemos el archivo con los informes de testeo
         self.ruta_test = self.ruta_dataset / 'test.json'
 
     def preparar(self) -> dict[str, list[dict]]:
