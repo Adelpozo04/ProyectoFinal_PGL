@@ -19,11 +19,18 @@ class PromptTemplate(BaseModel):
 
 
 class ConstructorPrompt:
-    """Construye prompts a partir de plantillas YAML y valida la salida JSON."""
+    """Construye prompts a partir de plantillas YAML y valida la salida JSON.
 
+    TODO: al incorporar nuevas dimensiones, parametrizar la clave, los criterios
+    y el formato de salida para cada una de ellas.
+    """
+
+    #TODO cambiar esto para que sea capaz de recoger todas las secciones a examinar
+    # Clave y valores permitidos del contrato de evaluación actual.
     clave_evaluacion = CargadorInformes.CLAVE_EVALUACION
     valores_permitidos = CargadorInformes.VALORES_PERMITIDOS
 
+    #Directivas que tiene el modelo a la hora de predecir un resultado en especifico
     criterio = {
         'dimension': 'coherencia_conclusiones',
         'elemento_evaluado': 'conclusiones',
@@ -39,6 +46,7 @@ class ConstructorPrompt:
         ],
     }
 
+    #Safeguard que debe respetar el modelo para el formato de la salida
     formato_salida = {
         'tipo': 'JSON',
         'claves_permitidas': [clave_evaluacion],
@@ -52,6 +60,8 @@ class ConstructorPrompt:
         ruta_prompts: Path | None = None,
         clave_prompt: str | None = None,
     ):
+        """Inicializa la fuente YAML y valida la entrada seleccionada."""
+        # Settings aporta la ruta por defecto, pero puede sustituirse en usos o pruebas concretas.
         self.ruta_prompts = ruta_prompts or settings.prompts_dir / settings.prompts_file
         self.clave_prompt = clave_prompt or settings.prompt_key
         self.plantilla = self._cargar_plantilla()
@@ -62,6 +72,7 @@ class ConstructorPrompt:
         )
 
     def _cargar_plantilla(self) -> PromptTemplate:
+        """Carga el catálogo YAML y valida los mensajes de la clave seleccionada."""
         if not self.ruta_prompts.is_file():
             raise FileNotFoundError(f'No existe el archivo de prompts: {self.ruta_prompts}')
         contenido = yaml.safe_load(self.ruta_prompts.read_text(encoding='utf-8-sig'))
@@ -72,6 +83,15 @@ class ConstructorPrompt:
         return PromptTemplate.model_validate(contenido[self.clave_prompt])
 
     def construir_solicitud(self, informe_markdown: str) -> dict:
+        """Metodo encargado de configurar la solucitud haciendo uso de los distintos prompts declarados por los desarrolladores
+                                
+        Parámetros:
+            informe_markdown: string que almacena todo el texto en formato md del informe que se va a evaluar
+
+        Devuelve:
+            Diccionario con las directrices y safeguards que debe cumplir el modelo junto al informe que usa de dato de entrada
+        """
+
         if not isinstance(informe_markdown, str) or not informe_markdown.strip():
             raise ValueError('El informe pericial debe contener texto no vacío.')
         return {
@@ -81,6 +101,7 @@ class ConstructorPrompt:
         }
 
     def _variables_plantilla(self, informe_markdown: str) -> dict[str, str]:
+        """Serializa los datos que reemplazan los placeholders de la plantilla YAML."""
         solicitud = self.construir_solicitud(informe_markdown)
         return {
             'criterio': json.dumps(solicitud['criterio'], ensure_ascii=False, indent=2),
@@ -92,23 +113,37 @@ class ConstructorPrompt:
         }
 
     def mensajes(self, informe_markdown: str, prompt_engineering: bool = False) -> list[dict]:
+        """Metodo encargado de establecer los mensajes que tiene el sistema de base y el mensaje/peticion que recibe del usuario
+                                        
+        Parámetros:
+            informe_markdown: string que almacena todo el texto en formato md del informe que se va a evaluar
+            prompt_engineering: bool que indica si queremos hacer uso del texto de configuracion del sistema
+
+        Devuelve:
+            Lista con dos diccionarios, el del sistema con sus directrices y el de la peticion del usuario con su informacion y peticiones
+        """
+        #Texto base que tiene el sistema
         logger.debug(
             'Renderizando prompt YAML',
             prompt_engineering=prompt_engineering,
             clave=self.clave_prompt,
         )
+        # Se preparan los valores que sustituyen los placeholders definidos en el YAML.
         variables = self._variables_plantilla(informe_markdown)
         try:
             sistema = self.plantilla.system_message.format(**variables)
             usuario = self.plantilla.user_message_template.format(**variables)
         except KeyError as error:
             raise ValueError(f'Placeholder no admitido en la plantilla: {error.args[0]}') from error
+        
+        #Se devuelve el mensaje del sistema y del usuario formateadas
         return [
             {'role': 'system', 'content': sistema},
             {'role': 'user', 'content': usuario},
         ]
 
     def parsear(self, texto: str) -> dict:
+        """Valida que la salida del modelo sea JSON con la clave y valor permitidos."""
         limpio = texto.strip()
         if limpio.startswith('```'):
             lineas = limpio.splitlines()

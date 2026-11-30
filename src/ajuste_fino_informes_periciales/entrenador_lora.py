@@ -10,7 +10,7 @@ from .utils.logger import logger
 
 
 class EntrenadorLoRA:
-    """Prepara y entrena un adaptador LoRA con ejemplos de informes periciales."""
+    """Prepara y entrena un adaptador LoRA/QLoRA sobre informes periciales."""
 
     def __init__(
         self,
@@ -26,6 +26,22 @@ class EntrenadorLoRA:
         lora_dropout: float = 0.0,
         offload_activaciones: bool = False,
     ):
+        """Inicializa el entrenamiento sobre un modelo y tokenizador ya cargados.
+
+        Parámetros:
+            modelo_base: modelo que queremos adaptar a nuestros objetivos
+            tokenizador: convertidor de los datos a un formato que el modelo puede procesar
+            constructor_prompt: encargado de construir los mensajes que seran pasados al modelo
+            dispositivo: indicativo de donde se ejecutara el modelo, pudiendo ser GPU o CPU
+            epocas: numero de veces que se recorrera el conjunto de datos para entrenar al modelo
+            ritmo_aprendizaje: la velocidad a la que se actualizan los parametros durante el aprendizaje
+            max_tokens_prompt: maximo de tokens permitidos en el mensaje que se le envie al modelo
+            lora_rank: rango del adaptador LoRA.
+            lora_alpha: factor de escala del adaptador.
+            lora_dropout: abandono aplicado por LoRA.
+            offload_activaciones: guarda activaciones de GPU en CPU/RAM.
+        """
+        # Convertimos las variables recibidas en estado propio del entrenador.
         self.modelo_base = modelo_base
         self.tokenizador = tokenizador
         self.constructor_prompt = constructor_prompt
@@ -37,14 +53,25 @@ class EntrenadorLoRA:
         self.lora_alpha = lora_alpha
         self.lora_dropout = lora_dropout
         self.offload_activaciones = offload_activaciones
+
+        #Creamos nuestro modelo especializado en el problema concreto
+        # `_crear_modelo` aplica LoRA; si el modelo base está cuantizado, el resultado es QLoRA.
         self.modelo = self._crear_modelo()
+
+        # Activamos checkpointing para reducir la memoria usada durante el retroceso.
         self.modelo.gradient_checkpointing_enable(
             gradient_checkpointing_kwargs={'use_reentrant': False}
         )
+        # La caché de generación se desactiva durante el entrenamiento con gradientes.
         self.modelo.config.use_cache = False
+
+        #Cargamos el optimizador que vayamos a utilizar en el entrenamiento
+        # El optimizador solo recibe los parámetros LoRA entrenables.
         self.optimizador = self._crear_optimizador()
 
     def _crear_optimizador(self):
+        """Crea el optimizador AdamW sobre los parámetros entrenables."""
+        #En nuestro caso vamos a hacer uso del optimizador Adam al cargarlo de la libreria de pytorch
         return torch.optim.AdamW(
             [parametro for parametro in self.modelo.parameters() if parametro.requires_grad],
             lr=self.ritmo_aprendizaje,
@@ -52,12 +79,16 @@ class EntrenadorLoRA:
         )
 
     def _crear_modelo(self):
+        """Aplica LoRA o, sobre un modelo cuantizado, QLoRA."""
         modelo_base = self.modelo_base
+        # Un modelo cuantizado requiere activar gradientes sobre embeddings y checkpointing.
         if getattr(modelo_base, 'is_quantized', False):
             modelo_base = prepare_model_for_kbit_training(
                 modelo_base,
                 use_gradient_checkpointing=True,
             )
+        #Parametrizacion del entrenador LoRA que vamos a utilizar
+        # se considera QLoRA únicamente cuando el modelo base está cuantizado.
         configuracion = LoraConfig(
             r=self.lora_rank,
             lora_alpha=self.lora_alpha,
@@ -66,17 +97,38 @@ class EntrenadorLoRA:
             task_type='CAUSAL_LM',
         )
         self.modelo_base = modelo_base
+
+        #Devolucion del modelo especificado en la inicializacion junto con la configuracion de entrenador LoRA realizada
         return get_peft_model(modelo_base, configuracion)
 
+
+    #TODO es posible que al tener que cambiar el formato de la salida en caso haya que cambiar tambien parte de la funcion
     def _objetivo(self, caso: dict) -> torch.Tensor:
+        """Tokeniza la salida JSON esperada para un caso de entrenamiento."""
+
+        #Convertimos la salida del caso en texto json para despues tokenizar dicho texto y 
+        # devolver por tanto el conjunto de identificadores de dichos tokens
         return self.tokenizador(
             json.dumps(caso['salida'], ensure_ascii=False, separators=(',', ':')),
             return_tensors='pt',
             add_special_tokens=False,
-        )['input_ids'][0]
+        )['input_ids'][0] #Ponemos 0 ya que el tokenizador devuelve en [1] el tamanyo del lote
 
     def _prompt_tokens(self, informe_markdown: str) -> torch.Tensor:
+        """Metodo encargado de tokenizar las llamadas al sistema y al usuario del informe en especifico
+                
+        Parámetros:
+            informe_markdown: texto del informe en formato markdown
+
+        Devuelve:
+            Tensor de pytorch con el conjunto de identificadores del texto del informe tokenizado
+        """
+
+        #Tokenizamos el texto de del sistema y del usuario junto al texto del informe.
+        #apply_chat_template nos permite seguir el formato de chat del modelo en especifico, usando los caracteres 
+        # especiales propios para referirse a sistema y usuario
         return self.tokenizador.apply_chat_template(
+            # mensajes construye los roles system y user del modelo.
             self.constructor_prompt.mensajes(informe_markdown),
             add_generation_prompt=True,
             return_tensors='pt',
@@ -84,6 +136,8 @@ class EntrenadorLoRA:
         )['input_ids'][0]
 
     def _fragmento_tokens(self, tokens_informe: list[int], presupuesto: int) -> str:
+        """Conserva principio y final del informe dentro del presupuesto disponible.
+        El porcentaje es 60% del inicio y 40% del final"""
         presupuesto = max(0, presupuesto)
         if len(tokens_informe) <= presupuesto:
             return self.tokenizador.decode(tokens_informe, skip_special_tokens=True).strip()
@@ -99,6 +153,7 @@ class EntrenadorLoRA:
         ).strip()
 
     def _compactar_informe(self, informe_markdown: str, caso: dict) -> str:
+        """Reduce el informe hasta que prompt, objetivo y EOS caben en el límite."""
         tokens_informe = self.tokenizador(
             informe_markdown,
             add_special_tokens=False,
@@ -119,6 +174,7 @@ class EntrenadorLoRA:
         return fragmento
 
     def ejemplo_entrenamiento(self, caso: dict) -> tuple[torch.Tensor, torch.Tensor]:
+        """Construye tokens y etiquetas supervisadas para un caso concreto."""
         if caso.get('dimension') != self.constructor_prompt.criterio['dimension']:
             raise ValueError(
                 f'La dimensión de {caso["informe"]!r} no coincide con la solicitada.'
@@ -142,6 +198,7 @@ class EntrenadorLoRA:
                 f'{caso["informe"]}: {tokens.numel()} tokens superan '
                 f'el máximo {self.max_tokens_prompt}.'
             )
+        # El prompt no contribuye a la pérdida; solo se aprende la salida JSON y EOS.
         etiquetas = tokens.clone()
         etiquetas[:prompt.numel()] = -100
         return tokens, etiquetas
@@ -153,6 +210,7 @@ class EntrenadorLoRA:
         return any(indicador in mensaje for indicador in indicadores)
 
     def _pasar_a_cpu(self) -> None:
+        """Traslada el entrenamiento a CPU cuando CUDA informa un fallo recuperable."""
         logger.warning('La operación no cabe en CUDA; continuando en RAM/CPU')
         self.modelo.to('cpu', dtype=torch.float32)
         self.dispositivo = 'cpu'
@@ -161,10 +219,12 @@ class EntrenadorLoRA:
             torch.cuda.empty_cache()
 
     def _paso(self, tokens: torch.Tensor, etiquetas: torch.Tensor) -> torch.Tensor:
+        """Ejecuta forward, calcula pérdida, backward y un paso del optimizador."""
         tokens = tokens.to(self.dispositivo)
         etiquetas = etiquetas.to(self.dispositivo)
         usar_autocast = self.dispositivo == 'cuda'
         tipo_autocast = next(self.modelo.parameters()).dtype
+        # Optimización de memoria común a LoRA/QLoRA, no parte del algoritmo QLoRA en sí.
         if self.offload_activaciones and self.dispositivo == 'cuda':
             contexto = torch.autograd.graph.save_on_cpu(pin_memory=True)
         else:
@@ -195,6 +255,7 @@ class EntrenadorLoRA:
         return f'{horas:02d}:{minutos:02d}:{segundos:02d}'
 
     def entrenar(self, casos: list[dict]):
+        """Entrena durante las épocas configuradas y devuelve el modelo PEFT."""
         if not casos:
             raise ValueError('No hay casos para entrenar LoRA.')
         if torch.cuda.is_available():

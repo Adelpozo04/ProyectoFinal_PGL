@@ -68,6 +68,8 @@ class EvaluadorModelo:
                 caso['markdown'],
                 prompt_engineering=prompt_engineering,
             )
+            #TODO esto actualmente solo se aplica a la clave de conclusion, habra que refactorizarlo para cuando se anyadan el 
+            # resto de secciones
             resultados.append({
                 'id': caso['path'],
                 'esperada': caso['salida'][CargadorInformes.CLAVE_EVALUACION],
