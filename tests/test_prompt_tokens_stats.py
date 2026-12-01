@@ -135,6 +135,6 @@ class PromptTokensStatsTest(unittest.TestCase):
             salida.getvalue(),
         )
 
-
+#Se ejecutan todos los test de la clase recien creada
 if __name__ == '__main__':
     unittest.main()
