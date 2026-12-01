@@ -135,32 +135,17 @@ class EntrenadorLoRA:
             return_dict=True,
         )['input_ids'][0]
 
-    #TODO la proporcion de inicio y fin deberia poder ser parametrizable como variable de entrada
     def _fragmento_tokens(self, tokens_informe: list[int], presupuesto: int) -> str:
-        """Metodo encargado de decodificar un fragmento de texto en especifico, devolviendo una cantidad fija de 
-        tokens de dicho fragmento y omitiendo la otra parte de estos
-                        
-        Parámetros:
-            tokens_informe: identificadores de los tokens del informe completo
-            presupuesto: cantidad de tokens que queremos mantener en un fragmento
-
-        Devuelve:
-            Fragmento inicial y final decodificado del texto en especifico.
-        """
-        #Nos aseguramos que el presupuesto es un numero positivo
+        """Conserva principio y final del informe dentro del presupuesto disponible.
+        El porcentaje es 60% del inicio y 40% del final"""
         presupuesto = max(0, presupuesto)
-
-        #Si el numero de tokens del informe es menor a nuestro limite devolvemos todo el texto decodificado
         if len(tokens_informe) <= presupuesto:
             return self.tokenizador.decode(tokens_informe, skip_special_tokens=True).strip()
 
-        #Por el contrario si es mayor, tomamos una porcion del inicio y del final que cumpla el limite de tokens
         tokens_inicio = int(presupuesto * 0.6)
         tokens_final = presupuesto - tokens_inicio
         inicio = tokens_informe[:tokens_inicio]
         final = tokens_informe[-tokens_final:] if tokens_final else []
-
-        #Para despues devolver dicha seccion descodificada y omitir la parte central
         return (
             self.tokenizador.decode(inicio, skip_special_tokens=True)
             + '\n\n[... contenido intermedio omitido ...]\n\n'
@@ -168,141 +153,68 @@ class EntrenadorLoRA:
         ).strip()
 
     def _compactar_informe(self, informe_markdown: str, caso: dict) -> str:
-        """Metodo encargado de reducir el texto del informe hasta que no se pase del limiote de tokens al combinarlo con los tokens de la
-        salida esperada y el prompt que le enviamos al modelo 
-                        
-        Parámetros:
-            informe_markdown: texto del informe en formato markdown
-            caso: diccionario que contiene la informacion de entrada que recibe el modelo sobre un informe pericial especifico
-
-        Devuelve:
-            fragmento reducido del informe pericial.
-        """
-
-        #Primero se sacan los tokens del texto del informe en formato markdown
+        """Reduce el informe hasta que prompt, objetivo y EOS caben en el límite."""
         tokens_informe = self.tokenizador(
             informe_markdown,
             add_special_tokens=False,
         )['input_ids']
-
-        #Obtenemos el numero de tokens que ocupa la salida esperada
         tokens_objetivo = self._objetivo(caso).numel()
-
-        #Sacamos el numero de tokens que ocupa las directivas prompt que se envian al modelo + el numero de tokens de la salida esperada
         tokens_estructura = self._prompt_tokens('[INFORME]').numel() + tokens_objetivo + 1
-
-        #Una vez que tomamos la informacion vital se calcula cuantos tokens nos quedan del maximo especificado para rellenar
         presupuesto_informe = max(0, self.max_tokens_prompt - tokens_estructura)
-
-        #Sacamos un fragmento que ocupe el numero de tokens que aun nos quede por usar hasta llegar al maximo
         fragmento = self._fragmento_tokens(tokens_informe, presupuesto_informe)
 
-        #Se comprueba que el prompt tokens sobre el fragmento mas los tokens objetivo no superen el numero maximo de tokens, en caso de 
-        # hacerlo se ira reduciendo el texto del informe en un 10% cada vez
         while (
-            #Se suma 1 ya que hay que contar con el token de End of Sequence
             self._prompt_tokens(fragmento).numel() + tokens_objetivo + 1
             > self.max_tokens_prompt
         ):
-            #TODO, habria que hacer parametrizable o por lo menos colocarlo arriba claramente tanto la reduccion que se hace por cada 
-            # vuelta como el margen que dejamos, es decir, el 0.9 y el -8
             presupuesto_informe = max(0, int(presupuesto_informe * 0.9) - 8)
             fragmento = self._fragmento_tokens(tokens_informe, presupuesto_informe)
             if presupuesto_informe == 0:
                 raise ValueError('El prompt del sistema no deja espacio para el informe.')
-
-        #Se devuelve el fragmento final que haya quedado del texto del informe
         return fragmento
 
     def ejemplo_entrenamiento(self, caso: dict) -> tuple[torch.Tensor, torch.Tensor]:
-        """Metodo encargado preparar un ejemplo para que el modelo pueda entrenar sobre el
-                        
-        Parámetros:
-            caso: diccionario que contiene la informacion de entrada que recibe el modelo sobre un informe pericial especifico
-
-        Devuelve:
-            Devolvemos el tensor con toda la informacion y las etiquetas para el calculo de la perdida.
-        """
-        #Primero nos aseguramos que la dimension del caso corresponde con la que puede manejar el constructor del prompt
+        """Construye tokens y etiquetas supervisadas para un caso concreto."""
         if caso.get('dimension') != self.constructor_prompt.criterio['dimension']:
             raise ValueError(
                 f'La dimensión de {caso["informe"]!r} no coincide con la solicitada.'
             )
 
-        #Primero se compacta el informe para que no supere el limite de tokens
         informe_compactado = self._compactar_informe(caso['markdown'], caso)
-
         logger.debug(
             'Informe compacto preparado',
             longitud=len(informe_compactado),
             inicio=informe_compactado[:50],
         )
-
-        print(f"informe: {len(informe_compactado)} {informe_compactado[:50]}")
-
-        #Despues se saca los datos de entrada que recibira el modelo
         prompt = self._prompt_tokens(informe_compactado)
-
-        #Despues generamos los datos de salida que debe predecir el modelo y sobre los que aprendera
         objetivo = self._objetivo(caso)
-
-        #Concatenamos multiples tensores en uno solo, teniendo este los identificadores de los tokens de los datos de 
-        # entrada, la salida esperada y un token que marca el final de la informacion (el EOS "End Of Sequence")
         tokens = torch.cat([
             prompt,
             objetivo,
             torch.tensor([self.tokenizador.eos_token_id]),
         ])
-
-        #Comprobamos que nuestro tensor no supere el maximo tamanyo de tokens que permitimos
         if tokens.numel() > self.max_tokens_prompt:
             raise ValueError(
                 f'{caso["informe"]}: {tokens.numel()} tokens superan '
                 f'el máximo {self.max_tokens_prompt}.'
             )
-
         # El prompt no contribuye a la pérdida; solo se aprende la salida JSON y EOS.
-        #Clonamos los tokens del tensor debido a que buscamos aislar las etiquetas para usar solo la salida para el calculo de la perdida
         etiquetas = tokens.clone()
-
-        #Por ello toda seccion que no pertenezca a la salida esperada, o lo que es lo mismo, toda seccion de entrada se e da el valor -100
-        # para que esta sea ignorada
         etiquetas[:prompt.numel()] = -100
-
-        #Devolvemos por tanto el tensor con toda la informacion y las etiquetas para el calculo de la perdida.
         return tokens, etiquetas
 
     @staticmethod
     def _es_error_cuda(error: RuntimeError) -> bool:
-        """Metodo encargado detectar errores probocados por el limite de memoria de la cuda
-                                
-        Parámetros:
-            error: error detectado
-
-        Devuelve:
-            Devolvemos si en efecto se debe al limite de la cuda o no.
-        """
-
-        #Sacamos el texto de error que hemos detectado
         mensaje = str(error).casefold()
-
-        #Comprobamos palabras clave del mensaje para comprobar si el error en efecto es del cuda
         indicadores = ('out of memory', 'cudaerror', 'cuda error', 'cudart')
-
-        #Devolvemos true si en efecto se ha encontrado alguno de los indicadores especificados
         return any(indicador in mensaje for indicador in indicadores)
 
     def _pasar_a_cpu(self) -> None:
-        """Metodo encargado cambiar la ejecucion del modelo por cpu debido a un llenado de la cache de cuda"""
-        logger.warning('La operación no cabe en CUDA; continuando en RAM/CPU')   
-        
-        print('La operación no cabe en CUDA; continuando en RAM/CPU.')
-        #Cambio de ejecucion a cpu
+        """Traslada el entrenamiento a CPU cuando CUDA informa un fallo recuperable."""
+        logger.warning('La operación no cabe en CUDA; continuando en RAM/CPU')
         self.modelo.to('cpu', dtype=torch.float32)
         self.dispositivo = 'cpu'
         self.optimizador = self._crear_optimizador()
-
-        #Vaciamos la cache
         if torch.cuda.is_available():
             torch.cuda.empty_cache()
 
@@ -353,10 +265,10 @@ class EntrenadorLoRA:
         nombre_modelo = self.modelo_base.config._name_or_path
         logger.info(f'Modelo en entrenamiento: {nombre_modelo}')
         logger.info(
-            'Configuración de entrenamiento',
+            'Configuración de entrenamiento (InputConfig + ajustes LoRA)',
             modelo=nombre_modelo,
             dispositivo=self.dispositivo,
-            epocas=self.epocas,
+            epochs=self.epocas,
             learning_rate=getattr(self, 'ritmo_aprendizaje', None),
             lora_rank=getattr(self, 'lora_rank', None),
             lora_alpha=getattr(self, 'lora_alpha', None),

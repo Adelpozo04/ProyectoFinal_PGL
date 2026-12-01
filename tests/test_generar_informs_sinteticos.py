@@ -177,6 +177,6 @@ class LimpiarDatosTest(unittest.TestCase):
             self.assertFalse((ruta_dataset / 'test.json').exists())
             self.assertTrue((ruta_originales / 'fuente.md').is_file())
 
-#Se ejecutan todos los test de la clase recien creada
+
 if __name__ == '__main__':
     unittest.main()

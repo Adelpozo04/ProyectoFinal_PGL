@@ -28,10 +28,6 @@ class Settings(BaseSettings):
         validation_alias='MODEL_NAME',
     )
     memory_mode: MemoryMode = Field(default='auto', validation_alias='MEMORY_MODE')
-    output_tokens: int = Field(default=48, ge=1, validation_alias='OUTPUT_TOKENS')
-    model_temperature: float = Field(
-        default=0.0, ge=0, le=2, validation_alias='MODEL_TEMPERATURE'
-    )
     prompt_tokens_desired: int = Field(
         default=10000, ge=1, validation_alias='PROMPT_TOKENS_DESIRED'
     )
@@ -46,18 +42,6 @@ class Settings(BaseSettings):
     )
     vram_reserve_bytes: float = Field(
         default=500000000, ge=0, validation_alias='VRAM_RESERVE_BYTES'
-    )
-    offload_activations: bool = Field(
-        default=True, validation_alias='OFFLOAD_ACTIVATIONS'
-    )
-    epochs: int = Field(default=2, ge=1, validation_alias='LORA_EPOCHS')
-    learning_rate: float = Field(
-        default=0.0001, gt=0, validation_alias='LORA_LEARNING_RATE'
-    )
-    lora_rank: int = Field(default=8, ge=1, validation_alias='LORA_RANK')
-    lora_alpha: int = Field(default=16, ge=1, validation_alias='LORA_ALPHA')
-    lora_dropout: float = Field(
-        default=0.0, ge=0, le=1, validation_alias='LORA_DROPOUT'
     )
     dataset_dir: Path = Field(
         default=Path('datos/informes'),
@@ -80,6 +64,7 @@ class Settings(BaseSettings):
         min_length=1,
         validation_alias='PROMPTS_FILE',
     )
+
     prompt_key: str = Field(
         default='conclusion_evaluation',
         min_length=1,
@@ -94,18 +79,10 @@ class Settings(BaseSettings):
         validation_alias='HF_HOME',
     )
     hf_token: str | None = Field(default=None, validation_alias='HF_TOKEN')
-    regenerate_synthetic_data: bool = Field(
-        default=True, validation_alias='REGENERATE_SYNTHETIC_DATA'
-    )
-    evaluate_base: bool = Field(default=True, validation_alias='EVALUATE_BASE')
-    train_lora: bool = Field(default=True, validation_alias='TRAIN_LORA')
-    evaluate_lora: bool = Field(default=True, validation_alias='EVALUATE_LORA')
-    show_confusion_matrices: bool = Field(
-        default=False, validation_alias='SHOW_CONFUSION_MATRICES'
-    )
     log_level: Literal['DEBUG', 'INFO', 'WARNING', 'ERROR'] = Field(
         default='DEBUG', validation_alias='LOG_LEVEL'
     )
+    default_config_file: Path = Field(validation_alias='DEFAULT_CONFIG_FILE')
 
     model_config = SettingsConfigDict(
         env_file='.env',
@@ -143,6 +120,7 @@ class Settings(BaseSettings):
             'original_reports_dir',
             'prompts_dir',
             'adapter_dir',
+            'default_config_file',
         ):
             object.__setattr__(self, campo, self._resolver_ruta(getattr(self, campo)))
         if self.hf_home is not None:

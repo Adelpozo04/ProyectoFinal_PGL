@@ -55,7 +55,6 @@ Variables principales:
 - `HF_HOME`: caché opcional de Hugging Face. Si se omite, se usa la caché predeterminada.
 - `HF_TOKEN`: token opcional de Hugging Face.
 - `REGENERATE_SYNTHETIC_DATA`: genera los datos sintéticos con `true`; reutiliza los existentes con `false`.
-- `EVALUATE_BASE`, `TRAIN_LORA`, `EVALUATE_LORA`: controlan cada fase.
 - `LOG_LEVEL`: `DEBUG`, `INFO`, `WARNING` o `ERROR`.
 
 ## Compilación del paquete

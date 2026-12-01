@@ -1,5 +1,9 @@
 """Punto de entrada para preparar datos, entrenar LoRA/QLoRA y evaluar el adaptador."""
 
+import argparse
+from pathlib import Path
+
+from .config.input_config import InputConfig, cargar_input_config_con_fallback
 from .config.settings import settings
 from .datos import CargadorInformes
 from .evaluacion import ComparadorResultados
@@ -11,11 +15,9 @@ from .utils.prompt_tokens_stats import PromptTokensStats
 from .utils.logger import logger
 
 
-def preparar_datos() -> tuple[list[dict], list[dict]]:
+def preparar_datos(regenerar: bool) -> tuple[list[dict], list[dict]]:
     cargador = CargadorInformes(settings.dataset_dir)
-    entrenamiento, test = cargador.cargar_todo(
-        regenerar=settings.regenerate_synthetic_data
-    )
+    entrenamiento, test = cargador.cargar_todo(regenerar=regenerar)
     logger.info(
         'Dataset de entrenamiento cargado',
         total=len(entrenamiento),
@@ -36,14 +38,15 @@ def evaluar(
     dispositivo: str,
     casos: list[dict],
     prompt_engineering: bool,
+    configuracion: InputConfig,
 ) -> list[dict]:
     evaluador = EvaluadorModelo(
         modelo=modelo,
         tokenizador=tokenizador,
         constructor_prompt=constructor,
         dispositivo=dispositivo,
-        max_tokens_salida=settings.output_tokens,
-        temperatura=settings.model_temperature,
+        max_tokens_salida=configuracion.output_tokens,
+        temperatura=configuracion.model_temperature,
     )
     return evaluador.evaluar_conjunto(
         casos,
@@ -51,19 +54,22 @@ def evaluar(
     )
 
 
-def entrenar() -> None:
-    entrenamiento, test = preparar_datos()
+def entrenar(configuracion: InputConfig) -> None:
+    entrenamiento, test = preparar_datos(configuracion.regenerate_synthetic_data)
     constructor = ConstructorPrompt()
 
-    cargado = GestorModelo(settings).cargar()
+    cargado = GestorModelo(
+        settings,
+        offload_activations=configuracion.offload_activations,
+    ).cargar()
     modelo_base = cargado.modelo
     tokenizador = cargado.tokenizador
     logger.info(
         'Configuración del modelo',
         modelo=settings.model_name,
         modo_memoria=cargado.modo_memoria,
-        temperatura=settings.model_temperature,
-        output_tokens=settings.output_tokens,
+        temperatura=configuracion.model_temperature,
+        output_tokens=configuracion.output_tokens,
         prompt_tokens=cargado.max_tokens_prompt,
         dispositivo=cargado.dispositivo,
     )
@@ -76,7 +82,7 @@ def entrenar() -> None:
     PromptTokensStats(tokenizador, constructor, settings.model_name).mostrar(conteos)
 
     comparaciones = []
-    if settings.evaluate_base:
+    if configuracion.evaluate_base:
         resultados_base = evaluar(
             modelo_base,
             tokenizador,
@@ -84,6 +90,7 @@ def entrenar() -> None:
             cargado.dispositivo,
             test,
             prompt_engineering=True,
+            configuracion=configuracion,
         )
         comparaciones.append({
             'nombre_completo': 'Modelo base con prompt engineering',
@@ -91,10 +98,10 @@ def entrenar() -> None:
             'resultados': resultados_base,
         })
 
-    if not settings.train_lora:
+    if not configuracion.train_lora:
         if comparaciones:
             ComparadorResultados(comparaciones).mostrar(
-                mostrar_matrices=settings.show_confusion_matrices
+                mostrar_matrices=configuracion.show_confusion_matrices
             )
         return
 
@@ -103,13 +110,13 @@ def entrenar() -> None:
         tokenizador=tokenizador,
         constructor_prompt=constructor,
         dispositivo=cargado.dispositivo,
-        epocas=settings.epochs,
-        ritmo_aprendizaje=settings.learning_rate,
+        epocas=configuracion.epochs,
+        ritmo_aprendizaje=configuracion.learning_rate,
         max_tokens_prompt=cargado.max_tokens_prompt,
-        lora_rank=settings.lora_rank,
-        lora_alpha=settings.lora_alpha,
-        lora_dropout=settings.lora_dropout,
-        offload_activaciones=settings.offload_activations,
+        lora_rank=configuracion.lora_rank,
+        lora_alpha=configuracion.lora_alpha,
+        lora_dropout=configuracion.lora_dropout,
+        offload_activaciones=configuracion.offload_activations,
     )
     logger.info(
         'Adaptador LoRA preparado',
@@ -126,7 +133,7 @@ def entrenar() -> None:
     tokenizador.save_pretrained(settings.adapter_dir)
     logger.info('Adaptador guardado', ruta=settings.adapter_dir)
 
-    if settings.evaluate_lora:
+    if configuracion.evaluate_lora:
         resultados_lora = evaluar(
             modelo_lora,
             tokenizador,
@@ -134,6 +141,7 @@ def entrenar() -> None:
             entrenador.dispositivo,
             test,
             prompt_engineering=False,
+            configuracion=configuracion,
         )
         comparaciones.append({
             'nombre_completo': 'Modelo con adaptador LoRA',
@@ -143,13 +151,46 @@ def entrenar() -> None:
 
     if comparaciones:
         ComparadorResultados(comparaciones).mostrar(
-            mostrar_matrices=settings.show_confusion_matrices
+            mostrar_matrices=configuracion.show_confusion_matrices
         )
+
+def create_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        description='Prepara datos, entrena LoRA/QLoRA y compara resultados.'
+    )
+    parser.add_argument(
+        '--config-json',
+        metavar='JSON',
+        help='Configuración JSON proporcionada directamente.',
+    )
+    parser.add_argument(
+        '--config-file',
+        type=Path,
+        metavar='RUTA',
+        help='Archivo JSON o directorio que contiene config.json.',
+    )
+    return parser
 
 
 def main() -> None:
-    entrenar()
+    parser = create_parser()
+    argumentos = parser.parse_args()
+    try:
+        configuracion = cargar_input_config_con_fallback(
+            json_value=argumentos.config_json,
+            json_path=argumentos.config_file,
+            ruta_predeterminada=settings.default_config_file,
+        )
+    except (FileNotFoundError, ValueError) as error:
+        parser.error(str(error))
+
+    logger.info(
+        'Configuración recibida por el entrenador',
+        **configuracion.model_dump(),
+    )
+    entrenar(configuracion)
 
 
 if __name__ == '__main__':
+    
     main()

@@ -1,0 +1,15 @@
+{
+    "epochs": 10,
+    "learning_rate": 0.0001,
+    "output_tokens": 200,
+    "model_temperature": 0.0,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "offload_activations": true,
+    "evaluate_base": true,
+    "train_lora": true,
+    "evaluate_lora": true,
+    "regenerate_synthetic_data": false,
+    "show_confusion_matrices": false
+}

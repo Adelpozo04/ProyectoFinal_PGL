@@ -27,8 +27,9 @@ class ModeloCargado:
 
 
 class GestorModelo:
-    def __init__(self, configuracion: Settings):
+    def __init__(self, configuracion: Settings, offload_activations: bool):
         self.configuracion = configuracion
+        self.offload_activations = offload_activations
 
     def _argumentos_huggingface(self) -> dict:
         argumentos = {'token': self.configuracion.hf_token}
@@ -106,7 +107,7 @@ class GestorModelo:
         capas = config.num_hidden_layers
         puntos_control = (
             0
-            if self.configuracion.offload_activations and modo != 'ram'
+            if self.offload_activations and modo != 'ram'
             else capas * oculta
         )
         activaciones_por_token = 2.5 * 2 * (

@@ -64,8 +64,8 @@ class CargadorInformes:
             ):
                 if not ruta.is_file():
                     raise FileNotFoundError(
-                        f'REGENERATE_SYNTHETIC_DATA=false, pero falta {ruta}. '
-                        'Activa la regeneración una vez para crear el dataset.'
+                        f'La configuración desactiva la regeneración, pero falta {ruta}. '
+                        'Actívala una vez en el JSON para crear el dataset.'
                     )
                 datasets[nombre] = json.loads(ruta.read_text(encoding='utf-8-sig'))
             logger.info('Datos sintéticos existentes; se omite la regeneración')
@@ -159,7 +159,7 @@ class CargadorInformes:
         Devuelve:
             Diccionario con cada categoria como clave y el numero de apariciones que tiene como valor
         """
-        
+
         conteo = {valor: 0 for valor in CargadorInformes.VALORES_PERMITIDOS}
         for caso in casos:
             conteo[caso['salida'][CargadorInformes.CLAVE_EVALUACION]] += 1
