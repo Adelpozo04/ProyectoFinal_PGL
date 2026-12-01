@@ -144,3 +144,94 @@ pip install -e . --no-deps
 ```
 
 Para reutilizar la caché de Hugging Face del notebook, deja `HF_HOME` sin definir. Para descargar en otra ubicación, configura una ruta absoluta con espacio suficiente.
+
+
+# Formato de los conjuntos de datos del proyecto
+
+## Formato que siguen los JSON de entrenamiento y test
+A continuación procedemos a explicar los distintos parametros que si o si deben de tener los json que almacenan los datos de entrenamiento, validacion o test. 
+
+Las siguientes variables son respecto a un documento en especifico:
+- path (str): ruta relativa en la que se encuentra el informe que sirve como dato de entrada
+- evaluacion_conclusiones (str): salida que debe predecir el modelo. Marca el estado del documento respecto a las conclusiones
+    - correcto: valor que indica que todo esta bien
+    - incorrecto: valor que indica que hay algun problema en las conclusiones
+    - no se puede determinar: valor que indica que por falta de información no se puede determinar si hay un fallo o no
+- evaluacion_fechas (str): salida que debe predecir el modelo. Marca el estado de las fechas en el documento
+    - correcto: valor que indica que las fechas son coherentes entre si
+    - incorrecto: valor que indica que hay alguna fecha que se aleja de lo discutido
+    - no se puede determinar: valor que indica que por ambiguedad en los datos temporales no se puede saber si las fechas son coherentes o no
+    - sin fechas: valor que indica que no hay registros temporales en el informe
+- evaluacion_indices (str): salida que debe predecir el modelo. Marca si el orden de los indices es coherente en el documento
+    - correcto: valor que indica que el orden de los indices tiene sentido.
+    - incorrecto: valor que indica que algun indice o cierta información del documento esta adelantada o atrasada, rompiendo la coherencia de este
+- evaluacion_tono (str): salida que debe predecir el modelo.---
+    - correcto:---
+    - incorrecto:---
+    - no se puede determinar:---
+- evaluacion_antecedentes (str): salida que debe predecir el modelo.---
+    - correcto:---
+    - incorrecto:---
+    - no se puede determinar:---
+- tipo (str): indica si el informe de la ruta es original o si por el contrario esta creado por nosotros
+
+## Formato que siguen los JSON de configuración de variaciones
+En este punto vamos a establecer los distintos datos que van a tener los json que configuran las distintas variaciones que puede tener un informe para obtener asi una variante sintetica.
+
+- **archivo-original** (str): nombre que tiene el md original al que se le van a aplicar las variaciones
+- **conclusion** (conj):
+    - *inicio (str)*: frase que se toma como inicio de sección que vaya a cambiarse
+    - *fin (str)*: frase que se toma como final de la sección que vaya a cambiarse
+    - *categoria_original (str)*: estado en el que se encuentra el documento original
+        - correcto
+        - incorrecto
+        - no se puede determinar
+    - *correcta (str)*: texto por el que sustituir la sección para que el documento se considere correcto
+    - *incorrecta (str)*: texto por el que sustituir la sección para que el documento se considere incorrecto
+    - *indeterminada (str)*: texto por el que sustituir la sección para que el documento no permita determinar el estado
+- **fecha** (conj):
+    - *inicio (str)*: frase que se toma como inicio de sección que vaya a cambiarse
+    - *fin (str)*: frase que se toma como final de la sección que vaya a cambiarse
+    - *categoria_original (str)*: estado en el que se encuentra el documento original
+        - correcto
+        - incorrecto
+        - no se puede determinar
+        - sin fechas
+    - *correcta (str)*: texto por el que sustituir la sección para que el documento se considere correcto
+    - *incorrecta (str)*: texto por el que sustituir la sección para que el documento se considere incorrecto
+    - *indeterminada (str)*: texto por el que sustituir la sección para que el documento no permita determinar el estado
+- **indices** (conj):
+    - *inicio_seccion_uno (str)*: frase que se toma como inicio de la primera sección entre las que se intercambian
+    - *fin_seccion_uno (str)*: frase que se toma como final de la primera sección entre las que se intercambian
+    - *categoria_original (str)*: estado en el que se encuentra el documento original
+        - correcto
+        - incorrecto
+    - *correcta (conj)*: secciones con las que intercambiar las principales para que el documento tenga un orden coherente
+        - *inicio_seccion_dos (str)*: frase que se toma como inicio de la segunda sección entre las que se intercambian
+        - *fin_seccion_dos (str)*: frase que se toma como final de la segunda sección entre las que se intercambian
+    - *incorrecta (conj)*: secciones con las que intercambiar las principales para que el documento tenga un orden incoherente
+        - *inicio_seccion_dos (str)*: frase que se toma como inicio de la segunda sección entre las que se intercambian
+        - *fin_seccion_dos (str)*: frase que se toma como final de la segunda sección entre las que se intercambian
+- **tono** (conj):
+    - X
+- **antecedentes** (conj):
+    - X
+    
+## Evaluación de un modelo
+En este apartado vamos a ver los distintos puntos que tiene la salida que produce un modelo tras realizar una prediccion
+
+- **id** (str): ruta al informe que se esta evaluando
+- **esperada** (str): estado en el que se encuentra el informe y que esperamos que prediga el modelo
+- **texto** (str): texto generado por el modelo y que posiblemente contenga la respuesta a la prediccion
+- **evaluacion** (dict | None): es la respuesta del modelo parseada al formato que nosotros especifiquemos, en nuestro caso json
+- **error** (str): tipo de error que se haya producido durante la evaluacion del modelo
+
+## Formato de los casos
+En este apartado vamos a ver la información que tienen los casos cuando se les pasa a un modelo para entrenarlo
+
+- **informe** (str): Nombre del informe que se esta utilizando para el caso
+- **path** (str): ruta hacia el markdown del informe
+- **tipo** (str): indica si el informe es original o sintetico
+- **dimension** (str): sección que se esta examinando en este informe
+- **markdown** (str): texto completo del informe en formato de markdown
+- **salida** (str): salida esperada por parte del modelo
