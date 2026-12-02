@@ -45,8 +45,10 @@ class GeneradorInformesSinteticos:
         ruta_originales: Path | None = None,
     ) -> list[dict]:
         """Lee y valida los JSON de configuración asociados a los informes originales."""
+
         ruta_configuraciones = ruta_configuraciones.resolve()
         ruta_originales = (ruta_originales or settings.original_reports_dir).resolve()
+        
         configuraciones = []
         nombres = set()
         campos_configuracion = {'archivo_original', 'conclusion'}
@@ -164,8 +166,10 @@ class GeneradorInformesSinteticos:
     @staticmethod
     def extraer_conclusiones(contenido: str, configuracion: dict) -> tuple[int, int]:
         """Devuelve los límites del bloque de conclusiones dentro del informe."""
+
         conclusion = configuracion['conclusion']
         inicio = contenido.rfind(conclusion['inicio'])
+        
         if inicio < 0:
             raise ValueError(
                 f'{configuracion["archivo_original"]}: no se encontró el inicio '
@@ -173,28 +177,39 @@ class GeneradorInformesSinteticos:
             )
 
         if conclusion['fin'] is None:
+        
             fin = len(contenido)
         else:
+
             fin = contenido.find(conclusion['fin'], inicio)
+
             if fin < 0:
                 raise ValueError(
                     f'{configuracion["archivo_original"]}: no se encontró el final '
                     f'{conclusion["fin"]!r}.'
                 )
+            
         return inicio, fin
 
     @staticmethod
     def reemplazar_conclusiones(
-        contenido: str,
-        configuracion: dict,
-        categoria: str,
+        contenido: str, # contenido original(o actual) del informe
+        configuracion: dict, # configuracion de las variantes del informe
+        categoria: str, # categoria que se quiere utilizar para remplazar la conclusion (la categoria que se va a quedar)
     ) -> str:
-        """Inserta directamente la variante completa definida en la configuración."""
+        """
+        Inserta directamente la variante completa definida en la configuración.
+        Devuelve el contenido con la conclusion de la categoria elegida, segun lo indicado en la configuracion
+        """
+
         inicio, fin = GeneradorInformesSinteticos.extraer_conclusiones(
             contenido,
             configuracion,
         )
+
+        # obtener la conclusion correspondiente
         conclusion = configuracion['conclusion'][CLAVES_CONCLUSION[categoria]].strip()
+
         return contenido[:inicio] + conclusion + '\n\n' + contenido[fin:]
 
     @staticmethod
@@ -214,15 +229,19 @@ class GeneradorInformesSinteticos:
                 else settings.original_reports_dir
             )
         ).resolve()
+
         ruta_configuraciones = ruta_configuraciones.resolve()
+        
         configuraciones = GeneradorInformesSinteticos.cargar_configuraciones(
             ruta_configuraciones,
             ruta_originales,
         )
+        
         nombres_originales = {ruta.name for ruta in ruta_originales.glob('*.md')}
         nombres_configurados = {
             config['archivo_original'] for config in configuraciones
         }
+        
         if nombres_originales != nombres_configurados:
             raise ValueError(
                 'Los originales y las configuraciones deben contener exactamente '
@@ -293,6 +312,7 @@ class GeneradorInformesSinteticos:
         registros: list[dict],
     ) -> dict[str, list[dict]]:
         """Escribe los manifiestos de entrenamiento y test a partir de los registros."""
+        
         ruta_dataset = ruta_dataset.resolve()
         datasets = {'entrenamiento': [], 'test': []}
         for registro in registros:

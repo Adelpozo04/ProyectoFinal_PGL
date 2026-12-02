@@ -16,20 +16,27 @@ from .utils.logger import logger
 
 
 def preparar_datos(regenerar: bool) -> tuple[list[dict], list[dict]]:
+    """
+    Carga los datos utilizando el cargador de informes y devuelve los conjuntos de train y test
+    Si regenerar = true, regenera los informes sinteticos
+    """
     cargador = CargadorInformes(settings.dataset_dir)
+
     entrenamiento, test = cargador.cargar_todo(regenerar=regenerar)
+
     logger.info(
         'Dataset de entrenamiento cargado',
         total=len(entrenamiento),
         resumen=cargador.resumen(entrenamiento),
     )
+
     logger.info(
         'Dataset de test cargado',
         total=len(test),
         resumen=cargador.resumen(test),
     )
-    return entrenamiento, test
 
+    return entrenamiento, test
 
 def evaluar(
     modelo,
@@ -53,17 +60,20 @@ def evaluar(
         prompt_engineering=prompt_engineering,
     )
 
-
 def entrenar(configuracion: InputConfig) -> None:
+
     entrenamiento, test = preparar_datos(configuracion.regenerate_synthetic_data)
+    
     constructor = ConstructorPrompt()
 
     cargado = GestorModelo(
         settings,
         offload_activations=configuracion.offload_activations,
     ).cargar()
+
     modelo_base = cargado.modelo
     tokenizador = cargado.tokenizador
+
     logger.info(
         'Configuración del modelo',
         modelo=settings.model_name,
@@ -79,10 +89,14 @@ def entrenar(configuracion: InputConfig) -> None:
         constructor,
         settings.model_name,
     ).contar(entrenamiento)
+
+    # mostrar las stats de los informes y sus prompts
     PromptTokensStats(tokenizador, constructor, settings.model_name).mostrar(conteos)
 
     comparaciones = []
+    
     if configuracion.evaluate_base:
+
         resultados_base = evaluar(
             modelo_base,
             tokenizador,
@@ -118,6 +132,7 @@ def entrenar(configuracion: InputConfig) -> None:
         lora_dropout=configuracion.lora_dropout,
         offload_activaciones=configuracion.offload_activations,
     )
+
     logger.info(
         'Adaptador LoRA preparado',
         parametros_entrenables=sum(
@@ -126,6 +141,7 @@ def entrenar(configuracion: InputConfig) -> None:
             if parametro.requires_grad
         ),
     )
+
     modelo_lora = entrenador.entrenar(entrenamiento)
 
     settings.adapter_dir.mkdir(parents=True, exist_ok=True)
@@ -154,15 +170,30 @@ def entrenar(configuracion: InputConfig) -> None:
             mostrar_matrices=configuracion.show_confusion_matrices
         )
 
+# TODO: pasar a una clase a parte en utils?
 def create_parser() -> argparse.ArgumentParser:
+    """
+    Crea un parser para los distintos argumentos que se puedan utilizar en la llamada al programa
+    No recibe argumentos
+    Devuelve el parser configurado y listo para usar
+
+    Si en el futuro se agregan mas argumentos, extender esta funcion
+    """
+
+
     parser = argparse.ArgumentParser(
         description='Prepara datos, entrena LoRA/QLoRA y compara resultados.'
     )
+
+    # argumento tipo JSON completo, por si queremos pasarle un JSON directamente por consola (no un fichero)
+    # el JSON contiene la informacion de configuracion
     parser.add_argument(
         '--config-json',
         metavar='JSON',
         help='Configuración JSON proporcionada directamente.',
     )
+
+    # ruta a un fichero JSON con la informacion de configuracion
     parser.add_argument(
         '--config-file',
         type=Path,
@@ -173,8 +204,11 @@ def create_parser() -> argparse.ArgumentParser:
 
 
 def main() -> None:
+
+    # creamos el parser y parseamos los argumentos recibidos para la ejecucion
     parser = create_parser()
     argumentos = parser.parse_args()
+
     try:
         configuracion = cargar_input_config_con_fallback(
             json_value=argumentos.config_json,
