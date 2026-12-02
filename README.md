@@ -11,20 +11,57 @@ Proyecto Python para evaluar la coherencia de conclusiones en informes periciale
 
 ## Instalación
 
-Desde la raíz del proyecto, crea o activa un entorno virtual y ejecuta:
+Ejecuta los siguientes comandos desde la raiz del proyecto
+
+### Crea un entorno virtual
+
+Con pip:
+```bash
+python -m venv .venv
+```
+
+Con uv:
+```bash
+uv venv
+```
+
+### Activa el entorno 
 
 ```bash
-python -m pip install --upgrade pip
-pip install -e .
+.\.venv\Scripts\Activate.ps1
+```	
+
+
+### Instala dependencias y el proyecto
+
+Con pip:
+```bash
+python -m pip install --upgrade pip 
+python -m pip install -e . 
+```
+
+Con uv:
+```bash
+uv lock # crea el uv.lock
+uv sync 
 ```
 
 Para instalar también las herramientas de desarrollo y cobertura:
 
+Con pip:
 ```bash
-pip install -e ".[dev]"
+python -m pip install -e ".[dev]"
+```
+
+Con uv:
+```bash
+uv sync --extra dev
 ```
 
 La instalación registra el comando `train-lora`.
+
+**Nota:** si se modifica el archivo pyproject.toml o se cambia de entorno virtual, es necesario repetir el paso de instalar dependencias y el proyecto.
+
 
 ## Configuración
 
@@ -74,6 +111,8 @@ python -m build
 ```
 
 Los artefactos se escribirán en `dist/`.
+
+**Nota:** La compilación y generación del wheel, solo se realiza cuando se quiere distribuir el proyecto, durante el desarrollo no lo haremos prácticamente en ningun caso.
 
 ## Ejecución
 
