@@ -274,3 +274,4 @@ En este apartado vamos a ver la información que tienen los casos cuando se les 
 - **dimension** (str): sección que se esta examinando en este informe
 - **markdown** (str): texto completo del informe en formato de markdown
 - **salida** (str): salida esperada por parte del modelo
+
