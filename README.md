@@ -187,47 +187,46 @@ Para reutilizar la caché de Hugging Face del notebook, deja `HF_HOME` sin defin
 
 # Formato de los conjuntos de datos del proyecto
 
-## Formato que siguen los JSON de entrenamiento y test
-A continuación procedemos a explicar los distintos parametros que si o si deben de tener los json que almacenan los datos de entrenamiento, validacion o test. 
+## Formato de entrenamiento, validación y test
 
-Las siguientes variables son respecto a un documento en especifico:
-- path (str): ruta relativa en la que se encuentra el informe que sirve como dato de entrada
-- evaluacion_conclusiones (str): salida que debe predecir el modelo. Marca el estado del documento respecto a las conclusiones
-    - correcto: valor que indica que todo esta bien
-    - incorrecto: valor que indica que hay algun problema en las conclusiones
-    - no se puede determinar: valor que indica que por falta de información no se puede determinar si hay un fallo o no
-- evaluacion_fechas (str): salida que debe predecir el modelo. Marca el estado de las fechas en el documento
-    - correcto: valor que indica que las fechas son coherentes entre si
-    - incorrecto: valor que indica que hay alguna fecha que se aleja de lo discutido
-    - no se puede determinar: valor que indica que por ambiguedad en los datos temporales no se puede saber si las fechas son coherentes o no
-    - sin fechas: valor que indica que no hay registros temporales en el informe
-- evaluacion_indices (str): salida que debe predecir el modelo. Marca si el orden de los indices es coherente en el documento
-    - correcto: valor que indica que el orden de los indices tiene sentido.
-    - incorrecto: valor que indica que algun indice o cierta información del documento esta adelantada o atrasada, rompiendo la coherencia de este
-- evaluacion_tono (str): salida que debe predecir el modelo.---
-    - correcto:---
-    - incorrecto:---
-    - no se puede determinar:---
-- evaluacion_antecedentes (str): salida que debe predecir el modelo.---
-    - correcto:---
-    - incorrecto:---
-    - no se puede determinar:---
-- tipo (str): indica si el informe de la ruta es original o si por el contrario esta creado por nosotros
+Cada manifiesto es una lista:
+
+```json
+[
+  {
+    "path": "sinteticos/informe__<UID>.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto",
+      "fechas": "correcto"
+    }
+  }
+]
+```
+
+- `path`: ruta relativa al informe.
+- `tipo`: `original` o `sintetico`.
+- `evaluacion_dimensiones`: categorías finales de cada dimensión del informe.
+
+Los valores de `evaluacion_dimensiones` deben ser exactamente los nombres de categoría
+utilizados por la configuración de generación. No se debe introducir un nombre
+gramatical distinto para el campo y otro para la categoría.
 
 ## Formato que siguen los JSON de configuración de variaciones
 En este punto vamos a establecer los distintos datos que van a tener los json que configuran las distintas variaciones que puede tener un informe para obtener asi una variante sintetica.
 
-- **archivo-original** (str): nombre que tiene el md original al que se le van a aplicar las variaciones
-- **conclusion** (conj):
+- **archivo_original** (str): nombre del Markdown original.
+- **dimensiones** (objeto): configuración separada para cada dimensión registrada.
+- **conclusion** (objeto dentro de `dimensiones`):
     - *inicio (str)*: frase que se toma como inicio de sección que vaya a cambiarse
     - *fin (str)*: frase que se toma como final de la sección que vaya a cambiarse
     - *categoria_original (str)*: estado en el que se encuentra el documento original
         - correcto
         - incorrecto
         - no se puede determinar
-    - *correcta (str)*: texto por el que sustituir la sección para que el documento se considere correcto
-    - *incorrecta (str)*: texto por el que sustituir la sección para que el documento se considere incorrecto
-    - *indeterminada (str)*: texto por el que sustituir la sección para que el documento no permita determinar el estado
+    - *correcto (str)*: texto de la variante correcta.
+    - *incorrecto (str)*: texto de la variante incorrecta.
+    - *no se puede determinar (str)*: texto de la variante indeterminada.
 - **fecha** (conj):
     - *inicio (str)*: frase que se toma como inicio de sección que vaya a cambiarse
     - *fin (str)*: frase que se toma como final de la sección que vaya a cambiarse
@@ -236,19 +235,19 @@ En este punto vamos a establecer los distintos datos que van a tener los json qu
         - incorrecto
         - no se puede determinar
         - sin fechas
-    - *correcta (str)*: texto por el que sustituir la sección para que el documento se considere correcto
-    - *incorrecta (str)*: texto por el que sustituir la sección para que el documento se considere incorrecto
-    - *indeterminada (str)*: texto por el que sustituir la sección para que el documento no permita determinar el estado
+    - *correcto (str)*: texto de la variante correcta.
+    - *incorrecto (str)*: texto de la variante incorrecta.
+    - *no se puede determinar (str)*: texto de la variante indeterminada.
 - **indices** (conj):
     - *inicio_seccion_uno (str)*: frase que se toma como inicio de la primera sección entre las que se intercambian
     - *fin_seccion_uno (str)*: frase que se toma como final de la primera sección entre las que se intercambian
     - *categoria_original (str)*: estado en el que se encuentra el documento original
         - correcto
         - incorrecto
-    - *correcta (conj)*: secciones con las que intercambiar las principales para que el documento tenga un orden coherente
+    - *correcto (objeto)*: secciones que producen un orden coherente.
         - *inicio_seccion_dos (str)*: frase que se toma como inicio de la segunda sección entre las que se intercambian
         - *fin_seccion_dos (str)*: frase que se toma como final de la segunda sección entre las que se intercambian
-    - *incorrecta (conj)*: secciones con las que intercambiar las principales para que el documento tenga un orden incoherente
+    - *incorrecto (objeto)*: secciones que producen un orden incoherente.
         - *inicio_seccion_dos (str)*: frase que se toma como inicio de la segunda sección entre las que se intercambian
         - *fin_seccion_dos (str)*: frase que se toma como final de la segunda sección entre las que se intercambian
 - **tono** (conj):

@@ -14,7 +14,7 @@ def limpiar_datos(ruta_dataset: Path) -> None:
             shutil.rmtree(ruta_carpeta)
             rutas_eliminadas.append(ruta_carpeta)
 
-    for nombre in ('entrenamiento.json', 'test.json'):
+    for nombre in ('entrenamiento.json', 'validacion.json', 'test.json'):
         ruta_manifest = ruta_dataset / nombre
         if ruta_manifest.exists():
             ruta_manifest.unlink()

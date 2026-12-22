@@ -1,257 +1,317 @@
 [
   {
-    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__1fa4690f86da75ff.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__b6986f7145144729.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/08-15-Manresa-web-NUM.3__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__f0bbe67d8cf40201.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__39a3cc4e86a210b7.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/13-17-Granollers-web-NUM.5__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__e7c80d270347b81f.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__4802ec75992476bd.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/08-15-Manresa-web-NUM.3__ca806b13143809a8.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/08-15-Manresa-web-NUM.3__d735ccd2f47f6f95.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/Informe pericial de asiento colindante__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/08-15-Manresa-web-NUM.3__34aaf03ac6791b55.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/Informe pericial San Sebastian__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__3fa6a775a20ba877.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/Informe-pericial-mayo-2022__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__370aacbea235c663.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__354bc864ce43fa9d.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/13-17-Granollers-web-NUM.5__7f6c1e99b5f7663e.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/13-17-Granollers-web-NUM.5__e7a5cf23a7a3a8ee.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/13-17-Granollers-web-NUM.5__1c2b125bba5ff294.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__5e07495c7eafd2fc.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__602d830a1b5fa1a3.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__95d70bbe7dfbd15b.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__cf97d23bfc8fe2dc.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/08-15-Manresa-web-NUM.3__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__42aaf2992410aacf.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__985966f0ff0adc97.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/13-17-Granollers-web-NUM.5__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__75be9813029ed228.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__c7074b966882bf18.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__67686c27b107bdb0.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__b234a67b608c1e7f.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/Informe pericial de asiento colindante__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__aa02480f1c8ef66a.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/Informe pericial San Sebastian__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__31e925c02c57f007.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/Informe-pericial-mayo-2022__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe pericial de asiento colindante__05a1b7b18ee0562f.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe pericial de asiento colindante__ffda16dd9001774a.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe pericial de asiento colindante__8d03ce20c637ea49.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe pericial San Sebastian__5973040d494ca29d.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe pericial San Sebastian__b3078b3fbcb03835.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe pericial San Sebastian__490ce10fd9f0f75d.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__conclusiones_incorrectas.md",
-    "evaluacion_conclusiones": "incorrecto",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe-pericial-mayo-2022__c74c4aa90caa9c7b.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe-pericial-mayo-2022__04c8991171b141bd.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/Informe-pericial-mayo-2022__1c11e947a001c9d9.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/08-15-Manresa-web-NUM.3__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__7db79ccf5eb2b77e.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__b1ea640a4813abe1.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/13-17-Granollers-web-NUM.5__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__d7bfb4f7e0f71fdf.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/informe-pericial__ec829916852249c8.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/informe-pericial__6adf962d2a5c2b15.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/informe-pericial__05e58fb554e6e622.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   },
   {
-    "path": "sinteticos/Informe pericial de asiento colindante__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__2c005bc223c14b51.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "conclusion": "correcto"
+    }
   },
   {
-    "path": "sinteticos/Informe pericial San Sebastian__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__eebf1a8858327af5.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "incorrecto"
+    }
   },
   {
-    "path": "sinteticos/Informe-pericial-mayo-2022__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
-  },
-  {
-    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
-  },
-  {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
-  },
-  {
-    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
-  },
-  {
-    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
-  },
-  {
-    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
-  },
-  {
-    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__conclusiones_indeterminadas.md",
-    "evaluacion_conclusiones": "no se puede determinar",
-    "tipo": "sintetico"
+    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__7d7d300f9044c948.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "conclusion": "no se puede determinar"
+    }
   }
 ]

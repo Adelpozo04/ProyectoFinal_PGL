@@ -223,12 +223,6 @@ class EntrenadorLoRA:
         Devuelve:
             Devolvemos el tensor con toda la informacion y las etiquetas para el calculo de la perdida.
         """
-        #Primero nos aseguramos que la dimension del caso corresponde con la que puede manejar el constructor del prompt
-        if caso.get('dimension') != self.constructor_prompt.criterio['dimension']:
-            raise ValueError(
-                f'La dimensión de {caso["informe"]!r} no coincide con la solicitada.'
-            )
-
         #Primero se compacta el informe para que no supere el limite de tokens
         informe_compactado = self._compactar_informe(caso['markdown'], caso)
 

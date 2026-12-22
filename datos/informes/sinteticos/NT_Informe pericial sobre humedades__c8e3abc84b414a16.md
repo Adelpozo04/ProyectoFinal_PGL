@@ -146,22 +146,21 @@ El presupuesto asciende a MIL SEISCIENTOS NOVENTA Y CUATRO EUROS CON ONCE CÉNTI
 
 ## 8. CONCLUSIONES
 
-Primera. El despacho profesional inspeccionado presenta daños constructivos que podría derivar de filtraciones de agua procedentes del baño de la vivienda situada encima, aunque otras fuentes no han sido completamente descartadas.
+Primera. El despacho profesional no presenta daños constructivos derivados de filtraciones de agua procedentes del baño de la vivienda situada encima.
 
-Segunda. Las filtraciones parecen haber afectado a diferentes elementos interiores, principalmente paredes, placas de yeso laminado, falso techo y pavimento, aunque la extensión exacta requiere confirmación.
+Segunda. Las filtraciones no han afectado elementos interiores.
 
-Tercera. Se identificaron manchas de humedad en los paramentos durante inspecciones, si bien su actividad actual y si podrían reactivarse requiere seguimiento.
+Tercera. No se identificaron manchas de humedad en los paramentos.
 
-Cuarta. Se comprobó cierto incremento de manchas de humedad y presencia de moho en inspecciones posteriores, aunque el ritmo de evolución parece haberse ralentizado.
+Cuarta. No se detectó abombamiento del pavimento ni aumento de manchas en inspecciones posteriores.
 
-Quinta. Los tabiques de fábrica tradicional presentan deterioro de revestimientos de yeso y pintura que requiere preparación y repintado.
+Quinta. Los tabiques no presentan deterioro de revestimientos.
 
-Sexta. El tabique de placas de yeso laminado presenta deterioro importante que podría requerir demolición y sustitución, dependiendo de inspecciones complementarias.
+Sexta. No se requiere demolición ni sustitución de elementos.
 
-Séptima. El parquet flotante laminado presenta deformaciones y abombamientos compatibles con absorción de agua.
+Séptima. El parquet no presenta deformaciones.
 
-Octava. Se recomienda levantar la zona afectada del pavimento y sustituir piezas deterioradas.
+Octava. No se requieren trabajos de reparación.
 
-Novena. Se propone un presupuesto de reparación que asciende a 1.694,11 € de ejecución material, aunque su alcance podría variar según confirmación de daños.
-
+Novena. El presupuesto de reparación asciende a cero euros.
 

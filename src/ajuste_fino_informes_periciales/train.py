@@ -5,9 +5,10 @@ from pathlib import Path
 
 from .config.input_config import InputConfig, cargar_input_config_con_fallback
 from .config.settings import settings
-from .datos import CargadorInformes
+from .datos import CargadorInformes, GeneradorManager
+from .dimension_factory import DimensionFactory
 from .evaluacion import ComparadorResultados
-from .utils.constructor_prompt import ConstructorPrompt
+from .utils.prompt_manager import PromptManager
 from .entrenador_lora import EntrenadorLoRA
 from .evaluador_modelo import EvaluadorModelo
 from .gestor_modelo import GestorModelo
@@ -15,14 +16,24 @@ from .utils.prompt_tokens_stats import PromptTokensStats
 from .utils.logger import logger
 
 
-def preparar_datos(regenerar: bool) -> tuple[list[dict], list[dict]]:
+def preparar_datos(regenerar: bool) -> tuple[list[dict], list[dict], list[dict]]:
     """
     Carga los datos utilizando el cargador de informes y devuelve los conjuntos de train y test
     Si regenerar = true, regenera los informes sinteticos
     """
-    cargador = CargadorInformes(settings.dataset_dir)
+    if regenerar:
+        manager = GeneradorManager(DimensionFactory().CreateDimensions())
+        manager.generar_variaciones_sinteticas(
+            ruta_configuraciones=settings.configurations_dir,
+            ruta_originales=settings.original_reports_dir,
+            ruta_dataset=settings.dataset_dir,
+            train=0.7,
+            validation=0.15,
+            test=0.15,
+        )
 
-    entrenamiento, test = cargador.cargar_todo(regenerar=regenerar)
+    cargador = CargadorInformes(settings.dataset_dir)
+    entrenamiento, validacion, test = cargador.cargar_todo()
 
     logger.info(
         'Dataset de entrenamiento cargado',
@@ -31,12 +42,18 @@ def preparar_datos(regenerar: bool) -> tuple[list[dict], list[dict]]:
     )
 
     logger.info(
+        'Dataset de validación cargado',
+        total=len(validacion),
+        resumen=cargador.resumen(validacion),
+    )
+
+    logger.info(
         'Dataset de test cargado',
         total=len(test),
         resumen=cargador.resumen(test),
     )
 
-    return entrenamiento, test
+    return entrenamiento, validacion, test
 
 def evaluar(
     modelo,
@@ -62,9 +79,11 @@ def evaluar(
 
 def entrenar(configuracion: InputConfig) -> None:
 
-    entrenamiento, test = preparar_datos(configuracion.regenerate_synthetic_data)
+    entrenamiento, _validacion, test = preparar_datos(
+        configuracion.regenerate_synthetic_data
+    )
     
-    constructor = ConstructorPrompt()
+    constructor = PromptManager(DimensionFactory().CreateDimensions())
 
     cargado = GestorModelo(
         settings,

@@ -306,15 +306,26 @@ Todo ello acredita sin lugar a dudas que los restos de terreno incluidos en las 
 
 Este hecho se refleja en el ANEXO V-INFORME GRÁFICO 7 en el que se representan los defectos de cabida de las fincas registrales de las antiguas construcciones y la posible ubicación de las fincas 4440 y del resto de la finca matriz 1686, según superficies y linderos. El hecho de que ambas partan de una unidad registral (antes de la última segregación) sólo podría ubicarlas en la zona señalada en naranja, zona que, como ya se ha indicado, ha estado ocupada pacíficamente por los colindantes.
 
-7. Conclusiones
+7. Conclusiones 
+El complejo historial registral del pertenecido Lubarri  de la finca nº 63 de Erandio a lo largo del siglo XX tras las segregaciones practicadas en el año 1954 genera un resto matriz de la finca registral 1686 inexistente.
 
-El complejo historial registral del pertenecido Lubarri de la finca nº 63 de Erandio a lo largo del siglo XX tras las segregaciones practicadas en el año 1954 genera un supuesto resto matriz de la finca registral 1686 que no existe en la realidad, según contraposición con documentación catastral que contradice los planos registrales.
+Dicha conclusión se acredita al contrastar la información registral con la realidad física del terreno, las fotografías de las antiguas construcciones y la información catastral. Todo ello evidencia un claro defecto de cabida de las fincas registrales sobre las que se levantaron las edificaciones sitas en la superficie privativa objeto de estudio.
 
-Dicha conclusión se acredita parcialmente al contrastar la información registral con la realidad física del terreno, aunque existen discrepancias en las fotografías de las antiguas construcciones que sugieren posibles errores en las mediciones catastrales. Todo ello evidencia defectos potenciales pero no concluyentes en las fincas registrales.
+A ello debemos añadir, por un lado, que no existe ningún tipo de referencia gráfica del resto matriz de la finca registral 1686 tras las segregaciones del año 1954, lo que incluiría la finca registral 4440. Y, por otro, que existen certificaciones catastrales de cada una de las construcciones ubicadas en la superficie privativa que acreditan que  ocupan la totalidad de la superficie privativa y que es confirmado por el plano general de Catastro de Urbana de 1975.
 
-A ello debemos añadir que existen referencias gráficas incompletas del resto matriz de la finca registral 1686 tras las segregaciones del año 1954. Existen certificaciones catastrales que pueden no acreditar de forma completa que ocupen la totalidad de la superficie privativa.
+Expuesto lo anterior, tras el análisis histórico registral y catastral de la superficie privativa incluida en la Unidad de Ejecución Manzana nº 50 de Altzaga de Erandio y su cotejo con la realidad física del terreno se concluye de forma indubitada que se ha generado un resto matriz de la finca registral 1686 que no existe en la realidad. Todo ello, en contra de lo sostenido por el equipo redactor del Proyecto de Reparcelación tramitado con anterioridad a la emisión del presente informe.
 
-Expuesto lo anterior, el análisis histórico registral y catastral de la superficie privativa generar dudas sobre si se ha generado de forma concluyente un resto matriz de la finca registral 1686. Los datos de lo sostenido por el equipo redactor del Proyecto de Reparcelación tramitado con anterioridad quedan parcialmente cuestionados.
+Extrapolando toda la información al área definida topográficamente por el Estudio de Detalle y Delimitación de la Unidad de Ejecución Manzana nº 50 de Altzaga de Erandio aprobado definitivamente con fecha 27 de abril de 2017, la Superficie privativa quedaría subdividida en: 
+ - Parcela 1 de 135,50m², asociada a la antigua Comunidad de Propietarios de Pagoetabidea,5. 
+ - Parcela 2 de 138 ,35m², asociada a antigua Comunidad de Propietarios Pagoetabidea,7.
+ - Parcela 3, de 146,42m², asociada a la antigua Comunidad de Propietarios de Altzaga Goikoa,14. 
+ - Parcela 4, de 177,40m², asociada a la antigua Comunidad de Propietarios de Altzaga Goikoa,16. 
+ - Parcela 5, de 189,21m², asociada a la antigua Comunidad de Propietarios de Altzaga Goikoa, 10 y 12.
+
+Estas divisiones quedan reflejadas en el ANEXO V-INFORME GRÁFICO 8.
+
+Para finalizar, en el ANEXO V-INFORME GRÁFICO 9 se refleja exclusivamente el nuevo parcelario de la Superficie Privativa.
+
 
 8. Anexos 
 I. PLANO: P5_Superficie privativa Georreferenciada 
@@ -338,4 +349,4 @@ INFORME GRÁFICO 5.- Representación de los tres planos catastrales de las antig
 INFORME GRÁFICO 6.- Representación de las fincas registrales de las antiguas construcciones ubicadas en la Superficie Privativa sobre los planos catastrales. 
 INFORME GRÁFICO 7.- Representación de los defectos de cabida de las fincas registrales de las antiguas construcciones ubicadas en la Superficie Privativa. 
 INFORME GRÁFICO 8.- División de la Superficie Privativa de la U.E. -Manzana 50 Sur de Altzaga, sobre el análisis de los datos registrales y catastrales y en concordancia con las fotografías de las antiguas edificaciones. 
-INFORME GRÁFICO 9.-  Conclusiones. - División de la Superficie Privativa de la U.E. -Manzana 50 Sur de Altzaga.
+INFORME GRÁFICO 9.-  Conclusiones. - División de la Superficie Privativa de la U.E. -Manzana 50 Sur de Altzaga. 

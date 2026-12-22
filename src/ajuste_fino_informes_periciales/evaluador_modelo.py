@@ -53,7 +53,11 @@ class EvaluadorModelo:
             skip_special_tokens=True,
         ).strip()
         try:
-            return texto, self.constructor_prompt.parsear(texto), None
+            return (
+                texto,
+                self.constructor_prompt.formato_salida.validar_salida(texto),
+                None,
+            )
         except (json.JSONDecodeError, TypeError, ValueError) as error:
             return texto, None, str(error)
 

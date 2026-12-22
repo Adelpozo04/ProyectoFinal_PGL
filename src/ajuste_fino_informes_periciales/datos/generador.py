@@ -5,19 +5,16 @@ import shutil
 
 from ..utils.logger import logger
 from ..config.settings import settings
+from ..dimensiones.conclusiones_data import CONCLUSION_VALUES
 
 
 RUTA_INFORMES_ORIGINALES = Path('datos') / 'informes' / 'originales'
 RUTA_SINTETICOS = Path('sinteticos')
 
-CATEGORIAS_CONCLUSION = ('correcto', 'incorrecto', 'no se puede determinar')
+CATEGORIAS_CONCLUSION = CONCLUSION_VALUES
 
 # categoria -> nombre campo en JSON configuracion
-CLAVES_CONCLUSION = {
-    'correcto': 'correcta',
-    'incorrecto': 'incorrecta',
-    'no se puede determinar': 'indeterminada',
-}
+CLAVES_CONCLUSION = {categoria: categoria for categoria in CONCLUSION_VALUES}
 
 # sufijos para los nombres
 SUFIJOS_VARIANTE = {

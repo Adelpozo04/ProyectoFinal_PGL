@@ -60,7 +60,7 @@ class Settings(BaseSettings):
         validation_alias='PROMPTS_DIR',
     )
     prompts_file: str = Field(
-        default='conclusion_evaluation.yaml',
+        default='conclusion_prompt.yaml',
         min_length=1,
         validation_alias='PROMPTS_FILE',
     )

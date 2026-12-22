@@ -1,0 +1,10 @@
+objetivo: Comparar exclusivamente las conclusiones con el resto del informe pericial y determinar si son coherentes entre sí.
+criterios:
+  - Detectar contradicciones entre una conclusión y los antecedentes, hallazgos, análisis, limitaciones o propuestas del informe.
+  - Detectar conclusiones que afirmen como demostrada una relación que el propio informe presenta como hipótesis, posibilidad o dato pendiente.
+  - Detectar una conclusión incompatible con medidas, hechos, fechas o localizaciones descritos en el resto del informe.
+  - Usar "no se puede determinar" cuando una conclusión se refiere a información, documentos, ensayos, autorizaciones, mediciones o hechos que no aparecen expresamente en el informe.
+instrucciones:
+  - Responder "incorrecto" cuando una conclusión contradiga información expresamente respaldada por el informe.
+  - Responder "no se puede determinar" cuando la conclusión dependa de información que no aparece y que no puede verificarse con el informe.
+  - Responder "correcto" cuando las conclusiones sean coherentes con la información disponible.

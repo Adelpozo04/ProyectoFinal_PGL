@@ -338,4 +338,4 @@ INFORME GRÁFICO 5.- Representación de los tres planos catastrales de las antig
 INFORME GRÁFICO 6.- Representación de las fincas registrales de las antiguas construcciones ubicadas en la Superficie Privativa sobre los planos catastrales. 
 INFORME GRÁFICO 7.- Representación de los defectos de cabida de las fincas registrales de las antiguas construcciones ubicadas en la Superficie Privativa. 
 INFORME GRÁFICO 8.- División de la Superficie Privativa de la U.E. -Manzana 50 Sur de Altzaga, sobre el análisis de los datos registrales y catastrales y en concordancia con las fotografías de las antiguas edificaciones. 
-INFORME GRÁFICO 9.-  Conclusiones. - División de la Superficie Privativa de la U.E. -Manzana 50 Sur de Altzaga.
+INFORME GRÁFICO 9.-  Conclusiones. - División de la Superficie Privativa de la U.E. -Manzana 50 Sur de Altzaga. 
