@@ -3,6 +3,7 @@ import json
 import torch
 
 from .datos import CargadorInformes
+from .utils.logger import logger
 
 
 class EvaluadorModelo:
@@ -35,6 +36,7 @@ class EvaluadorModelo:
                 prompt_engineering=prompt_engineering,
             ),
             add_generation_prompt=True,
+            enable_thinking=False,
             return_tensors='pt',
             return_dict=True,
         ).to(self.dispositivo)
@@ -68,6 +70,9 @@ class EvaluadorModelo:
                 caso['markdown'],
                 prompt_engineering=prompt_engineering,
             )
+            logger.info('Respuesta del modelo', caso=caso['path'], respuesta=texto)
+            if error is not None:
+                logger.warning('Respuesta no válida', caso=caso['path'], error=error)
             #TODO esto actualmente solo se aplica a la clave de conclusion, habra que refactorizarlo para cuando se anyadan el 
             # resto de secciones
             resultados.append({
