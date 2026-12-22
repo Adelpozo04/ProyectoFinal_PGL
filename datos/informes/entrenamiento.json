@@ -1,8 +1,16 @@
 [
   {
     "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__sin_modificar.md",
-    "evaluacion_conclusiones": "correcto",
-    "tipo": "original"
+    "tipo": "original",
+
+    "dimensiones": {
+      "evaluacion_conclusiones": "correcto",
+      "evaluacion_fechas": "correcto",
+      "evaluacion_indices": "correcto",
+      "evaluacion_tono": "correcto",
+      "evaluacion_antecedentes": "correcto"
+    }
+    
   },
   {
     "path": "sinteticos/03-18-St.-Joan-web-NUM.2__sin_modificar.md",
