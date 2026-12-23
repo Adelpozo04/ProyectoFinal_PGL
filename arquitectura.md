@@ -30,8 +30,8 @@ managers las decisiones globales que afectan a varias dimensiones.
    sintética no implementa métodos vacíos ni simulados.
 3. Los managers coordinan; los componentes de cada dimensión implementan reglas
    específicas.
-4. Los componentes comunes no conocen nombres como `conclusion` o
-   `evaluacion_conclusiones`.
+4. Los componentes comunes no conocen nombres concretos de dimensiones ni claves
+   derivadas.
 5. La validación local de una dimensión y la validación global de una ejecución son
    responsabilidades diferentes.
 6. La generación se planifica antes de modificar archivos.
@@ -276,8 +276,8 @@ case = {
         "fechas": "incorrecto",
     },
     "output": {
-        "evaluacion_conclusiones": "correcto",
-        "evaluacion_fechas": "incorrecto",
+        "conclusion": "correcto",
+        "fechas": "incorrecto",
     },
 }
 ```
@@ -494,9 +494,9 @@ Una llamada al modelo devuelve todas las dimensiones:
 
 ```json
 {
-  "evaluacion_conclusiones": "correcto",
-  "evaluacion_fechas": "incorrecto",
-  "evaluacion_indices": "correcto"
+  "conclusion": "correcto",
+  "fechas": "incorrecto",
+  "indices": "correcto"
 }
 ```
 

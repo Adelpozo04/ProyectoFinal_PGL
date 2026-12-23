@@ -1,4 +1,4 @@
-from ..datos import CargadorInformes
+from ..dimensiones.conclusiones_data import CONCLUSION_VALUES
 from .metricas import PREDICCION_INVALIDA, matriz_confusion
 
 
@@ -9,7 +9,7 @@ def mostrar_matrices_confusion(modelos: list[dict]) -> None:
     from sklearn.metrics import ConfusionMatrixDisplay
 
     #Establecemos las etiquetas usadas como indices para las matrices de confusion
-    etiquetas = [*sorted(CargadorInformes.VALORES_PERMITIDOS), PREDICCION_INVALIDA]
+    etiquetas = [*sorted(CONCLUSION_VALUES), PREDICCION_INVALIDA]
 
     #Establecemos el tamanyo de filas y columnas que tendran las matrices de confusion para la generacion de la figura
     columnas = min(2, len(modelos))

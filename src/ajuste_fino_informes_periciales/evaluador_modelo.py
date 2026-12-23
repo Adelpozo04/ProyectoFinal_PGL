@@ -2,7 +2,7 @@ import json
 
 import torch
 
-from .datos import CargadorInformes
+from .dimensiones.conclusiones_data import CONCLUSION_DIMENSION_ID
 
 
 class EvaluadorModelo:
@@ -76,7 +76,7 @@ class EvaluadorModelo:
             # resto de secciones
             resultados.append({
                 'id': caso['path'],
-                'esperada': caso['salida'][CargadorInformes.CLAVE_EVALUACION],
+                'esperada': caso['salida'][CONCLUSION_DIMENSION_ID],
                 'texto': texto,
                 'evaluacion': evaluacion,
                 'error': error,

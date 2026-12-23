@@ -9,23 +9,26 @@ matplotlib.use('Agg')
 
 import matplotlib.pyplot as plt
 
-from ajuste_fino_informes_periciales.datos import CargadorInformes
+from ajuste_fino_informes_periciales.dimensiones.conclusiones_data import (
+    CONCLUSION_DIMENSION_ID,
+    CONCLUSION_VALUES,
+)
 from ajuste_fino_informes_periciales.evaluacion import ComparadorResultados
 
 
 class ComparadorResultadosTest(unittest.TestCase):
     def test_muestra_resumen_predicciones_y_matriz_para_varios_modelos(self):
-        etiquetas = sorted(CargadorInformes.VALORES_PERMITIDOS)
+        etiquetas = sorted(CONCLUSION_VALUES)
         resultados = [
             {
                 'id': 'caso-1',
                 'esperada': etiquetas[0],
-                'evaluacion': {CargadorInformes.CLAVE_EVALUACION: etiquetas[0]},
+                'evaluacion': {CONCLUSION_DIMENSION_ID: etiquetas[0]},
             },
             {
                 'id': 'caso-2',
                 'esperada': etiquetas[1],
-                'evaluacion': {CargadorInformes.CLAVE_EVALUACION: etiquetas[0]},
+                'evaluacion': {CONCLUSION_DIMENSION_ID: etiquetas[0]},
             },
             {
                 'id': 'caso-3',
@@ -78,11 +81,11 @@ class ComparadorResultadosTest(unittest.TestCase):
         self.assertEqual(figura.axes[0].get_title(), 'Modelo de prueba\n(Test A)')
 
     def test_rechaza_modelos_evaluados_con_casos_distintos(self):
-        etiquetas = sorted(CargadorInformes.VALORES_PERMITIDOS)
+        etiquetas = sorted(CONCLUSION_VALUES)
         fila = {
             'id': 'caso',
             'esperada': etiquetas[0],
-            'evaluacion': {CargadorInformes.CLAVE_EVALUACION: etiquetas[0]},
+            'evaluacion': {CONCLUSION_DIMENSION_ID: etiquetas[0]},
         }
         modelos = [
             {

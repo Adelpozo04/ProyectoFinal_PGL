@@ -1,4 +1,7 @@
-from ..datos import CargadorInformes
+from ..dimensiones.conclusiones_data import (
+    CONCLUSION_DIMENSION_ID,
+    CONCLUSION_VALUES,
+)
 
 
 # Etiqueta usada para contabilizar respuestas que no cumplen el contrato JSON esperado.
@@ -24,8 +27,8 @@ def obtener_prediccion(fila: dict) -> str:
     
     #Despues obtenemos la palabra clave que nos marca su prediccion respecto al informe, comprobando asi mismo que esta dentro de las
     # opciones permitidas
-    prediccion = evaluacion.get(CargadorInformes.CLAVE_EVALUACION)
-    if not isinstance(prediccion, str) or prediccion not in CargadorInformes.VALORES_PERMITIDOS:
+    prediccion = evaluacion.get(CONCLUSION_DIMENSION_ID)
+    if not isinstance(prediccion, str) or prediccion not in CONCLUSION_VALUES:
         return PREDICCION_INVALIDA
 
     #Si todo sale bien devolvemos aislada la palabra que indica la prediccion que ha hecho el modelo

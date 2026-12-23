@@ -118,7 +118,8 @@ class PromptManager:
             constructores.append(dimension.prompt_constructor)
         self.dimensiones = dimensiones
         self.ruta_prompt_comun = (
-            ruta_prompt_comun or settings.prompts_dir / 'prompt_comun.yaml'
+            ruta_prompt_comun
+            or settings.prompts_dir / settings.common_prompt_file
         )
         self.plantilla_comun = self._cargar_prompt_comun()
         self._datos_dimensiones = [

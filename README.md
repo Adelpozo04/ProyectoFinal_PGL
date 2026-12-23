@@ -87,7 +87,8 @@ Variables principales:
 - `DATASET_DIR`: carpeta de datos, incluida en el ejemplo.
 - `CONFIGURATIONS_DIR`: carpeta con los JSON de variaciones sintéticas.
 - `ORIGINAL_REPORTS_DIR`: carpeta con los informes originales.
-- `PROMPTS_DIR`, `PROMPTS_FILE`, `PROMPT_KEY`: ubicación y selección de la plantilla YAML.
+- `PROMPTS_DIR`: carpeta con las plantillas YAML.
+- `COMMON_PROMPT_FILE`: nombre de la plantilla YAML con las instrucciones comunes.
 - `ADAPTER_DIR`: carpeta donde se guarda el adaptador entrenado.
 - `HF_HOME`: caché opcional de Hugging Face. Si se omite, se usa la caché predeterminada.
 - `HF_TOKEN`: token opcional de Hugging Face.

@@ -59,16 +59,10 @@ class Settings(BaseSettings):
         default=Path('prompts'),
         validation_alias='PROMPTS_DIR',
     )
-    prompts_file: str = Field(
-        default='conclusion_prompt.yaml',
+    common_prompt_file: str = Field(
+        default='prompt_comun.yaml',
         min_length=1,
-        validation_alias='PROMPTS_FILE',
-    )
-
-    prompt_key: str = Field(
-        default='conclusion_evaluation',
-        min_length=1,
-        validation_alias='PROMPT_KEY',
+        validation_alias='COMMON_PROMPT_FILE',
     )
     adapter_dir: Path = Field(
         default=Path('output/lora-adapter'),

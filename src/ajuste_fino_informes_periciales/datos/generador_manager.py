@@ -22,6 +22,8 @@ from typing import Any
 from ..core import DimensionHandler
 
 SPLITS = ('entrenamiento', 'validacion', 'test')
+RUTA_INFORMES_ORIGINALES = Path('datos') / 'informes' / 'originales'
+RUTA_SINTETICOS = Path('sinteticos')
 
 
 @dataclass(frozen=True)
@@ -502,7 +504,7 @@ class GeneradorManager:
         if len(set(nombres)) != len(nombres):
             raise RuntimeError('Se han producido UIDs de variante duplicados.')
 
-        ruta_sinteticos = ruta_dataset / 'sinteticos'
+        ruta_sinteticos = ruta_dataset / RUTA_SINTETICOS
         ruta_sinteticos.mkdir(parents=True, exist_ok=True)
         for ruta_obsoleta in ruta_sinteticos.glob('*.md'):
             ruta_obsoleta.unlink()

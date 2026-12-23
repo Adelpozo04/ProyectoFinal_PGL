@@ -1,35 +1,37 @@
 import json
+from collections.abc import Iterable
 from pathlib import Path
 
-from ..dimensiones.conclusiones_data import CONCLUSION_VALUES
+from ..core import DimensionSpec
+from ..dimension_factory import DimensionFactory
 
 
 class CargadorInformes:
     """Valida y carga los manifiestos de entrenamiento, validación y test."""
-    # Indicador de la dimensión concreta que se está evaluando.
-    # TODO HACER QUE SEA UN SET
-    DIMENSION_ACTUAL = 'coherencia_conclusiones'
-
-    # clave en los json de entrenamiento y test
-    # TODO HACER QUE SEA UN SET
-    CLAVE_EVALUACION = 'evaluacion_conclusiones'
-
-    #TODO CADA CATEGORIA PUEDE TENER SUS PROPIOS VALORES POR LO QUE HAY QUE HACER UNA LISTA DE SETS
-    VALORES_PERMITIDOS = set(CONCLUSION_VALUES)
 
     def __init__(
         self,
         ruta_dataset: Path,
+        dimension_specs: Iterable[DimensionSpec] | None = None,
     ):
-        """Inicializa únicamente las rutas de lectura del dataset.
+        """Inicializa las rutas y las especificaciones de dimensiones.
 
         Parámetros:
             ruta_dataset: ruta sobre la que se almacenan los informes generados.
+            dimension_specs: dimensiones que puede cargar. Si se omite, se
+                descubren las dimensiones registradas en ``DimensionFactory``.
         """
         self.ruta_dataset = ruta_dataset.resolve()
         self.ruta_entrenamiento = self.ruta_dataset / 'entrenamiento.json'
         self.ruta_validacion = self.ruta_dataset / 'validacion.json'
         self.ruta_test = self.ruta_dataset / 'test.json'
+        if dimension_specs is None:
+            dimension_specs = (
+                handler.spec for handler in DimensionFactory().CreateDimensions()
+            )
+        self._especificaciones = {spec.id: spec for spec in dimension_specs}
+        if not self._especificaciones:
+            raise ValueError('Debe indicarse al menos una dimensión.')
 
     def cargar(self, ruta: Path) -> list[dict]:
         """Valida un manifiesto y carga sus informes como casos de evaluación.
@@ -49,44 +51,31 @@ class CargadorInformes:
         # Creamos la lista donde se almacenarán únicamente los registros válidos.
         casos = []
 
-        claves_legacy = {'path', self.CLAVE_EVALUACION, 'tipo'}
-        claves_multidimensional = {'path', 'evaluacion_dimensiones', 'tipo'}
-
-
-        #Recorremos los distintos informes que tenemos almacenados en el json, haciendo uso de un enumerado que comienza la cuenta en 1
-        # para poder dar informacion al usuario de que informe en especifico tiene un formato incorrecto
         for numero, registro in enumerate(registros, 1):
-            #Si no cumplen con el formato de claves establecido arriba se considera erroneo
-            if (
-                not isinstance(registro, dict)
-                or (
-                    set(registro) != claves_legacy
-                    and set(registro) != claves_multidimensional
-                )
-            ):
+            if not isinstance(registro, dict):
                 raise ValueError(f'{ruta}, entrada {numero}: formato inválido.')
-            if 'evaluacion_dimensiones' in registro:
-                evaluaciones = registro['evaluacion_dimensiones']
-                if not isinstance(evaluaciones, dict) or not evaluaciones:
-                    raise ValueError(
-                        f'{ruta}, entrada {numero}: evaluacion_dimensiones inválida.'
-                    )
-                if 'conclusion' not in evaluaciones:
-                    raise ValueError(
-                        f'{ruta}, entrada {numero}: falta la dimensión conclusion.'
-                    )
-                evaluacion = evaluaciones['conclusion']
-                salida = {
-                    f'evaluacion_{dimension}': valor
-                    for dimension, valor in evaluaciones.items()
-                }
-            else:
-                evaluacion = registro[self.CLAVE_EVALUACION]
-                salida = {self.CLAVE_EVALUACION: evaluacion}
-            if evaluacion not in self.VALORES_PERMITIDOS:
+            if set(registro) != {'path', 'evaluacion_dimensiones', 'tipo'}:
+                raise ValueError(f'{ruta}, entrada {numero}: formato inválido.')
+            evaluaciones = registro['evaluacion_dimensiones']
+            if not isinstance(evaluaciones, dict) or not evaluaciones:
                 raise ValueError(
-                    f'{ruta}, entrada {numero}: valor no permitido {evaluacion!r}.'
+                    f'{ruta}, entrada {numero}: evaluacion_dimensiones inválida.'
                 )
+            desconocidas = set(evaluaciones) - set(self._especificaciones)
+            if desconocidas:
+                raise ValueError(
+                    f'{ruta}, entrada {numero}: dimensiones desconocidas: '
+                    f'{sorted(desconocidas)}.'
+                )
+            for dimension_id, valor in evaluaciones.items():
+                if valor not in self._especificaciones[
+                    dimension_id
+                ].valores_permitidos:
+                    raise ValueError(
+                        f'{ruta}, entrada {numero}: valor no permitido para '
+                        f'{dimension_id}: {valor!r}.'
+                    )
+            salida = dict(evaluaciones)
             
             #Comprobamos que los documentos que se examinan sean los originales que se obtuvieron o los sinteticos que nosotros hemos generado
             if registro['tipo'] not in {'original', 'sintetico'}:
@@ -107,7 +96,6 @@ class CargadorInformes:
                 'informe': ruta_informe.name,
                 'path': registro['path'],
                 'tipo': registro['tipo'],
-                'dimension': self.DIMENSION_ACTUAL,
                 'markdown': markdown,
                 'salida': salida,
             })
@@ -127,15 +115,22 @@ class CargadorInformes:
             self.cargar(self.ruta_test),
         )
 
-    @staticmethod
-    def resumen(casos: list[dict]) -> dict[str, int]:
-        """Cuenta los casos por cada etiqueta permitida de evaluación.
+    def resumen(self, casos: list[dict]) -> dict:
+        """Cuenta las etiquetas cargadas, separadas por dimensión.
 
-        Devuelve:
-            Diccionario con cada categoria como clave y el numero de apariciones que tiene como valor
+        Para una sola dimensión conserva el formato plano histórico. Con varias
+        dimensiones devuelve un diccionario anidado por id de dimensión.
         """
 
-        conteo = {valor: 0 for valor in CargadorInformes.VALORES_PERMITIDOS}
+        conteos = {
+            dimension_id: {
+                valor: 0 for valor in spec.valores_permitidos
+            }
+            for dimension_id, spec in self._especificaciones.items()
+        }
         for caso in casos:
-            conteo[caso['salida'][CargadorInformes.CLAVE_EVALUACION]] += 1
-        return conteo
+            for dimension_id, valor in caso['salida'].items():
+                conteos[dimension_id][valor] += 1
+        if len(conteos) == 1:
+            return next(iter(conteos.values()))
+        return conteos

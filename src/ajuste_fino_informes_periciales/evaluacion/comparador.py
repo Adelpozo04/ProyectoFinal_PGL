@@ -1,4 +1,4 @@
-from ..datos import CargadorInformes
+from ..dimensiones.conclusiones_data import CONCLUSION_VALUES
 from ..utils.logger import logger
 from .matrices import mostrar_matrices_confusion
 from .metricas import PREDICCION_INVALIDA, acierta, matriz_confusion, obtener_prediccion
@@ -58,7 +58,7 @@ class ComparadorResultados:
             # informe y el valor que se predijo para dicho documento            
             casos = [(fila['id'], fila['esperada']) for fila in resultados]
             #Comprobamos que los valores escritos en la fila[esperada] se corresponden a los valores permitidos
-            if any(valor not in CargadorInformes.VALORES_PERMITIDOS for _, valor in casos):
+            if any(valor not in CONCLUSION_VALUES for _, valor in casos):
                 raise ValueError(
                     f'Los resultados de {abreviatura!r} contienen una etiqueta no permitida.'
                 )
@@ -109,7 +109,7 @@ class ComparadorResultados:
         )
         
         #Ahora comprobamos la tasa con la que dio como resultado alguno de los valores permitidos
-        for valor in sorted(CargadorInformes.VALORES_PERMITIDOS):
+        for valor in sorted(CONCLUSION_VALUES):
             esperadas = [fila for fila in resultados if fila['esperada'] == valor]
             aciertos = sum(acierta(fila) for fila in esperadas)
             predicciones = sum(obtener_prediccion(fila) == valor for fila in resultados)
