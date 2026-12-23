@@ -34,7 +34,6 @@ def cargar_input_config(
     json_path: Path | None = None,
 ) -> InputConfig:
     """Carga y valida una configuración completa del entrenamiento."""
-
     if json_value is not None and json_path is not None:
         raise ValueError('Indica --config-file o --config-json, no ambos.')
 
@@ -67,7 +66,6 @@ def cargar_input_config_con_fallback(
     ruta_predeterminada: Path,
 ) -> InputConfig:
     """Valida la entrada indicada y usa la configuración por defecto si faltan campos."""
-    
     if json_value is None and json_path is None:
         return cargar_input_config(json_path=ruta_predeterminada)
 
