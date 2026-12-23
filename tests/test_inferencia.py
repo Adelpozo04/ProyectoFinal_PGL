@@ -1,5 +1,6 @@
 import contextlib
 import io
+import json
 import sys
 import unittest
 from types import SimpleNamespace
@@ -10,7 +11,6 @@ import torch
 from ajuste_fino_informes_periciales import train
 from ajuste_fino_informes_periciales.config.input_config import InputConfig
 from ajuste_fino_informes_periciales.evaluador_modelo import EvaluadorModelo
-from ajuste_fino_informes_periciales.utils.constructor_prompt import ConstructorPrompt
 
 
 class InferenciaTest(unittest.TestCase):
@@ -40,8 +40,8 @@ class InferenciaTest(unittest.TestCase):
         with (
             mock.patch.object(sys, 'argv', ['train-lora', '--solo-inferencia']),
             mock.patch.object(train, 'cargar_input_config_con_fallback', return_value=config),
-            mock.patch.object(train, 'preparar_datos', return_value=([], [])),
-            mock.patch.object(train, 'ConstructorPrompt'),
+            mock.patch.object(train, 'preparar_datos', return_value=([], [], [])),
+            mock.patch.object(train, 'PromptManager'),
             mock.patch.object(train, 'GestorModelo') as gestor,
             mock.patch.object(train, 'PromptTokensStats'),
             mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
@@ -69,12 +69,14 @@ class InferenciaTest(unittest.TestCase):
         ]
         modelo = mock.Mock()
         modelo.generate.return_value = torch.tensor([[1, 2]])
-        constructor = ConstructorPrompt.__new__(ConstructorPrompt)
+        constructor = SimpleNamespace(
+            formato_salida=SimpleNamespace(validar_salida=json.loads),
+        )
         constructor.mensajes = mock.Mock(return_value=[])
         evaluador = EvaluadorModelo(modelo, tokenizador, constructor, 'cpu')
         casos = [
-            {'path': 'valido.md', 'markdown': 'informe', 'salida': {'evaluacion_conclusiones': 'correcto'}},
-            {'path': 'invalido.md', 'markdown': 'informe', 'salida': {'evaluacion_conclusiones': 'incorrecto'}},
+            {'path': 'valido.md', 'markdown': 'informe', 'salida': {'conclusion': 'correcto'}},
+            {'path': 'invalido.md', 'markdown': 'informe', 'salida': {'conclusion': 'incorrecto'}},
         ]
         salida = io.StringIO()
         with contextlib.redirect_stdout(salida):

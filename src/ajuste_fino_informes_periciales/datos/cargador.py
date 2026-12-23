@@ -118,8 +118,7 @@ class CargadorInformes:
     def resumen(self, casos: list[dict]) -> dict:
         """Cuenta las etiquetas cargadas, separadas por dimensión.
 
-        Para una sola dimensión conserva el formato plano histórico. Con varias
-        dimensiones devuelve un diccionario anidado por id de dimensión.
+        Devuelve un diccionario anidado por id de dimensión.
         """
 
         conteos = {
@@ -131,6 +130,4 @@ class CargadorInformes:
         for caso in casos:
             for dimension_id, valor in caso['salida'].items():
                 conteos[dimension_id][valor] += 1
-        if len(conteos) == 1:
-            return next(iter(conteos.values()))
         return conteos

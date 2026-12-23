@@ -116,6 +116,7 @@ def entrenar(configuracion: InputConfig) -> None:
     
     if configuracion.evaluate_base:
 
+        logger.info('Evaluando modelo base')
         resultados_base = evaluar(
             modelo_base,
             tokenizador,
@@ -169,6 +170,8 @@ def entrenar(configuracion: InputConfig) -> None:
     logger.info('Adaptador guardado', ruta=settings.adapter_dir)
 
     if configuracion.evaluate_lora:
+
+        logger.info('Evaluando modelo con adaptador LoRA')
         resultados_lora = evaluar(
             modelo_lora,
             tokenizador,
@@ -219,6 +222,13 @@ def create_parser() -> argparse.ArgumentParser:
         metavar='RUTA',
         help='Archivo JSON o directorio que contiene config.json.',
     )
+
+    parser.add_argument(
+        '--solo-inferencia',
+        action='store_true',
+        help='Evalúa el modelo base sin entrenar ni evaluar un adaptador LoRA.',
+    )
+
     return parser
 
 
@@ -236,6 +246,13 @@ def main() -> None:
         )
     except (FileNotFoundError, ValueError) as error:
         parser.error(str(error))
+
+    if argumentos.solo_inferencia:
+        configuracion = configuracion.model_copy(update={
+            'evaluate_base': True,
+            'train_lora': False,
+            'evaluate_lora': False,
+        })
 
     logger.info(
         'Configuración recibida por el entrenador',

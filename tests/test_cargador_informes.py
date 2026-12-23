@@ -35,9 +35,11 @@ class CargarInformesTest(unittest.TestCase):
                 'salida': {'conclusion': 'correcto'},
             }])
             self.assertEqual(cargador.resumen(casos), {
-                'correcto': 1,
-                'incorrecto': 0,
-                'no se puede determinar': 0,
+                'conclusion': {
+                    'correcto': 1,
+                    'incorrecto': 0,
+                    'no se puede determinar': 0,
+                },
             })
 
     def test_carga_y_resume_varias_dimensiones_sin_exigir_conclusion(self):
