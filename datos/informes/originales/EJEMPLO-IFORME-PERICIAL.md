@@ -65,7 +65,7 @@ Realizamos visita a las viviendas implicadas 5ºB y superior 6ºB, a la cuales n
  
 Accedemos a la terraza de la vivienda contigua 6ºA, desde la que podemos visualizar la terraza de la vivienda 6ºB. 
  
-Se trata de dos terrazas de forma rectangular, sepa radas mediante mampara de vidrio traslúcido, lindando en su frente con la propia calle de acceso de la calle San Bernardo, y con acceso en la terraza izquierda por la vivienda 6ºB y en la derecha por la vivienda 6ºA.
+Se trata de dos terrazas de forma rectangular, separadas mediante mampara de vidrio traslúcido, lindando en su frente con la propia calle de acceso de la calle San Bernardo, y con acceso en la terraza izquierda por la vivienda 6ºB y en la derecha por la vivienda 6ºA.
  
 LOCALIZACIÓN DE DAÑOS 
  
@@ -172,9 +172,9 @@ TOTAL PRESUPUESTO EJECUCION MATERIAL  1 2.595,73 € 2.595,73 €
  
 CRITERIOS DE VALORACIÓN: 
  
-- El coste de ejecución de los trabajos de reparación a efectuar, incluyendo mano de obra y materiales , tiene como fin la terminación del conjunto en perfectas condiciones estéticas y de acabado según el presupue sto adjunto al presente informe, considerando en la tasación de los daños su valoración según el grado de  afección de los mismos.   
+- El coste de ejecución de los trabajos de reparación a efectuar, incluyendo mano de obra y materiales , tiene como fin la terminación del conjunto en perfectas condiciones estéticas y de acabado según el presupuesto adjunto al presente informe, considerando en la tasación de los daños su valoración según el grado de  afección de los mismos.   
 - No se contemplan licencias ni permisos municipales para llevar a cabo las reparaciones descritas.    
-- Se estima el empleo y retirada de cualquier elemento auxiliar necesario para la ejecución de los trab ajos, así como los trabajos de limpieza en las zonas de trabajo, siendo tenido en cuenta a efectos de tasación e n cada uno de los oficios considerados.    
+- Se estima el empleo y retirada de cualquier elemento auxiliar necesario para la ejecución de los trabajos, así como los trabajos de limpieza en las zonas de trabajo, siendo tenido en cuenta a efectos de tasación e n cada uno de los oficios considerados.    
 - La tasación de daños no se realiza como presupuesto de contrata, sino por valoración acorde a precios  de mercado, teniendo en consideración bases de datos de precios específicos reconocidos en el sector de la construcción, por lo que cualquier propuesta económica para la reparación de daños, puede variar ligeramente, en más o en menos, según la situación del mercado en cada momento; pero en todo caso se considera obligatorio, e imprescindible, contemplar el indicado proceso constructivo de esa reparación  y su correcto acabado, considerando como básico la reposición estética de las zonas dañadas, y siempre con el criterio de evitar nuevos daños estéticos.    
  
 En Madrid, a 7 de diciembre de 2015.

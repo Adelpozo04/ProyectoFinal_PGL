@@ -15,7 +15,7 @@ El presente dictamen pretende analizar unas obras que se están realizando en lo
 
 También se ha podido disponer de un plano y un documento referente a un muro de cerramiento de la parcela, en el límite con una propiedad vecina. Esta documentación está redactada por el arquitecto X. Se aporta como Anexo 2.  
  
-Se ha realizado una visita de reconoc imiento, en fecha 8 de junio de 2018, acompañado por el Sr. X   
+Se ha realizado una visita de reconocimiento, en fecha 8 de junio de 2018, acompañado por el Sr. X   
  
 Según relata el solicitante, la empresa X estaba realizando las obras recogidas en los presupuestos citados. El Sr. X manifestó su disconformidad con la calidad de los trabajos que se estaban haciendo, por lo que la empresa encargada no llegó a terminar los trabajos previstos.  
  
@@ -61,7 +61,7 @@ Los trabajos que se requerirán serán los de derribo del planché con martillo,
  
 2.2.- Pavimentado en zona de acceso principal vivienda. 
 Descripción: 
-Se reconoce el acceso a la vivienda y se puede observar un pavimento de gres color gris, que no está colocado en toda la superficie. Faltan piezas en 3 zonas. Las juntas entre piezas se encuentran sin rellenar con material específico de rejuntado.   Puede observarse que las piezas de remate en la zona de la barandilla, no están bien cortadas. No hay una línea bien definida de corte. También se constata que l as juntas entre piezas son de medidas diferente s y en algunos casos, de espesor menor a 1 mm.   
+Se reconoce el acceso a la vivienda y se puede observar un pavimento de gres color gris, que no está colocado en toda la superficie. Faltan piezas en 3 zonas. Las juntas entre piezas se encuentran sin rellenar con material específico de rejuntado.   Puede observarse que las piezas de remate en la zona de la barandilla, no están bien cortadas. No hay una línea bien definida de corte. También se constata que l as juntas entre piezas son de medidas diferentes y en algunos casos, de espesor menor a 1 mm.   
  
 Existe un defecto en la pendiente dada hacia un sumidero de recogida de aguas. El día anterior a la visita llovió, por lo que aún pueden apreciarse restos de encharcamiento en una zona.  
 
@@ -100,7 +100,7 @@ Se ha procedido con el estudio de las partidas de obra del presupuesto del indus
 
 En relación con la cimentación (formación de zanja, colocación de zuncho y hormigonado), no puede dicta minarse al desconocerse lo realmente ejecutado. Lo que si puede determinarse es que en la zona donde se ha abierto la junta entre piezas, ha existido un movimiento en la cimentación que ha provocado esta patología.  
  
-En cuanto a la pantalla del muro, podemos ver que la tipología ofertada no se corresponde con la que se está realizando. El muro previsto era “a cara vista”, es decir, que las p iezas eran específicas para dejar el muro visto (sin revestir), y se debían colocar con cautela y con separadores en las juntas para ofrecer un acabado vistoso, sin necesidad de revestimiento complementario.
+En cuanto a la pantalla del muro, podemos ver que la tipología ofertada no se corresponde con la que se está realizando. El muro previsto era “a cara vista”, es decir, que las piezas eran específicas para dejar el muro visto (sin revestir), y se debían colocar con cautela y con separadores en las juntas para ofrecer un acabado vistoso, sin necesidad de revestimiento complementario.
 
 Sin embargo, el muro se ha ejecutado revestido. Y prueba de ello, es que hay una parte que ya se ha revocado con mortero de cemento. Se desconoce por qué se llevó a cabo de manera diferente a la presupuestada.
 
@@ -142,7 +142,7 @@ Aunque no ha podido comprobarse de forma fehaciente, por requerirse una actuaci�
 Este extremo hay que tenerlo en cuenta por si se ha producido una invasión de la propiedad vecina. Para comprobar lo, debería excavarse en el terreno colindante, junto a la cimentación, y así proceder con un levantamiento topográfico. Superponiendo la línea de cimentación con el topográfico de las parcelas, se determinaría si se ha ejecutado correctamente o no.
  
 Propuesta de intervención: 
-Si se toma como premisa s que el muro divisorio entre parcelas sea un elemento sólido, durable y que tenga un acabado vistoso, hay que actuar de la siguiente manera:
+Si se toma como premisas que el muro divisorio entre parcelas sea un elemento sólido, durable y que tenga un acabado vistoso, hay que actuar de la siguiente manera:
 
 1. Ha de reforzarse la cimentación en la zona donde el muro se ha roto (zona junta abierta entre piezas). Para ello, se realizará un recalce de un tramo de 3 mts. de longitud, mediante la formación de bataches de 1 mt. de anchura, que ofrecerán una mayor superficie de apoyo. Se rellenarán de hormigón HA-25.
 2. Han de realizarse pilastras armadas de 30x30 cms., cada 3 mts. y zuncho superior de refuerzo para asegurar la estabilidad del muro, y para poder anclar la valla metálica. Para hacer esta intervención deberán hacerse incisiones verticales en el muro, mediante corte con sierra radial y posterior derribo. Las nuevas pilastras se proponen de hormigón armado anclado a la zapata existente y a los tramos de muro laterales. En la parte superior se colocará una pieza de bloque de hormigón específica para formar un zuncho, que se unirá con las pilastras así como al hacer el escalonado. Estas pilastras, también servirán para anclar los postes de la valla metálica.
@@ -306,7 +306,7 @@ CONTRATA 4.672,43 €
 
 Notas: 
 IVA aparte. 
-La valoración detallada se ha realizado mediante la aplicación de precios tipificados en los cuadros de precios de construcción que se utilizan normalmente (ITEC, EMEDOS, CYPE, BOLETÍN ECONÓMICO DE LA CONSTRUCCIÓN…) en aquellos casos en los que se ha encon trado un precio de referencia y siempre que el alcance de la intervención lo ha permitido. En algunos casos estos precios se han adaptado a la obra en cuestión.
+La valoración detallada se ha realizado mediante la aplicación de precios tipificados en los cuadros de precios de construcción que se utilizan normalmente (ITEC, EMEDOS, CYPE, BOLETÍN ECONÓMICO DE LA CONSTRUCCIÓN…) en aquellos casos en los que se ha encontrado un precio de referencia y siempre que el alcance de la intervención lo ha permitido. En algunos casos estos precios se han adaptado a la obra en cuestión.
 
 En otros casos la valoración se ha realizado “por administración” aplicando rendimientos de ma no de obra acordes con los trabajos que se han detallado. Los precios de los jornales se han obtenido según el B.E.C (Boletín Económico de la Construcción). Los desplazamientos se han tenido en cuenta en los rendimientos. También se ha tenido en cuenta el Beneficio Industrial y los Gastos Generales de Obra. 
  

@@ -1,65 +1,44 @@
 [
   {
-    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__d778ae91493d9a5c.md",
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__8d5a4d48fab03cf2.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__66e8fca9f1126ac1.md",
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__e337370fe1dcf5ec.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__7fed640add8ad6b3.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/NT_Informe pericial sobre humedades__6fa338a14baf0ea9.md",
+    "path": "sinteticos/NT_Informe pericial sobre humedades__3c4e833f0477d672.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/NT_Informe pericial sobre humedades__c8e3abc84b414a16.md",
+    "path": "sinteticos/NT_Informe pericial sobre humedades__a2937793d35e4908.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/NT_Informe pericial sobre humedades__0a66ef0de28faa9d.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__b767d1e9c12455af.md",
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__422bfdc250bae93f.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__67cadbcdef167130.md",
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__99840ed4c0c2a9a8.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__8a141d1ef72082d1.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
+      "indices": "incorrecto"
     }
   }
 ]

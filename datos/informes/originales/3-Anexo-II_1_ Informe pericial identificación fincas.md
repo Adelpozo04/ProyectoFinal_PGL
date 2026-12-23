@@ -46,7 +46,7 @@ Asociada a este plano, el Servicio de Catastro de la Diputación Foral de Bizkai
 
 - 16/22/008, consta como titular la Comunidad de Propietarios Sendero Obieta 64, con una superficie total de 134 m² (97m² cubiertos y 37m²  descubiertos), adjuntándose un plano con medidas detalladas. Figura la fecha de construcción de 1900 y corresponde al edificio conocido posteriormente como Pagoetabidea 5.
 
-- 16/22/009, consta como titular la Comunidad de Propietarios Sendero Obieta 5, con una superfi cie total de 132m² (82m² cubiertos y 50 m² descubiertos), adjuntándose un plano con medidas detalladas. Figura la fecha de construcción de 1872 y corresponde al edificio conocido posteriormente como Pagoetabidea 7
+- 16/22/009, consta como titular la Comunidad de Propietarios Sendero Obieta 5, con una superficie total de 132m² (82m² cubiertos y 50 m² descubiertos), adjuntándose un plano con medidas detalladas. Figura la fecha de construcción de 1872 y corresponde al edificio conocido posteriormente como Pagoetabidea 7
  
 - 16/22/010, consta como titular la Comunidad de Propietarios Carretera Arriagas 12, con una superficie total de 473 m² (334m² cubiertos y 139m²  descubiertos), adjuntándose un plano con medidas detalladas. Figura la fecha de construcción de 1953 y corresponde a los edificios  luego denominados San Agustín 72, 70 y 68 e identificados posteriormente como Altzaga Goikoa 10, 12, 14 y 16.
 
@@ -220,7 +220,7 @@ B.1. FINCAS GRUPO B EN LAS QUE CONSTA EDIFICACIÓN:
 
 A continuación, se indican los linderos de cada una de las edificaciones sitas en la calle San Agustín nº 68, 70 y 72, actualmente Altzaga Goikoa nº 10, 12, 14 y 16 que coinciden con linderos de las fincas colindantes, tal y como se ha expuesto con anterioridad.
 
-• Linderos finca regi stral 3.984  – Edificio San Agustín nº 68- Altzaga Goikoa nº 16:
+• Linderos finca registral 3.984  – Edificio San Agustín nº 68- Altzaga Goikoa nº 16:
 Este o frente: Calle de San Agustín o sea carretera del Desierto a la Campa.
 Oeste o espalda: Terreno sobrante propiedad del Señor Palacios.
 Norte o derecha entrando: Terreno de Don Bonificación Guzmán.
@@ -248,7 +248,7 @@ Por ello, si dos de las tres edificaciones lindan con calle particular y la terc
 
 Extremo que también se acredita con la descripción del resto de la finca matriz de la que se segrega ya que dicho resto queda al lado oeste de la finca registral 3.984 y la carretera queda al lado este por lo que dicha finca llega hasta la carretera. Además, dicha tesis se refuerza con el padrón catastral que asigna al conjunto edificatorio denominado Altzaga Goikoa 10, 12, 14 y 16 (anteriormente carretera Arriagas nº 12 / San Agustín 68- 70-72) una superficie descubierta de 139 m² respecto de la superficie total (473 m²).
 
-B.2. FINCAS GRUPO B EN LAS QUE NO CONSTA EDIFICACIÓ N, referidas al resto de la finca matriz 1686, de 192,52m² del que posteriormente se segrega una superficie de 35,25 m² constituyendo la finca registral 4440 de Erandio.
+B.2. FINCAS GRUPO B EN LAS QUE NO CONSTA EDIFICACIÓN, referidas al resto de la finca matriz 1686, de 192,52m² del que posteriormente se segrega una superficie de 35,25 m² constituyendo la finca registral 4440 de Erandio.
 
 • Linderos de la finca matriz 1686 antes de la segregación de 35,25 m² (superficie 192,52 m²): 
 Norte: con terreno de Don Bonifacio Guzmán. 
@@ -292,7 +292,7 @@ Tras el análisis de las descripciones de las fincas segregadas, así como del r
 
 Como refuerzo de la tesis anterior, el resto de finca matriz tras las segregaciones practicadas no colinda con la carretera del Desierto a la Campa sino con las edificaciones sitas en la calle San Agustín nº68 y nº 70 en su lindero Este. Por ello, al no existir un resto matriz discontinúo la referencia a la calle particular se corresponde con la parte libre de edificación de la finca registral 3.984 - Edificio San Agustín nº 68- Altzaga Goikoa nº 16 en la que existe un error en la cabida inscrita.
 
-3) L a descr ipción registral del resto matriz de la finca registral 1686 que comprende una superficie de 192,52 m ² sitúa la porción de terreno entre las edificaciones sitas en San Agustín nº 68- Altzaga Goikoa nº 16, San Agustín nº 70- Altzaga Goikoa nº 14, Pagoeta nº 5- calle San Agustín, nº 64 (Señores de Bercedo) y Pagoeta nº 7- calle Sendero de Obieta, nº 5 de Erandio (Señores de Alegría). Por ello, dicha descripción registral no se corresponde con la realidad física de los terrenos porque atendiendo al padrón catastral del año 1975 han sido ocupados por las edificaciones sitas en Pagoeta nº5 y nº 7 así como Altzaga Goikoa nº 14- 16 desde 1873 (Pagoeta nº 7), 1900 (Pagoeta, nº5) y 1953 (Alzaga Goikoa nº 10 -12-14 y 16).
+3) L a descripción registral del resto matriz de la finca registral 1686 que comprende una superficie de 192,52 m ² sitúa la porción de terreno entre las edificaciones sitas en San Agustín nº 68- Altzaga Goikoa nº 16, San Agustín nº 70- Altzaga Goikoa nº 14, Pagoeta nº 5- calle San Agustín, nº 64 (Señores de Bercedo) y Pagoeta nº 7- calle Sendero de Obieta, nº 5 de Erandio (Señores de Alegría). Por ello, dicha descripción registral no se corresponde con la realidad física de los terrenos porque atendiendo al padrón catastral del año 1975 han sido ocupados por las edificaciones sitas en Pagoeta nº5 y nº 7 así como Altzaga Goikoa nº 14- 16 desde 1873 (Pagoeta nº 7), 1900 (Pagoeta, nº5) y 1953 (Alzaga Goikoa nº 10 -12-14 y 16).
 
 6. Comparación entre los datos Catastrales y Registrales 
 

@@ -1,0 +1,9 @@
+objetivo: Comprobar que la estructura del informe y el orden de sus secciones mantienen una secuencia lógica.
+criterios:
+  - La numeración de los encabezados debe ser coherente con el orden en el que aparecen.
+  - Los antecedentes, la documentación, el análisis, las conclusiones y las propuestas deben aparecer en una secuencia comprensible.
+  - Las secciones no deben aparecer anticipadamente si dependen de información que todavía no se ha presentado.
+  - Las categorías o títulos de los encabezados deben ser compatibles con el contenido de sus secciones.
+instrucciones:
+  - Responder "incorrecto" cuando los encabezados estén desordenados, mal numerados o contradigan el contenido de sus secciones.
+  - Responder "correcto" cuando la estructura, numeración y secuencia de secciones sean coherentes.

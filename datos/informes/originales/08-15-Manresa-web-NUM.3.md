@@ -30,19 +30,19 @@ Más adelante también se detallarán aquellas obras ejecutadas que se considera
  
 Las obras de reforma interior de la viv ienda de la Carretera X de Manresa están detalladas en el Proyecto Básico y de Ejecución de fecha Abril de 2014 redactado por X. En este proyecto hay detalle de mediciones de las partidas necesarias para realizar la obra con aplicación de precios unitarios. El importe total del Presupuesto de Ejecución por Contrata (P.E.M + 19% G.G.O y B.I.) sin IVA de estas obras asciende a 48.121,48 euros.
 
-Sin embargo en el Contrato “llaves en mano” suscrito en fecha 16 de Septiembre de 2014 asciende a 51.378,00 euros. Esto supone un incremento respecto al valor del proyecto del 6,77%. Esta variación no está detallada en relación a qué se refie re por lo que cabe suponer un incremento global proporcional a los importes de las diferentes partidas.  
+Sin embargo en el Contrato “llaves en mano” suscrito en fecha 16 de Septiembre de 2014 asciende a 51.378,00 euros. Esto supone un incremento respecto al valor del proyecto del 6,77%. Esta variación no está detallada en relación a qué se refiere por lo que cabe suponer un incremento global proporcional a los importes de las diferentes partidas.  
  
-Se pretende certificar las obras realmente ejecutadas tanto en medición como en precio. De esta manera, se realizará el análisis en base a las partida s y precios recogidos en el proyecto y finalmente se incrementarán en un 6,77% para adecuarlos a la variación estipulada en contrato.
+Se pretende certificar las obras realmente ejecutadas tanto en medición como en precio. De esta manera, se realizará el análisis en base a las partidas y precios recogidos en el proyecto y finalmente se incrementarán en un 6,77% para adecuarlos a la variación estipulada en contrato.
  
 No se ha ejecutado parte del comedor (antigua Sala 1) y la galería. (Fotos 27 y 79, Anejo 1)  
 Así, lo realmente ejecutado es: 83,31 x 4,66 €/m2. = 388,23 euros.   
  
-Esta partida se supone ejecutada según la medición especificada aunque se desconoce si el material recuperado ha sido entregado a los propietarios. Si no se acredita la ejecución de la partida según el redactado de la misma debe considerarse que este material lo compran empresas especializadas a un precio que oscila entre los 3 y los 16 euros/m2. más IVA de media; dependiendo de la cantidad y calidad de las piezas así como del estado y profundidad en la limpieza.     
+Esta partidase supone ejecutada según la medición especificada aunque se desconoce si el material recuperado ha sido entregado a los propietarios. Si no se acredita la ejecución de la partidasegún el redactado de la misma debe considerarse que este material lo compran empresas especializadas a un precio que oscila entre los 3 y los 16 euros/m2. más IVA de media; dependiendo de la cantidad y calidad de las piezas así como del estado y profundidad en la limpieza.     
  
 A la vista de las fotografías proporcionadas por la propiedad donde puede observarse el estado de las vigas al inicio de la obra así como del reconocimiento en las visitas de inspección puede considerarse que esta partida ha sido ejecutada.
 
 Esta partida está ejecutada aunque no está finalizada del todo ya que existen zonas donde no se ha realizado el encintado de juntas, empastado de fijaciones, remate contra techo o paramentos verticales… Hay un tramo que no estaba previsto pero ha de realizarse para  ocultar las instalaciones de agua y luz que discurren por un rincón de la cocina ( Foto 33, Anejo 1 ). También está pendiente de ejecución el tramo sobre la carpintería de fachada del comedor tipo F4.
-En la habitación 3 las juntas entre placas no están aca badas, según se observa en la foto 59 y 60 del Anejo 1. En el comedor las placas de la fachada lateral están inacabadas, según se muestra en las fotos  23 y 24 del Anejo 1 y además deberán realizarse trabajos complementarios para conseguir una planeidad adecuada. Estos trabajos se valorarán aparte.
+En la habitación 3 las juntas entre placas no están acabadas, según se observa en la foto 59 y 60 del Anejo 1. En el comedor las placas de la fachada lateral están inacabadas, según se muestra en las fotos  23 y 24 del Anejo 1 y además deberán realizarse trabajos complementarios para conseguir una planeidad adecuada. Estos trabajos se valorarán aparte.
 
 En el baño 1 también hay una zona que falta por completar así como en el baño 2 sobre el inodoro y sobre la ventana.  
  
@@ -74,7 +74,7 @@ Así, lo ejecutado asciende a 926,22 euros.
 
 0% ejecutada. Este acristalamiento se corresponde con varias de las nuevas carpinterías exteriores no instaladas.  
  
-0% ejecutada. Este acristalamiento se corresponde con la intervención no lle vada a cabo en las carpinterías de madera exteriores existentes.  
+0% ejecutada. Este acristalamiento se corresponde con la intervención no llevada a cabo en las carpinterías de madera exteriores existentes.  
  
 0% ejecutada. Este acristalamiento se corresponde con varias de las nuevas carpinterías exteriores no instaladas. 
  
@@ -168,7 +168,7 @@ paramentos es prematuro el inicio de los trabajos de pintura.
  
 0% ejecutada. Según se ha comentado en partidas anteriores, no se ha intervenido en las carpinterías de madera exteriores.  
  
-0% ejecutada. En las fotografías números 64, 65, 66, 95 y 96 a portadas en el Anejo 1 se muestran afectaciones por oxidación que demuestran que no se ha realizado esta partida.   
+0% ejecutada. En las fotografías números 64, 65, 66, 95 y 96 aportadas en el Anejo 1 se muestran afectaciones por oxidación que demuestran que no se ha realizado esta partida.   
  
 No se ha realizado parte del comedor (lo que anteriormente era la Sala 1) ni la galería (Fotos 27 y 79, Anejo 1).
 
@@ -200,7 +200,7 @@ El importe de las obras ejecutadas asciende a la cantidad de 11.276,76 euros. A 
 El Presupuesto de Ejecució n Material del proyecto técnico asciende a 40.438,22 euros. Una vez aplicado el 19% de Gastos Generales de Obra (13%) y Beneficio Industrial (6%) el importe asciende a 48.121,48 euros. Sin embargo, en el Contrato llaves en mano el importe estipulado es de 51.378,00 euros. Se desconoce por qué existe este incremento pero ya que en el contrato el importe es un 6,77% superior al del proyecto se aplicará ese incremento en el importe total de las partidas ejecutadas.
 
 Así, obtenemos un total ejecutado (P.E.C) de 14.327,83 euros (13.419,34 x 1,0677) más IVA.   
-A continuación se aporta el listado de partida s e importes donde se obtiene el PEM de 11.276,76 euros.
+A continuación se aporta el listado de partidas e importes donde se obtiene el PEM de 11.276,76 euros.
 
 LISTADO DE PARTIDAS E IMPORTES CORRESPONDIENTES A LO REALMENTE EJECUTADO EN LA OBRA: 
 
@@ -240,7 +240,7 @@ Partida Importe   Partida Importe   Partida Importe   Partida Importe
 
 3.- RELACIÓN DE PARTIDAS DE OBRA EJECUTADAS QUE REQUIEREN ACTUACIONES DE REPARACIÓN Y/O ACABADO Y TRABAJOS COMPLEMENTARIOS NECESARIOS PARA CONTINUAR CON LA OBRA.     
  
-Algunas partidas de obra que se han llevado a cabo no se consideran acabadas o necesitan trab ajos complementarios para poderlas recepcionar. Por otro lado, se requiere de determinados trabajos para continuar con la ejecución de las partidas pendientes para finalizar la obra.
+Algunas partidas de obra que se han llevado a cabo no se consideran acabadas o necesitan trabajos complementarios para poderlas recepcionar. Por otro lado, se requiere de determinados trabajos para continuar con la ejecución de las partidas pendientes para finalizar la obra.
 
 A continuación se detallan y justifican estas partidas y se propone la actuación de reparación necesaria. 
  
@@ -365,7 +365,7 @@ Se aporta a continuación parte de la citada publicación BEC así como la parti
 5.- CADUCIDAD LICENCIA DE OBRAS  
 En fecha 6 de junio de 2014 el Ayuntamiento de Manresa otorgó licencia de obras menores (Se aporta en Anejo 2). Los plazos de ejecución eran 1 mes para empezar y 6 meses para realizar las obras. Actualmente se encuentra caducada la licen cia y según consulta con el departamento de Urbanismo de Manresa no hay posibilidad de pedir una prórroga ya que ésta debería haberse solicitado antes de que caducase y se hubiese otorgado por un plazo de 3 meses; y por lo tanto actualmente también estaría caducada.
 
-Debería solicitarse una nueva licencia de obras para acabar las obras recogidas en el proyecto. Para que el importe de la tasa y el impuesto sean lo menos po sible y teniendo en cuenta que la nueva distrib ución de tabiques se encuentra finalizad a cabe la posibilidad de tramitar un nuevo expediente mediante una Comunicación previa de obras. Este trámite es más sencillo y comporta una tasa inferior. Se requiere la presentación, junto con el impreso de solicitud, de una memoria descriptiva de las obras que han de realizarse en la vivienda, plano de situación y emplazamiento y presupuesto de las obras.
+Debería solicitarse una nueva licencia de obras para acabar las obras recogidas en el proyecto. Para que el importe de la tasa y el impuesto sean lo menos po sible y teniendo en cuenta que la nueva distribución de tabiques se encuentra finalizada cabe la posibilidad de tramitar un nuevo expediente mediante una Comunicación previa de obras. Este trámite es más sencillo y comporta una tasa inferior. Se requiere la presentación, junto con el impreso de solicitud, de una memoria descriptiva de las obras que han de realizarse en la vivienda, plano de situación y emplazamiento y presupuesto de las obras.
 
 Según el Artículo 7 de la Ordenanza Fiscal 3 el impuesto a liquidar es el 3,84% del Presupuesto o de un módulo que aparece en el Anejo 2 de dicha ordenanza.Detallando el presupuesto lo máximo posible resultará un impuesto más ajustado a la realidad y más económico que aplicando el módulo. De esta manera, si aplicamos el 3,84% sobre el PEM pendiente ( 31.961,32 euros) obtenemos un impuesto (ICIO) de 1.227,32 euros.
 
@@ -373,7 +373,7 @@ Según la Ordenanza fiscal nº 10 la Tasa Municipal es de 109,00 euros.
  
 Este trámite de licencia no requiere el asume de las obras por parte de un técnico facultativo pero se considera necesaria la supervisión de los trabajos por parte de un técnico atendiendo a la tipología de obras que quedan pendientes de ejecución, que no son meros acabados sino partidas que requieren de un control de calidad y de ejecución. A modo de ejemplo  se encuentra la nivelación del pavimento y posterior aplicación de resina epoxi, la solución a dar al dintel del ventanal del comedor, la impermeabilización de la ducha, la conexión exterior con los desagües existentes, la resolución de incidencias en el transcurso de la obra… Hay que tener en cuenta que esta dirección técnica estaba prevista y contratada, además de asumida y visada por el colegio profesional del técnico facultativo. Por lo tanto, para no diezmar la supervisión y garantía que estaba prevista  inicialmente se propone el asume técnico así como visitas regulares de control de obra.
 
-El importe de dirección de obra acordado por la totalidad, según contrato era de 1.394,05 e uros más IVA. Como queda pendiente de ejecución un 74,03%, si aplicamos la proporcionalidad más un 20% en concepto de intervención parcial (estipulada en los baremos orientativos de honorar ios del colegio de aparejadores y arquitectos técnicos), obtenemos un total de 1.238,41 euros más IVA. Si añadimos el coste del visado colegial obtenemos un total de 1.261,71 euros más IVA. 
+El importe de dirección de obra acordado por la totalidad, según contrato era de 1.394,05 e uros más IVA. Como queda pendiente de ejecución un 74,03%, si aplicamos la proporcionalidad más un 20% en concepto de intervención parcial (estipulada en los baremos orientativos de honorarios del colegio de aparejadores y arquitectos técnicos), obtenemos un total de 1.238,41 euros más IVA. Si añadimos el coste del visado colegial obtenemos un total de 1.261,71 euros más IVA. 
  
 Atendiendo al RD 1627/97, de 24 de octubre, por el que se establecen disposiciones mínimas de seguridad y de salud en las obras de construcción, se requiere la coordinación de seguridad y salud por parte de un técnico facultativo.
 
@@ -394,7 +394,7 @@ TOTA IVA incluido: 3.919,70 euros.
 6.- CONCLUSIONES 
  
 - En la obra de la Carretera X se ha constatado que no se está trabajando.  
-- Después de haber realizado un reconocimiento e xhaustivo de la obra ejecutada así como de la documentación técnica de proyecto y contrato de ejecución de obra se ha determinado que la obra realizada asciende a la cantidad de 14.327,83 euros más IVA. 
+- Después de haber realizado un reconocimiento exhaustivo de la obra ejecutada así como de la documentación técnica de proyecto y contrato de ejecución de obra se ha determinado que la obra realizada asciende a la cantidad de 14.327,83 euros más IVA. 
 - Se han detectado diversos aspectos que no se han ejecutado correctamente y se ha realizado un análisis y justificación técnica de la causa así como de las intervenciones necesarias para subsanarlos. El importe de las  reparaciones asciende al total de 3.860,29 euros más IVA.     
 - Las obras no pueden reprenderse sin que se tramite un nuevo expediente de licencia de obras pues la licencia en base a la cual se iniciaron las obras se encuentra caducada desde el 6 de Diciembre del 2014. El importe de la valoración de todos los aspectos necesarios para continuar con la obra asciende a 3.919,70 euros IVA incluido. 
  

@@ -1,65 +1,44 @@
 [
   {
-    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__3716730654a06918.md",
+    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__6990e4124d7a5451.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__5c3c85449797d62c.md",
+    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__091256a2ebe74b08.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__864da1b1a0e41d88.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__ea558157815d3389.md",
+    "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__0d349bf8636ee68e.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__cdd4ade1b0ae6de0.md",
+    "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__7caa44593cc107f8.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__59034b133cfe53bf.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__d477a7acf9199ed4.md",
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__d121b67565d339f3.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__de2d2fd0b8bdd812.md",
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__0571d28a7b25c6b9.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__894d7576a3470766.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
+      "indices": "incorrecto"
     }
   }
 ]

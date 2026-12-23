@@ -289,7 +289,7 @@ Es de manifestar, que las fisuras detectadas, afectan al forro de fábrica de la
 
 No se ha detectado, afectación a elementos portante s de la estructura, solo afecta a tabiquería y levantamient o de solerías en planta alta.
 
-Se ha detectado una fisura longitudinal entre los e dificios sito en C/Galdopar nº 8 y nº6, debido a la ausencia de e lemento de relleno de junta (poliestireno expandido) entre a mbos, el movimiento que se ha producido por el asiento difer encial, se ha marcado con mayor intensidad en esta zona.
+Se ha detectado una fisura longitudinal entre los edificios sito en C/Galdopar nº 8 y nº6, debido a la ausencia de e lemento de relleno de junta (poliestireno expandido) entre a mbos, el movimiento que se ha producido por el asiento difer encial, se ha marcado con mayor intensidad en esta zona.
 
 **FOTO 1.- Fisura parabólica indicando un asiento diferencial.**
 
@@ -301,7 +301,7 @@ Se ha detectado una fisura longitudinal entre los e dificios sito en C/Galdopar 
 
 **FOTO 5.- Marcado de la junta entre las edificaciones Nº 8 y Nº 6 debido al asiento diferencial que se ha producido en la edificación Nº 8**
 
-**FOTO 6.- Fisuración por el asentamiento diferencial produc ido a la altura del pilar P3 y que se manifiestá en hueco de ventana de la 1ª planta.**
+**FOTO 6.- Fisuración por el asentamiento diferencial producido a la altura del pilar P3 y que se manifiestá en hueco de ventana de la 1ª planta.**
 
 ## 9. Metodología
 
@@ -323,7 +323,7 @@ El informe Geotécnico redactado por Geomax no detec ta agua en el solar, ha rea
 
 Debido a estas dos circunstancias, se utiliza la pa ntalla de micropilotes (pequeños diámetro), que es un método menos agresivo en la ejecución, que una contención tradic ional, mediante la realización de bataches.
 
-El informe geotécnico, define el sustrato de apoyo de la cimentación del edificio en un suelo de arcillas-ar enosas, denominación según USCS CL-arenosa.
+El informe geotécnico, define el sustrato de apoyo de la cimentación del edificio en un suelo de arcillas-arenosas, denominación según USCS CL-arenosa.
 
 El Estudio Geotécnico redactado por Geomax define e l suelo apto para cimentar, a partir del relleno ántropico inicial, lo define como suelo COHESIVO, con consistencia RIGIDA-MUY DURA (N30 CALCULO= 20-25).
 
@@ -335,19 +335,19 @@ La profundidad a la que debe de empotrar la pantall a de micropilotes según pro
 
 Estos micropilotes deben estar atados en la cabeza, mediante una viga de atado en coronación, según con sta en proyecto.
 
-Una vez ejecutados los micropilotes, se plantea en el proyecto, el vaciado del solar, mediante la ejecuci ón de codales de contención, a dos alturas, uno a la cota +3,20 metr os y el otro a la cota -0,15 metros.
+Una vez ejecutados los micropilotes, se plantea en el proyecto, el vaciado del solar, mediante la ejecución de codales de contención, a dos alturas, uno a la cota +3,20 metros y el otro a la cota -0,15 metros.
 
-Los codales de arriostramiento, están compuestos m ediante vigas HEB 220, celosía IPN180 y UPN 160 según el es quema adjunto, para la ejecución de los sótanos y forjados del edificio.
+Los codales de arriostramiento, están compuestos mediante vigas HEB 220, celosía IPN180 y UPN 160 según el es quema adjunto, para la ejecución de los sótanos y forjados del edificio.
 
 **ESQUEMA 2.- Detalle de planta de las fases de ejecución de los sótanos La ejecución del vaciado, se realiza por fases, pa ra mejorar la seguridad, ejecución y evitar desprendimientos d e las medianeras.**
 
-La ejecución se realiza de arriba hacia abajo, afia nzando los tajos. Primero se colocan los codales en la parte s uperior y se va afianzando a medida que se va profundizando, como s e muestra en el proyecto.
+La ejecución se realiza de arriba hacia abajo, afianzando los tajos. Primero se colocan los codales en la parte superior y se va afianzando a medida que se va profundizando, como s e muestra en el proyecto.
 
 Estos codales realizados mediante vigas, absorben los empujes laterales del terreno junto a la pantalla d e micropilotes, durante la ejecución de los forjados. Una vez ejecutados los forjados del sótano, se queda acodalado todo el sistema.
 
 **ESQUEMA 3.- Detalle de sección de las fases de ejecución de la pantalla de micropilotes, forjados y sótano.**
 
-Elementos de Arriostramiento según Proyecto de Ejecución: En la fase de excavación y ejecución de los sótanos, se plantea en proyecto, un acodalamiento provisional de la pantalla de micropilotes, para absorber los esfuerzos horizonta les, que el terreno produce durante la ejecución de los sótanos.
+Elementos de Arriostramiento según Proyecto de Ejecución: En la fase de excavación y ejecución de los sótanos, se plantea en proyecto, un acodalamiento provisional de la pantalla de micropilotes, para absorber los esfuerzos horizontales, que el terreno produce durante la ejecución de los sótanos.
 
 ### CODALES EN CALLE GALDOPAR Y MEDIANERAS.
 
@@ -361,9 +361,9 @@ La longitud de los puntales es de unos 6.00 metros. Además, debemos considerar 
 
 La zona que da a calle Galdopar tiene una longitud aproximada de 12.00 metros, por lo que para dos cod ales en los extremos, la separación será de 4.00 metros entre ambos.
 
-Se ha determinado un esfuerzo máximo de 1.65 T/m. P ara una zona de influencia máxima de 6.00 metros, tendr íamos un esfuerzo de 10 T/puntal.
+Se ha determinado un esfuerzo máximo de 1.65 T/m. P ara una zona de influencia máxima de 6.00 metros, tendríamos un esfuerzo de 10 T/puntal.
 
-La longitud de los puntales es de unos 6.00 metros. Además, debemos considerar el esfuerzo adicional que puede producirse por cambios térmicos, por lo que aumentamos el valor an terior, en un 30%, llegando así a las 13 T.
+La longitud de los puntales es de unos 6.00 metros. Además, debemos considerar el esfuerzo adicional que puede producirse por cambios térmicos, por lo que aumentamos el valor anterior, en un 30%, llegando así a las 13 T.
 
 Admitiendo una pieza simplemente apoyada en sus ext remos y trabajando únicamente a esfuerzo axil, podemos ad mitir que la longitud de pandeo, coincide con su longitud (6.00 metros).
 
@@ -376,9 +376,9 @@ Tanteando, llegamos a una solución con dos UPN-260 empresillados (sección 96.6
 
 La tensión de pandeo sería ahora: Esbeltez = 1.33 x 18400 x 4.93 / 96.6 = 1249 kg/cm2 Como solución podrían adoptarse codales formados po r dos UPN- 260 empresillados.
 
-OPCION DE LA FILA DE ANCLAJES: El empleo de anclajes sería opcional, no sería nece sario si se realizase la excavación y ejecución de cimentación y forjados, como viene reflejado en proyecto.
+OPCION DE LA FILA DE ANCLAJES: El empleo de anclajes sería opcional, no sería necesario si se realizase la excavación y ejecución de cimentación y forjados, como viene reflejado en proyecto.
 
-La utilización de anclaje permite la excavación tot al, sin tener que acudir a las fases en la excavación, antes desc rita. En el proyecto viene reflejado el diseño de anclajes, si la contrata no ejecuta la obra, según las fases anteriormente desc ritas. En el caso de no poder ser ejecutados, deberían sustituirse po r codales metálicos diseñados para los mismos esfuerzos (del orden de 15-16 T/m).
+La utilización de anclaje permite la excavación tot al, sin tener que acudir a las fases en la excavación, antes desc rita. En el proyecto viene reflejado el diseño de anclajes, si la contrata no ejecuta la obra, según las fases anteriormente descritas. En el caso de no poder ser ejecutados, deberían sustituirse po r codales metálicos diseñados para los mismos esfuerzos (del orden de 15-16 T/m).
 
 Hipótesis y parámetro de cálculo: La carga axil transmitida a la pantalla, por los forjados del edificio, por unidad de longitud de la misma, es de 8Tn/m.
 
@@ -394,25 +394,25 @@ Método de Bustamante: QL = Qp + Qs QL= Carga limite en cabeza Qp= Resistencia d
 
 1.- Según EHE-98 Te=(0,85 x fck x Ah + fyk x As) (1,2 x 1,8) Te=(0,85 x 25 x 0,0177 + 460 x 0,0012)/(2,16) = 43 0 KN Te = 430 KN En el proyecto, se ha reducido el valor del tope e structural de los micropilotes hasta 400 KN, del lado de la seguridad.
 
-Teniendo en cuenta la solicitaciones de servicio, que como ya hemos dicho son de 300 KN, y el tope estructural e s de 400 Kn (lo que aguanta el micropilote), se puede ver que estam os del lado de la seguridad.
+Teniendo en cuenta la solicitaciones de servicio, que como ya hemos dicho son de 300 KN, y el tope estructural e s de 400 Kn (lo que aguanta el micropilote), se puede ver que estamos del lado de la seguridad.
 
 2.- Comprobamos según la NBE EH-91 (por reducción d e diámetro, considerando un error en la ejecución) He comprobado el tope estructural de un micropilote, que por mala ejecución, haya disminuido el diámetro de micr opilote, a un diámetro de 145 mm de perforación, por falta de sec ción real, longitud, utilizando del método de la NBE EH-91 “Soporte Compuestos”, Artículo 60, que es más conservadora que la EHE - 98, para ver su tope estructural, nos ha arrojado un resultado Te= 30,88Tn.
 
-Este resultado, está aun por encima, de la solicita ción de servicio, que es de 30,00 Tn. Se aporta justificaci ón del cálculo en los anexos.
+Este resultado, está aun por encima, de la solicita ción de servicio, que es de 30,00 Tn. Se aporta justificación del cálculo en los anexos.
 
 Sigue cumpliendo el micropilote, con el Axil Máxim o, que anteriormente nos arrojaba una carga de 30 Tn, en el caso más desfavorable.
 
-Comprobación de la longitud y flexión de los micropilotes: QL = Qp + Qs Qs = ξ π x Di x Li x qsi Qp= 15% Qs Fs=2 Tomo la Tabla 3, de la guía FHWA (1997), resistenci a por fuste ultima qs según el método de ejecución para m icropilotes del tipo IGU.
+Comprobación de la longitud y flexión de los micropilotes: QL = Qp + Qs Qs = ξ π x Di x Li x qsi Qp= 15% Qs Fs=2 Tomo la Tabla 3, de la guía FHWA (1997), resistencia por fuste ultima qs según el método de ejecución para m icropilotes del tipo IGU.
 
 Según esta tabla y proyecto, estamos en un suelo t ipo C limo- arcilloso (con algo de arena. Según la tabla 3, qs= 190 Kpa.
 
-Se comprueba por el Método de Bustamante la profund idad de los micropilotes. El coeficiente de seguridad es 2. Se toma 3 metros de empotramiento mínimo del micropilote. Pa ra la fricción lateral, para arcillas firmes, simplifico y tomo 200 Kpa.
+Se comprueba por el Método de Bustamante la profundidad de los micropilotes. El coeficiente de seguridad es 2. Se toma 3 metros de empotramiento mínimo del micropilote. Pa ra la fricción lateral, para arcillas firmes, simplifico y tomo 200 Kpa.
 
 Qs= ( π x Ds x Ls x qs)/Fs = 3,14 x 1,1 x 0,175 x (3 x 20 0)/2= 181 Kn.
 
 QL = Qp + 181 Kn, QL = 0 + 181 Kn =181 Kn (del lado de la seguridad).
 
-Puede considerarse una reducción del 15% en el fust e, en nuestro caso Qp = 0.15 x 181 = 27,15 kN. En el proyecto debido a la pequeña dimensión de estos elementos, no se conside ra esa reducción y se ha dejado del lado de la seguridad.
+Puede considerarse una reducción del 15% en el fust e, en nuestro caso Qp = 0.15 x 181 = 27,15 kN. En el proyecto debido a la pequeña dimensión de estos elementos, no se considera esa reducción y se ha dejado del lado de la seguridad.
 
 QL = 27,15 Kn + 181 Kn = 208,15 Kn (real) Resistencia a Flexión: Mf= Wpl x fy/γ x Fu Mf = Wpl x 460/1,1 x 0,80 = 18,10 Kn x m/m.
 
@@ -428,9 +428,9 @@ CAUSAS:
 
 10.1.- LESIONES Y DEFORMACIONES: Este efecto las fisuras que se han producido en la edificación sita en calle Galdopar nº 8 nos debe llevar a la ca usa del problema surgido (causa-efecto).
 
-Lo que se ha demostrado a lo largo del presente inf orme, es que la utilización de la pantalla de micropilote s, que venia reflejada en proyecto, para la contención de las me dianeras en el entorno de la C/Galdopar es correcta y del lado de la seguridad. Además ha dado el visto bueno de los cál culos y la obra, la OCT Certum, no se ha realizado reserva té cnica por parte de esta.
+Lo que se ha demostrado a lo largo del presente informe, es que la utilización de la pantalla de micropilote s, que venia reflejada en proyecto, para la contención de las me dianeras en el entorno de la C/Galdopar es correcta y del lado de la seguridad. Además ha dado el visto bueno de los cálculos y la obra, la OCT Certum, no se ha realizado reserva té cnica por parte de esta.
 
-El sistema básico para la estabilidad de un edifici o, es la estabilidad de la cimentación y de la estructura del mismo.
+El sistema básico para la estabilidad de un edificio, es la estabilidad de la cimentación y de la estructura del mismo.
 
 La deformación producida y su análisis nos permite la identificación de la causa.
 
@@ -444,7 +444,7 @@ El asiento en una estructura reticulada metálica, c omo el de la edificación s
 
 En la estructura metálica de la edificación siniest rada, las vigas apoyadas, ante un asiento de una zapata, gira ra sin que cambie su forma de trabajo.
 
-El edificio en cuestión, no está dirigido por técnico cualificado, los elementos constructivos y los materiales no han sido controlados por técnicos competentes, no esta garantizado un fi rme adecuado para la sustentación de sus zapatas, todas estas ci rcunstancias, hace que cualquier movimiento, le haya afectado más Según se ha podido constatar, el esfuerzo producido por el asiento diferencial, ha sido resistido por la estructura, en este caso al ser metálica, los esfuerzos de tracción son mejo r admitidos por el acero, que en el hormigón armado. En este caso se p roducen plastificaciones locales, sin una gran perdida de l a resistencia, a los efectos gravitatorios.
+El edificio en cuestión, no está dirigido por técnico cualificado, los elementos constructivos y los materiales no han sido controlados por técnicos competentes, no esta garantizado un fi rme adecuado para la sustentación de sus zapatas, todas estas circunstancias, hace que cualquier movimiento, le haya afectado más Según se ha podido constatar, el esfuerzo producido por el asiento diferencial, ha sido resistido por la estructura, en este caso al ser metálica, los esfuerzos de tracción son mejo r admitidos por el acero, que en el hormigón armado. En este caso se producen plastificaciones locales, sin una gran perdida de l a resistencia, a los efectos gravitatorios.
 
 Por lo manifestado, entiendo que la estructura del edificio siniestrado, ha absorbido este esfuerzo debido al asiento diferencial.
 
@@ -452,7 +452,7 @@ Esta circunstancia hace que lo que cabe ahora es reparar las fisuras, solería, 
 
 **ESQUEMA 7.- Esquema en sección de la deformación que se ha pro ducido en la edificación sita en C/Galdopar nº 8, debido a un asiento diferencial en la cimentación. Este asiento provoca una deformación de los forjados, que se manifiesta con mayor importancia desde abajo y va disminuyendo en la parte superior. En este caso se ha agudizado en planta baja, ya que esta planta está diáfana, sustentada sobre pilares metálicos y la deformación es mayor, debido a la ausencia de tabiques en planta baja.**
 
-10.1.1.-ASIENTO ADMISBLE: Para ver el desarrollo del asiento, y ver si está e stabilizado o sigue moviéndose, el propietario de la edificación en C/Galdopar nº 8, ha colocado testigos en las fisuras, para hacer un seguimiento de las mismás. Como se puede observar en la documentac ión gráfica,no se ha vuelto a romper los testigoss colocados.
+10.1.1.-ASIENTO ADMISBLE: Para ver el desarrollo del asiento, y ver si está estabilizado o sigue moviéndose, el propietario de la edificación en C/Galdopar nº 8, ha colocado testigos en las fisuras, para hacer un seguimiento de las mismás. Como se puede observar en la documentación gráfica,no se ha vuelto a romper los testigoss colocados.
 
 10.1.2.-SI LAS DEFORMACIONES ESTAN DENTRO DE LOS LIMITES TOLERABLES: Las fisuraciónes se pueden considerar dentro de los límites tolerables. Por la tipología de las fisuras, entiendo que ha s ido un proceso puntual de asiento diferencial, que está en su estado ultimo de estabilización, sin que sea necesario actuar sob re la cimentación para evitar la deformación, no habría que tomar medidas estabilizadoras, ya que se ha estabilizado.
 
@@ -460,29 +460,29 @@ Los criterios Tradicionales sobre asientos admisibl es según las recomendacione
 
 En el informe geotécnico redactado por la empresa G eomax, se han calculado los asientos totales, para la edificación de nueva construcción, estos valores estaban en torno a 0,9 9-1,56 cms de asiento previsto en este terreno, para una tensión admisible de Qadm=2,2 kg/cm2 y zapatas de dimensiones normales, de 1,00-300 metros.
 
-Estos valores arrojados por el estudio geotécnico s on asientos totales de pequeña magnitud, en relación c on lo que nos indica Terzaghi para asientos. Este nos da un asien to diferencial admisible, de 5,00 cms en el peor de los casos, de ahí el margen que tenemos en un asiento diferencial, antes de lle gar al colapso de la estructura del edificio.
+Estos valores arrojados por el estudio geotécnico s on asientos totales de pequeña magnitud, en relación c on lo que nos indica Terzaghi para asientos. Este nos da un asiento diferencial admisible, de 5,00 cms en el peor de los casos, de ahí el margen que tenemos en un asiento diferencial, antes de llegar al colapso de la estructura del edificio.
 
 La lesiones observadas en la edificación consiste e n fisuración, desprendimientos de solería y no se ha observado una afectación a los elementos estructurales del edificio.
 
 Entiendo que debe de repararse las fisuras, ya que la edificación siniestrada, está en proceso último de estabilización. La norma NBE-AE88 para este tipo de suelos, nos marca un limite absoluto de asiento tolerable hasta 75 mm.
 
-Es de manifestar que la fisuración en el edificio siniestrado, es mayor en planta baja y va decreciendo hasta la u ltima planta del edificio, que apenas tiene fisuración.
+Es de manifestar que la fisuración en el edificio siniestrado, es mayor en planta baja y va decreciendo hasta la ultima planta del edificio, que apenas tiene fisuración.
 
-10.2.- ANALIZAR CAUSAS: En un proceso de este tipo no hay una sola causa, que haya provocado este fenómeno, en este caso se van ha definir las causas que han influido en la fisuración detectada, en la edificación sita en C/Galdopar nº 8: - Terreno de apoyo y cimentación: El terreno donde se apoya la edificación sita en C/Galdopar nº 8 tiene una estru ctura heterogénea, como demuestra el Estudio Geotécnico r edactado por Geomax, no siendo su estructura, la más adecuad a para cimentar (Relleno antrópico > 0,60 cm de relleno).
+10.2.- ANALIZAR CAUSAS: En un proceso de este tipo no hay una sola causa, que haya provocado este fenómeno, en este caso se van ha definir las causas que han influido en la fisuración detectada, en la edificación sita en C/Galdopar nº 8: - Terreno de apoyo y cimentación: El terreno donde se apoya la edificación sita en C/Galdopar nº 8 tiene una estructura heterogénea, como demuestra el Estudio Geotécnico r edactado por Geomax, no siendo su estructura, la más adecuada para cimentar (Relleno antrópico > 0,60 cm de relleno).
 
-Con este tipo de terreno, es difícil que cualquier movimiento o alteración del terreno, no provoque un asiento dife rencial (movimiento) en la cimentación. No es necesaria la realización de una obra, para que se produzca el movimiento.
+Con este tipo de terreno, es difícil que cualquier movimiento o alteración del terreno, no provoque un asiento diferencial (movimiento) en la cimentación. No es necesaria la realización de una obra, para que se produzca el movimiento.
 
 - Tipología y sistema estructural: El edificio sita en C/Galdopar nº 8, tiene una planta baja diáfana sobre pilares, no hay tabiquería que ayude a soportar cualquier movimiento de la est ructura, esta circunstancia hace que sea transmitida directamente a la plantas superiores.
 
 Por lo expuesto en esta edificación en planta baja, es donde hay mayor deformación.
 
-La estructura de la edificación es metálica, lo que hace que se transmitan las tensiones producidas por el asien to diferencial de una manera más eficiente.
+La estructura de la edificación es metálica, lo que hace que se transmitan las tensiones producidas por el asiento diferencial de una manera más eficiente.
 
 - Ejecución de la obra: La ejecución se inicia en Octubre de 2.007 mediante la ejecución de los micropilotes.
 
-La obra no se ha ejecutado con un ritmo en el proce so constructivo adecuado, se contrata a una empresa externa, para la realización de los micropilotes Andpil Andaluza de Pilotes S.l., durante la ejecución de la obra, la promotora entre otras cosas cambia de contratista general de la obra, justo cua ndo se estaba realizando la pantalla de micropilotes, con el perj uicio que esto supone en el proceso constructivo, sobre todo en la s fases de contención de las medianeras.
+La obra no se ha ejecutado con un ritmo en el proce so constructivo adecuado, se contrata a una empresa externa, para la realización de los micropilotes Andpil Andaluza de Pilotes S.l., durante la ejecución de la obra, la promotora entre otras cosas cambia de contratista general de la obra, justo cua ndo se estaba realizando la pantalla de micropilotes, con el perjuicio que esto supone en el proceso constructivo, sobre todo en la s fases de contención de las medianeras.
 
-En el proyecto se dan las prescripciones e indicaci ones precisas, en definitiva que la pantalla de micropil otes debe realizarse por fases, con una alta coordinación par a una correcta ejecución. En obra por lo mencionado en el presente informe, se ha realizado todo lo contrario en el proceso constr uctivo, para la correcta ejecución, entre otras cosas motivado, por el cambio de contrata, que la promotora hizo durante la obra.
+En el proyecto se dan las prescripciones e indicaciones precisas, en definitiva que la pantalla de micropil otes debe realizarse por fases, con una alta coordinación par a una correcta ejecución. En obra por lo mencionado en el presente informe, se ha realizado todo lo contrario en el proceso constr uctivo, para la correcta ejecución, entre otras cosas motivado, por el cambio de contrata, que la promotora hizo durante la obra.
 
 Esta circunstancia, ha provocado el no cumplimiento de las fases del proyecto. Este contratiempo ha contribuido a producir un asiento diferencial de la edificación colindante.
 
@@ -500,21 +500,21 @@ El cálculo de la pantalla de micropilotes para la c ontención de la Calle Gald
 
 Como ya se ha manifestado el proceso constructivo n o ha sido el adecuado, habiendo incluso el cambio de constructor durante la ejecución, precisamente de la fase de la obra m as compleja que es la cimentación y la realización de la pantalla d e micropilotes “mala ejecución”.
 
-Esta circunstancia ha influido en que lo especifica do en el proyecto, concretamente en lo referente a la reali zación de la pantalla de micropilotes, no se haya ejecutado adecuadamente.
+Esta circunstancia ha influido en que lo especifica do en el proyecto, concretamente en lo referente a la realización de la pantalla de micropilotes, no se haya ejecutado adecuadamente.
 
-Es importante destacar que los micropilotes se real izan antes de la realización de cualquier excavación. Precisam ente hay que realizarlos sin movimiento de tierra, esta circunst ancia se contradice, con lo que pretende la actora, al denun ciar su asiento diferencial, provocado por las excavaciones al real izar los muros de contención.
+Es importante destacar que los micropilotes se real izan antes de la realización de cualquier excavación. Precisamente hay que realizarlos sin movimiento de tierra, esta circunst ancia se contradice, con lo que pretende la actora, al denun ciar su asiento diferencial, provocado por las excavaciones al real izar los muros de contención.
 
-La edificación de la actora tiene una estructura p eculiar mediante una estructura metálica y muros de carga, según se manifiestá en Estudio Geotécnico, está parcialmente sobre relleno, además de la antigüedad que esta tiene.
+La edificación de la actora tiene una estructura peculiar mediante una estructura metálica y muros de carga, según se manifiestá en Estudio Geotécnico, está parcialmente sobre relleno, además de la antigüedad que esta tiene.
 
 La estructura y cimentación del edificio promovido por la mercantil Alicar Proyectos S.L. sito en C/Galdopar nº 10, 12 se inicio en Octubre de 2.007. Ha pasado más de un año, desde que se comenzó a realizar la pantalla de micropilotes p ara la contención de las medianeras y C/Galdopar. Entiendo que el asiento diferencial que se ha producido, ha concluido.
 
-La deformación que se ha producido en la edificació n se ha paralizado, ha sido absorbido, por la estructura metálica de este edificio. Es más la edificación sita en C/Galdopar, se ha quedado totalmente acodalada, mediante la pantalla de micropilotes realizada en la edificación de al lado, ya se han terminado l os forjados de la misma, funcionando a modo de cuña en la edificación, evitando desplazamientos laterales.
+La deformación que se ha producido en la edificación se ha paralizado, ha sido absorbido, por la estructura metálica de este edificio. Es más la edificación sita en C/Galdopar, se ha quedado totalmente acodalada, mediante la pantalla de micropilotes realizada en la edificación de al lado, ya se han terminado l os forjados de la misma, funcionando a modo de cuña en la edificación, evitando desplazamientos laterales.
 
 Los testigo de yeso que se ha colocado por parte de el propietario, no se han vuelto a romper.
 
 Entiendo que debe de repararse las fisuras, ya que el proceso de deformación se ha estabilizado. Este pro ceso no ha afectado a la estructura, al no detectarse fisuraci ones en los elementos estructurales (estos se han deformado par a adaptarse a las nuevas circunstancias), solo en tabiquería, sol ería y forro de pilares.
 
-La distorsión angular, es decir el asiento diferenc ial entre zapatas puede ser de 5,00 cms según Terzaghi y los asientos totales que se preveía en el Estudio geotécnico par a zapatas normales no llegaba a 1,50 cms, total.
+La distorsión angular, es decir el asiento diferencial entre zapatas puede ser de 5,00 cms según Terzaghi y los asientos totales que se preveía en el Estudio geotécnico par a zapatas normales no llegaba a 1,50 cms, total.
 
 La distorsión angular del asiento β, en el edificio sito en C/Galdopar nº 8 debe estar del orden de: La relación β Sdifer ------
 

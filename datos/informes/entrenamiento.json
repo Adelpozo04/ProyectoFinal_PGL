@@ -1,317 +1,212 @@
 [
   {
-    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__1fa4690f86da75ff.md",
+    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__9e798de8887e3c76.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__b6986f7145144729.md",
+    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__a8b513dbf53d0772.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__f0bbe67d8cf40201.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__39a3cc4e86a210b7.md",
+    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__2ce60e76602f25e5.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__e7c80d270347b81f.md",
+    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__bb75b59e5e871d42.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__4802ec75992476bd.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/08-15-Manresa-web-NUM.3__ca806b13143809a8.md",
+    "path": "sinteticos/08-15-Manresa-web-NUM.3__b5663a8feb7120e6.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/08-15-Manresa-web-NUM.3__d735ccd2f47f6f95.md",
+    "path": "sinteticos/08-15-Manresa-web-NUM.3__049955c3d95034ea.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/08-15-Manresa-web-NUM.3__34aaf03ac6791b55.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__3fa6a775a20ba877.md",
+    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__d04e65cb90c9b2eb.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__370aacbea235c663.md",
+    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__6fb5bb499a9e509d.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__354bc864ce43fa9d.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/13-17-Granollers-web-NUM.5__7f6c1e99b5f7663e.md",
+    "path": "sinteticos/13-17-Granollers-web-NUM.5__cc5b8c61fc9ec3ae.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/13-17-Granollers-web-NUM.5__e7a5cf23a7a3a8ee.md",
+    "path": "sinteticos/13-17-Granollers-web-NUM.5__5d298b1de3ac8744.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/13-17-Granollers-web-NUM.5__1c2b125bba5ff294.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__5e07495c7eafd2fc.md",
+    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__2b97effd858325f1.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__602d830a1b5fa1a3.md",
+    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__615e264f55943a3a.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__95d70bbe7dfbd15b.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__cf97d23bfc8fe2dc.md",
+    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__9266a94866eff356.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__42aaf2992410aacf.md",
+    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__6a617a100b9d00df.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__985966f0ff0adc97.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__75be9813029ed228.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__eb5cde23ea1d9c64.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__c7074b966882bf18.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__50022dbba515206a.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__67686c27b107bdb0.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__b234a67b608c1e7f.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__3d94562b5d8f73d6.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__aa02480f1c8ef66a.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__1e4fa8ebcd24c9e3.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__31e925c02c57f007.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/Informe pericial de asiento colindante__05a1b7b18ee0562f.md",
+    "path": "sinteticos/Informe pericial de asiento colindante__e4239fd64032a806.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/Informe pericial de asiento colindante__ffda16dd9001774a.md",
+    "path": "sinteticos/Informe pericial de asiento colindante__e98ea2e9b67002fd.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/Informe pericial de asiento colindante__8d03ce20c637ea49.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/Informe pericial San Sebastian__5973040d494ca29d.md",
+    "path": "sinteticos/Informe pericial San Sebastian__77bb3bf0ed7bac30.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/Informe pericial San Sebastian__b3078b3fbcb03835.md",
+    "path": "sinteticos/Informe pericial San Sebastian__56ee1ce15c98b278.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/Informe pericial San Sebastian__490ce10fd9f0f75d.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/Informe-pericial-mayo-2022__c74c4aa90caa9c7b.md",
+    "path": "sinteticos/Informe-pericial-mayo-2022__3a674a95b2f9c4d6.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/Informe-pericial-mayo-2022__04c8991171b141bd.md",
+    "path": "sinteticos/Informe-pericial-mayo-2022__61240db3ed3a6001.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/Informe-pericial-mayo-2022__1c11e947a001c9d9.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__7db79ccf5eb2b77e.md",
+    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__84b8deb064b11ac8.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__b1ea640a4813abe1.md",
+    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__6a931535db44eeb5.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__d7bfb4f7e0f71fdf.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/informe-pericial__ec829916852249c8.md",
+    "path": "sinteticos/informe-pericial__fa75fb93362253e3.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/informe-pericial__6adf962d2a5c2b15.md",
+    "path": "sinteticos/informe-pericial__d947811b9ac0f789.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
+      "indices": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/informe-pericial__05e58fb554e6e622.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
-    }
-  },
-  {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__2c005bc223c14b51.md",
+    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__98cb4f312bb1da03.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "conclusion": "correcto"
+      "indices": "correcto"
     }
   },
   {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__eebf1a8858327af5.md",
+    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__26a72850a1faabac.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "conclusion": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__7d7d300f9044c948.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "conclusion": "no se puede determinar"
+      "indices": "incorrecto"
     }
   }
 ]

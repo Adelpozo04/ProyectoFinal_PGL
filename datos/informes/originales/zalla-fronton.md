@@ -573,7 +573,7 @@ Arquitecto
 
 Resistencia al deslizamiento media SRV: 36
 
-**CLASE s/CTE (SU1)**
+**CLASES/CTE (SU1)**
 
 | Resistencia al deslizamiento Rd | Clase |
 |---|---:|
@@ -650,7 +650,7 @@ En el plano aparecen identificados los siguientes elementos:
 
 Resistencia al deslizamiento media SRV: 20
 
-**CLASE s/CTE (SU1)**
+**CLASES/CTE (SU1)**
 
 | Resistencia al deslizamiento Rd | Clase |
 |---|---:|
@@ -727,7 +727,7 @@ En el plano aparecen identificados los siguientes elementos:
 
 Resistencia al deslizamiento media SRV: 21
 
-**CLASE s/CTE (SU1)**
+**CLASES/CTE (SU1)**
 
 | Resistencia al deslizamiento Rd | Clase |
 |---|---:|

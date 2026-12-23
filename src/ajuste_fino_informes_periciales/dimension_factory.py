@@ -3,11 +3,17 @@ from functools import wraps
 
 from .config.settings import settings
 from .core import DimensionHandler, DimensionSpec, PromptConstructor
-from .dimensiones import ConclusionConfigValidator, ConclusionSinteticGenerator
+from .dimensiones import (
+    ConclusionConfigValidator,
+    ConclusionSinteticGenerator,
+    IndicesConfigValidator,
+    IndicesSinteticGenerator,
+)
 from .dimensiones.conclusiones_data import (
     CONCLUSION_DIMENSION_ID,
     CONCLUSION_VALUES,
 )
+from .dimensiones.indices_data import INDICES_DIMENSION_ID, INDICES_VALUES
 
 DimensionBuilder = Callable[['DimensionFactory'], DimensionHandler]
 
@@ -116,6 +122,24 @@ class DimensionFactory:
             variant_generator=ConclusionSinteticGenerator(),
             prompt_constructor=PromptConstructor(
                 settings.prompts_dir / 'conclusion_prompt.yaml',
+                spec,
+            ),
+        )
+
+    @dimension_builder(INDICES_DIMENSION_ID)
+    def create_indices(self) -> DimensionHandler:
+        """Construye el handler de orden y coherencia de índices."""
+
+        spec = DimensionSpec(
+            id=INDICES_DIMENSION_ID,
+            valores_permitidos=INDICES_VALUES,
+        )
+        return DimensionHandler(
+            spec=spec,
+            config_validator=IndicesConfigValidator(),
+            variant_generator=IndicesSinteticGenerator(),
+            prompt_constructor=PromptConstructor(
+                settings.prompts_dir / 'indices_prompt.yaml',
                 spec,
             ),
         )

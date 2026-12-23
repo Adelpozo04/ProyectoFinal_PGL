@@ -27,7 +27,7 @@ Se ha consultado un plano de planta para identificar las estancias sobre la zona
 
 Esta se encuentra situada próxima al acceso desde el vestíbulo de la finca y próxima a la medianera con el edificio vecino (Rector Ubach, 13). No se ha tenido ocasión de reconocer otras zonas al existir falso techo en todas las estancias.
 
-Se ha dete ctado afectación por corrosión en las armaduras de dos vigas cerámicas armadas que forman parte del forjado estructural. La crujía es de 2,5 mts. con vigas de cerámica armada de ancho 0,21 mts. Solamente se aprecia afectación en las dos vigas más próximas a la medianera. El resto tienen un aspecto aparente normal. A continuación se aportan fotografías de la estancia desde la cual se ha realizado el reconocimiento así como detalle de las lesiones expuestas.
+Se ha detectado afectación por corrosión en las armaduras de dos vigas cerámicas armadas que forman parte del forjado estructural. La crujía es de 2,5 mts. con vigas de cerámica armada de ancho 0,21 mts. Solamente se aprecia afectación en las dos vigas más próximas a la medianera. El resto tienen un aspecto aparente normal. A continuación se aportan fotografías de la estancia desde la cual se ha realizado el reconocimiento así como detalle de las lesiones expuestas.
 
 Foto 1.- Vista general estancia inspeccionada.             Foto 2.- Detalle viga cerámica armada.
 Foto 3.- Corrosión armadura.      Foto 4.- Pérdida de sección armadura y recubrimiento.
@@ -37,7 +37,7 @@ El grado de afectación por corrosión es elevado y solamente se ha detectado en
 
 ## Propuesta de intervención 
 
-En primer lugar debe  asegurarse que no exista la filtración de agua que ha provocado la patología descrita. Para ello debe comprobarse que no exista ninguna pérdida en la instalación de agua del baño de la planta superior así como cualquier otra instalación por la que discurra agua como podría ser la calefacción. También debe asegurarse la estanqueidad del sistema de desagüe de los sanitarios así como la correcta impermeabilización d e la zona de ducha (rejuntado alicatado, junta sanitarios -alicatados…) en el caso de que existiera. Se propone el cambio del tubo de fibrocemento por otro de PVC en el tramo desde el entronque en el forjado hasta donde se alcance desde la apertura realizad a en el falso techo. De esta manera quedará asegurada la estanqueidad en esa zona donde cualquier problemática afecta directamente a la estructura horizontal (forjado) y no es visible al haber falso techo. El tramo de tubo no accesible actualmente comporta ría la intervención en mobiliario y apertura de cajones que ocultan el conducto por lo que este perito no propone ninguna actuación al respecto.
+En primer lugar debe  asegurarse que no exista la filtración de agua que ha provocado la patología descrita. Para ello debe comprobarse que no exista ninguna pérdida en la instalación de agua del baño de la planta superior así como cualquier otra instalación por la que discurra agua como podría ser la calefacción. También debe asegurarse la estanqueidad del sistema de desagüe de los sanitarios así como la correcta impermeabilización d e la zona de ducha (rejuntado alicatado, junta sanitarios -alicatados…) en el caso de que existiera. Se propone el cambio del tubo de fibrocemento por otro de PVC en el tramo desde el entronque en el forjado hasta donde se alcance desde la apertura realizada en el falso techo. De esta manera quedará asegurada la estanqueidad en esa zona donde cualquier problemática afecta directamente a la estructura horizontal (forjado) y no es visible al haber falso techo. El tramo de tubo no accesible actualmente comporta ría la intervención en mobiliario y apertura de cajones que ocultan el conducto por lo que este perito no propone ninguna actuación al respecto.
 
 En cuanto a la intervención de reparación, se ha considerado la opción de reconstrucción de los nervios armados. Existe pérdida de sección en la armadura pero el empotramiento en los apoyos existe y sin merma importante. De esta manera, una vez eliminada la corrosión y realizado el pasivado de l as armaduras, realizando un correcto solape de nueva armadura y mediante la reconstrucción con morteros específicos de reparación recuperaremos la capacidad portante del elemento estructural afectado. Así, no se considera necesario la incorporación de perfiles metálicos complementarios.
 
@@ -58,7 +58,7 @@ diam. ext. 140 mm. por tubo de PVC diam. 125 mm.
 - **Partida 5.** 5 ml. Repicado de recubrimiento inestable de armado inferior de viga
 cerámica (2 redondos por viga) hasta descubrir la armadura. Se realizará con cautela para evitar la rotura de la cerámica próxima a los nervios.
 
-- **Partida 6.** 5 ml. Saneado zona a intervenir media nte c epillado de armadura
+- **Partida 6.** 5 ml. Saneado zona a intervenir mediante c epillado de armadura
 inferior de viga cerámica con cepillo de púas metálicas y aplicación de pasivador tipo Sika Monotop 910 S con brocha y limpieza de la cerámica y hormigón existente. Esta aplicación se har á dos horas antes del relleno con mortero detallado en la siguiente partida.
 
 - **Partida 7.** 5 ml. Reparación armado inferior viga cerámica mediante colocación

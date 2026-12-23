@@ -15,6 +15,8 @@ from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
 from ajuste_fino_informes_periciales.dimensiones import (
     ConclusionConfigValidator,
     ConclusionSinteticGenerator,
+    IndicesConfigValidator,
+    IndicesSinteticGenerator,
 )
 
 
@@ -194,15 +196,16 @@ class GeneradorManagerTest(unittest.TestCase):
 
 
 class DimensionFactoryTest(unittest.TestCase):
-    def test_crea_conclusion_por_id_exacto_y_descubre_todas(self):
+    def test_crea_dimensiones_por_id_exacto_y_descubre_todas(self):
         factory = DimensionFactory()
 
         self.assertEqual(factory.CreateDimension('conclusion').spec.id, 'conclusion')
+        self.assertEqual(factory.CreateDimension('indices').spec.id, 'indices')
         with self.assertRaisesRegex(ValueError, 'No existe un constructor'):
             factory.CreateDimension('conclusiones')
         self.assertEqual(
             [handler.spec.id for handler in factory.CreateDimensions()],
-            ['conclusion'],
+            ['conclusion', 'indices'],
         )
 
 
@@ -248,6 +251,195 @@ class ConclusionComponentsTest(unittest.TestCase):
 
         self.assertIn('Texto incorrecto.', generado)
         self.assertNotIn('Texto incorrecto.', original)
+
+
+class IndicesComponentsTest(unittest.TestCase):
+    def setUp(self):
+        self.original = (
+            '# Informe\n\n'
+            '## 1. Antecedentes\n'
+            'Texto de antecedentes.\n'
+            '### 1.1. Detalle\n\n'
+            '## 2. Análisis\n'
+            'Texto de análisis.\n'
+            '### 2.1. Detalle\n'
+        )
+        self.config = {
+            'categoria_original': 'correcto',
+            'correcta': [],
+            'incorrecta': [
+                '## 2. Análisis',
+                '## 1. Antecedentes',
+            ],
+            'original': [
+                '## 1. Antecedentes',
+                '## 2. Análisis',
+            ],
+        }
+
+    def test_generator_reordena_bloques_completos_y_conserva_numeracion(self):
+        self.config['incorrecta'] = [
+            '## 2. Análisis',
+            '## 1. Antecedentes',
+        ]
+        generado = IndicesSinteticGenerator().generar(
+            self.original,
+            IndicesConfigValidator().validar(self.config),
+            'incorrecto',
+        )
+
+        self.assertIn('## 1. Análisis\nTexto de análisis.', generado)
+        self.assertIn('## 2. Antecedentes\nTexto de antecedentes.', generado)
+        self.assertIn('### 1.1. Detalle', generado)
+        self.assertIn('### 2.1. Detalle', generado)
+        self.assertIn('Texto de antecedentes.', self.original)
+        self.assertIn('Texto de análisis.', self.original)
+
+    def test_validator_rechaza_una_variante_con_distinta_longitud(self):
+        config = dict(self.config)
+        config['incorrecta'] = ['## 2. Conclusiones']
+
+        with self.assertRaisesRegex(ValueError, '2 encabezados'):
+            IndicesConfigValidator().validar(config)
+
+    def test_generator_rechaza_originales_desordenados(self):
+        config = dict(self.config)
+        config['original'] = [
+            '## 2. Análisis',
+            '## 1. Antecedentes',
+        ]
+
+        with self.assertRaisesRegex(ValueError, 'orden configurado'):
+            IndicesSinteticGenerator().generar(
+                self.original,
+                IndicesConfigValidator().validar(config),
+                'incorrecto',
+            )
+
+    def test_validator_admite_encabezados_textuales_extraidos_de_pdf(self):
+        config = {
+            'categoria_original': 'correcto',
+            'correcta': [],
+            'incorrecta': [
+                '2.- ANÁLISIS',
+                '1.- INTRODUCCIÓN',
+            ],
+            'original': [
+                '1.- INTRODUCCIÓN',
+                '2.- ANÁLISIS',
+            ],
+        }
+
+        validada = IndicesConfigValidator().validar(config)
+
+        self.assertEqual(validada['original'], config['original'])
+
+    def test_actualiza_referencias_y_reordena_el_indice(self):
+        original = (
+            '## ÍNDICE\n'
+            '1.- Introducción       2\n'
+            '2.- Análisis           3\n\n'
+            '## 1.- INTRODUCCIÓN\n'
+            'Consúltese 2.- ANÁLISIS.\n\n'
+            '## 2.- ANÁLISIS\n'
+            'Contenido del análisis.\n'
+        )
+        config = {
+            'categoria_original': 'correcto',
+            'correcta': [],
+            'incorrecta': [
+                '## ÍNDICE',
+                '## 2.- ANÁLISIS',
+                '## 1.- INTRODUCCIÓN',
+            ],
+            'original': [
+                '## ÍNDICE',
+                '## 1.- INTRODUCCIÓN',
+                '## 2.- ANÁLISIS',
+            ],
+        }
+
+        generado = IndicesSinteticGenerator().generar(
+            original,
+            IndicesConfigValidator().validar(config),
+            'incorrecto',
+        )
+
+        indice_analisis = generado.index('1.- ANÁLISIS')
+        indice_introduccion = generado.index('2.- INTRODUCCIÓN')
+        self.assertLess(indice_analisis, indice_introduccion)
+        self.assertIn('1.- ANÁLISIS           3', generado)
+        self.assertIn('2.- INTRODUCCIÓN       2', generado)
+        self.assertIn('Consúltese 1.- ANÁLISIS.', generado)
+
+    def test_renumera_encabezados_internos_sin_espacio_tras_separador(self):
+        original = (
+            '## 1. Identificación\n'
+            '1.-IDENTIFICACION:\n'
+            'Contenido.\n\n'
+            '## 2.-SOLICITANTE.\n'
+            'Solicitante.\n'
+        )
+        config = {
+            'categoria_original': 'correcto',
+            'correcta': [],
+            'incorrecta': [
+                '## 2.-SOLICITANTE.',
+                '## 1. Identificación',
+            ],
+            'original': [
+                '## 1. Identificación',
+                '## 2.-SOLICITANTE.',
+            ],
+        }
+
+        generado = IndicesSinteticGenerator().generar(
+            original,
+            IndicesConfigValidator().validar(config),
+            'incorrecto',
+        )
+
+        self.assertIn('## 1. SOLICITANTE.', generado)
+        self.assertIn('## 2.-Identificación', generado)
+        self.assertIn('2.-IDENTIFICACION:', generado)
+
+    def test_genera_dos_intercambios_independientes(self):
+        original = (
+            '## 1. A\n'
+            'Contenido A. Véase 2. B y 3. C.\n\n'
+            '## 2. B\n'
+            'Contenido B.\n\n'
+            '## 3. C\n'
+            'Contenido C.\n\n'
+            '## 4. D\n'
+            'Contenido D.\n'
+        )
+        config = {
+            'categoria_original': 'correcto',
+            'correcta': [],
+            'incorrecta': [
+                '## 2. B',
+                '## 1. A',
+                '## 4. D',
+                '## 3. C',
+            ],
+            'original': [
+                '## 1. A',
+                '## 2. B',
+                '## 3. C',
+                '## 4. D',
+            ],
+        }
+
+        generado = IndicesSinteticGenerator().generar(
+            original,
+            IndicesConfigValidator().validar(config),
+            'incorrecto',
+        )
+
+        self.assertLess(generado.index('## 1. B'), generado.index('## 2. A'))
+        self.assertLess(generado.index('## 3. D'), generado.index('## 4. C'))
+        self.assertIn('Véase 1. B y 4. C.', generado)
 
 
 if __name__ == '__main__':

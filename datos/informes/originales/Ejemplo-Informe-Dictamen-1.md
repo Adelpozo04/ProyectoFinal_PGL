@@ -213,7 +213,7 @@ Otra muestra de la escasa afectación es el hecho de que en las viviendas en las
 
 En un caso, en el piso 7º4ª, además de existir la fisura, el yeso se encontraba abombado. En este caso parece haberse atracado la pared cerámica al techo, contradiciendo las instrucciones de la Dirección Facultativa suscritas en el Libro de Órdenes y Asistencias. Este hecho parece indicar que el revestimiento haya entrado en carga y que por lo tanto, los diferentes movimientos a que se hacía referencia en el inicio de este mismo apartado, se manifiestan en esta zona con un esfuerzo a compresión que el yeso no ha soportado.
 
-En el piso 1º3ª, según se desprende del informe aportado a los autos por la parte actora, del Arquitecto Técn ico Sr. _________, hubo un problema en el tabique de separación entre el salón y la habitación principal. En este caso concreto se estima que las deformaciones de la estructura pueden haber tenido una relación directa con la rotura y desprendimiento del revestimiento de yeso así como rotura de la pared cerámica.
+En el piso 1º3ª, según se desprende del informe aportado a los autos por la parte actora, del Arquitecto Técnico Sr. _________, hubo un problema en el tabique de separación entre el salón y la habitación principal. En este caso concreto se estima que las deformaciones de la estructura pueden haber tenido una relación directa con la rotura y desprendimiento del revestimiento de yeso así como rotura de la pared cerámica.
 
 El tipo de rotura descrito en el informe mencionado se corresponde con un esfuerzo a compresión que el tabique no ha soportado. En esta zona parece haber deformado el techo de la planta primera mientras que la deformación del forjado del suelo de esta misma planta se debe haber limitado por el hecho de encontrarse la caja de escalera de acceso al sótano justo debajo. Por lo tanto en este caso sí que ha existido una compresión de todo el conjunto tabique-revestimiento. Esta “entrada en carga” ha provocado la rotura del mismo al no ser un elemento preparado para recibir este tipo de esfuerzos.
 
@@ -355,7 +355,7 @@ A continuación se relacionan y se argumenta por qué no se han tenido en cuenta
 
 ### 6.1.- Humedades en la pared medianera de la cubierta del edificio.
 
-En la pared medianera derecha, a nivel de cubierta, se observan zonas donde la pintura del revestimiento de mortero se encuentra en mal estado. Actualmente no se observa ninguna mancha de humedad sino que la pintura se encuentra degradada. En caso de haber existido humedad antiguamente, ésta provenía de la finca vecina. El estado general de la pintura denota que no se ha pintado en los últimos 5 años y parece no haberse repintado desde que se hizo la construcción, hace más de 12 años; cuando los manu ales de uso y mantenimiento suelen aconsejar el repintado cada 5 años como máximo.
+En la pared medianera derecha, a nivel de cubierta, se observan zonas donde la pintura del revestimiento de mortero se encuentra en mal estado. Actualmente no se observa ninguna mancha de humedad sino que la pintura se encuentra degradada. En caso de haber existido humedad antiguamente, ésta provenía de la finca vecina. El estado general de la pintura denota que no se ha pintado en los últimos 5 años y parece no haberse repintado desde que se hizo la construcción, hace más de 12 años; cuando los manuales de uso y mantenimiento suelen aconsejar el repintado cada 5 años como máximo.
 
 ### 6.2.- Suciedades de escorrentía en las paredes perimetrales de las terrazas de la
 
