@@ -10,10 +10,24 @@ import torch
 
 from ajuste_fino_informes_periciales import train
 from ajuste_fino_informes_periciales.config.input_config import InputConfig
+from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
 from ajuste_fino_informes_periciales.evaluador_modelo import EvaluadorModelo
+from ajuste_fino_informes_periciales.utils.prompt_manager import PromptManager
 
 
 class InferenciaTest(unittest.TestCase):
+    def test_directrices_no_imitan_la_estructura_json_de_salida(self):
+        manager = PromptManager(DimensionFactory().CreateDimensions())
+
+        mensajes = manager.mensajes('Informe de prueba.')
+        sistema = mensajes[0]['content']
+
+        self.assertNotIn('"conclusion": {', sistema)
+        self.assertNotIn('"indices": {', sistema)
+        self.assertIn('Dimensión conclusion\nObjetivo:', sistema)
+        self.assertIn('Dimensión indices\nObjetivo:', sistema)
+        self.assertNotIn('- - Dimensión', sistema)
+
     def test_solo_inferencia_evalua_base_sin_entrenar(self):
         config = InputConfig(
             epochs=1,

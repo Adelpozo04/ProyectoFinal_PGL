@@ -5,7 +5,6 @@ ya construidos, carga el prompt común y combina con él la configuración
 descriptiva de cada dimensión.
 """
 
-import json
 from pathlib import Path
 from typing import Any
 
@@ -203,8 +202,10 @@ class PromptManager:
     def _variables(self, informe_markdown: str) -> dict[str, str]:
         """Prepara todos los valores que se insertan en los mensajes.
 
-        ``directrices_dimensiones`` se convierte a JSON indentado para que el
-        modelo pueda leer los criterios de forma estructurada.
+        ``directrices_dimensiones`` se convierte a texto etiquetado. Se evita
+        deliberadamente serializarlo como JSON con las mismas claves que la
+        respuesta final, porque los modelos pequeños tienden a copiar ese objeto
+        como si fuera el formato de salida.
 
         ``formato_salida_dimensiones`` se entrega como texto plano generado por
         :meth:`FormatoSalida.obtener_instrucciones_salida`. Contiene la
@@ -225,14 +226,12 @@ class PromptManager:
         if not isinstance(informe_markdown, str) or not informe_markdown.strip():
             raise ValueError('El informe pericial debe contener texto no vacío.')
         instrucciones = [
-            f'- Dimensión {dimension.spec.id}: {instruccion}'
+            f'Dimensión {dimension.spec.id}: {instruccion}'
             for dimension, datos in zip(self.dimensiones, self._datos_dimensiones)
             for instruccion in datos.get('instrucciones', [])
         ]
         return {
-            'directrices_dimensiones': json.dumps(
-                self.directrices_dimensiones, ensure_ascii=False, indent=2
-            ),
+            'directrices_dimensiones': self._formatear_directrices_dimensiones(),
             'formato_salida_dimensiones': (
                 self.formato_salida.obtener_instrucciones_salida()
             ),
@@ -244,6 +243,31 @@ class PromptManager:
                 f'  - {instruccion}' for instruccion in instrucciones
             ),
         }
+
+    def _formatear_directrices_dimensiones(self) -> str:
+        """Convierte las directrices en texto sin imitar el JSON de salida."""
+
+        if len(self.dimensiones) == 1:
+            datos = [
+                (self.dimensiones[0].spec.id, self.directrices_dimensiones)
+            ]
+        else:
+            datos = [
+                (dimension.spec.id, self.directrices_dimensiones[dimension.spec.id])
+                for dimension in self.dimensiones
+            ]
+
+        bloques = []
+        for dimension_id, directriz in datos:
+            criterios = '\n'.join(
+                f'- {criterio}' for criterio in directriz['criterios']
+            )
+            bloques.append(
+                f'Dimensión {dimension_id}\n'
+                f'Objetivo: {directriz["objetivo"]}\n'
+                f'Criterios:\n{criterios}'
+            )
+        return '\n\n'.join(bloques)
 
     def mensajes(self, informe_markdown: str, prompt_engineering: bool = False) -> list[dict]:
         """Construye los dos mensajes que recibe el modelo conversacional.

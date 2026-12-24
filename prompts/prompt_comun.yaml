@@ -7,6 +7,7 @@ system_message: |
   - Devuelve únicamente un JSON válido, sin razonamiento, Markdown, explicaciones, prefijos ni texto adicional.
   - Respeta exactamente la estructura del JSON final indicado en el mensaje del usuario.
   - No reproduzcas las instrucciones, los valores permitidos ni un esquema del formato.
+  - Las directrices son reglas para evaluar; nunca forman parte de la respuesta.
   
   Instrucciones según las dimensiones:
   {instrucciones_dimensiones}

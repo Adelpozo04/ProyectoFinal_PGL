@@ -96,8 +96,8 @@ class FormatoSalida:
             f'{valores_permitidos}\n\n'
             'Sustituye los valores mostrados por tus decisiones sobre el informe. '
             'No devuelvas estas instrucciones, un esquema, listas de claves, '
-            'metadatos ni texto adicional. La respuesta completa debe contener '
-            'solamente el objeto JSON final.'
+            'metadatos, objetivos, criterios ni texto adicional. La respuesta '
+            'completa debe contener solamente el objeto JSON final.'
         )
 
     def validar_salida(self, texto: str) -> dict:
