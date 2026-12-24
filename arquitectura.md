@@ -313,9 +313,12 @@ combinaciones y persiste archivos.
 ### `CargadorInformes`
 
 El cargador es un componente de lectura. No recibe configuraciones de variaciones ni
-invoca al generador. `cargar_todo()` verifica y carga `entrenamiento.json`,
-`validacion.json` y `test.json`. La generación se ejecuta independientemente mediante
-`generar.py` o mediante el coordinador del pipeline que corresponda.
+invoca al generador. `cargar_entrenamiento_validacion()` verifica y carga
+`entrenamiento.json` y `validacion.json` para el desarrollo y medición de modelos.
+`cargar_todo()` conserva la posibilidad explícita de cargar también `test.json`, pero
+el pipeline de entrenamiento no lo utiliza, dejando ese conjunto como holdout final.
+La generación se ejecuta independientemente mediante `generar.py` o mediante el
+coordinador del pipeline que corresponda.
 
 ### `GeneradorManager`
 

@@ -5,7 +5,6 @@ import time
 import torch
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 
-from .datos import CargadorInformes
 from .utils.logger import logger
 
 
@@ -102,14 +101,14 @@ class EntrenadorLoRA:
         return get_peft_model(modelo_base, configuracion)
 
 
-    #TODO es posible que al tener que cambiar el formato de la salida en caso haya que cambiar tambien parte de la funcion
     def _objetivo(self, caso: dict) -> torch.Tensor:
         """Tokeniza la salida JSON esperada para un caso de entrenamiento."""
 
-        #Convertimos la salida del caso en texto json para despues tokenizar dicho texto y 
-        # devolver por tanto el conjunto de identificadores de dichos tokens
+        salida = self.constructor_prompt.formato_salida.validar_salida(
+            json.dumps(caso['salida'], ensure_ascii=False)
+        )
         return self.tokenizador(
-            json.dumps(caso['salida'], ensure_ascii=False, separators=(',', ':')),
+            json.dumps(salida, ensure_ascii=False, separators=(',', ':')),
             return_tensors='pt',
             add_special_tokens=False,
         )['input_ids'][0] #Ponemos 0 ya que el tokenizador devuelve en [1] el tamanyo del lote
@@ -131,6 +130,7 @@ class EntrenadorLoRA:
             # mensajes construye los roles system y user del modelo.
             self.constructor_prompt.mensajes(informe_markdown),
             add_generation_prompt=True,
+            enable_thinking=False,
             return_tensors='pt',
             return_dict=True,
         )['input_ids'][0]

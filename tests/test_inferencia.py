@@ -37,10 +37,16 @@ class InferenciaTest(unittest.TestCase):
             dispositivo='cpu',
             max_tokens_prompt=1024,
         )
+        casos_entrenamiento = [{'id': 'entrenamiento'}]
+        casos_validacion = [{'id': 'validacion'}]
         with (
             mock.patch.object(sys, 'argv', ['train-lora', '--solo-inferencia']),
             mock.patch.object(train, 'cargar_input_config_con_fallback', return_value=config),
-            mock.patch.object(train, 'preparar_datos', return_value=([], [], [])),
+            mock.patch.object(
+                train,
+                'preparar_datos',
+                return_value=(casos_entrenamiento, casos_validacion),
+            ),
             mock.patch.object(train, 'PromptManager'),
             mock.patch.object(train, 'GestorModelo') as gestor,
             mock.patch.object(train, 'PromptTokensStats'),
@@ -54,8 +60,72 @@ class InferenciaTest(unittest.TestCase):
         entrenador.assert_not_called()
         evaluar.assert_called_once()
         self.assertTrue(evaluar.call_args.kwargs['prompt_engineering'])
+        self.assertIs(evaluar.call_args.args[4], casos_validacion)
         self.assertFalse(evaluar.call_args.kwargs['configuracion'].train_lora)
         comparador.return_value.mostrar.assert_called_once()
+
+    def test_limita_casos_de_validacion_para_la_evaluacion(self):
+        config = InputConfig(
+            epochs=1,
+            learning_rate=0.0001,
+            output_tokens=200,
+            model_temperature=0,
+            lora_rank=8,
+            lora_alpha=16,
+            lora_dropout=0,
+            offload_activations=True,
+            evaluate_base=True,
+            train_lora=False,
+            evaluate_lora=False,
+            regenerate_synthetic_data=False,
+            show_confusion_matrices=False,
+        )
+        cargado = SimpleNamespace(
+            modelo=object(),
+            tokenizador=object(),
+            modo_memoria='ram',
+            dispositivo='cpu',
+            max_tokens_prompt=1024,
+        )
+        validacion = [
+            {'id': 'validacion-1'},
+            {'id': 'validacion-2'},
+            {'id': 'validacion-3'},
+        ]
+        with (
+            mock.patch.object(
+                sys,
+                'argv',
+                [
+                    'train-lora',
+                    '--solo-inferencia',
+                    '--max-archivos-validacion',
+                    '2',
+                ],
+            ),
+            mock.patch.object(train, 'cargar_input_config_con_fallback', return_value=config),
+            mock.patch.object(
+                train,
+                'preparar_datos',
+                return_value=([], validacion),
+            ),
+            mock.patch.object(train, 'PromptManager'),
+            mock.patch.object(train, 'GestorModelo') as gestor,
+            mock.patch.object(train, 'PromptTokensStats'),
+            mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
+            mock.patch.object(train, 'ComparadorResultados'),
+        ):
+            gestor.return_value.cargar.return_value = cargado
+            train.main()
+
+        self.assertEqual(evaluar.call_args.args[4], validacion[:2])
+        self.assertEqual(len(validacion), 3)
+
+    def test_rechaza_limite_de_validacion_invalido(self):
+        parser = train.create_parser()
+
+        with self.assertRaises(SystemExit):
+            parser.parse_args(['--max-archivos-validacion', '0'])
 
     def test_registra_respuesta_y_error_de_validacion_por_caso(self):
         tokenizador = mock.Mock()
@@ -64,7 +134,7 @@ class InferenciaTest(unittest.TestCase):
             'input_ids': torch.tensor([[1]]),
         }
         tokenizador.decode.side_effect = [
-            '{"evaluacion_conclusiones":"correcto"}',
+            '{"conclusion":"correcto","fechas":"incorrecto"}',
             'razonamiento sin JSON',
         ]
         modelo = mock.Mock()
@@ -75,8 +145,16 @@ class InferenciaTest(unittest.TestCase):
         constructor.mensajes = mock.Mock(return_value=[])
         evaluador = EvaluadorModelo(modelo, tokenizador, constructor, 'cpu')
         casos = [
-            {'path': 'valido.md', 'markdown': 'informe', 'salida': {'conclusion': 'correcto'}},
-            {'path': 'invalido.md', 'markdown': 'informe', 'salida': {'conclusion': 'incorrecto'}},
+            {
+                'path': 'valido.md',
+                'markdown': 'informe',
+                'salida': {'conclusion': 'correcto', 'fechas': 'incorrecto'},
+            },
+            {
+                'path': 'invalido.md',
+                'markdown': 'informe',
+                'salida': {'conclusion': 'incorrecto', 'fechas': 'correcto'},
+            },
         ]
         salida = io.StringIO()
         with contextlib.redirect_stdout(salida):
@@ -90,6 +168,10 @@ class InferenciaTest(unittest.TestCase):
         self.assertIn('Respuesta no válida', texto)
         self.assertIn('Expecting value', texto)
         self.assertIsNone(resultados[0]['error'])
+        self.assertEqual(
+            resultados[0]['esperada'],
+            {'conclusion': 'correcto', 'fechas': 'incorrecto'},
+        )
         self.assertIsNone(resultados[1]['evaluacion'])
 
 

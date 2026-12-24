@@ -5,6 +5,7 @@ from pathlib import Path
 
 from .config.input_config import InputConfig, cargar_input_config_con_fallback
 from .config.settings import settings
+from .core import DimensionHandler
 from .datos import CargadorInformes, GeneradorManager
 from .dimension_factory import DimensionFactory
 from .evaluacion import ComparadorResultados
@@ -16,13 +17,19 @@ from .utils.prompt_tokens_stats import PromptTokensStats
 from .utils.logger import logger
 
 
-def preparar_datos(regenerar: bool) -> tuple[list[dict], list[dict], list[dict]]:
+def preparar_datos(
+    regenerar: bool,
+    dimensiones: list[DimensionHandler] | None = None,
+) -> tuple[list[dict], list[dict]]:
     """
-    Carga los datos utilizando el cargador de informes y devuelve los conjuntos de train y test
-    Si regenerar = true, regenera los informes sinteticos
+    Carga entrenamiento y validación sin acceder al conjunto de test.
+
+    Si regenerar es True, regenera los informes sintéticos.
     """
+    if dimensiones is None:
+        dimensiones = DimensionFactory().CreateDimensions()
     if regenerar:
-        manager = GeneradorManager(DimensionFactory().CreateDimensions())
+        manager = GeneradorManager(dimensiones)
         manager.generar_variaciones_sinteticas(
             ruta_configuraciones=settings.configurations_dir,
             ruta_originales=settings.original_reports_dir,
@@ -30,10 +37,14 @@ def preparar_datos(regenerar: bool) -> tuple[list[dict], list[dict], list[dict]]
             train=0.7,
             validation=0.15,
             test=0.15,
+            ignorar_dimensiones_sin_handler=True,
         )
 
-    cargador = CargadorInformes(settings.dataset_dir)
-    entrenamiento, validacion, test = cargador.cargar_todo()
+    cargador = CargadorInformes(
+        settings.dataset_dir,
+        (dimension.spec for dimension in dimensiones),
+    )
+    entrenamiento, validacion = cargador.cargar_entrenamiento_validacion()
 
     logger.info(
         'Dataset de entrenamiento cargado',
@@ -47,13 +58,7 @@ def preparar_datos(regenerar: bool) -> tuple[list[dict], list[dict], list[dict]]
         resumen=cargador.resumen(validacion),
     )
 
-    logger.info(
-        'Dataset de test cargado',
-        total=len(test),
-        resumen=cargador.resumen(test),
-    )
-
-    return entrenamiento, validacion, test
+    return entrenamiento, validacion
 
 def evaluar(
     modelo,
@@ -77,13 +82,27 @@ def evaluar(
         prompt_engineering=prompt_engineering,
     )
 
-def entrenar(configuracion: InputConfig) -> None:
+def entrenar(
+    configuracion: InputConfig,
+    max_archivos_validacion: int | None = None,
+) -> None:
 
-    entrenamiento, _validacion, test = preparar_datos(
-        configuracion.regenerate_synthetic_data
+    dimensiones = DimensionFactory().CreateDimensions()
+    entrenamiento, validacion = preparar_datos(
+        configuracion.regenerate_synthetic_data,
+        dimensiones,
     )
-    
-    constructor = PromptManager(DimensionFactory().CreateDimensions())
+    if (
+        max_archivos_validacion is not None
+        and max_archivos_validacion < len(validacion)
+    ):
+        validacion = validacion[:max_archivos_validacion]
+        logger.info(
+            'Evaluación limitada',
+            max_archivos_validacion=max_archivos_validacion,
+        )
+
+    constructor = PromptManager(dimensiones)
 
     cargado = GestorModelo(
         settings,
@@ -122,7 +141,7 @@ def entrenar(configuracion: InputConfig) -> None:
             tokenizador,
             constructor,
             cargado.dispositivo,
-            test,
+            validacion,
             prompt_engineering=True,
             configuracion=configuracion,
         )
@@ -134,7 +153,10 @@ def entrenar(configuracion: InputConfig) -> None:
 
     if not configuracion.train_lora:
         if comparaciones:
-            ComparadorResultados(comparaciones).mostrar(
+            ComparadorResultados(
+                comparaciones,
+                (dimension.spec for dimension in dimensiones),
+            ).mostrar(
                 mostrar_matrices=configuracion.show_confusion_matrices
             )
         return
@@ -177,7 +199,7 @@ def entrenar(configuracion: InputConfig) -> None:
             tokenizador,
             constructor,
             entrenador.dispositivo,
-            test,
+            validacion,
             prompt_engineering=False,
             configuracion=configuracion,
         )
@@ -188,11 +210,24 @@ def entrenar(configuracion: InputConfig) -> None:
         })
 
     if comparaciones:
-        ComparadorResultados(comparaciones).mostrar(
+        ComparadorResultados(
+            comparaciones,
+            (dimension.spec for dimension in dimensiones),
+        ).mostrar(
             mostrar_matrices=configuracion.show_confusion_matrices
         )
 
 # TODO: pasar a una clase a parte en utils?
+def _entero_positivo(valor: str) -> int:
+    try:
+        numero = int(valor)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError('Debe indicarse un número entero.') from error
+    if numero < 1:
+        raise argparse.ArgumentTypeError('El número debe ser mayor que cero.')
+    return numero
+
+
 def create_parser() -> argparse.ArgumentParser:
     """
     Crea un parser para los distintos argumentos que se puedan utilizar en la llamada al programa
@@ -229,6 +264,16 @@ def create_parser() -> argparse.ArgumentParser:
         help='Evalúa el modelo base sin entrenar ni evaluar un adaptador LoRA.',
     )
 
+    parser.add_argument(
+        '--max-archivos-validacion',
+        type=_entero_positivo,
+        metavar='N',
+        help=(
+            'Limita a los N primeros casos de validación usados en la evaluación; '
+            'no limita el entrenamiento.'
+        ),
+    )
+
     return parser
 
 
@@ -258,7 +303,10 @@ def main() -> None:
         'Configuración recibida por el entrenador',
         **configuracion.model_dump(),
     )
-    entrenar(configuracion)
+    entrenar(
+        configuracion,
+        max_archivos_validacion=argumentos.max_archivos_validacion,
+    )
 
 
 if __name__ == '__main__':

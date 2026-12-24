@@ -24,7 +24,14 @@ class CargarInformesTest(unittest.TestCase):
                 encoding='utf-8',
             )
 
-            cargador = CargadorInformes(ruta_dataset)
+            cargador = CargadorInformes(
+                ruta_dataset,
+                [DimensionSpec('conclusion', (
+                    'correcto',
+                    'incorrecto',
+                    'no se puede determinar',
+                ))],
+            )
             casos = cargador.cargar(ruta_manifest)
 
             self.assertEqual(casos, [{
@@ -79,6 +86,65 @@ class CargarInformesTest(unittest.TestCase):
                 'fechas': {'correcto': 0, 'incorrecto': 1},
                 'indices': {'correcto': 1, 'incorrecto': 0},
             })
+
+    def test_rechaza_manifiesto_incompleto_en_una_dimension(self):
+        with tempfile.TemporaryDirectory() as temporal:
+            ruta_dataset = Path(temporal)
+            ruta_informe = ruta_dataset / 'sinteticos' / 'informe.md'
+            ruta_informe.parent.mkdir()
+            ruta_informe.write_text('Informe pericial.', encoding='utf-8')
+            ruta_manifest = ruta_dataset / 'entrenamiento.json'
+            ruta_manifest.write_text(
+                json.dumps([{
+                    'path': 'sinteticos/informe.md',
+                    'evaluacion_dimensiones': {'fechas': 'correcto'},
+                    'tipo': 'sintetico',
+                }]),
+                encoding='utf-8',
+            )
+            cargador = CargadorInformes(
+                ruta_dataset,
+                [
+                    DimensionSpec('fechas', ('correcto', 'incorrecto')),
+                    DimensionSpec('indices', ('correcto', 'incorrecto')),
+                ],
+            )
+
+            with self.assertRaisesRegex(ValueError, 'exactamente las dimensiones'):
+                cargador.cargar(ruta_manifest)
+
+    def test_carga_evaluacion_sin_acceder_al_test(self):
+        with tempfile.TemporaryDirectory() as temporal:
+            ruta_dataset = Path(temporal)
+            ruta_informe = ruta_dataset / 'sinteticos' / 'informe.md'
+            ruta_informe.parent.mkdir()
+            ruta_informe.write_text('Informe pericial.', encoding='utf-8')
+            registro = {
+                'path': 'sinteticos/informe.md',
+                'evaluacion_dimensiones': {'conclusion': 'correcto'},
+                'tipo': 'sintetico',
+            }
+            for nombre in ('entrenamiento.json', 'validacion.json'):
+                (ruta_dataset / nombre).write_text(
+                    json.dumps([registro]),
+                    encoding='utf-8',
+                )
+            cargador = CargadorInformes(
+                ruta_dataset,
+                [DimensionSpec('conclusion', (
+                    'correcto',
+                    'incorrecto',
+                    'no se puede determinar',
+                ))],
+            )
+
+            entrenamiento, validacion = (
+                cargador.cargar_entrenamiento_validacion()
+            )
+
+            self.assertEqual(len(entrenamiento), 1)
+            self.assertEqual(len(validacion), 1)
+            self.assertFalse((ruta_dataset / 'test.json').exists())
 
 
 if __name__ == '__main__':

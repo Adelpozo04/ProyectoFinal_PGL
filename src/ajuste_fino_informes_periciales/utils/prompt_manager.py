@@ -203,10 +203,18 @@ class PromptManager:
     def _variables(self, informe_markdown: str) -> dict[str, str]:
         """Prepara todos los valores que se insertan en los mensajes.
 
-        Los objetos ``directrices_dimensiones`` y ``formato_salida_dimensiones``
-        se convierten a JSON indentado para que el modelo pueda leerlos de forma
-        estructurada. ``dimensiones_activas`` contiene los ids canónicos usados
-        por las claves de salida.
+        ``directrices_dimensiones`` se convierte a JSON indentado para que el
+        modelo pueda leer los criterios de forma estructurada.
+
+        ``formato_salida_dimensiones`` se entrega como texto plano generado por
+        :meth:`FormatoSalida.obtener_instrucciones_salida`. Contiene la
+        estructura final, las decisiones permitidas y restricciones explícitas.
+        Deliberadamente no se envía el contrato de ``obtener_formato_salida``:
+        sus metadatos describen el contrato, pero no representan la respuesta que
+        debe producir el modelo.
+
+        ``dimensiones_activas`` contiene los ids canónicos usados por las claves
+        de salida.
 
         Args:
             informe_markdown: texto completo del informe que se enviará al modelo.
@@ -225,10 +233,8 @@ class PromptManager:
             'directrices_dimensiones': json.dumps(
                 self.directrices_dimensiones, ensure_ascii=False, indent=2
             ),
-            'formato_salida_dimensiones': json.dumps(
-                self.formato_salida.obtener_formato_salida(),
-                ensure_ascii=False,
-                indent=2,
+            'formato_salida_dimensiones': (
+                self.formato_salida.obtener_instrucciones_salida()
             ),
             'informe_pericial': informe_markdown,
             'dimensiones_activas': ', '.join(

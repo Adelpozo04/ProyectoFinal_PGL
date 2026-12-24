@@ -13,6 +13,9 @@ class FormatoSalida:
     se muestra al modelo y la validación que se aplica a su respuesta utilizan
     exactamente el mismo contrato.
 
+    Por ejemplo, si hay dos dimensiones activas, el modelo recibe un ejemplo de
+    salida como ``{"conclusion": "correcto", "fechas": "incorrecto"}``.
+
     Args:
         dimensiones: handlers cuyas dimensiones deben aparecer en la respuesta.
             El orden recibido se conserva en las claves y en el ejemplo.
@@ -29,11 +32,13 @@ class FormatoSalida:
         self.dimensiones = dimensiones
 
     def obtener_formato_salida(self) -> dict:
-        """Devuelve el contrato JSON que se incluye en el prompt.
+        """Devuelve el contrato estructurado utilizado por el código.
 
         Para una dimensión, ``valores_permitidos`` es una lista. Para varias,
         es un diccionario indexado por el id de cada dimensión, de modo que
-        cada categoría queda asociada inequívocamente a su dimensión.
+        cada categoría queda asociada inequívocamente a su dimensión. Este
+        objeto no se envía directamente al modelo, porque sus campos describen
+        el contrato en vez de representar la respuesta final.
         """
         claves = [dimension.spec.id for dimension in self.dimensiones]
         if len(self.dimensiones) == 1:
@@ -45,6 +50,7 @@ class FormatoSalida:
                 dimension.spec.id: list(dimension.spec.valores_permitidos)
                 for dimension in self.dimensiones
             }
+        # Ejemplo solicitado al modelo con una clave y un valor por dimensión.
         ejemplo = {
             dimension.spec.id: dimension.spec.valores_permitidos[0]
             for dimension in self.dimensiones
@@ -64,6 +70,35 @@ class FormatoSalida:
             'ejemplo': ejemplo,
             'restricciones': restricciones,
         }
+
+    def obtener_instrucciones_salida(self) -> str:
+        """Construye instrucciones inequívocas para la respuesta del modelo.
+
+        La descripción se entrega como texto plano para que el modelo no confunda
+        un esquema con el objeto JSON final. La muestra contiene únicamente las
+        claves que deben aparecer en la respuesta.
+        """
+
+        ejemplo = {
+            dimension.spec.id: dimension.spec.valores_permitidos[0]
+            for dimension in self.dimensiones
+        }
+        valores_permitidos = '\n'.join(
+            f'- {dimension.spec.id}: '
+            f'{", ".join(dimension.spec.valores_permitidos)}'
+            for dimension in self.dimensiones
+        )
+        return (
+            'Devuelve exactamente un objeto JSON con una clave por dimensión.\n\n'
+            'Estructura final requerida:\n'
+            f'{json.dumps(ejemplo, ensure_ascii=False)}\n\n'
+            'Decisiones permitidas:\n'
+            f'{valores_permitidos}\n\n'
+            'Sustituye los valores mostrados por tus decisiones sobre el informe. '
+            'No devuelvas estas instrucciones, un esquema, listas de claves, '
+            'metadatos ni texto adicional. La respuesta completa debe contener '
+            'solamente el objeto JSON final.'
+        )
 
     def validar_salida(self, texto: str) -> dict:
         """Valida y devuelve la respuesta JSON producida por el modelo.

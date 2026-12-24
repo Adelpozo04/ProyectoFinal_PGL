@@ -5,7 +5,7 @@ import unicodedata
 from typing import Any
 
 from ..core import SinteticGenerator
-from .indices_data import INDICES_VALUES, INDICES_VARIANT_FIELDS
+from .indices_data import INDICES_VALUES
 
 
 class IndicesSinteticGenerator(SinteticGenerator):
@@ -74,7 +74,7 @@ class IndicesSinteticGenerator(SinteticGenerator):
     def _renumerar_encabezado(origen: str, destino: str) -> str:
         """Aplica al título móvil la numeración del hueco que va a ocupar.
 
-        La lista "incorrecta" contiene encabezados de "original" en otro orden.
+        La lista "incorrecto" contiene encabezados de "original" en otro orden.
         Esos encabezados actúan como identificadores del bloque que debe moverse.
         Cuando tienen numeración, se conserva el número de la posición de destino y
         se combina con el título de la sección que se desplaza:
@@ -343,7 +343,7 @@ class IndicesSinteticGenerator(SinteticGenerator):
         """Genera la variante de una categoría reubicando secciones completas.
 
         "correcto" devuelve el texto original. "incorrecto" interpreta la lista
-        del campo JSON "incorrecta" como la nueva secuencia de bloques. Cada
+        del campo JSON "incorrecto" como la nueva secuencia de bloques. Cada
         bloque conserva su contenido, y su encabezado recibe la numeración
         correspondiente a la nueva posición.
         """
@@ -356,20 +356,19 @@ class IndicesSinteticGenerator(SinteticGenerator):
         if categoria == configuracion['categoria_original']:
             return contenido
 
-        orden_nuevo = configuracion[INDICES_VARIANT_FIELDS[categoria]]
+        orden_nuevo = configuracion[categoria]
         if len(orden_nuevo) != len(posiciones):
             raise ValueError(
                 f'{categoria} debe tener el mismo número de encabezados que original.'
             )
 
         originales = configuracion['original']
-        # "incorrecta" es una permutación de "original". Sus números o títulos
+        # "incorrecto" es una permutación de "original". Sus números o títulos
         # originales permiten encontrar qué bloque se mueve; no representan los
         # números definitivos de la salida.
         if set(orden_nuevo) != set(originales):
             raise ValueError(
-                f'{INDICES_VARIANT_FIELDS[categoria]} debe ser una permutación '
-                'de original.'
+                f'{categoria} debe ser una permutación de original.'
             )
 
         # "original" define explícitamente los delimitadores. Un bloque comienza

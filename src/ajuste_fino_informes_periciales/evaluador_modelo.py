@@ -1,8 +1,8 @@
 import json
+from typing import Any
 
 import torch
 
-from .dimensiones.conclusiones_data import CONCLUSION_DIMENSION_ID
 from .utils.logger import logger
 
 class EvaluadorModelo:
@@ -29,11 +29,21 @@ class EvaluadorModelo:
         informe_markdown: str,
         prompt_engineering: bool = False,
     ) -> tuple[str, dict | None, str | None]:
+        mensajes = self.constructor_prompt.mensajes(
+            informe_markdown,
+            prompt_engineering=prompt_engineering,
+        )
+        mensajes_para_log = [
+            self._mensaje_para_log(mensaje, informe_markdown)
+            for mensaje in mensajes
+        ]
+        logger.info(
+            'Prompt enviado al modelo sin informe completo',
+            mensajes=mensajes_para_log,
+            longitud_informe=len(informe_markdown),
+        )
         entrada = self.tokenizador.apply_chat_template(
-            self.constructor_prompt.mensajes(
-                informe_markdown,
-                prompt_engineering=prompt_engineering,
-            ),
+            mensajes,
             add_generation_prompt=True,
             enable_thinking=False,
             return_tensors='pt',
@@ -62,6 +72,24 @@ class EvaluadorModelo:
         except (json.JSONDecodeError, TypeError, ValueError) as error:
             return texto, None, str(error)
 
+    @staticmethod
+    def _mensaje_para_log(
+        mensaje: dict[str, Any],
+        informe_markdown: str,
+    ) -> dict[str, Any]:
+        """Oculta el informe del prompt registrado sin modificar el mensaje real."""
+
+        contenido = mensaje['content']
+        if informe_markdown:
+            contenido = contenido.replace(
+                informe_markdown,
+                '[INFORME OMITIDO DEL LOG]',
+            )
+        return {
+            **mensaje,
+            'content': contenido,
+        }
+
     def evaluar_conjunto(
         self,
         casos: list[dict],
@@ -78,11 +106,9 @@ class EvaluadorModelo:
             if error is not None:
                 logger.warning('Respuesta no válida', caso=caso['path'], error=error)
 
-            #TODO esto actualmente solo se aplica a la clave de conclusion, habra que refactorizarlo para cuando se anyadan el 
-            # resto de secciones
             resultados.append({
                 'id': caso['path'],
-                'esperada': caso['salida'][CONCLUSION_DIMENSION_ID],
+                'esperada': dict(caso['salida']),
                 'texto': texto,
                 'evaluacion': evaluacion,
                 'error': error,

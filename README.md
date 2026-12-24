@@ -129,10 +129,20 @@ Alternativa equivalente:
 python -m ajuste_fino_informes_periciales.train
 ```
 
+Para realizar una prueba rápida evaluando solo algunos casos de validación:
+
+```powershell
+python -m ajuste_fino_informes_periciales.train --solo-inferencia --max-archivos-validacion 2
+```
+
+`--max-archivos-validacion N` acepta enteros mayores que cero. Limita las
+evaluaciones del modelo base y LoRA a los primeros `N` casos de validación, sin
+limitar los casos de entrenamiento ni acceder al conjunto de test.
+
 El flujo realiza, según `.env`:
 
 1. Regenera o reutiliza los datos sintéticos.
-2. Carga entrenamiento y test.
+2. Carga entrenamiento y validación.
 3. Muestra estadísticas de tokens.
 4. Evalúa el modelo base.
 5. Entrena LoRA/QLoRA.

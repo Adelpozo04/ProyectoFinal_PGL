@@ -3,11 +3,7 @@
 from typing import Any
 
 from ..core import ConfigValidator
-from .indices_data import (
-    INDICES_CONFIG_FIELDS,
-    INDICES_VALUES,
-    INDICES_VARIANT_FIELDS,
-)
+from .indices_data import INDICES_CONFIG_FIELDS, INDICES_VALUES
 
 
 class IndicesConfigValidator(ConfigValidator):
@@ -16,8 +12,8 @@ class IndicesConfigValidator(ConfigValidator):
     def __init__(self) -> None:
         """Declara los campos del bloque JSON admitidos para la dimensión.
 
-        El contrato diferencia las categorías de evaluación ``correcto`` e
-        ``incorrecto`` de los campos de contenido ``correcta`` e ``incorrecta``.
+        Las categorías ``correcto`` e ``incorrecto`` se usan directamente como
+        campos de contenido.
         """
 
         super().__init__(
@@ -54,8 +50,8 @@ class IndicesConfigValidator(ConfigValidator):
         """Valida y devuelve una copia utilizable por el generador.
 
         Comprueba la categoría original, normaliza los encabezados y exige la
-        variante de generación no original. Conserva los nombres "correcta" e
-        "incorrecta" para que el generador pueda seleccionar el contenido del JSON.
+        variante de generación no original. Los nombres de las categorías se usan
+        directamente como campos del JSON.
         """
 
         configuracion = super().validar(datos)
@@ -74,7 +70,7 @@ class IndicesConfigValidator(ConfigValidator):
         configuracion['original'] = original
 
         variantes_requeridas = {
-            INDICES_VARIANT_FIELDS[categoria]
+            categoria
             for categoria in INDICES_VALUES
             if categoria != categoria_original
         }
@@ -85,7 +81,7 @@ class IndicesConfigValidator(ConfigValidator):
             )
 
         for categoria in INDICES_VALUES:
-            campo = INDICES_VARIANT_FIELDS[categoria]
+            campo = categoria
             if campo not in configuracion:
                 continue
             variante = self._normalizar_encabezados(

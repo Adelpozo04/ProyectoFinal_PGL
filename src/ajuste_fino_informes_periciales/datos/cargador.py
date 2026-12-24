@@ -61,11 +61,11 @@ class CargadorInformes:
                 raise ValueError(
                     f'{ruta}, entrada {numero}: evaluacion_dimensiones inválida.'
                 )
-            desconocidas = set(evaluaciones) - set(self._especificaciones)
-            if desconocidas:
+            dimensiones_esperadas = set(self._especificaciones)
+            if set(evaluaciones) != dimensiones_esperadas:
                 raise ValueError(
-                    f'{ruta}, entrada {numero}: dimensiones desconocidas: '
-                    f'{sorted(desconocidas)}.'
+                    f'{ruta}, entrada {numero}: se esperaban exactamente las '
+                    f'dimensiones {sorted(dimensiones_esperadas)}.'
                 )
             for dimension_id, valor in evaluaciones.items():
                 if valor not in self._especificaciones[
@@ -113,6 +113,20 @@ class CargadorInformes:
             self.cargar(self.ruta_entrenamiento),
             self.cargar(self.ruta_validacion),
             self.cargar(self.ruta_test),
+        )
+
+    def cargar_entrenamiento_validacion(
+        self,
+    ) -> tuple[list[dict], list[dict]]:
+        """Carga los conjuntos usados durante entrenamiento y medición.
+
+        El conjunto de test permanece excluido para no utilizarlo al seleccionar
+        o medir modelos durante el ciclo de desarrollo.
+        """
+
+        return (
+            self.cargar(self.ruta_entrenamiento),
+            self.cargar(self.ruta_validacion),
         )
 
     def resumen(self, casos: list[dict]) -> dict:

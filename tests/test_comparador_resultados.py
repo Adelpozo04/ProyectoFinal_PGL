@@ -13,7 +13,8 @@ from ajuste_fino_informes_periciales.dimensiones.conclusiones_data import (
     CONCLUSION_DIMENSION_ID,
     CONCLUSION_VALUES,
 )
-from ajuste_fino_informes_periciales.evaluacion import ComparadorResultados
+from ajuste_fino_informes_periciales.core import DimensionSpec
+from ajuste_fino_informes_periciales.evaluacion import ComparadorResultados, Metricas
 
 
 class ComparadorResultadosTest(unittest.TestCase):
@@ -22,17 +23,17 @@ class ComparadorResultadosTest(unittest.TestCase):
         resultados = [
             {
                 'id': 'caso-1',
-                'esperada': etiquetas[0],
+                'esperada': {CONCLUSION_DIMENSION_ID: etiquetas[0]},
                 'evaluacion': {CONCLUSION_DIMENSION_ID: etiquetas[0]},
             },
             {
                 'id': 'caso-2',
-                'esperada': etiquetas[1],
+                'esperada': {CONCLUSION_DIMENSION_ID: etiquetas[1]},
                 'evaluacion': {CONCLUSION_DIMENSION_ID: etiquetas[0]},
             },
             {
                 'id': 'caso-3',
-                'esperada': etiquetas[2],
+                'esperada': {CONCLUSION_DIMENSION_ID: etiquetas[2]},
                 'evaluacion': None,
             },
         ]
@@ -48,7 +49,10 @@ class ComparadorResultadosTest(unittest.TestCase):
                 'resultados': resultados,
             },
         ]
-        comparador = ComparadorResultados(modelos)
+        comparador = ComparadorResultados(
+            modelos,
+            [DimensionSpec(CONCLUSION_DIMENSION_ID, CONCLUSION_VALUES)],
+        )
         salida = io.StringIO()
         self.addCleanup(plt.close, 'all')
 
@@ -84,7 +88,7 @@ class ComparadorResultadosTest(unittest.TestCase):
         etiquetas = sorted(CONCLUSION_VALUES)
         fila = {
             'id': 'caso',
-            'esperada': etiquetas[0],
+            'esperada': {CONCLUSION_DIMENSION_ID: etiquetas[0]},
             'evaluacion': {CONCLUSION_DIMENSION_ID: etiquetas[0]},
         }
         modelos = [
@@ -101,7 +105,107 @@ class ComparadorResultadosTest(unittest.TestCase):
         ]
 
         with self.assertRaisesRegex(ValueError, 'mismos casos'):
-            ComparadorResultados(modelos)
+            ComparadorResultados(
+                modelos,
+                [DimensionSpec(CONCLUSION_DIMENSION_ID, CONCLUSION_VALUES)],
+            )
+
+    def test_calcula_metricas_y_matrices_independientes_por_dimension(self):
+        specs = [
+            DimensionSpec('conclusion', ('correcto', 'incorrecto')),
+            DimensionSpec('fechas', ('correcto', 'incorrecto')),
+        ]
+        filas = [
+            {
+                'id': 'caso-1',
+                'esperada': {
+                    'conclusion': 'correcto',
+                    'fechas': 'correcto',
+                },
+                'evaluacion': {
+                    'conclusion': 'correcto',
+                    'fechas': 'correcto',
+                },
+            },
+            {
+                'id': 'caso-2',
+                'esperada': {
+                    'conclusion': 'incorrecto',
+                    'fechas': 'correcto',
+                },
+                'evaluacion': {
+                    'conclusion': 'correcto',
+                    'fechas': 'correcto',
+                },
+            },
+            {
+                'id': 'caso-3',
+                'esperada': {
+                    'conclusion': 'incorrecto',
+                    'fechas': 'incorrecto',
+                },
+                'evaluacion': None,
+            },
+        ]
+        metricas = Metricas(specs)
+
+        self.assertTrue(metricas.acierta(filas[1], 'fechas'))
+        self.assertFalse(metricas.acierta(filas[1], 'conclusion'))
+        self.assertTrue(metricas.acierta_todas(filas[0]))
+        self.assertEqual(
+            metricas.matriz_confusion(filas, 'conclusion'),
+            [
+                [1, 0, 0],
+                [1, 0, 1],
+                [0, 0, 0],
+            ],
+        )
+
+        comparador = ComparadorResultados(
+            [{
+                'nombre_completo': 'Modelo multidimensional',
+                'abreviatura': 'MULTI',
+                'resultados': filas,
+            }],
+            specs,
+        )
+        salida = io.StringIO()
+        self.addCleanup(plt.close, 'all')
+        with (
+            contextlib.redirect_stdout(salida),
+            mock.patch('matplotlib.pyplot.show') as mostrar_figura,
+        ):
+            comparador.mostrar()
+
+        texto = salida.getvalue()
+        self.assertIn('Modelo multidimensional (MULTI): 1/3 correctos', texto)
+        self.assertIn('conclusion: aciertos 1/3', texto)
+        self.assertIn('fechas: aciertos 2/3', texto)
+        self.assertIn('caso-1 | esperado:', texto)
+        self.assertIn('\\"conclusion\\": \\"correcto\\"', texto)
+        self.assertIn('\\"fechas\\": \\"correcto\\"', texto)
+        self.assertEqual(mostrar_figura.call_count, 2)
+
+    def test_rechaza_salida_parcial_y_la_contabiliza_como_invalida(self):
+        specs = [
+            DimensionSpec('conclusion', ('correcto', 'incorrecto')),
+            DimensionSpec('fechas', ('correcto', 'incorrecto')),
+        ]
+        fila = {
+            'id': 'caso',
+            'esperada': {
+                'conclusion': 'correcto',
+                'fechas': 'correcto',
+            },
+            'evaluacion': {'conclusion': 'correcto'},
+        }
+        metricas = Metricas(specs)
+
+        self.assertFalse(metricas.salida_valida(fila))
+        self.assertEqual(
+            metricas.obtener_prediccion(fila, 'conclusion'),
+            Metricas.PREDICCION_INVALIDA,
+        )
 
 
 if __name__ == '__main__':

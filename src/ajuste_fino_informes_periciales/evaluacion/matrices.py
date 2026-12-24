@@ -1,50 +1,60 @@
-from ..dimensiones.conclusiones_data import CONCLUSION_VALUES
-from .metricas import PREDICCION_INVALIDA, matriz_confusion
+"""Visualización de matrices de confusión por dimensión."""
+
+import matplotlib.pyplot as plt
+import numpy as np
+from sklearn.metrics import ConfusionMatrixDisplay
+from .metricas import Metricas
 
 
-def mostrar_matrices_confusion(modelos: list[dict]) -> None:
-    """Metodo para sacar todas la matrices de confusion de los modelos almacenados en la clase"""
-    import matplotlib.pyplot as plt
-    import numpy as np
-    from sklearn.metrics import ConfusionMatrixDisplay
+class MatricesConfusion:
+    """Muestra una matriz de confusión por dimensión y configuración de modelo."""
 
-    #Establecemos las etiquetas usadas como indices para las matrices de confusion
-    etiquetas = [*sorted(CONCLUSION_VALUES), PREDICCION_INVALIDA]
+    def __init__(self, metricas: Metricas) -> None:
+        self.metricas = metricas
 
-    #Establecemos el tamanyo de filas y columnas que tendran las matrices de confusion para la generacion de la figura
-    columnas = min(2, len(modelos))
-    filas = (len(modelos) + columnas - 1) // columnas
-    figura, ejes = plt.subplots(
-        filas,
-        columnas,
-        figsize=(7 * columnas, 5 * filas),
-        squeeze=False,
-    )
+    def mostrar(self, modelos: list[dict]) -> None:
+        """Dibuja una figura con todos los modelos para cada dimensión."""
 
-    # Para cada modelo se calcula y representa su matriz esperado/predicho.
-    for modelo, eje in zip(modelos, ejes.flat):
-        #Establecemos el formato de como se va a ver la matriz de confusion
-        display = ConfusionMatrixDisplay(
-            confusion_matrix=np.asarray(
-                matriz_confusion(modelo['resultados'], etiquetas)
-            ),
-            display_labels=etiquetas,
-        )
-        display.plot(
-            ax=eje,
-            cmap='Blues',
-            colorbar=False,
-            values_format='d',
-            xticks_rotation=45,
-        )
-        eje.set_title(f"{modelo['nombre_completo']}\n({modelo['abreviatura']})")
 
-    for eje in list(ejes.flat)[len(modelos):]:
-        figura.delaxes(eje)
+        for dimension_id in self.metricas.ids_dimensiones:
+            etiquetas = self.metricas.etiquetas_matriz(dimension_id)
+            columnas = min(2, len(modelos))
+            filas = (len(modelos) + columnas - 1) // columnas
+            figura, ejes = plt.subplots(
+                filas,
+                columnas,
+                figsize=(7 * columnas, 5 * filas),
+                squeeze=False,
+            )
 
-    figura.suptitle(
-        "Matrices de confusión (filas = esperada; columnas = predicha). "
-        f"'{PREDICCION_INVALIDA}' solo puede aparecer como predicción."
-    )
-    figura.tight_layout(rect=(0, 0, 1, 0.94))
-    plt.show()
+            for modelo, eje in zip(modelos, ejes.flat):
+                display = ConfusionMatrixDisplay(
+                    confusion_matrix=np.asarray(
+                        self.metricas.matriz_confusion(
+                            modelo['resultados'], dimension_id
+                        )
+                    ),
+                    display_labels=etiquetas,
+                )
+                display.plot(
+                    ax=eje,
+                    cmap='Blues',
+                    colorbar=False,
+                    values_format='d',
+                    xticks_rotation=45,
+                )
+                eje.set_title(
+                    f"{modelo['nombre_completo']}\n({modelo['abreviatura']})"
+                )
+
+            for eje in list(ejes.flat)[len(modelos):]:
+                figura.delaxes(eje)
+
+            figura.suptitle(
+                f'Dimensión {dimension_id}: matrices de confusión '
+                '(filas = esperada; columnas = predicha). '
+                f"'{self.metricas.PREDICCION_INVALIDA}' solo puede aparecer "
+                'como predicción.'
+            )
+            figura.tight_layout(rect=(0, 0, 1, 0.94))
+            plt.show()

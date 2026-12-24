@@ -1,5 +1,6 @@
 import contextlib
 import io
+import json
 import unittest
 from types import SimpleNamespace
 from unittest import mock
@@ -23,6 +24,32 @@ class OptimizadorSimulado:
 
 
 class EntrenadorLoRATest(unittest.TestCase):
+    def test_objetivo_valida_y_tokeniza_todas_las_dimensiones(self):
+        salida = {
+            'conclusion': 'correcto',
+            'fechas': 'incorrecto',
+        }
+        tokenizador = mock.Mock()
+        tokenizador.return_value = {
+            'input_ids': torch.tensor([[10, 11, 12]]),
+        }
+        validador = mock.Mock(side_effect=json.loads)
+        entrenador = EntrenadorLoRA.__new__(EntrenadorLoRA)
+        entrenador.tokenizador = tokenizador
+        entrenador.constructor_prompt = SimpleNamespace(
+            formato_salida=SimpleNamespace(validar_salida=validador),
+        )
+
+        objetivo = entrenador._objetivo({'salida': salida})
+
+        validador.assert_called_once_with(json.dumps(salida, ensure_ascii=False))
+        tokenizador.assert_called_once_with(
+            '{"conclusion":"correcto","fechas":"incorrecto"}',
+            return_tensors='pt',
+            add_special_tokens=False,
+        )
+        self.assertTrue(torch.equal(objetivo, torch.tensor([10, 11, 12])))
+
     def test_muestra_duracion_por_informe_y_estimacion_restante(self):
         entrenador = EntrenadorLoRA.__new__(EntrenadorLoRA)
         entrenador.epocas = 1
