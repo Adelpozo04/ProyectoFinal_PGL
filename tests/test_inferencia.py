@@ -11,9 +11,59 @@ import torch
 from ajuste_fino_informes_periciales import train
 from ajuste_fino_informes_periciales.config.input_config import InputConfig
 from ajuste_fino_informes_periciales.evaluador_modelo import EvaluadorModelo
-
+from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
+from ajuste_fino_informes_periciales.utils.prompt_manager import PromptManager
 
 class InferenciaTest(unittest.TestCase):
+    @staticmethod
+    def _configuracion_base(**cambios):
+        valores = {
+            'epochs': 1,
+            'learning_rate': 0.0001,
+            'output_tokens': 200,
+            'model_temperature': 0.0,
+            'lora_rank': 8,
+            'lora_alpha': 16,
+            'lora_dropout': 0.0,
+            'offload_activations': True,
+            'evaluate_base': True,
+            'train_lora': True,
+            'evaluate_lora': True,
+            'regenerate_synthetic_data': False,
+            'show_confusion_matrices': False,
+        }
+        valores.update(cambios)
+        return InputConfig(**valores)
+
+    def test_directrices_no_imitan_la_estructura_json_de_salida(self):
+        manager = PromptManager(DimensionFactory().CreateDimensions())
+
+        mensajes = manager.mensajes('Informe de prueba.')
+        sistema = mensajes[0]['content']
+
+        self.assertNotIn('"conclusion": {', sistema)
+        self.assertNotIn('"indices": {', sistema)
+        self.assertIn('Dimensión conclusion\nObjetivo:', sistema)
+        self.assertIn('Dimensión indices\nObjetivo:', sistema)
+        self.assertNotIn('- - Dimensión', sistema)
+
+    def test_configuracion_admite_generar_sin_test(self):
+        config = self._configuracion_base(
+            train_ratio=0.8,
+            validation_ratio=0.2,
+            test_ratio=0.0,
+        )
+
+        self.assertEqual(config.test_ratio, 0.0)
+
+    def test_configuracion_rechaza_ratios_que_no_suman_uno(self):
+        with self.assertRaisesRegex(ValueError, 'deben sumar 1'):
+            self._configuracion_base(
+                train_ratio=0.7,
+                validation_ratio=0.2,
+                test_ratio=0.2,
+            )
+
     def test_solo_inferencia_evalua_base_sin_entrenar(self):
         config = InputConfig(
             epochs=1,
@@ -120,6 +170,40 @@ class InferenciaTest(unittest.TestCase):
 
         self.assertEqual(evaluar.call_args.args[4], validacion[:2])
         self.assertEqual(len(validacion), 3)
+
+    def test_finalizar_evaluacion_genera_informe_cuando_esta_activado(self):
+        config = self._configuracion_base(generate_html_report=True)
+        dimensiones = [SimpleNamespace(
+            spec=SimpleNamespace(id='conclusion', valores_permitidos=('correcto',)),
+        )]
+        comparaciones = [{
+            'nombre_completo': 'Modelo base',
+            'abreviatura': 'BASE',
+            'resultados': [{
+                'id': 'informe.md',
+                'esperada': {'conclusion': 'correcto'},
+                'texto': '{"conclusion":"correcto"}',
+                'evaluacion': {'conclusion': 'correcto'},
+                'error': None,
+            }],
+        }]
+
+        with (
+            mock.patch.object(train, 'ComparadorResultados'),
+            mock.patch.object(train, 'InformeHtml') as informe,
+            mock.patch.object(
+                train,
+                'settings',
+                SimpleNamespace(report_output_dir=mock.Mock(
+                    __truediv__=mock.Mock(return_value='salida.html'),
+                )),
+            ),
+        ):
+            informe.return_value.generar.return_value = ('salida.json', 'salida.html')
+            train._finalizar_evaluacion(config, comparaciones, dimensiones)
+
+        informe.assert_called_once()
+        informe.return_value.generar.assert_called_once_with('salida.html')
 
     def test_rechaza_limite_de_validacion_invalido(self):
         parser = train.create_parser()

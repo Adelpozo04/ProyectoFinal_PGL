@@ -8,7 +8,7 @@ from .config.settings import settings
 from .core import DimensionHandler
 from .datos import CargadorInformes, GeneradorManager
 from .dimension_factory import DimensionFactory
-from .evaluacion import ComparadorResultados
+from .evaluacion import ComparadorResultados, InformeHtml
 from .utils.prompt_manager import PromptManager
 from .entrenador_lora import EntrenadorLoRA
 from .evaluador_modelo import EvaluadorModelo
@@ -20,6 +20,9 @@ from .utils.logger import logger
 def preparar_datos(
     regenerar: bool,
     dimensiones: list[DimensionHandler] | None = None,
+    train_ratio: float = 0.7,
+    validation_ratio: float = 0.15,
+    test_ratio: float = 0.15,
 ) -> tuple[list[dict], list[dict]]:
     """
     Carga entrenamiento y validación sin acceder al conjunto de test.
@@ -34,9 +37,9 @@ def preparar_datos(
             ruta_configuraciones=settings.configurations_dir,
             ruta_originales=settings.original_reports_dir,
             ruta_dataset=settings.dataset_dir,
-            train=0.7,
-            validation=0.15,
-            test=0.15,
+            train=train_ratio,
+            validation=validation_ratio,
+            test=test_ratio,
             ignorar_dimensiones_sin_handler=True,
         )
 
@@ -91,6 +94,9 @@ def entrenar(
     entrenamiento, validacion = preparar_datos(
         configuracion.regenerate_synthetic_data,
         dimensiones,
+        configuracion.train_ratio,
+        configuracion.validation_ratio,
+        configuracion.test_ratio,
     )
     if (
         max_archivos_validacion is not None
@@ -152,13 +158,7 @@ def entrenar(
         })
 
     if not configuracion.train_lora:
-        if comparaciones:
-            ComparadorResultados(
-                comparaciones,
-                (dimension.spec for dimension in dimensiones),
-            ).mostrar(
-                mostrar_matrices=configuracion.show_confusion_matrices
-            )
+        _finalizar_evaluacion(configuracion, comparaciones, dimensiones)
         return
 
     entrenador = EntrenadorLoRA(
@@ -209,13 +209,32 @@ def entrenar(
             'resultados': resultados_lora,
         })
 
-    if comparaciones:
-        ComparadorResultados(
+    _finalizar_evaluacion(configuracion, comparaciones, dimensiones)
+
+
+def _finalizar_evaluacion(
+    configuracion: InputConfig,
+    comparaciones: list[dict],
+    dimensiones: list[DimensionHandler],
+) -> None:
+    if not comparaciones:
+        if configuracion.generate_html_report:
+            logger.warning(
+                'No se ha generado el informe HTML porque no hay resultados de inferencia.'
+            )
+        return
+
+    especificaciones = [dimension.spec for dimension in dimensiones]
+    ComparadorResultados(comparaciones, especificaciones).mostrar(
+        mostrar_matrices=configuracion.show_confusion_matrices
+    )
+    if configuracion.generate_html_report:
+        ruta_json, ruta_html = InformeHtml(
             comparaciones,
-            (dimension.spec for dimension in dimensiones),
-        ).mostrar(
-            mostrar_matrices=configuracion.show_confusion_matrices
-        )
+            especificaciones,
+        ).generar(settings.report_output_dir / 'informe-inferencia.html')
+        logger.info('Resultados de inferencia guardados', ruta=ruta_json)
+        logger.info('Informe HTML generado', ruta=ruta_html)
 
 # TODO: pasar a una clase a parte en utils?
 def _entero_positivo(valor: str) -> int:
@@ -274,6 +293,28 @@ def create_parser() -> argparse.ArgumentParser:
         ),
     )
 
+    parser.add_argument(
+        '--train-ratio',
+        type=float,
+        help='Proporción de entrenamiento al regenerar datos sintéticos.',
+    )
+    parser.add_argument(
+        '--validation-ratio',
+        type=float,
+        help='Proporción de validación al regenerar datos sintéticos.',
+    )
+    parser.add_argument(
+        '--test-ratio',
+        type=float,
+        help='Proporción de test al regenerar datos sintéticos; usa 0 para omitirlo.',
+    )
+    parser.add_argument(
+        '--generate-html-report',
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help='Genera o no el informe HTML a partir de los resultados de inferencia.',
+    )
+
     return parser
 
 
@@ -291,6 +332,25 @@ def main() -> None:
         )
     except (FileNotFoundError, ValueError) as error:
         parser.error(str(error))
+
+    cambios_ratios = {
+        nombre: getattr(argumentos, nombre)
+        for nombre in ('train_ratio', 'validation_ratio', 'test_ratio')
+        if getattr(argumentos, nombre) is not None
+    }
+    if cambios_ratios:
+        try:
+            configuracion = InputConfig.model_validate({
+                **configuracion.model_dump(),
+                **cambios_ratios,
+            })
+        except ValueError as error:
+            parser.error(str(error))
+
+    if argumentos.generate_html_report is not None:
+        configuracion = configuracion.model_copy(update={
+            'generate_html_report': argumentos.generate_html_report,
+        })
 
     if argumentos.solo_inferencia:
         configuracion = configuracion.model_copy(update={

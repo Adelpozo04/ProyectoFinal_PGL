@@ -194,6 +194,20 @@ class GeneradorManagerTest(unittest.TestCase):
             'test': 0,
         })
 
+    def test_proporciones_permiten_generar_solo_entrenamiento_y_validacion(self):
+        cantidades = GeneradorManager._cantidades_por_split(
+            5,
+            train=0.8,
+            validation=0.2,
+            test=0.0,
+        )
+
+        self.assertEqual(cantidades, {
+            'entrenamiento': 4,
+            'validacion': 1,
+            'test': 0,
+        })
+
 
 class DimensionFactoryTest(unittest.TestCase):
     def test_crea_dimensiones_por_id_exacto_y_descubre_todas(self):

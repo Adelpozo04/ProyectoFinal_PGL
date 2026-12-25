@@ -68,6 +68,14 @@ class Settings(BaseSettings):
         default=Path('output/lora-adapter'),
         validation_alias='ADAPTER_DIR',
     )
+    report_template_file: Path = Field(
+        default=Path('templates/informe_inferencia.html'),
+        validation_alias='REPORT_TEMPLATE_FILE',
+    )
+    report_output_dir: Path = Field(
+        default=Path('output/informes'),
+        validation_alias='REPORT_OUTPUT_DIR',
+    )
     hf_home: Path | None = Field(
         default=None,
         validation_alias='HF_HOME',
@@ -114,6 +122,8 @@ class Settings(BaseSettings):
             'original_reports_dir',
             'prompts_dir',
             'adapter_dir',
+            'report_template_file',
+            'report_output_dir',
             'default_config_file',
         ):
             object.__setattr__(self, campo, self._resolver_ruta(getattr(self, campo)))

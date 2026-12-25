@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from pydantic import BaseModel, Field, ValidationError
+from pydantic import BaseModel, Field, ValidationError, model_validator
 
 
 class InputConfig(BaseModel):
@@ -27,6 +27,17 @@ class InputConfig(BaseModel):
     evaluate_lora: bool
     regenerate_synthetic_data: bool
     show_confusion_matrices: bool
+    generate_html_report: bool = False
+    train_ratio: float = Field(default=0.7, ge=0, le=1)
+    validation_ratio: float = Field(default=0.15, ge=0, le=1)
+    test_ratio: float = Field(default=0.15, ge=0, le=1)
+
+    @model_validator(mode='after')
+    def validar_ratios(self) -> 'InputConfig':
+        total = self.train_ratio + self.validation_ratio + self.test_ratio
+        if abs(total - 1.0) > 1e-9:
+            raise ValueError('Las proporciones train/validation/test deben sumar 1.')
+        return self
 
 
 def cargar_input_config(

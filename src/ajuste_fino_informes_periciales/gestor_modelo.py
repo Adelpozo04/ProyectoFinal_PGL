@@ -15,6 +15,7 @@ from transformers import (
     BitsAndBytesConfig,
 )
 
+from transformers.integrations import sdpa_attention
 
 @dataclass(frozen=True)
 class ModeloCargado:
@@ -83,6 +84,12 @@ class GestorModelo:
                 device=torch.cuda.current_device(),
             )
             torch.backends.cuda.matmul.allow_tf32 = True
+
+            # El kernel SDPA de PyTorch CUDA/Windows no soporta GQA
+            # en este entorno y termina cayendo a la atención matemática.
+            sdpa_attention.use_gqa_in_sdpa = (
+                lambda attention_mask, key, value: False
+            )
 
     def estimar_memoria(self, modo: str) -> tuple[float, float]:
         config = AutoConfig.from_pretrained(
@@ -184,6 +191,8 @@ class GestorModelo:
         argumentos_carga = {
             'torch_dtype': dtype,
             'device_map': {'': 0 if dispositivo == 'cuda' else 'cpu'},
+            'use_kernels': False, # para no usar triton?
+            'attn_implementation': 'sdpa',
             **self._argumentos_huggingface(),
         }
         if modo == 'qlora':

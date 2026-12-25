@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informe de inferencia</title>
+  <style>
+    :root { color-scheme: light; font-family: Segoe UI, Arial, sans-serif; }
+    body { margin: 0; background: #f4f7fb; color: #172033; display: flex; height: 100vh; }
+    aside {
+      width: 330px; flex: 0 0 330px; overflow: auto; background: #172b35;
+      color: white; padding: 18px;
+    }
+    main { flex: 1; overflow: auto; }
+    .content { max-width: 1100px; margin: auto; padding: 2rem 1rem 4rem; }
+    h1 { margin-bottom: .25rem; }
+    aside h1 { color: white; }
+    .meta { color: #607089; margin-top: 0; }
+    aside .meta { color: #b9cad9; }
+    .menu { margin-top: 1.25rem; }
+    .menu-item {
+      display: block; width: 100%; box-sizing: border-box; padding: 10px 12px;
+      margin: 4px 0; border: 0; border-radius: 7px; background: transparent;
+      color: #dce7f5; text-align: left; cursor: pointer; line-height: 1.35;
+    }
+    .menu-item:hover, .menu-item.active { background: #2c5269; }
+    .menu-item small { display: block; color: #9fb6c8; margin-top: 3px; }
+    .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0; }
+    .chip { background: #dce8ff; color: #173f86; border-radius: 999px; padding: .4rem .8rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .model-card, .matrix-card, .case-card {
+      background: white; border: 1px solid #dce3ed; border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(27, 45, 76, .08); padding: 1rem;
+    }
+    .score { font-size: 2.5rem; font-weight: 700; color: #176b4d; }
+    .metric { margin: .3rem 0; }
+    .dimensions { padding-left: 1.2rem; }
+    .dimensions li { display: flex; justify-content: space-between; gap: 1rem; }
+    .matrices { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #dce3ed; padding: .65rem; text-align: left; vertical-align: top; }
+    th { background: #eef3fa; }
+    .matrix th, .matrix td { text-align: center; }
+    .table-wrap { margin-top: 1rem; overflow-x: auto; }
+    .prediction { border-left: 4px solid; padding: .35rem .5rem; margin: .25rem 0; }
+    .prediction span, .prediction small { display: block; overflow-wrap: anywhere; }
+    .correcta { border-color: #198754; background: #edf9f3; }
+    .incorrecta { border-color: #c33; background: #fff1f1; }
+    .case-card { margin: 1rem 0; }
+    .case-card[hidden] { display: none; }
+    .case-title { overflow-wrap: anywhere; }
+    .case-expected { margin: .75rem 0; padding: .75rem; background: #eef3fa; border-radius: 8px; }
+    .case-models { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .75rem; }
+    .prediction pre { margin: .5rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .summary-view[hidden] { display: none; }
+    @media (max-width: 800px) {
+      body { display: block; height: auto; }
+      aside { width: auto; max-height: 35vh; }
+      main { overflow: visible; }
+    }
+  </style>
+</head>
+<body>
+<aside>
+  <h1>Casos de inferencia</h1>
+  <p class="meta">Generado: {{GENERADO_EN}}</p>
+  <nav class="menu" aria-label="Casos del informe">
+    <button class="menu-item active" data-target="summary">Resumen global</button>
+    {{MENU_CASOS}}
+  </nav>
+</aside>
+<main>
+  <div class="content">
+    <section id="summary" class="summary-view">
+      <h1>Informe visual de inferencia</h1>
+      <p class="meta">Generado: {{GENERADO_EN}}</p>
+      <section class="chips">{{DIMENSIONES}}</section>
+      <h2>Resumen por modelo</h2>
+      <section class="cards">{{RESUMENES}}</section>
+      <h2>Matrices de confusión</h2>
+      <section class="matrices">{{MATRICES}}</section>
+    </section>
+    <section aria-live="polite">{{CASOS}}</section>
+  </div>
+</main>
+<script>
+  const items = [...document.querySelectorAll('.menu-item')];
+  const panels = [...document.querySelectorAll('#summary, .case-card')];
+  function show(target) {
+    panels.forEach(panel => { panel.hidden = panel.id !== target; });
+    items.forEach(item => item.classList.toggle('active', item.dataset.target === target));
+    if (window.innerWidth < 800) window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+  items.forEach(item => item.addEventListener('click', () => show(item.dataset.target)));
+  panels.filter(panel => panel.id !== 'summary').forEach(panel => { panel.hidden = true; });
+</script>
+</body>
+</html>
