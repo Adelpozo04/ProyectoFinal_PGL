@@ -247,12 +247,6 @@ class PromptManager:
     def _formatear_directrices_dimensiones(self) -> str:
         """Convierte las directrices en texto sin imitar el JSON de salida."""
 
-<<<<<<< HEAD
-=======
-    def _formatear_directrices_dimensiones(self) -> str:
-        """Convierte las directrices en texto sin imitar el JSON de salida."""
-
->>>>>>> fee7e3039f2090a9196a2e2248c683b9fe81bc72
         if len(self.dimensiones) == 1:
             datos = [
                 (self.dimensiones[0].spec.id, self.directrices_dimensiones)
@@ -274,11 +268,7 @@ class PromptManager:
                 f'Criterios:\n{criterios}'
             )
         return '\n\n'.join(bloques)
-<<<<<<< HEAD
     
-=======
-
->>>>>>> fee7e3039f2090a9196a2e2248c683b9fe81bc72
     def mensajes(self, informe_markdown: str, prompt_engineering: bool = False) -> list[dict]:
         """Construye los dos mensajes que recibe el modelo conversacional.
 
