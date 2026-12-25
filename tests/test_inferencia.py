@@ -10,7 +10,9 @@ import torch
 
 from ajuste_fino_informes_periciales import train
 from ajuste_fino_informes_periciales.config.input_config import InputConfig
+from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
 from ajuste_fino_informes_periciales.evaluador_modelo import EvaluadorModelo
+<<<<<<< HEAD
 from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
 from ajuste_fino_informes_periciales.utils.prompt_manager import PromptManager
 
@@ -35,6 +37,12 @@ class InferenciaTest(unittest.TestCase):
         valores.update(cambios)
         return InputConfig(**valores)
 
+=======
+from ajuste_fino_informes_periciales.utils.prompt_manager import PromptManager
+
+
+class InferenciaTest(unittest.TestCase):
+>>>>>>> fee7e3039f2090a9196a2e2248c683b9fe81bc72
     def test_directrices_no_imitan_la_estructura_json_de_salida(self):
         manager = PromptManager(DimensionFactory().CreateDimensions())
 
@@ -47,6 +55,7 @@ class InferenciaTest(unittest.TestCase):
         self.assertIn('Dimensión indices\nObjetivo:', sistema)
         self.assertNotIn('- - Dimensión', sistema)
 
+<<<<<<< HEAD
     def test_configuracion_admite_generar_sin_test(self):
         config = self._configuracion_base(
             train_ratio=0.8,
@@ -64,6 +73,8 @@ class InferenciaTest(unittest.TestCase):
                 test_ratio=0.2,
             )
 
+=======
+>>>>>>> fee7e3039f2090a9196a2e2248c683b9fe81bc72
     def test_solo_inferencia_evalua_base_sin_entrenar(self):
         config = InputConfig(
             epochs=1,

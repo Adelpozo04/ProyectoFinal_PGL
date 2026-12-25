@@ -91,6 +91,10 @@ class GestorModelo:
                 lambda attention_mask, key, value: False
             )
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> fee7e3039f2090a9196a2e2248c683b9fe81bc72
     def estimar_memoria(self, modo: str) -> tuple[float, float]:
         config = AutoConfig.from_pretrained(
             self.configuracion.model_name,
