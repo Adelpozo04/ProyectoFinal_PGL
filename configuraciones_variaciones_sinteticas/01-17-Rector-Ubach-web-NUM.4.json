@@ -11,14 +11,17 @@
             "no se puede determinar": "## Propuesta de intervención\n\nEn primer lugar debe asegurarse que no exista la filtración de agua que ha provocado la patología descrita. Para ello debe comprobarse que no exista ninguna pérdida en la instalación de agua del baño de la planta superior así como cualquier otra instalación por la que discurra agua como podría ser la calefacción. También debe asegurarse la estanqueidad del sistema de desagüe de los sanitarios así como la correcta impermeabilización de la zona de ducha (rejuntado alicatado, junta sanitarios -alicatados…) en el caso de que existiera. Se propone el cambio del tubo de fibrocemento por otro de PVC en el tramo desde el entronque en el forjado hasta donde se alcance desde la apertura realizada en el falso techo.\n\nEn cuanto a la intervención de reparación, se ha considerado la opción de reconstrucción de los nervios armados. Existe pérdida de sección en la armadura, pero la magnitud exacta del deterioro y su alcance en toda la viga no quedan completamente documentados. De esta manera, mediante la reconstrucción con morteros específicos de reparación, podría recuperarse la capacidad portante del elemento estructural, dependiendo de los resultados de inspecciones adicionales. La necesidad de perfiles metálicos complementarios está sujeta a confirmación mediante análisis más detallado.\n\nFinalmente deberá rehacerse el falso techo y acabado de pintura general."
         },
         "fechas": {
-            "1": {
-                "inicio": "## 2. DOCUMENTACIÓN CONSULTADA Y RECONOCIMIENTO DEL EDIFICIO",
-                "fin": "También se ha realizado visita al piso inmediatamente superior acompañado por el Sr. Luis Calvet.",
-                "categoria_original": "correcto",
-                "correcta": "",
-                "incorrecta": "## 2. DOCUMENTACIÓN CONSULTADA Y RECONOCIMIENTO DEL EDIFICIO\n\nSe ha realizado una primera visita de reconocimiento en fecha 23 de Diciembre de 2018 y una segunda visita en fecha 9 de Enero de 2017 con el objeto de realizar catas. De esta manera, la propuesta de intervención puede ser más precisa.",
-                "original": "## 2. DOCUMENTACIÓN CONSULTADA Y RECONOCIMIENTO DEL EDIFICIO\n\nSe ha realizado una primera visita de reconocimiento en fecha 23 de Diciembre de 2016 y una segunda visita en fecha 9 de Enero de 2017 con el objeto de realizar catas. De esta manera, la propuesta de intervención puede ser más precisa."
-            }
+            "inicio": ["## 2. DOCUMENTACIÓN CONSULTADA Y RECONOCIMIENTO DEL EDIFICIO"],
+            "fin": ["También se ha realizado visita al piso inmediatamente superior acompañado por el Sr. Luis Calvet."],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "## 2. DOCUMENTACIÓN CONSULTADA Y RECONOCIMIENTO DEL EDIFICIO\n\nSe ha realizado una primera visita de reconocimiento en fecha 23 de Diciembre de 2018 y una segunda visita en fecha 9 de Enero de 2017 con el objeto de realizar catas. De esta manera, la propuesta de intervención puede ser más precisa."
+            ],
+            "original": [
+                "## 2. DOCUMENTACIÓN CONSULTADA Y RECONOCIMIENTO DEL EDIFICIO\n\nSe ha realizado una primera visita de reconocimiento en fecha 23 de Diciembre de 2016 y una segunda visita en fecha 9 de Enero de 2017 con el objeto de realizar catas. De esta manera, la propuesta de intervención puede ser más precisa."
+            ]
         },
         "indices": {
             "categoria_original": "correcto",
