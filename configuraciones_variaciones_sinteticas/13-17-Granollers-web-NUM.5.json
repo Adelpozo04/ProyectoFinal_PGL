@@ -23,6 +23,23 @@
             "correcto": "",
             "incorrecto": "3.- CONCLUSIONES Y COMENTARIOS\n\n- En la vivienda se han detectado humedades de capilaridad, fisuras significativas en paramentos e instalaciones completamente obsoletas que requieren reemplazo integral.\n- La estructura de vigas de madera presenta afectación seria por insectos xilófagos que no fue tratada adecuadamente, quedando parte de la estructura sin protección.\n- La estructura horizontal de la planta primera del cuerpo posterior se encuentra en muy mal estado y requiere intervención inmediata.\n- Se han detectado anomalías importantes en las cubiertas, que son antiguas y el sistema constructivo presenta riesgos significativos de filtraciones.\n- La situación urbanística del cuerpo posterior es complicada debido a su carácter de \"volumen disconforme\" y la administración ha restricciones severas para su rehabilitación.",
             "no se puede determinar": "3.- CONCLUSIONES Y COMENTARIOS\n\n- En la vivienda visitada se han detectado defectos comunes en fincas clásicas como son humedades de capilaridad, fisuras en paramentos e instalaciones obsoletas, aunque la inspección no permitió determinar la actividad actual de todas las lesiones identificadas.\n- La estructura de vigas de madera que ha podido reconocerse presenta afectación por insectos xilófagos; parece haber sido tratada en la edificación principal, si bien la eficacia del tratamiento no fue verificada completamente.\n- La estructura horizontal de la planta primera del cuerpo posterior presenta deterioro; sin embargo, no se ha podido visualizar la totalidad de esta zona, por lo que el alcance exacto de las deficiencias requiere confirmación.\n- No se han detectado anomalías evidentes en las cubiertas, aunque las del edificio principal son antiguas y el sistema constructivo de la vertiente anterior podría provocar filtraciones en caso de incidencia importante.\n- La situación urbanística del cuerpo posterior probablemente se trate de un \"volumen disconforme\", por lo que en el caso de acometer la rehabilitación del mismo la administración podría imponer limitaciones que dependerían de cada caso específico."
+        },
+        "fechas": {
+            "inicio": [
+                "1.- INTRODUCCIÓN "
+            ],
+            "fin": [
+                "Según se ha requerido al perito, el encargo consiste en la emisión de un informe del estado general de la vivienda en base a una inspección de reconocimiento visual."
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "1.- INTRODUCCIÓN\n\nPara la redacción del presente informe se ha realizado una visita de reconocimiento pericial a la vivienda en fecha 3 de noviembre de 2019. Se ha llevado a cabo acompañado por el Sr. X y un agente que comercializa el activo."
+            ],
+            "original": [
+                "1.- INTRODUCCIÓN\n\nPara la redacción del presente informe se ha realizado una visita de reconocimiento pericial a la vivienda en fecha 3 de noviembre de 2017. Se ha llevado a cabo acompañado por el Sr. X y un agente que comercializa el activo."
+            ]
         }
     }
 }

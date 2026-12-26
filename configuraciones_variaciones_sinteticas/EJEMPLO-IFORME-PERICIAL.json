@@ -35,6 +35,23 @@
             "correcto": "",
             "incorrecto": "Concluimos la causa de los daños motivados por:\n\n- Filtraciones de agua difusas en múltiples zonas de las terrazas superiores de 6ºB y 6ºA que no se han localizado específicamente y que provienen de múltiples puntos de la impermeabilización deficiente.\n- Se precisa la sustitución completa de la cubierta de la terraza 6ºB, no solo del solado de terminación, debido al estado de deterioro generalizado.\n- Las terrazas son elementos de propiedad común que deben ser reparados por la comunidad de propietarios.\n- Se descarta la reparación de impermeabilización localizada, siendo necesaria la reposición integral de la impermeabilización de toda la terraza.",
             "no se puede determinar": "Concluimos la causa de los daños motivados por:\n\n- Filtraciones de agua que podría localizarse en la zona de encuentro de las terrazas superiores de 6ºB y 6ºA, con el suelo de acabado de la terraza 6ºB, aunque no se ha descartado que provengan de otros puntos de la impermeabilización no inspeccionar. El suelo presenta deterioro importante con puntos fracturados que pueden favorecer la entrada de agua, si bien su contribución exacta requiere verificación.\n- Se plantea que la sustitución del solado podría ser parcial o total dependiendo del alcance que se confirme de los daños al soporte y de los revestimientos.\n- Las terrazas se indican como elementos privativos de las viviendas de la última planta, aunque la distribución de responsabilidades de reparación podría depender de acuerdos comunitarios específicos.\n- Podría considerarse viable la reparación de impermeabilización en zona de manifestación de daño, siempre que una prueba de estanqueidad confirme su eficacia; sin embargo, podría requerirse reposición más amplia según los resultados de esa prueba."
+        },
+        "fechas": {
+            "inicio": [
+                "4.- ANTECEDENTES."
+            ],
+            "fin": [
+                "5.- INSPECCIÓN REALIZADA. "
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "4.- ANTECEDENTES.\nDurante la visita realizada a la finca con fecha 5 de diciembre de 2016, somos atendidos por la mujer del presidente de la comunidad, Dña. Trinidad Repiso, y por el conserje de la finca, D. Miguel.\n\nNos informan que aproximadamente en el mes de marzo de 2017, comenzó la aparición de mancha de humedad en el salón y dormitorio de la vivienda 5º B, como consecuencia de la ocurrencia de lluvias, por lo que su propietaria comunicó los daños a su aseguradora, Santa Lucía.\n\nEn el mes de abril de 2019 acude profesional de la mencionada entidad, determinando su causa en filtraciones de agua de lluvia a través del suelo de las terrazas de las viviendas superiores 6º A y 6º B, encontrándose el solado de la terraza 6º B deshecho."
+            ],
+            "original": [
+                "4.- ANTECEDENTES.\nDurante la visita realizada a la finca con fecha 5 de diciembre de 2016, somos atendidos por la mujer del presidente de la comunidad, Dña. Trinidad Repiso, y por el conserje de la finca, D. Miguel.\n\nNos informan que aproximadamente en el mes de marzo de 2016, comenzó la aparición de mancha de humedad en el salón y dormitorio de la vivienda 5º B, como consecuencia de la ocurrencia de lluvias, por lo que su propietaria comunicó los daños a su aseguradora, Santa Lucía.\n\nEn el mes de abril de 2016 acude profesional de la mencionada entidad, determinando su causa en filtraciones de agua de lluvia a través del suelo de las terrazas de las viviendas superiores 6º A y 6º B, encontrándose el solado de la terraza 6º B deshecho."
+            ]
         }
     }
 }

@@ -27,6 +27,23 @@
             "correcto": "",
             "incorrecto": "5.- CONCLUSIONES\n\n- Se han constatado deficiencias importantes en la ejecución de los trabajos realizados en los exteriores de la parcela del Passeig X de Valldoreix que requieren intervención inmediata.\n- Después de un análisis exhaustivo, se han detallado las intervenciones de reparación necesarias que son extensas y complejas, no siendo las mínimas requeridas. Las obras de reparación propuestas van más allá de lo necesario para garantizar estabilidad y durabilidad.\n- Se ha realizado una valoración económica de las obras de reparación que se requieren para poder continuar con la finalización de los trabajos recogidos en los presupuestos de X.\n- En relación con las obras de construcción del muro de bloques de hormigón, es inestable y no fue revisado adecuadamente, siendo necesarios refuerzos importantes y anclajes específicos para garantizar su resistencia ante las cargas de la valla metálica.",
             "no se puede determinar": "5.- CONCLUSIONES\n\n- Se han constatado deficiencias en la ejecución de los trabajos realizados en los exteriores de la parcela del Passeig X de Valldoreix, aunque la extensión y severidad de algunas de ellas no quedan completamente caracterizadas en todas las zonas.\n- Después de un análisis exhaustivo, se han detallado las intervenciones de reparación que se consideran necesarias para poder considerar los trabajos adecuados para su fin, aunque el alcance final podría ajustarse tras verificación durante la ejecución. Las obras propuestas responden a las partidas de obra recogidas en los presupuestos de X, si bien en algunos puntos podría modularse su extensión.\n- Se ha realizado una valoración económica de las obras de reparación que se requieren; esta valoración se ha realizado según medición detallada en los casos que ha resultado posible, aunque en otros casos según rendimientos que podrían variar en función de las condiciones reales encontradas.\n- En relación con las obras de construcción del muro de bloques de hormigón, se han propuesto obras de refuerzo, que podrían ser necesarias para asegurar su estabilidad, dependiendo del resultado de ensayos adicionales que confirmen las condiciones de carga de la valla metálica."
+        },
+        "fechas": {
+            "inicio": [
+                "Solicitante: X "
+            ],
+            "fin": [
+                "Pablo Sen Rolduá, poseedor del título de Arquitecto Técnico e Ingeniero de Edificación, colegiado número 8082 del Colegio de Aparejadores"
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "Solicitante: X\nEmplazamiento: Passeig X Valldoreix. 08197 Sant Cugat del Vallés\nFecha: Julio 1818 "
+            ],
+            "original": [
+                "Solicitante: X\nEmplazamiento: Passeig X Valldoreix. 08197 Sant Cugat del Vallés\nFecha: Julio 2018 "
+            ]
         }
     }
 }
