@@ -29,6 +29,27 @@
             "correcto": "",
             "incorrecto": "# 9. CONCLUSIONES\n\nPrimera. La vivienda no presenta daños constructivos relacionados con filtraciones de agua pluvial ni provienen de propiedad colindante alguna.\n\nSegunda. La propiedad vecina dispone de una cubierta que funciona adecuadamente sin deficiencias.\n\nTercera. La canaleta no contiene residuos ni presenta deficiencias de capacidad.\n\nCuarta. El pasadizo dispone de un sistema adecuado de evacuación sin acumulaciones problemáticas.\n\nQuinta. No se han identificado fisuras en las zonas de unión entre pavimento y edificación.\n\nSexta. No se observó humedad en paredes posteriores del primer nivel.\n\nSéptima. Los revestimientos no presentan desprendimientos compatibles con exposición a humedad.\n\nOctava. No se identificaron fisuras en paredes posteriores; por tanto, no procede evaluar asentamientos de zapatas.\n\nDécima. No se requiere reparación estructural ni investigación complementaria de cimentación.",
             "no se puede determinar": "# 9. CONCLUSIONES\n\nPrimera. La vivienda objeto de estudio presenta daños constructivos que podrían estar relacionados con filtraciones de agua pluvial; su procedencia de una propiedad colindante parece probable, aunque no ha sido confirmada definitivamente.\n\nSegunda. La propiedad vecina dispone de una cubierta de chapa metálica cuya evacuación de agua se realiza mediante una canaleta que podría presentar deficiencias de capacidad o mantenimiento según las condiciones de lluvia.\n\nTercera. La canaleta contiene residuos sólidos y restos que pueden dificultar la circulación del agua en condiciones de precipitación intensa, aunque el impacto exacto en drenaje no ha sido cuantificado.\n\nCuarta. El pasadizo situado entre ambas propiedades carece aparentemente de un sistema adecuado de recogida y evacuación de aguas pluviales, lo que podría provocar acumulaciones de agua junto a la vivienda afectada.\n\nQuinta. Se han identificado potenciales fisuras en la zona de unión entre el pavimento del pasadizo y la base de la edificación, que constituyen posibles puntos de entrada del agua.\n\nSexta. En la vivienda afectada se observaron manchas de humedad en una pared posterior, compatibles con exposición a humedad.\n\nSéptima. Los revestimientos de las zonas afectadas presentan desprendimientos de pintura y deterioro compatible con exposición prolongada a humedad.\n\nOctava. Se identificaron fisuras en paredes cuya anchura varía según las mediciones; una posible relación con asentamientos depende de verificaciones complementarias.\n\nNovena. Se recomienda una comprobación estructural y geotécnica complementaria para evaluar la hipótesis de asentamiento diferencial."
+        },
+        "fechas": {
+            "inicio": [
+                "# 2. ANTECEDENTES",
+                "## 3.1. Características arquitectónicas"
+            ],
+            "fin": [
+                "Los propietarios manifestaron la existencia de problemas de filtración de agua procedentes de una propiedad vecina, especialmente durante las temporadas de lluvias.",
+                "Su distribución permite combinar espacios destinados a uso residencial con zonas destinadas a actividad comercial."
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "# 2. ANTECEDENTES\n\nLa vivienda objeto de estudio se encuentra situada en la avenida Centenario n.º 690, en el barrio Pueblo Nuevo, distrito de Lircay, provincia de Angaraes, departamento de Huancavelica.\n\nEl inmueble fue construido en el año 2015 y tiene una superficie aproximada de 69,98 m². Su uso es residencial y comercial, distribuyéndose en cuatro plantas y una azotea.",
+                "## 3.1. Características arquitectónicas\n\nEl inmueble presenta una tipología de vivienda-comercio, compuesto por cuatro plantas y una azotea.\n\nLa superficie total indicada por los propietarios es de 69,98 m².\n\nLa edificación dispone de licencia de construcción correspondiente al año 2015."
+            ],
+            "original": [
+                "# 2. ANTECEDENTES\n\nLa vivienda objeto de estudio se encuentra situada en la avenida Centenario n.º 690, en el barrio Pueblo Nuevo, distrito de Lircay, provincia de Angaraes, departamento de Huancavelica.\n\nEl inmueble fue construido en el año 2014 y tiene una superficie aproximada de 69,98 m². Su uso es residencial y comercial, distribuyéndose en cuatro plantas y una azotea.",
+                "## 3.1. Características arquitectónicas\n\nEl inmueble presenta una tipología de vivienda-comercio, compuesto por cuatro plantas y una azotea.\n\nLa superficie total indicada por los propietarios es de 69,98 m².\n\nLa edificación dispone de licencia de construcción correspondiente al año 2014."
+            ]
         }
     }
 }

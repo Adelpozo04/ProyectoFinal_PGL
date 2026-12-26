@@ -29,6 +29,31 @@
             "correcto": "",
             "incorrecto": "# 12. CONCLUSIONES\n\nPrimera. El edificio residencial no presenta patologías relacionadas con pérdidas de agua en las instalaciones sanitarias.\n\nSegunda. El departamento de planta baja no presenta daños en las paredes y techos ni presencia de humedad o moho.\n\nTercera. No ha habido pérdida del recubrimiento de hormigón ni exposición de armaduras metálicas.\n\nCuarta. Las instalaciones eléctricas no se encuentran afectadas por humedad.\n\nQuinta. No se identificó pérdida de agua en las cañerías de desagüe.\n\nSexta. No hay acumulación de agua en contrapiso ni propagación hacia departamentos inferiores.\n\nSéptima. No existe deterioro de las cañerías derivado de envejecimiento de materiales.\n\nOctava. No fue necesaria ejecución de sustitución de instalaciones.\n\nNovena. No hubo coste de reparación alguno.",
             "no se puede determinar": "# 12. CONCLUSIONES\n\nPrimera. El edificio residencial objeto del presente informe presenta diferentes patologías que podrían estar relacionadas con pérdidas de agua en las instalaciones sanitarias de algunos departamentos.\n\nSegunda. El departamento de planta baja presenta potenciales daños en paredes y techos, con signos de humedad y moho en algunas zonas, aunque su extensión podría variar según inspección complementaria.\n\nTercera. Se observa una posible pérdida parcial del recubrimiento de hormigón en la losa con potencial exposición de armaduras, aunque el alcance de la oxidación actual requiere verificación.\n\nCuarta. Las instalaciones eléctricas de la vivienda de planta baja podrían estar afectadas por humedad con potencial deterioro de elementos de conexión, presentando posibles riesgos.\n\nQuinta. Se identificó potencialmente una pérdida de agua en uniones de cañería de desagüe, aunque la inspección completa de todas las conexiones no fue realizada.\n\nSexta. Parece que el agua se acumuló en contrapiso y se extendió hacia zonas de conductos verticales, aunque la magnitud exacta de propagación requiere confirmación.\n\nSéptima. El deterioro de las cañerías se relaciona con antigüedad del edificio y envejecimiento de materiales, si bien la extensión exacta del problema no ha sido cuantificada completamente.\n\nOctava. Se ejecutó la sustitución de instalaciones de desagüe en áreas identificadas, utilizando nuevas cañerías de PVC.\n\nNovena. Se estimó un coste de reparación, aunque el alcance final podría variar según condiciones encontradas durante la ejecución."
+        },
+        "fechas": {
+            "inicio": [
+                "En el expediente constaban diferentes antecedentes documentales relacionados con la reclamación, entre ellos: • Demanda judicial presentada por la parte actora.",
+                "## 5.1. Primera inspección y necesidad de apertura de instalaciones",
+                "## 5.5. Persistencia de las pérdidas después de la reparación"
+            ],
+            "fin": [
+                "• Acta número 50 de la asamblea de consorcistas, de fecha 27 de julio de 2022.",
+                "Sin embargo, la inspección visual no permitió determinar de forma definitiva el punto exacto donde se producía la pérdida.",
+                "Aunque la intensidad de las filtraciones había disminuido, estas no habían desaparecido completamente."
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "En el expediente constaban diferentes antecedentes documentales relacionados con la reclamación, entre ellos: • Demanda judicial presentada por la parte actora.\n\n• Informe técnico anterior, elaborado el 28 de julio de 2028.",
+                "## 5.1. Primera inspección y necesidad de apertura de instalaciones\n\nDurante la primera visita, realizada el 27 de agosto de 2004, se comprobaron filtraciones en los departamentos afectados.",
+                "## 5.5. Persistencia de las pérdidas después de la reparación\n\nEn la inspección del 26 de septiembre de 2018 se comprobó que, después de sustituir las cañerías del departamento 2 del segundo piso, todavía existían pérdidas de agua en los departamentos inferiores."
+            ],
+            "original": [
+                "En el expediente constaban diferentes antecedentes documentales relacionados con la reclamación, entre ellos: • Demanda judicial presentada por la parte actora.\n\n• Informe técnico anterior, elaborado el 28 de julio de 2023.",
+                "## 5.1. Primera inspección y necesidad de apertura de instalaciones\n\nDurante la primera visita, realizada el 27 de agosto de 2024, se comprobaron filtraciones en los departamentos afectados.",
+                "## 5.5. Persistencia de las pérdidas después de la reparación\n\nEn la inspección del 26 de septiembre de 2024 se comprobó que, después de sustituir las cañerías del departamento 2 del segundo piso, todavía existían pérdidas de agua en los departamentos inferiores."
+            ]
         }
     }
 }
