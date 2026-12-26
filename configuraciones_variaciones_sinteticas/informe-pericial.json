@@ -27,6 +27,23 @@
             "correcto": "",
             "incorrecto": "## CONCLUSIONES\n\nEl dictamen pericial consiste en aseverar de forma segura el origen o causa de los daños, así como su reparación recomendada.\n\nDespués de esta exposición, afirmamos que los daños y/o deficiencias existentes provienen exclusivamente de la reforma ejecutada sin ninguna relación con obras posteriores. Todos los problemas identificados están directamente vinculados a deficiencias en la ejecución de la reforma original.\n\nNo es necesario proceder a ninguna subsanación de deficiencias dado que se ha determinado que no existen problemas reales en las instalaciones o acabados.\n\nNo se debe informar a la comunidad de propietarios ni se requiere instalación de llaves de paso ni modificaciones en instalaciones comunitarias. No se precisa abrir catas ni investigaciones adicionales.",
             "no se puede determinar": "## CONCLUSIONES\n\nEl dictamen pericial consiste en aseverar de forma segura el origen o causa de los daños, así como su reparación recomendada.\n\nDespués de esta exposición, se observa que los daños y/o deficiencias existentes parecen provenir de obras ejecutadas posteriormente a la finalización de la vivienda, la reforma anteriormente descrita, por orden del anterior propietario, aunque algunas de ellas podrían estar vinculadas a deficiencias de la reforma original; la separación exacta entre causas no queda completamente establecida.\n\nSe proponen subsanaciones de las deficiencias antes identificadas, si bien su alcance podría variar tras comprobar las condiciones actuales de los elementos afectados:\n\n- Revisión general en instalación eléctrica.\n- Evaluación de la bancada en cocina.\n- Consideración de la reinstalación de la puerta de acceso.\n- Evaluación del solado y bajante del patinillo.\n- Sellado de las mamparas de los aseos.\n- Comunicación a la comunidad de propietarios sobre modificaciones en bajantes, según corresponda.\n- Evaluación de la necesidad de llave de paso de la cocina.\n- Revisión del tubo flexible de la salida de humos.\n- Apertura de cata en rincón del suelo para comprobar aislamiento e impermeabilización, dependiendo de las inspecciones previas."
+        },
+        "fechas": {
+            "inicio": [
+                "## FUNDAMENTOS"
+            ],
+            "fin": [
+                "En dicha inspección visual, se observa que la vivienda se sitúa en planta baja del edificio sito en la Calle José XXXXXXX XXXXXXX nº 5,"
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "## FUNDAMENTOS\n\nEn este apartado realizamos una descripción general de la inspección que habremos hecho al inmueble, con lo que observamos en dicha inspección, sin entrar en valoraciones de ningún tipo. También podemos indicar aquellos documentos que se nos hayan proporcionado relacionados con el informe (escritura, catastro, contratos…).\n\nEl pasado día 17 de diciembre de 2019, me persono en la vivienda sita en la Calle José XXXXXXX XXXXXXX nº 5, escalera 1, planta 00, puerta 0A, 46XXX XXXXXXXX [VALENCIA], realizando una inspección visual de la vivienda."
+            ],
+            "original": [
+                "## FUNDAMENTOS\n\nEn este apartado realizamos una descripción general de la inspección que habremos hecho al inmueble, con lo que observamos en dicha inspección, sin entrar en valoraciones de ningún tipo. También podemos indicar aquellos documentos que se nos hayan proporcionado relacionados con el informe (escritura, catastro, contratos…).\n\nEl pasado día 17 de julio de 2019, me persono en la vivienda sita en la Calle José XXXXXXX XXXXXXX nº 5, escalera 1, planta 00, puerta 0A, 46XXX XXXXXXXX [VALENCIA], realizando una inspección visual de la vivienda."
+            ]
         }
     }
 }

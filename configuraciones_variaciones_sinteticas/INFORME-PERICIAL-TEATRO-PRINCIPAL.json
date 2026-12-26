@@ -35,6 +35,23 @@
             "correcto": "",
             "incorrecto": "### 8.1. Conclusiones\n\nDe cuanto antecede, el técnico concluye:\n\n- Primera, tipos de deficiencia: el inmueble presenta lesiones patológicas extensas y deficiencias de adecuación normativa severas que requieren tratamientos urgentes e integrados.\n- Segunda, prioridades P0: requieren actuación inmediata la inutilización de salidas de emergencia con hueco sin protección y el desprendimiento de antepechos y cornisas, así como otras lesiones potencialmente mortales.\n- Tercera, asentamiento del Sector 4: se ha verificado una velocidad de movimiento significativa; procede respaldar la demolición estructural con análisis técnicos específicos.\n- Cuarta, protección contra incendios: existen problemas de compartimentación grave que requieren intervención inmediata para cumplir normativa.\n- Quinta, amianto: la retirada del telón y placas con fibrocemento exige análisis previo, empresa RERA y plan de trabajo aprobado.\n- Sexta, oxidación no prevista: se confirma que la comprobación estructural del perfil metálico oxidado en planta cuarta es urgente y crítica.\n- Séptima, evacuación de aguas: su mantenimiento deficiente es la causa con mayor incidencia sobre el estado del inmueble.",
             "no se puede determinar": "### 8.1. Conclusiones\n\nDe cuanto antecede, el técnico concluye:\n\n- Primera, tipos de deficiencia: el inmueble presenta lesiones patológicas y deficiencias de adecuación normativa que requieren tratamientos diferenciados según su severidad.\n- Segunda, prioridades P0: requieren actuación inmediata la inutilización de salidas de emergencia con hueco sin protección (DN-00) y el desprendimiento de antepechos y cornisas (PC-03); otras lesiones deberían evaluarse en función del nivel de riesgo.\n- Tercera, asentamiento del Sector 4: no se ha verificado de forma definitiva la velocidad del movimiento; no procede respaldar demolición estructural sin ensayos de cimentación, cálculo y monitorización adicionales.\n- Cuarta, protección contra incendios: existen problemas de compartimentación y sector sobredimensionado que concurren sobre el mismo escenario de siniestro, requiriendo intervención.\n- Quinta, amianto: la retirada del telón y placas con fibrocemento exige análisis previo, empresa RERA y plan de trabajo aprobado.\n- Sexta, oxidación no prevista: se considera que la comprobación estructural del perfil metálico oxidado en planta cuarta (PC-07) es importante, aunque su prioridad podría modularse según otros factores de riesgo.\n- Séptima, evacuación de aguas: su mantenimiento deficiente es una de las causas principales sobre el estado del inmueble, aunque no necesariamente la única."
+        },
+        "fechas": {
+            "inicio": [
+                "## Anexo I. Informe de actuación urgente"
+            ],
+            "fin": [
+                "## Anexo II. Documentación gráfica y fotográfica"
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "## Anexo I. Informe de actuación urgente\n\nSe incorpora el informe de daños emitido el 12 de junio de 2006 sobre una grieta en un antepecho de la fachada a C/ Poeta Querol, prolongada hasta la cornisa, con riesgo de desprendimiento sobre la vía pública. Se propone retirar los elementos inestables mediante trabajos verticales y colocar una red de seguridad. La actuación se clasifica como P0 por corresponder a la lesión PC-03."
+            ],
+            "original": [
+                "## Anexo I. Informe de actuación urgente\n\nSe incorpora el informe de daños emitido el 12 de junio de 2026 sobre una grieta en un antepecho de la fachada a C/ Poeta Querol, prolongada hasta la cornisa, con riesgo de desprendimiento sobre la vía pública. Se propone retirar los elementos inestables mediante trabajos verticales y colocar una red de seguridad. La actuación se clasifica como P0 por corresponder a la lesión PC-03."
+            ]
         }
     }
 }

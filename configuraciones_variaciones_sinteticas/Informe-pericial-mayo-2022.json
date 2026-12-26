@@ -29,6 +29,27 @@
             "correcto": "",
             "incorrecto": "## CONCLUSIONES\n\nCon las actuaciones que se han descrito en este informe se pretende dar pleno cumplimiento al fallo de la sentencia objeto de esta ejecución.\n\nEn el estado actual de la urbanización, la red de abastecimiento de agua para consumo humano no cumple su función de forma adecuada, presentando insuficiencias que requieren reemplazo integral antes de cualquier recepción.\n\nEs imprescindible establecer convenios urbanísticos de gestión de los servicios de la urbanización como requisito para la recepción, siendo esta una condición indispensable y obligatoria.\n\nPor tanto, lo que procede es realizar el proyecto de las obras completas de urbanización con justificación técnica y económica necesaria, incluidas las obras previas de red de agua, antes de poder solicitar la Licencia de obras.",
             "no se puede determinar": "## CONCLUSIONES\n\nCon las actuaciones que se han descrito en este informe se pretende dar desarrollo al fallo de la sentencia objeto de esta ejecución, considerando las obras que en el saber y leal entender de este técnico se han creído más oportunas dentro del encaje y con la limitación de las distintas partidas establecidas en dicho fallo.\n\nEn el estado actual de la urbanización, la red de abastecimiento de agua para consumo humano cumple su función, teniendo el Ayuntamiento la capacidad de restringir los usos de la misma que no crea oportunos. La suficiencia de esta red podría evaluarse mediante auditoría técnica específica si fuera requerido.\n\nTambién considero que es interesante establecer convenios urbanísticos de gestión de alguno de los servicios de la urbanización, pero siempre que exista un acuerdo entre las partes y sin que sea éste un requisito obligatorio para la recepción, quedando a discreción de los interesados.\n\nPor tanto, lo que ahora procede es realizar el proyecto de las obras contenidas en este informe con la justificación técnica y económica necesaria, para que junto con el Oficio de Dirección de obra se presente al Ayuntamiento para la obtención de la oportuna Licencia de obras."
+        },
+        "fechas": {
+            "inicio": [
+                "## SITUACIÓN ACTUAL",
+                "4-) Si previo examen de los informes emitidos por e l Arquitecto Municipal"
+            ],
+            "fin": [
+                "“…los sectores W3, W4, W5, y W10 están urbanizados, a falta de una “puesta a punto”",
+                "Antes de proceder a analizar los informes del Arquitecto Municipal,"
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "## SITUACIÓN ACTUAL\n\nCon fecha 30 de Abril de 2023, se dicta sentencia r especto del Procedimiento Ordinario 0000231/2025, cuyo fallo dice expresamente:",
+                "4-) Si previo examen de los informes emitidos por e l Arquitecto Municipal de fechas 20 de Octubre 2010 y 20 de Mayo de 2011 ( docs. Nº 2 y 6, respectivamente, del escrito de solicitud de ejecuc ión), coincide con su criterio sobre las condiciones en que se halla la actual red de abastecimiento de agua, la imposibilidad de garanti zar con la misma la prestación de dicho servicio en condiciones eficien tes, seguras y salubres y la conveniencia de acometer redes separa tivas para el abastecimiento de agua potable y de riego."
+            ],
+            "original": [
+                "## SITUACIÓN ACTUAL\n\nCon fecha 30 de Abril de 2020, se dicta sentencia r especto del Procedimiento Ordinario 0000231/2017, cuyo fallo dice expresamente:",
+                "4-) Si previo examen de los informes emitidos por e l Arquitecto Municipal de fechas 20 de Octubre 2020 y 20 de Mayo de 2021 ( docs. Nº 2 y 6, respectivamente, del escrito de solicitud de ejecuc ión), coincide con su criterio sobre las condiciones en que se halla la actual red de abastecimiento de agua, la imposibilidad de garanti zar con la misma la prestación de dicho servicio en condiciones eficien tes, seguras y salubres y la conveniencia de acometer redes separa tivas para el abastecimiento de agua potable y de riego."
+            ]
         }
     }
 }

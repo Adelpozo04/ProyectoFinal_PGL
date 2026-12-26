@@ -23,6 +23,23 @@
             "correcto": "",
             "incorrecto": "11.1.-CONCLUSIONES DE LA LESION Y REPARACION:\n\n1.- El σ que se ha utilizado en el cálculo, por el arquitecto en el proyecto, no es el indicado por la empresa de geotecnia Geomax, de modo que no resulta válido el valor de σ = 2,00 kg/cm2.\n\nEl cálculo de la pantalla de micropilotes para la contención de la Calle Galdopar y las Medianeras es incorrecto y se encuentra por debajo de los límites que nos marca la Norma, aun cuando haya sido comprobado por la OCT Certum.\n\nComo ya se ha manifestado el proceso constructivo no ha sido el adecuado, habiendo incluso el cambio de constructor durante la ejecución, precisamente de la fase de la obra más compleja que es la cimentación y la realización de la pantalla de micropilotes, mala ejecución.\n\nEsta circunstancia ha influido en que lo especificado en el proyecto, concretamente en lo referente a la realización de la pantalla de micropilotes, no se haya ejecutado adecuadamente.\n\nEs importante destacar que los micropilotes se realizan antes de la realización de cualquier excavación. Precisamente hay que realizarlos sin movimiento de tierra.\n\nLa estructura y cimentación del edificio promovido por la mercantil Alicar Proyectos S.L. sito en C/Galdopar nº 10, 12 se inició en octubre de 2.007. Ha pasado más de un año desde que se comenzó a realizar la pantalla de micropilotes para la contención de las medianeras y C/Galdopar. Entiendo que el asiento diferencial que se ha producido no ha concluido.",
             "no se puede determinar": "11.1.-CONCLUSIONES DE LA LESION Y REPARACION:\n\n1.- El σ que se ha utilizado en el cálculo es el indicado por la empresa de geotecnia Geomax, concretamente una σ = 2,00 kg/cm2, si bien la validez de estos parámetros en las condiciones reales podría requerir verificación.\n\nEl cálculo de la pantalla de micropilotes para la contención de la Calle Galdopar y las Medianeras se considera correcto y está por encima de los límites que marca la Norma, habiendo sido comprobado por la OCT Certum, aunque la documentación completa de dicha comprobación no está disponible para verificación independiente.\n\nEl proceso constructivo no fue el adecuado, habiendo cambio de constructor durante la ejecución de la fase más compleja que es la cimentación; sin embargo, la incidencia exacta de este cambio en la calidad final de la pantalla de micropilotes no queda completamente cuantificada.\n\nEs importante destacar que los micropilotes se realizan antes de cualquier excavación, aunque podría evaluarse si las condiciones de ejecución se desarrollaron de forma óptima.\n\nEl asiento diferencial observado parece haber concluido tras más de un año desde el inicio de la pantalla de micropilotes, aunque el seguimiento podría continuarse para verificar que no se reanuden los movimientos."
+        },
+        "fechas": {
+            "inicio": [
+                "Con esta actuación esta empresa asume responsabilidades de\npromotor-constructor en esta partida de obra."
+            ],
+            "fin": [
+                "La promotora adjudica la obra como contrata general, a la\nmercantil Construcciones y Encofrados Carbonero S.L.,"
+            ],
+            "categoria_original": "correcto",
+
+            "correcta": [],
+            "incorrecta": [
+                "Con esta actuación esta empresa asume responsabilidades de\npromotor-constructor en esta partida de obra.\n\nEstos trabajos de contención de las medianeras, comienza\ncon los trabajos en el extremo del solar, que da a calle Galdopar,\ncon fecha 16 Octubre de 2.010, según consta en el acta de\nreplanteo-inicio de la obra."
+            ],
+            "original": [
+                "Con esta actuación esta empresa asume responsabilidades de\npromotor-constructor en esta partida de obra.\n\nEstos trabajos de contención de las medianeras, comienza\ncon los trabajos en el extremo del solar, que da a calle Galdopar,\ncon fecha 16 Octubre de 2.007, según consta en el acta de\nreplanteo-inicio de la obra."
+            ]
         }
     }
 }
