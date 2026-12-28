@@ -27,13 +27,13 @@
             "no se puede determinar": "## 4.- CONCLUSIÓN\n\nEl origen de las filtraciones de la cubierta comunitaria con acceso desde el piso superior es incierto, pudiendo ser consecuencia de diversas causas:\n\n- Un defecto en la entrega de la impermeabilización con los paramentos.\n- Un defecto puntual de la lámina impermeable, no localizado.\n- Un problema en la canalización bajo el sumidero.\n- Un defecto en la entrega entre el sumidero, el tubo de desagüe y la lámina impermeable.\n\nNo se ha apreciado ninguna actuación externa evidente que pueda haber motivado de forma segura el origen de la filtración, aunque tampoco se ha descartado esta posibilidad.\n\nTeniendo en cuenta que las filtraciones están afectando la estructura del edificio y la habitabilidad del piso 5º1ª, se considera recomendable una actuación próxima asumida por un técnico cualificado profesionalmente; sin embargo, el grado de urgencia dependerá de la evolución de las filtraciones. La tramitación del expediente deberá evaluarse considerando que a nivel comunitario existen elementos como cubierta y desagües cuya responsabilidad debe determinarse según la documentación específica de la comunidad."
         },
         "fechas": {
-            "inicio": [],
-            "fin": [],
+            "inicio": ["## 1.- INTRODUCCIÓN"],
+            "fin": ["Entre la documentación consultada cabe destacar el informe técnico evacuado por"],
             "categoria_original": "correcto",
 
             "correcto": [],
-            "incorrecto": [],
-            "original": []
+            "incorrecto": ["## 1.- INTRODUCCIÓN\n\nPara la redacción del presente dictamen, además de la visita de reconocimiento pericial realizada al piso 5º1ª el 16 de febrero de 2022, piso superior y cubierta general del edificio, se ha consultado documentación escrita proporcionada por la ___________ y se han atendido las explicaciones y antecedentes por ella relatados."],
+            "original": ["## 1.- INTRODUCCIÓN\n\nPara la redacción del presente dictamen, además de la visita de reconocimiento pericial realizada al piso 5º1ª, piso superior y cubierta general del edificio, se ha consultado documentación escrita proporcionada por la ___________ y se han atendido las explicaciones y antecedentes por ella relatados."]
         }
     }
 }

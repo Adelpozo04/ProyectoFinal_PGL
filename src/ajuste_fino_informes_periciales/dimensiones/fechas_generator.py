@@ -85,7 +85,7 @@ class FechasSinteticGenerator(SinteticGenerator):
                     raise ValueError('original no coincide con el bloque delimitado o se han cambiado dos regiones iguales')
 
             if categoria == configuracion['categoria_original']:
-                continue
+                return contenido
 
             sustitucion = configuracion[categoria][i].strip()
 
@@ -100,4 +100,5 @@ class FechasSinteticGenerator(SinteticGenerator):
             for j in range(i + 1, len(inicios)):
                 inicios[j] += diferencia
                 finales[j] += diferencia
-        
+
+        return contenido_procesado

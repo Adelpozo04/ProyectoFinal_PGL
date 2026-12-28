@@ -513,6 +513,14 @@ class GeneradorManager:
             split: [] for split in SPLITS
         }
         for plan in planes:
+
+            if plan.contenido is None:
+                raise ValueError(
+                    f"Plan sin contenido. "
+                    f"Documento: {plan.nombre} | "
+                    f"Split: {plan.split}"
+                )
+
             (ruta_sinteticos / plan.nombre).write_text(
                 plan.contenido + ('' if plan.contenido.endswith('\n') else '\n'),
                 encoding='utf-8',

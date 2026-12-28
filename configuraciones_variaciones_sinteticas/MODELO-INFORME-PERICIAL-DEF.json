@@ -33,13 +33,13 @@
             "no se puede determinar": "## 7. RESUMEN Y CONCLUSIÓN\n\n## PLAZAS PEQUEÑAS Y DE DIFÍCIL ACCESO\n\nSegún la normativa urbanística se entiende por \"plaza de aparcamiento\" un espacio mínimo de 2,50m x 4,50m en batería a 60/90º. En este aparcamiento, la distancia entre pilares se aproxima a los 5m exigibles; sin embargo, los núcleos verticales donde se ubican los ascensores se han colocado invadiendo parcialmente el espacio necesario para los viales, con anchuras libres en algunos puntos de 3,06m, 3,86m, y 3,55m. Esto se traduce en que en algunas plazas la maniobrabilidad se ve reducida, aunque podría deberse a múltiples factores incluyendo técnicas de estacionamiento y características del vehículo.\n\nSe ha localizado un informe municipal del Ayuntamiento con fecha 03/09/2008 en el que constan observaciones sobre deficiencias que podrían no cumplir con vías de circulación o dimensiones de plazas en algunos puntos.\n\nParece que no se subsanaron completamente ciertos incumplimientos identificados, afectando a algunas plazas, si bien el número exacto de las completamente inutilizables podría variar según criterios de uso."
         },
         "fechas": {
-            "inicio": [],
-            "fin": [],
+            "inicio": ["### 1.1. El encargo y la documentación consultada"],
+            "fin": ["Dicho dictamen es realizado por el perito, arquitecto superior , "],
             "categoria_original": "correcto",
 
             "correcto": [],
-            "incorrecto": [],
-            "original": []
+            "incorrecto": ["### 1.1. El encargo y la documentación consultada\n\nPor encargo de la Comunidad de Propietarios, situada en la Calle ………………, perteneciente al municipio de …………..(). Se efectúa el presente informe, a fin de detectar las deficiencias constructivas en la edificación, según visitas efectuadas los días …………. de Enero, …. y …. de Febrero, …. de Marzo, 132..."],
+            "original": ["### 1.1. El encargo y la documentación consultada\n\nPor encargo de la Comunidad de Propietarios, situada en la Calle ………………, perteneciente al municipio de …………..(). Se efectúa el presente informe, a fin de detectar las deficiencias constructivas en la edificación, según visitas efectuadas los días …………. de Enero, …. y …. de Febrero, …. de Marzo, 202..."]
         }
     }
 }
