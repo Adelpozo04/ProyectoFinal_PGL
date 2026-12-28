@@ -30,14 +30,19 @@ class FechasConfigValidator(ConfigValidator):
         if categoria_original not in FECHAS_VALUES:
             raise ValueError(f'categoria_original no permitida: {categoria_original!r}.')
 
-        for index, data in configuracion['inicio']:
-            if (not isinstance(data, str) or not data.strip()):
-                raise ValueError('inicio debe ser texto no vacío en todas sus instancias.')
-        
-        
-        for index, data in configuracion['fin']:
-            if data['fin'] is not None and not isinstance(data['fin'], str):
-                raise ValueError('fin debe ser texto o null en todas sus instancias.')
+        if not isinstance(configuracion['inicio'], list):
+            raise ValueError("'inicio' debe ser una lista de textos")
+
+        for data in configuracion['inicio']:
+            if data is None or not isinstance(data, str):
+                raise ValueError("Todos los elementos de 'inicio' deben ser textos")
+            
+        if not isinstance(configuracion['fin'], list):
+            raise ValueError("'fin' debe ser una lista de textos")
+
+        for data in configuracion['fin']:
+            if data is None or not isinstance(data, str):
+                raise ValueError("Todos los elementos de 'fin' deben ser textos")
 
         if len(configuracion['inicio']) != len(configuracion['fin']):
             raise ValueError('Inicio y fin deben tener el mismo numero de instancias')
@@ -58,10 +63,7 @@ class FechasConfigValidator(ConfigValidator):
             if clave not in configuracion:
                 continue
 
-            if (len(configuracion[clave]) != len(configuracion['fin'])) or (len(configuracion[clave]) != len(configuracion['inicio'])):
-                raise ValueError(f'{clave} debe tener el mismo numero de instancias que inicio o fin')
-
-            for index, data in configuracion[clave]:
+            for data in configuracion[clave]:
                 texto = data
 
                 if isinstance(texto, list) and all(isinstance(linea, str) for linea in texto):
@@ -74,6 +76,9 @@ class FechasConfigValidator(ConfigValidator):
 
                 if not isinstance(texto, str) or (not puede_estar_vacio and not texto.strip()):
                     raise ValueError(f'{clave} debe ser texto no vacío.')
+
+                if ((len(configuracion[clave]) != len(configuracion['fin'])) or (len(configuracion[clave]) != len(configuracion['inicio']))) or (not puede_estar_vacio and not texto.strip()):
+                    raise ValueError(f'{clave} debe tener el mismo numero de instancias que inicio o fin')
 
         return configuracion
 

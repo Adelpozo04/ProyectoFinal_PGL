@@ -43,8 +43,8 @@
             ],
             "categoria_original": "correcto",
 
-            "correcta": [],
-            "incorrecta": [
+            "correcto": [],
+            "incorrecto": [
                 "En el expediente constaban diferentes antecedentes documentales relacionados con la reclamación, entre ellos: • Demanda judicial presentada por la parte actora.\n\n• Informe técnico anterior, elaborado el 28 de julio de 2028.",
                 "## 5.1. Primera inspección y necesidad de apertura de instalaciones\n\nDurante la primera visita, realizada el 27 de agosto de 2004, se comprobaron filtraciones en los departamentos afectados.",
                 "## 5.5. Persistencia de las pérdidas después de la reparación\n\nEn la inspección del 26 de septiembre de 2018 se comprobó que, después de sustituir las cañerías del departamento 2 del segundo piso, todavía existían pérdidas de agua en los departamentos inferiores."

@@ -41,8 +41,8 @@
             ],
             "categoria_original": "correcto",
 
-            "correcta": [],
-            "incorrecta": [
+            "correcto": [],
+            "incorrecto": [
                 "# 2. ANTECEDENTES\n\nLa vivienda objeto de estudio se encuentra situada en la avenida Centenario n.º 690, en el barrio Pueblo Nuevo, distrito de Lircay, provincia de Angaraes, departamento de Huancavelica.\n\nEl inmueble fue construido en el año 2015 y tiene una superficie aproximada de 69,98 m². Su uso es residencial y comercial, distribuyéndose en cuatro plantas y una azotea.",
                 "## 3.1. Características arquitectónicas\n\nEl inmueble presenta una tipología de vivienda-comercio, compuesto por cuatro plantas y una azotea.\n\nLa superficie total indicada por los propietarios es de 69,98 m².\n\nLa edificación dispone de licencia de construcción correspondiente al año 2015."
             ],

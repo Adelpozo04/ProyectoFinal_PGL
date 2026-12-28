@@ -24,7 +24,7 @@ class FechasSinteticGenerator(SinteticGenerator):
         inicios = []
         finales = []
 
-        for index, data in configuracion['inicio']:
+        for index, data in enumerate(configuracion['inicio']):
             inicio = contenido.rfind(configuracion['inicio'][index])
             if inicio < 0:
                 raise ValueError(
@@ -73,19 +73,21 @@ class FechasSinteticGenerator(SinteticGenerator):
 
         contenido_procesado = contenido
 
-        for i, data in inicios:
-            original_configurado = configuracion.get('original')
+        for i, data in enumerate(inicios):
+            original_configurado = configuracion.get('original')[i]
             if original_configurado is not None:
                 bloque_actual = contenido_procesado[inicios[i]:finales[i]].strip()
                 if self._normalizar_bloque(original_configurado) != self._normalizar_bloque(
                     bloque_actual
                 ):
+                    print("ORIGINAL: ", self._normalizar_bloque(original_configurado))
+                    print("BLOQUE ACTUAL: ", self._normalizar_bloque(bloque_actual))
                     raise ValueError('original no coincide con el bloque delimitado o se han cambiado dos regiones iguales')
 
             if categoria == configuracion['categoria_original']:
                 continue
 
-            sustitucion = configuracion[categoria].strip()
+            sustitucion = configuracion[categoria][i].strip()
 
             contenido_procesado = contenido_procesado[:inicios[i]] + sustitucion + '\n\n' + contenido_procesado[finales[i]:]
         

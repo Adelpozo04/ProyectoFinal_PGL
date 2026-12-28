@@ -8,12 +8,16 @@ from .dimensiones import (
     ConclusionSinteticGenerator,
     IndicesConfigValidator,
     IndicesSinteticGenerator,
+    FechasConfigValidator,
+    FechasSinteticGenerator
 )
 from .dimensiones.conclusiones_data import (
     CONCLUSION_DIMENSION_ID,
     CONCLUSION_VALUES,
 )
 from .dimensiones.indices_data import INDICES_DIMENSION_ID, INDICES_VALUES
+
+from .dimensiones.fechas_data import FECHA_DIMENSION_ID, FECHAS_VALUES
 
 DimensionBuilder = Callable[['DimensionFactory'], DimensionHandler]
 
@@ -140,6 +144,24 @@ class DimensionFactory:
             variant_generator=IndicesSinteticGenerator(),
             prompt_constructor=PromptConstructor(
                 settings.prompts_dir / 'indices_prompt.yaml',
+                spec,
+            ),
+        )
+
+    @dimension_builder(FECHA_DIMENSION_ID)
+    def create_fechas(self) -> DimensionHandler:
+        """Construye el handler de orden y coherencia de fechas."""
+
+        spec = DimensionSpec(
+            id=FECHA_DIMENSION_ID,
+            valores_permitidos=FECHAS_VALUES,
+        )
+        return DimensionHandler(
+            spec=spec,
+            config_validator=FechasConfigValidator(),
+            variant_generator=FechasSinteticGenerator(),
+            prompt_constructor=PromptConstructor(
+                settings.prompts_dir / 'fechas_prompt.yaml',
                 spec,
             ),
         )

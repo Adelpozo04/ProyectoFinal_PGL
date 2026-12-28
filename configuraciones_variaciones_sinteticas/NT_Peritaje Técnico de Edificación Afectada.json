@@ -39,8 +39,8 @@
             ],
             "categoria_original": "correcto",
 
-            "correcta": [],
-            "incorrecta": [
+            "correcto": [],
+            "incorrecto": [
                 "# 2. ANTECEDENTES\n\nLa empresa Corporación Inmobiliaria Sudamericana S.A.C. era responsable de la ejecución de las obras correspondientes al proyecto denominado Condominio Alameda Las Gaviotas, situado en la avenida Las Gaviotas 246, distrito de Chorrillos, Lima.\n\nUno de los linderos de dicha construcción colindaba directamente con una vivienda residencial existente, situada en la avenida Las Gaviotas, número 266, casa 34, urbanización La Campiña.\n\nCon anterioridad al comienzo de los trabajos de construcción, la empresa inmobiliaria realizó una verificación del estado de conservación de la propiedad colindante. Dicha actuación quedó recogida en un acta de verificación previa del estado del inmueble, realizada el día 12 de junio de 2022.\n\nPosteriormente, mediante carta notarial número 27899, fechada el 26 de julio de 2022, se hizo referencia a la entrega de dicha acta, en la que se indicaba que los distintos ambientes de la vivienda se encontraban en buen estado."
             ],
             "original": [

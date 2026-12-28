@@ -1,0 +1,8 @@
+objetivo: Comprobar que el informe no presenta fechas que se contradigan temporalmente
+criterios:
+  - Las fechas deben ser coherentes con el contexto temporal del documento.
+  - Las fechas no deben contradecirse entre si al marcar eventos futuros como si hubieran pasado antes o viceversa.
+  - Los meses y los dias también deben de ser coherentes entre si.
+instrucciones:
+  - Responder "incorrecto" cuando se encuentren problemas temporales respecto a las fechas del documento.
+  - Responder "correcto" cuando las fechas sean coherentes entre si y entre el estado temporal de lo relatado en el documento.

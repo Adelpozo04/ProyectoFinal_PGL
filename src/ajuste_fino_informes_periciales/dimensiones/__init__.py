@@ -17,8 +17,8 @@ __all__ = [
     'INDICES_VALUES',
     'IndicesConfigValidator',
     'IndicesSinteticGenerator',
-    #'FECHA_DIMENSION_ID',
-    #'FECHAS_VALUES',
-    #'FechasConfigValidator',
-    #'FechasSinteticGenerator',
+    'FECHA_DIMENSION_ID',
+    'FECHAS_VALUES',
+    'FechasConfigValidator',
+    'FechasSinteticGenerator',
 ]
