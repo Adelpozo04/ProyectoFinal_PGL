@@ -89,5 +89,15 @@ class FechasSinteticGenerator(SinteticGenerator):
 
             sustitucion = configuracion[categoria][i].strip()
 
+            longitud_anterior = finales[i] - inicios[i]
+            longitud_nueva = len(sustitucion) + 2  # Por los dos saltos de línea
+
+            diferencia = longitud_nueva - longitud_anterior
+
             contenido_procesado = contenido_procesado[:inicios[i]] + sustitucion + '\n\n' + contenido_procesado[finales[i]:]
+
+            # Actualizar índices de las siguientes regiones
+            for j in range(i + 1, len(inicios)):
+                inicios[j] += diferencia
+                finales[j] += diferencia
         

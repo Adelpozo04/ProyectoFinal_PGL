@@ -30,7 +30,7 @@
         },
         "fechas": {
             "inicio": [
-                "Solicitante: X "
+                "Solicitante: X"
             ],
             "fin": [
                 "Pablo Sen Rolduá, poseedor del título de Arquitecto Técnico e Ingeniero de Edificación, colegiado número 8082 del Colegio de Aparejadores"
@@ -39,10 +39,10 @@
 
             "correcto": [],
             "incorrecto": [
-                "Solicitante: X\nEmplazamiento: Passeig X Valldoreix. 08197 Sant Cugat del Vallés\nFecha: Julio 1818 "
+                "Solicitante: X \nEmplazamiento: Passeig X Valldoreix. 08197 Sant Cugat del Vallés \nFecha: Julio 1818 "
             ],
             "original": [
-                "Solicitante: X\nEmplazamiento: Passeig X Valldoreix. 08197 Sant Cugat del Vallés\nFecha: Julio 2018 "
+                "Solicitante: X \nEmplazamiento: Passeig X Valldoreix. 08197 Sant Cugat del Vallés \nFecha: Julio 2018 "
             ]
         }
     }
