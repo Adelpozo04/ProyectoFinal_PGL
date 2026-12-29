@@ -1,3 +1,4 @@
+
 import hashlib
 import json
 import tempfile
@@ -217,14 +218,14 @@ class DimensionFactoryTest(unittest.TestCase):
         self.assertEqual(factory.CreateDimension('indices').spec.id, 'indices')
         with self.assertRaisesRegex(ValueError, 'No existe un constructor'):
             factory.CreateDimension('conclusiones')
-        
+
         """
         self.assertEqual(
             [handler.spec.id for handler in factory.CreateDimensions()],
             ['conclusion', 'indices'],
         )
         """
-        
+
         self.assertEqual(
             [handler.spec.id for handler in factory.CreateDimensions()],
             ['antecedentes', 'conclusion', 'fechas', 'indices'],
@@ -288,8 +289,8 @@ class IndicesComponentsTest(unittest.TestCase):
         )
         self.config = {
             'categoria_original': 'correcto',
-            'correcta': [],
-            'incorrecta': [
+            'correcto': [],
+            'incorrecto': [
                 '## 2. Análisis',
                 '## 1. Antecedentes',
             ],
@@ -300,7 +301,7 @@ class IndicesComponentsTest(unittest.TestCase):
         }
 
     def test_generator_reordena_bloques_completos_y_conserva_numeracion(self):
-        self.config['incorrecta'] = [
+        self.config['incorrecto'] = [
             '## 2. Análisis',
             '## 1. Antecedentes',
         ]
@@ -319,7 +320,7 @@ class IndicesComponentsTest(unittest.TestCase):
 
     def test_validator_rechaza_una_variante_con_distinta_longitud(self):
         config = dict(self.config)
-        config['incorrecta'] = ['## 2. Conclusiones']
+        config['incorrecto'] = ['## 2. Conclusiones']
 
         with self.assertRaisesRegex(ValueError, '2 encabezados'):
             IndicesConfigValidator().validar(config)
@@ -341,8 +342,8 @@ class IndicesComponentsTest(unittest.TestCase):
     def test_validator_admite_encabezados_textuales_extraidos_de_pdf(self):
         config = {
             'categoria_original': 'correcto',
-            'correcta': [],
-            'incorrecta': [
+            'correcto': [],
+            'incorrecto': [
                 '2.- ANÁLISIS',
                 '1.- INTRODUCCIÓN',
             ],
@@ -368,8 +369,8 @@ class IndicesComponentsTest(unittest.TestCase):
         )
         config = {
             'categoria_original': 'correcto',
-            'correcta': [],
-            'incorrecta': [
+            'correcto': [],
+            'incorrecto': [
                 '## ÍNDICE',
                 '## 2.- ANÁLISIS',
                 '## 1.- INTRODUCCIÓN',
@@ -404,8 +405,8 @@ class IndicesComponentsTest(unittest.TestCase):
         )
         config = {
             'categoria_original': 'correcto',
-            'correcta': [],
-            'incorrecta': [
+            'correcto': [],
+            'incorrecto': [
                 '## 2.-SOLICITANTE.',
                 '## 1. Identificación',
             ],
@@ -438,8 +439,8 @@ class IndicesComponentsTest(unittest.TestCase):
         )
         config = {
             'categoria_original': 'correcto',
-            'correcta': [],
-            'incorrecta': [
+            'correcto': [],
+            'incorrecto': [
                 '## 2. B',
                 '## 1. A',
                 '## 4. D',
