@@ -9,7 +9,9 @@ from .dimensiones import (
     IndicesConfigValidator,
     IndicesSinteticGenerator,
     FechasConfigValidator,
-    FechasSinteticGenerator
+    FechasSinteticGenerator,
+    AntecedentesConfigValidator,
+    AntecedentesSinteticGenerator
 )
 from .dimensiones.conclusiones_data import (
     CONCLUSION_DIMENSION_ID,
@@ -18,6 +20,11 @@ from .dimensiones.conclusiones_data import (
 from .dimensiones.indices_data import INDICES_DIMENSION_ID, INDICES_VALUES
 
 from .dimensiones.fechas_data import FECHA_DIMENSION_ID, FECHAS_VALUES
+
+from .dimensiones.antecedentes_data import (
+    ANTECEDENTES_DIMENSION_ID,
+    ANTECEDENTES_VALUES,
+)
 
 DimensionBuilder = Callable[['DimensionFactory'], DimensionHandler]
 
@@ -162,6 +169,24 @@ class DimensionFactory:
             variant_generator=FechasSinteticGenerator(),
             prompt_constructor=PromptConstructor(
                 settings.prompts_dir / 'fechas_prompt.yaml',
+                spec,
+            ),
+        )
+
+    @dimension_builder(ANTECEDENTES_DIMENSION_ID)
+    def create_antecedentes(self) -> DimensionHandler:
+        """Construye el handler de contextualización de antecedentes."""
+
+        spec = DimensionSpec(
+            id=ANTECEDENTES_DIMENSION_ID,
+            valores_permitidos=ANTECEDENTES_VALUES,
+        )
+        return DimensionHandler(
+            spec=spec,
+            config_validator=AntecedentesConfigValidator(),
+            variant_generator=AntecedentesSinteticGenerator(),
+            prompt_constructor=PromptConstructor(
+                settings.prompts_dir / 'antecedentes_prompt.yaml',
                 spec,
             ),
         )

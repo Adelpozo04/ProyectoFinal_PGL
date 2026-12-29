@@ -1,0 +1,19 @@
+
+objetivo: Evaluar la calidad de la información contextual que precede y justifica el análisis pericial, comprobando que los antecedentes sean pertinentes, suficientemente completos, fieles a las fuentes disponibles, correctamente atribuidos y coherentes con el resto del informe.
+
+criterios:
+  - "Contextualización del encargo: los antecedentes deben permitir comprender el origen y motivo del encargo pericial, así como los hechos y circunstancias relevantes para el objeto del informe."
+  - "Relevancia de la información: deben incluirse los datos pertinentes para comprender y justificar el análisis, evitando información que dificulte su comprensión o pueda inducir a error."
+  - "Atribución y procedencia: debe quedar suficientemente claro el origen de las afirmaciones relevantes, diferenciando los hechos comprobados directamente por el perito de las manifestaciones de las partes, la información documental y otras fuentes."
+  - "Integridad y fidelidad: la información debe representar fielmente las fuentes disponibles, sin omisiones relevantes, invenciones, distorsiones ni atribuciones incorrectas."
+  - "Coherencia con el resto del informe: los antecedentes deben ser compatibles con las actuaciones realizadas, la documentación examinada, los hallazgos, el análisis y las conclusiones."
+  
+instrucciones:
+  - Responder "correcto" cuando los antecedentes proporcionen un contexto suficiente y pertinente, sean fieles a la información disponible, estén correctamente atribuidos y no presenten contradicciones relevantes.
+  - Responder "incorrecto" cuando existan omisiones relevantes, información inventada, atribuciones incorrectas, distorsiones o contradicciones que afecten a la comprensión o fiabilidad del informe.
+  - Responder "no se puede determinar" cuando las fuentes o la documentación disponibles sean insuficientes para verificar aspectos esenciales de los antecedentes y no existan elementos suficientes para confirmar o descartar su fiabilidad.
+  - No considerar falsa una afirmación únicamente porque no se disponga de documentación que la confirme. Las manifestaciones de las partes son admisibles cuando se atribuyen correctamente a quien las realiza.
+  - No exigir que los antecedentes aparezcan en un apartado independiente ni que sigan una estructura o denominación concreta.
+  - No penalizar la ausencia de información que no resulte aplicable al caso.
+  - No confundir la ausencia de información con su falsedad, ni utilizar "no se puede determinar" cuando exista evidencia suficiente para identificar un defecto concreto.
+  - No considerar irrelevante o excesiva una información verdadera por su mera extensión, salvo que dificulte la comprensión o induzca a error.

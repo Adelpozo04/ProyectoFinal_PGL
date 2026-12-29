@@ -217,9 +217,17 @@ class DimensionFactoryTest(unittest.TestCase):
         self.assertEqual(factory.CreateDimension('indices').spec.id, 'indices')
         with self.assertRaisesRegex(ValueError, 'No existe un constructor'):
             factory.CreateDimension('conclusiones')
+        
+        """
         self.assertEqual(
             [handler.spec.id for handler in factory.CreateDimensions()],
             ['conclusion', 'indices'],
+        )
+        """
+        
+        self.assertEqual(
+            [handler.spec.id for handler in factory.CreateDimensions()],
+            ['antecedentes', 'conclusion', 'fechas', 'indices'],
         )
 
 
