@@ -43,6 +43,17 @@ class ConfiguracionGeneracion:
 
 
 @dataclass(frozen=True)
+class OpcionVarianteDimension:
+    """Representa una opción concreta de generación de una dimensión.
+
+    Una categoría puede tener varias opciones identificadas. El identificador
+    permite distinguirlas y conservar su trazabilidad.
+    """
+
+    categoria: str
+    identificador: str | None = None
+
+@dataclass(frozen=True)
 class PlanVariante:
     """Resultado in-memory de una variante pendiente de escribir.
 
@@ -57,9 +68,11 @@ class PlanVariante:
     contenido: str
     tipo: str
     evaluacion_dimensiones: dict[str, str]
+    identificadores_variantes: dict[str, str]
 
+    """
     def como_registro(self) -> dict[str, Any]:
-        """Convierte el plan al formato exacto de una entrada de manifiesto."""
+        #Convierte el plan al formato exacto de una entrada de manifiesto.
 
         ruta_relativa = (Path('sinteticos') / self.nombre).as_posix()
         return {
@@ -67,7 +80,24 @@ class PlanVariante:
             'tipo': self.tipo,
             'evaluacion_dimensiones': self.evaluacion_dimensiones,
         }
+    """
+    def como_registro(self) -> dict[str, Any]:
+        """Convierte el plan al formato exacto de una entrada de manifiesto."""
 
+        ruta_relativa = (Path('sinteticos') / self.nombre).as_posix()
+
+        registro = {
+            'path': ruta_relativa,
+            'tipo': self.tipo,
+            'evaluacion_dimensiones': self.evaluacion_dimensiones,
+        }
+
+        if self.identificadores_variantes:
+            registro['identificadores_variantes'] = (
+                self.identificadores_variantes
+            )
+
+        return registro
 
 class GeneradorManager:
     """Coordina la generación completa de variantes multidimensionales.
@@ -365,19 +395,18 @@ class GeneradorManager:
                 asignaciones[configuracion.ruta_configuracion] = split
             indice += cantidad
         return asignaciones
-
+    """
     @staticmethod
     def _uid(
         archivo_original: str,
         evaluacion_dimensiones: dict[str, str],
     ) -> str:
-        """Calcula un identificador estable para una combinación dimensional.
+        #Calcula un identificador estable para una combinación dimensional.
 
-        El hash resume el nombre del original y todas las categorías finales. Se
-        serializa con orden de claves estable para que el UID no dependa del orden de
-        inserción de los diccionarios. Solo se conservan 16 caracteres hexadecimales,
-        suficientes para nombrar este dataset de forma compacta.
-        """
+        #El hash resume el nombre del original y todas las categorías finales. Se
+        #serializa con orden de claves estable para que el UID no dependa del orden de
+        #inserción de los diccionarios. Solo se conservan 16 caracteres hexadecimales,
+        #suficientes para nombrar este dataset de forma compacta.
 
         resumen = json.dumps(
             {
@@ -389,6 +418,77 @@ class GeneradorManager:
             separators=(',', ':'),
         )
         return hashlib.sha256(resumen.encode('utf-8')).hexdigest()[:16]
+    """
+
+    @staticmethod
+    def _uid(
+        archivo_original: str,
+        evaluacion_dimensiones: dict[str, str],
+        identificadores_variantes: dict[str, str] | None = None,
+    ) -> str:
+        """Calcula un identificador estable para una combinación dimensional.
+
+        El hash resume el nombre del original, las categorías finales y los
+        identificadores de las variantes concretas aplicadas.
+        """
+
+        resumen = json.dumps(
+            {
+                'archivo_original': archivo_original,
+                'dimensiones': evaluacion_dimensiones,
+                'identificadores_variantes': identificadores_variantes or {},
+            },
+            ensure_ascii=False,
+            sort_keys=True,
+            separators=(',', ':'),
+        )
+
+        return hashlib.sha256(resumen.encode('utf-8')).hexdigest()[:16]
+
+
+    @staticmethod
+    def _obtener_opciones_dimension(
+        handler: DimensionHandler,
+        configuracion: dict[str, Any],
+    ) -> list[OpcionVarianteDimension]:
+        """Obtiene las opciones concretas de generación de una dimensión.
+
+        Los generadores convencionales ofrecen una opción por categoría.
+        Los generadores con generar_variantes() ofrecen la categoría original
+        y cada una de sus variantes identificadas.
+        """
+
+        generador = handler.variant_generator
+
+        if generador is None:
+            raise RuntimeError(
+                f'La dimensión {handler.spec.id!r} no tiene generador.'
+            )
+
+        generar_variantes = getattr(generador, 'generar_variantes', None)
+
+        if callable(generar_variantes):
+            opciones = [
+                OpcionVarianteDimension(
+                    categoria=configuracion['categoria_original']
+                )
+            ]
+
+            opciones.extend(
+                OpcionVarianteDimension(
+                    categoria=variante['categoria'],
+                    identificador=variante['id'],
+                )
+                for variante in configuracion['variantes']
+            )
+
+            return opciones
+
+        return [
+            OpcionVarianteDimension(categoria=categoria)
+            for categoria in handler.spec.valores_permitidos
+        ]
+
 
     def _planificar_variantes(
         self,
@@ -397,25 +497,205 @@ class GeneradorManager:
     ) -> list[PlanVariante]:
         """Crea en memoria todas las variantes de un informe original.
 
-        Se seleccionan los handlers presentes en la configuración del informe y se
-        calcula el producto cartesiano de sus ``valores_permitidos``. Para cada
-        combinación:
-
-        1. se parte del Markdown original;
-        2. se aplican los generadores en el orden de los handlers;
-        3. se construye ``evaluacion_dimensiones`` con la categoría final de cada
-          dimensión;
-        4. se calcula el UID;
-        5. se crea un :class:`PlanVariante` sin escribir todavía en disco.
-
-        El producto cartesiano es una política provisional. Si el número de
-        dimensiones o categorías aumenta mucho, deberá sustituirse por una estrategia
-        de muestreo o selección configurable.
-
-        Si después de ignorar dimensiones no queda ningún handler, se planifica una
-        única copia etiquetada como original.
+        Calcula el producto cartesiano de las opciones concretas de generación
+        de cada dimensión. Conserva los identificadores de las variantes que
+        ofrecen múltiples alternativas dentro de una misma categoría.
         """
 
+        handlers = [
+            handler
+            for handler in self.dimension_handlers
+            if handler.spec.id in configuracion.dimensiones
+        ]
+
+        if not handlers:
+            uid = self._uid(configuracion.archivo_original, {})
+            return [
+                PlanVariante(
+                    split=split,
+                    archivo_original=configuracion.archivo_original,
+                    nombre=f'{Path(configuracion.archivo_original).stem}__{uid}.md',
+                    contenido=configuracion.contenido_original,
+                    tipo='original',
+                    evaluacion_dimensiones={},
+                    identificadores_variantes={},
+                )
+            ]
+
+        opciones_por_dimension = [
+            self._obtener_opciones_dimension(
+                handler,
+                configuracion.dimensiones[handler.spec.id],
+            )
+            for handler in handlers
+        ]
+
+        combinaciones = itertools.product(*opciones_por_dimension)
+        planes = []
+
+        for opciones in combinaciones:
+            contenido = configuracion.contenido_original
+
+            evaluacion_dimensiones = {
+                handler.spec.id: opcion.categoria
+                for handler, opcion in zip(handlers, opciones)
+            }
+
+            identificadores_variantes = {
+                handler.spec.id: opcion.identificador
+                for handler, opcion in zip(handlers, opciones)
+                if opcion.identificador is not None
+            }
+
+            es_original = True
+
+            for handler, opcion in zip(handlers, opciones):
+                dimension_id = handler.spec.id
+                configuracion_dimension = configuracion.dimensiones[dimension_id]
+                generador = handler.variant_generator
+
+                if generador is None:
+                    raise RuntimeError(
+                        f'La dimensión {dimension_id!r} perdió su generador.'
+                    )
+
+                try:
+                    generar_variantes = getattr(
+                        generador,
+                        'generar_variantes',
+                        None,
+                    )
+
+                    """
+                    if callable(generar_variantes):
+                        if opcion.identificador is not None:
+                            variantes = generar_variantes(
+                                contenido,
+                                configuracion_dimension,
+                            )
+
+                            variante_seleccionada = next(
+                                (
+                                    variante
+                                    for variante in variantes
+                                    if variante['id'] == opcion.identificador
+                                ),
+                                None,
+                            )
+
+                            if variante_seleccionada is None:
+                                raise ValueError(
+                                    f'No se encontró la variante '
+                                    f'{opcion.identificador!r}.'
+                                )
+
+                            contenido = variante_seleccionada['contenido']
+                    """
+                    if callable(generar_variantes):
+                        if opcion.identificador is not None:
+                            variantes = generar_variantes(
+                                contenido,
+                                configuracion_dimension,
+                            )
+
+                            variante_seleccionada = next(
+                                (
+                                    variante
+                                    for variante in variantes
+                                    if variante['id'] == opcion.identificador
+                                ),
+                                None,
+                            )
+
+                            if variante_seleccionada is None:
+                                raise ValueError(
+                                    f'No se encontró la variante '
+                                    f'{opcion.identificador!r}.'
+                                )
+
+                            if variante_seleccionada['categoria'] != opcion.categoria:
+                                raise ValueError(
+                                    f'La variante {opcion.identificador!r} pertenece a la '
+                                    f'categoría {variante_seleccionada["categoria"]!r}, '
+                                    f'pero se esperaba {opcion.categoria!r}.'
+                                )
+
+                            contenido = variante_seleccionada['contenido']
+
+                        elif opcion.categoria != configuracion_dimension['categoria_original']:
+                            raise ValueError(
+                                f'La opción de la dimensión {dimension_id!r} no tiene '
+                                f'identificador, pero su categoría {opcion.categoria!r} '
+                                'no coincide con la categoría original.'
+                            )
+                    else:
+                        contenido = generador.generar(
+                            contenido,
+                            configuracion_dimension,
+                            opcion.categoria,
+                        )
+
+                except (TypeError, ValueError) as error:
+                    raise ValueError(
+                        f'{configuracion.ruta_configuracion}, dimensión '
+                        f'{dimension_id!r}, categoría {opcion.categoria!r}: '
+                        f'{error}'
+                    ) from error
+
+                if (
+                    opcion.categoria != configuracion_dimension['categoria_original']
+                    or opcion.identificador is not None
+                ):
+                    es_original = False
+
+            uid = self._uid(
+                configuracion.archivo_original,
+                evaluacion_dimensiones,
+                identificadores_variantes,
+            )
+
+            nombre = f'{Path(configuracion.archivo_original).stem}__{uid}.md'
+
+            planes.append(
+                PlanVariante(
+                    split=split,
+                    archivo_original=configuracion.archivo_original,
+                    nombre=nombre,
+                    contenido=contenido,
+                    tipo='original' if es_original else 'sintetico',
+                    evaluacion_dimensiones=evaluacion_dimensiones,
+                    identificadores_variantes=identificadores_variantes,
+                )
+            )
+
+        return planes
+
+    """
+    def _planificar_variantes(
+        self,
+        configuracion: ConfiguracionGeneracion,
+        split: str,
+    ) -> list[PlanVariante]:
+        # Crea en memoria todas las variantes de un informe original.
+
+        #Se seleccionan los handlers presentes en la configuración del informe y se
+        #calcula el producto cartesiano de sus ``valores_permitidos``. Para cada
+        #combinación:
+
+        #1. se parte del Markdown original;
+        #2. se aplican los generadores en el orden de los handlers;
+        #3. se construye ``evaluacion_dimensiones`` con la categoría final de cada
+        #   dimensión;
+        #4. se calcula el UID;
+        #5. se crea un :class:`PlanVariante` sin escribir todavía en disco.
+
+        #El producto cartesiano es una política provisional. Si el número de
+        #dimensiones o categorías aumenta mucho, deberá sustituirse por una estrategia
+        #de muestreo o selección configurable.
+
+        #Si después de ignorar dimensiones no queda ningún handler, se planifica una
+        #única copia etiquetada como original.
+        
         handlers = [
             handler
             for handler in self.dimension_handlers
@@ -486,6 +766,7 @@ class GeneradorManager:
                 )
             )
         return planes
+    """
 
     @staticmethod
     def _escribir_planes(

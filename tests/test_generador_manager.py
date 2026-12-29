@@ -125,7 +125,7 @@ class GeneradorManagerTest(unittest.TestCase):
                         set(registro['evaluacion_dimensiones']),
                         {'conclusion', 'fechas'},
                     )
-
+    """
     def test_uid_es_determinista_y_representa_todas_las_dimensiones(self):
         evaluacion = {'conclusion': 'correcto', 'fechas': 'incorrecto'}
         resumen = json.dumps(
@@ -140,6 +140,44 @@ class GeneradorManagerTest(unittest.TestCase):
             GeneradorManager._uid('informe.md', evaluacion),
             esperado,
         )
+    """
+    def test_uid_es_determinista_y_representa_todas_las_dimensiones(self):
+        evaluacion = {'conclusion': 'correcto', 'fechas': 'incorrecto'}
+        identificadores = {'antecedentes': 'antecedentes_omision_01'}
+
+        resumen = json.dumps(
+            {
+                'archivo_original': 'informe.md',
+                'dimensiones': evaluacion,
+                'identificadores_variantes': identificadores,
+            },
+            ensure_ascii=False,
+            sort_keys=True,
+            separators=(',', ':'),
+        )
+        esperado = hashlib.sha256(resumen.encode('utf-8')).hexdigest()[:16]
+
+        uid = GeneradorManager._uid(
+            'informe.md',
+            evaluacion,
+            identificadores,
+        )
+
+        self.assertEqual(uid, esperado)
+
+        # El mismo contenido debe producir siempre el mismo UID.
+        self.assertEqual(
+            uid,
+            GeneradorManager._uid('informe.md', evaluacion, identificadores),
+        )
+
+        # Variantes distintas de una misma categoría deben tener UIDs diferentes.
+        uid_otra_variante = GeneradorManager._uid(
+            'informe.md',
+            evaluacion,
+            {'antecedentes': 'antecedentes_omision_02'},
+        )
+        self.assertNotEqual(uid, uid_otra_variante)
 
     def test_error_o_ignorando_dimension_desconocida_segundo_parametro(self):
         with tempfile.TemporaryDirectory() as temporal:
