@@ -264,8 +264,70 @@ En este punto vamos a establecer los distintos datos que van a tener los json qu
 - **tono** (conj):
     - X
 - **antecedentes** (conj):
-    - X
-    
+    - **antecedentes** (objeto dentro de `dimensiones`):
+    - `categoria_original` (str): categoría que corresponde al informe original.
+        - `correcto`
+        - `incorrecto`
+        - `no se puede determinar`
+    - `variantes` (lista): modificaciones independientes que se pueden aplicar al informe.
+        - `id` (str): identificador único de la variante.
+        - `categoria` (str): categoría que tendrá el informe generado.
+        - `tipo_error` (str): tipo de error introducido.
+            - `omision_relevante`
+            - `invencion_antecedentes`
+            - `atribucion_incorrecta`
+            - `distorsion`
+            - `contradiccion`
+            - `informacion_insuficiente`
+        - `ubicacion` (objeto): información para localizar el fragmento que se modificará.
+            - `apartado` (str): nombre del apartado donde se encuentra el fragmento. Tiene carácter descriptivo y no interviene en la localización técnica.
+            - `texto_anterior` (str): fragmento de texto que delimita el inicio de la región de búsqueda.
+            - `texto_posterior` (str): fragmento de texto que delimita el final de la región de búsqueda.
+        - `texto_original` (str): fragmento exacto que se desea sustituir.
+        - `texto_modificado` (str): nuevo contenido que sustituirá al fragmento original. Si está vacío, se elimina el fragmento.
+        - `justificacion` (str): explicación del cambio realizado y del motivo por el que representa la categoría asignada.
+
+
+### Ejemplo de configuración de antecedentes
+
+```json
+{
+  "archivo_original": "informe-pericial.md",
+  "dimensiones": {
+    "antecedentes": {
+      "categoria_original": "correcto",
+      "variantes": [
+        {
+          "id": "atribucion_01",
+          "categoria": "incorrecto",
+          "tipo_error": "atribucion_incorrecta",
+          "ubicacion": {
+            "apartado": "2. Antecedentes",
+            "texto_anterior": "Una vez recibido el encargo,",
+            "texto_posterior": "Posteriormente se realizó una visita."
+          },
+          "texto_original": "la propiedad manifestó que las filtraciones comenzaron en 2019",
+          "texto_modificado": "el perito comprobó que las filtraciones comenzaron en 2019",
+          "justificacion": "Se transforma una manifestación de la propiedad en una comprobación directa del perito."
+        }
+      ]
+    }
+  }
+}
+```
+
+**Funcionamiento de las modificaciones:**
+
+- Cada variante se aplica de forma independiente sobre el contenido original del informe. No se acumulan las modificaciones de las variantes anteriores.
+- Las dos anclas de texto delimitan la región donde se busca el fragmento que se desea modificar.
+- El fragmento indicado en `texto_original` debe aparecer exactamente una vez dentro de esa región.
+- Las anclas deben aparecer una sola vez en el documento y en el orden esperado.
+- Una de las dos anclas puede estar vacía cuando la modificación se encuentra al principio o al final del documento, pero no pueden estar vacías ambas.
+- Para representar una omisión, se utiliza una cadena vacía en `texto_modificado`.
+- El campo `apartado` sirve para identificar visualmente la ubicación de la modificación, pero no se utiliza para localizarla técnicamente.
+
+Las variantes deben tener identificadores diferentes, de forma que puedan distinguirse incluso cuando compartan una misma categoría.
+
 ## Evaluación de un modelo
 En este apartado vamos a ver los distintos puntos que tiene la salida que produce un modelo tras realizar una prediccion
 
@@ -285,3 +347,81 @@ En este apartado vamos a ver la información que tienen los casos cuando se les 
 - **markdown** (str): texto completo del informe en formato de markdown
 - **salida** (str): salida esperada por parte del modelo
 
+## Dimensión de evaluación: antecedentes
+
+### Objetivo
+
+La dimensión de antecedentes evalúa la calidad de la información contextual que precede y justifica el análisis pericial.
+
+Comprende la exposición de los hechos y circunstancias relevantes del caso, el origen y motivo del encargo, las actuaciones previas realizadas por el perito, así como las fuentes documentales y testimoniales utilizadas.
+
+Se evalúa que esta información sea pertinente, suficientemente completa, fiel a las fuentes disponibles, correctamente atribuida y coherente con el resto del informe, sin exigir una estructura o denominación concreta del apartado.
+
+### Criterios de evaluación
+
+La dimensión contempla los siguientes cinco criterios:
+
+1. **Contextualización del encargo:** se evalúa si se exponen adecuadamente el origen, el motivo y el objeto del encargo pericial, así como las circunstancias necesarias para comprender el análisis posterior.
+
+2. **Relevancia de la información:** se comprueba que los hechos, circunstancias y antecedentes incluidos sean pertinentes para el objeto de la pericia y contribuyan a contextualizar el análisis.
+
+3. **Atribución y procedencia:** se evalúa si se identifica correctamente el origen de la información, diferenciando entre hechos observados directamente por el perito, documentación consultada y manifestaciones de las partes u otros intervinientes.
+
+4. **Integridad y fidelidad:** se comprueba que la información relevante esté suficientemente recogida y que su exposición respete el contenido de las fuentes disponibles, sin omisiones relevantes, invenciones ni distorsiones.
+
+5. **Coherencia con el resto del informe:** se evalúa que los antecedentes sean compatibles con la información, las actuaciones, los hallazgos y las conclusiones expuestos en el resto del documento.
+
+### Categorías de evaluación
+
+La dimensión utiliza tres categorías:
+
+- **`correcto`:** los antecedentes proporcionan un contexto adecuado y suficiente para comprender el encargo y el análisis pericial. La información es pertinente, está correctamente atribuida, respeta las fuentes disponibles y no presenta errores relevantes de coherencia.
+
+- **`incorrecto`:** los antecedentes presentan defectos relevantes que afectan a la comprensión, fiabilidad o coherencia del informe. Pueden incluir omisiones relevantes, invenciones, atribuciones incorrectas, distorsiones de las fuentes o contradicciones con el resto del documento.
+
+- **`no se puede determinar`:** la información o documentación disponible es insuficiente para verificar aspectos esenciales de los antecedentes y no existen elementos suficientes para confirmar o descartar su corrección.
+
+### Tipos de error
+
+Para identificar los defectos introducidos en las variantes sintéticas se contemplan los siguientes tipos:
+
+- **`omision_relevante`:** ausencia de información necesaria para comprender el encargo, los hechos o las circunstancias relevantes del caso.
+- **`invencion_antecedentes`:** incorporación de hechos o circunstancias que no están respaldados por las fuentes disponibles y se presentan como información acreditada.
+- **`atribucion_incorrecta`:** asignación de una información a una fuente o interviniente distinto del que realmente la proporciona.
+- **`distorsion`:** alteración del significado, alcance o contenido de la información procedente de las fuentes.
+- **`contradiccion`:** presencia de información incompatible con otros datos o afirmaciones del propio informe.
+- **`informacion_insuficiente`:** ausencia de fuentes o documentación necesaria para determinar la corrección de aspectos esenciales de los antecedentes.
+
+Los cinco primeros tipos de error se asocian principalmente a la categoría `incorrecto`. El tipo `informacion_insuficiente` se utiliza principalmente cuando corresponde asignar `no se puede determinar`.
+
+### Reglas de evaluación
+
+Para aplicar esta dimensión de forma consistente deben respetarse las siguientes reglas:
+
+- No se exige que los antecedentes aparezcan en un apartado independiente ni que sigan una estructura o denominación concreta.
+- No se penaliza la ausencia de información que no resulte aplicable al caso.
+- No debe confundirse la ausencia de documentación con la falsedad de una afirmación.
+- Una afirmación no debe considerarse falsa únicamente porque no se disponga de una fuente que permita verificarla.
+- Las manifestaciones de las partes pueden incluirse como antecedentes válidos cuando se atribuyen correctamente a quien las realiza, aunque no hayan sido verificadas de forma independiente.
+- La categoría `no se puede determinar` debe reservarse para situaciones en las que exista una limitación real de las fuentes o documentación disponibles.
+- La incertidumbre no debe confundirse con una omisión o pérdida de información.
+- No se considera irrelevante o excesiva una información verdadera únicamente por su extensión, salvo que dificulte la comprensión o pueda inducir a error.
+
+### Implementación
+
+La dimensión de antecedentes cuenta con los siguientes componentes:
+
+- **Datos de la dimensión (`antecedentes_data.py`):** define el identificador de la dimensión, las categorías permitidas y los tipos de error contemplados.
+- **Validador de configuraciones (`antecedentes_config_validator.py`):** comprueba la estructura de las configuraciones, las categorías, los tipos de error, los identificadores y los campos necesarios para localizar y describir las modificaciones.
+- **Generador de variantes (`antecedentes_generator.py`):** aplica modificaciones localizadas sobre el contenido original del informe. Permite generar varias variantes independientes, conservando el contenido que no se modifica.
+- **Prompt de evaluación (`antecedentes_prompt.yaml`):** proporciona al modelo el objetivo, los criterios y las instrucciones específicas para evaluar esta dimensión.
+- **Integración con `DimensionFactory`:** permite construir la dimensión y obtener sus componentes mediante el sistema de factorías del proyecto.
+- **Pruebas unitarias (`test_antecedentes.py`):** comprueban la validación de configuraciones y el comportamiento del generador. La implementación cuenta actualmente con 28 pruebas unitarias superadas.
+
+**Tareas pendientes:**
+
+- Integrar la generación de variantes múltiples de antecedentes en el flujo general de generación, una vez esté implementado el soporte para evaluación de múltiples dimensiones (issue #1).
+- Preparar las configuraciones JSON de los informes originales disponibles en `configuraciones_variaciones_sinteticas`.
+- Comprobar el funcionamiento de la dimensión dentro del flujo completo de generación y evaluación con informes reales.
+
+La implementación de los componentes específicos de la dimensión está realizada, pero su integración completa en el proceso general de generación sigue pendiente.
