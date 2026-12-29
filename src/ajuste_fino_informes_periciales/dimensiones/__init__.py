@@ -12,6 +12,15 @@ from .antecedentes_config_validator import AntecedentesConfigValidator
 from .antecedentes_data import ANTECEDENTES_DIMENSION_ID, ANTECEDENTES_VALUES
 from .antecedentes_generator import AntecedentesSinteticGenerator
 
+from .registro_linguistico_config_validator import (
+    RegistroLinguisticoConfigValidator,
+)
+from .registro_linguistico_data import (
+    REGISTRO_LINGUISTICO_DIMENSION_ID,
+    REGISTRO_LINGUISTICO_VALUES,
+)
+from .registro_linguistico_generator import RegistroLinguisticoSinteticGenerator
+
 __all__ = [
     'CONCLUSION_DIMENSION_ID',
     'CONCLUSION_VALUES',
@@ -29,4 +38,8 @@ __all__ = [
     'ANTECEDENTES_VALUES',
     'AntecedentesConfigValidator',
     'AntecedentesSinteticGenerator',
+    'REGISTRO_LINGUISTICO_DIMENSION_ID',
+    'REGISTRO_LINGUISTICO_VALUES',
+    'RegistroLinguisticoConfigValidator',
+    'RegistroLinguisticoSinteticGenerator',
 ]

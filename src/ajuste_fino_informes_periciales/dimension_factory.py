@@ -11,7 +11,9 @@ from .dimensiones import (
     FechasConfigValidator,
     FechasSinteticGenerator,
     AntecedentesConfigValidator,
-    AntecedentesSinteticGenerator
+    AntecedentesSinteticGenerator,
+    RegistroLinguisticoConfigValidator,
+    RegistroLinguisticoSinteticGenerator,
 )
 from .dimensiones.conclusiones_data import (
     CONCLUSION_DIMENSION_ID,
@@ -24,6 +26,11 @@ from .dimensiones.fechas_data import FECHA_DIMENSION_ID, FECHAS_VALUES
 from .dimensiones.antecedentes_data import (
     ANTECEDENTES_DIMENSION_ID,
     ANTECEDENTES_VALUES,
+)
+
+from .dimensiones.registro_linguistico_data import (
+    REGISTRO_LINGUISTICO_DIMENSION_ID,
+    REGISTRO_LINGUISTICO_VALUES,
 )
 
 DimensionBuilder = Callable[['DimensionFactory'], DimensionHandler]
@@ -187,6 +194,24 @@ class DimensionFactory:
             variant_generator=AntecedentesSinteticGenerator(),
             prompt_constructor=PromptConstructor(
                 settings.prompts_dir / 'antecedentes_prompt.yaml',
+                spec,
+            ),
+        )
+
+    @dimension_builder(REGISTRO_LINGUISTICO_DIMENSION_ID)
+    def create_registro_linguistico(self) -> DimensionHandler:
+        """Construye el handler de adecuación del registro lingüístico."""
+
+        spec = DimensionSpec(
+            id=REGISTRO_LINGUISTICO_DIMENSION_ID,
+            valores_permitidos=REGISTRO_LINGUISTICO_VALUES,
+        )
+        return DimensionHandler(
+            spec=spec,
+            config_validator=RegistroLinguisticoConfigValidator(),
+            variant_generator=RegistroLinguisticoSinteticGenerator(),
+            prompt_constructor=PromptConstructor(
+                settings.prompts_dir / 'registro_linguistico_prompt.yaml',
                 spec,
             ),
         )

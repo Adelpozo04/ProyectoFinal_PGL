@@ -425,3 +425,76 @@ La dimensión de antecedentes cuenta con los siguientes componentes:
 - Comprobar el funcionamiento de la dimensión dentro del flujo completo de generación y evaluación con informes reales.
 
 La implementación de los componentes específicos de la dimensión está realizada, pero su integración completa en el proceso general de generación sigue pendiente.
+
+## Dimensión de evaluación: registro lingüístico
+
+### Objetivo
+
+La dimensión de registro lingüístico evalúa si el lenguaje utilizado en un informe pericial es adecuado para un documento técnico-profesional.
+
+Se comprueba que la redacción mantenga un tono formal, preciso y coherente con la naturaleza del informe, de manera que la información se transmita de forma clara y profesional.
+
+La evaluación se centra en la adecuación del registro lingüístico y no en la complejidad del vocabulario ni en la cantidad de tecnicismos utilizados.
+
+### Criterios de evaluación
+
+La dimensión contempla los siguientes cuatro criterios:
+
+1. **Adecuación del registro:** se evalúa si el lenguaje mantiene un tono formal y profesional, apropiado para un informe pericial.
+
+2. **Ausencia de expresiones coloquiales:** se comprueba que no se utilicen expresiones propias de conversaciones informales que resulten inadecuadas en un documento técnico-profesional.
+
+3. **Precisión lingüística:** se evalúa si las expresiones transmiten la información de forma clara y precisa, evitando formulaciones excesivamente vagas o imprecisas.
+
+4. **Coherencia del registro:** se comprueba que el estilo lingüístico se mantenga consistente a lo largo del informe.
+
+### Categorías de evaluación
+
+La dimensión utiliza tres categorías:
+
+- **`correcto`:** el informe utiliza un registro formal y profesional, adecuado a su finalidad. Se admite el uso de lenguaje sencillo y comprensible siempre que mantenga la adecuación al contexto.
+
+- **`incorrecto`:** el informe contiene expresiones coloquiales, informales o formulaciones impropias de un documento técnico-profesional que afectan a su adecuación.
+
+- **`no se puede determinar`:** el contenido disponible es insuficiente para valorar adecuadamente el registro lingüístico del informe.
+
+### Reglas de evaluación
+
+Para aplicar esta dimensión de forma consistente deben respetarse las siguientes reglas:
+
+- No debe confundirse la claridad o sencillez del lenguaje con la informalidad.
+- No se exige el uso de tecnicismos cuando una expresión sencilla transmite correctamente la información.
+- Las expresiones coloquiales incluidas en declaraciones o manifestaciones de terceros no se consideran incorrectas cuando están correctamente atribuidas.
+- No debe penalizarse una expresión únicamente por ser poco habitual si mantiene un tono formal y resulta adecuada al contexto.
+- La evaluación debe centrarse en el registro lingüístico del documento, sin valorar la corrección técnica o factual de su contenido.
+- La categoría `no se puede determinar` debe reservarse para los casos en los que el contenido disponible no permita realizar una valoración suficientemente fundamentada.
+
+### Configuración de variantes sintéticas
+
+La dimensión se configura mediante el objeto `registro_linguistico` dentro de `dimensiones` en el JSON de configuración de cada informe.
+
+Los campos utilizados son:
+
+- **`categoria_original` (str):** categoría correspondiente al informe original. Para las configuraciones actuales es `correcto`.
+- **`variantes` (lista):** modificaciones independientes que se pueden aplicar al informe.
+  - **`id` (str):** identificador único de la variante.
+  - **`categoria` (str):** categoría que tendrá el informe generado. Las variantes sintéticas implementadas pertenecen a `incorrecto`.
+  - **`texto_original` (str):** fragmento exacto del informe que se desea sustituir.
+  - **`texto_modificado` (str):** nuevo contenido que sustituirá al fragmento original.
+
+Cada variante debe tener un identificador diferente. El fragmento indicado en `texto_original` debe aparecer exactamente una vez en el documento original.
+
+Las variantes se aplican de forma independiente sobre el contenido original del informe. Por tanto, cada documento generado contiene únicamente la modificación correspondiente a su identificador y no acumula las modificaciones de las demás variantes.
+
+La categoría `correcto` corresponde al informe original sin modificaciones. La categoría `no se puede determinar` está disponible para la evaluación, aunque no requiere generar una variante sintética específica.
+
+### Implementación
+
+La dimensión de registro lingüístico cuenta con los siguientes componentes:
+
+- **Datos de la dimensión (`registro_linguistico_data.py`):** define el identificador de la dimensión, las categorías permitidas y los campos admitidos en las configuraciones y variantes.
+- **Validador de configuraciones (`registro_linguistico_config_validator.py`):** comprueba la estructura de las configuraciones, las categorías, los identificadores y los fragmentos originales y modificados.
+- **Generador de variantes (`registro_linguistico_generator.py`):** aplica sustituciones sobre el contenido original y permite generar varias variantes independientes, conservando sus identificadores.
+- **Prompt de evaluación (`registro_linguistico_prompt.yaml`):** proporciona al modelo el objetivo, los criterios y las instrucciones específicas para evaluar esta dimensión.
+- **Integración con `DimensionFactory`:** permite construir la dimensión y obtener sus componentes mediante el sistema de factorías del proyecto.
+- **Pruebas unitarias (`test_registro_linguistico.py`):** comprueban la validación de configuraciones y el comportamiento del generador. Se han implementado 25 pruebas específicas para esta dimensión.

@@ -266,7 +266,13 @@ class DimensionFactoryTest(unittest.TestCase):
 
         self.assertEqual(
             [handler.spec.id for handler in factory.CreateDimensions()],
-            ['antecedentes', 'conclusion', 'fechas', 'indices'],
+            [
+                'antecedentes',
+                'conclusion',
+                'fechas',
+                'indices',
+                'registro_linguistico',
+            ],
         )
 
 
