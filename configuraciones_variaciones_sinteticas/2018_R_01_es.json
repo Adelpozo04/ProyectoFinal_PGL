@@ -1,0 +1,52 @@
+{
+    "archivo_original": "2018_R_01_es.md",
+    "dimensiones": {
+        "fechas": {
+            "inicio": [
+                "- **Fecha del incidente:**"
+            ],
+            "fin": [
+                "> Traducción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "- **Fecha del incidente:** 27 de septiembre de 2017.\n- **Lugar:** Miami Gardens, Florida.\n- **Tipo de documento:** informe de investigación técnica y forense.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** febrero de 2018.\n- **Autores:** Mohammad Ayub, P.E., S.E.; Bryan D. Ewing, Ph.D., P.E."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "- **Fecha del incidente:** 28 de septiembre de 2017.\n- **Lugar:** Miami Gardens, Florida.\n- **Tipo de documento:** informe de investigación técnica y forense.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** febrero de 2018.\n- **Autores:** Mohammad Ayub, P.E., S.E.; Bryan D. Ewing, Ph.D., P.E."
+            ]
+        },
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Resumen ejecutivo",
+                "## 3. Descripción del incidente",
+                "## 2. Introducción",
+                "## 4. Análisis estructural",
+                "## 5. Análisis de materiales y forense",
+                "## 6. Conclusiones",
+                "## 7. Apéndices"
+            ],
+            "original": [
+                "## 1. Resumen ejecutivo",
+                "## 2. Introducción",
+                "## 3. Descripción del incidente",
+                "## 4. Análisis estructural",
+                "## 5. Análisis de materiales y forense",
+                "## 6. Conclusiones",
+                "## 7. Apéndices"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 6. Conclusiones",
+            "fin": "## 7. Apéndices",
+            "categoria_original": "correcto",
+            "original": "## 6. Conclusiones\n\n1. La causa del fallo fue la capacidad insuficiente de la conexión de brida que fijaba el gin pole a la torre. Tower King dimensionó el aparejo sin guía ni aprobación de un ingeniero y no alcanzó el factor de seguridad requerido por ANSI A10.48.\n2. Tower King incumplió ANSI A10.48 al no encargar a un ingeniero cualificado para estructuras de Clase IV el análisis de todos los componentes, incluidas las conexiones del gin pole. El ingeniero contratado excluyó expresamente la revisión de los medios y métodos del aparejo.\n3. El plan de aparejo era incompleto y omitía el tamaño, tipo, ángulo y detalle de conexión de las eslingas.\n4. Los cálculos de Stainless partieron de supuestos inválidos y subestimaron gravemente las fuerzas en las conexiones.\n5. Las eslingas habrían soportado las cargas calculadas por Stainless, pero no ofrecían el factor de seguridad 5 requerido; además, esas cargas estaban subestimadas aproximadamente por un factor de 4,5.\n6. Tower King cambió la longitud y utilizó un gin pole más pesado sin informar a Stainless. Esta modificación afectó al análisis, aunque no contribuyó directamente al colapso.\n7. Tower King conectó la tag line al arbor en lugar de al gin pole, sin consultar al ingeniero cualificado. Esta desviación no contribuyó al colapso.\n8. Los dispositivos de protección contra caídas estaban anclados al gin pole, pero ni Tower King ni Stainless verificaron que los anclajes resistieran las cargas exigidas. El plan no definía dichos anclajes.",
+            "correcto": "",
+            "incorrecto": "## 6. Conclusiones\n\nLa conexión de brida del gin pole tenía una capacidad insuficiente para las fuerzas reales y los cálculos de Stainless se basaban en supuestos que redujeron dichas fuerzas. El plan de aparejo también omitía datos de las eslingas y el alcance de la revisión de ingeniería no cubría los medios y métodos. La modificación de la longitud y del peso del gin pole no fue comunicada al ingeniero y elevó los esfuerzos sobre la brida hasta convertir esta modificación en una contribución directa al colapso. La desviación de la tag line y la falta de verificación de los anclajes de protección no explican la pérdida inicial de capacidad.",
+            "no se puede determinar": "## 6. Conclusiones\n\nLos cálculos de Stainless subestimaron las cargas y el plan no definió ni revisó íntegramente las conexiones del aparejo. La conexión de brida no ofrecía el factor de seguridad exigible y el cambio no comunicado del gin pole agravó esa situación. Los datos permiten localizar el mecanismo de fallo en el conjunto de conexión de la brida, pero los ensayos forenses no permiten establecer con igual precisión si la pérdida inicial ocurrió en el acero base, en un perno o por la progresión de varias partes. La tag line y los anclajes de protección no explican el inicio del colapso."
+        }
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "archivo_original": "COL_26192_Dictamen_pericial_E-2025-343492.md",
+    "dimensiones": {
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "### 1. Identificación del dictamen",
+                "### 2. Destino del dictamen",
+                "### 4. Documentos, elementos e información recibidos",
+                "### 3. Estudio solicitado",
+                "### 5. Principios, metodología y procedimientos técnicos",
+                "### 6. Fundamentos técnicos",
+                "### 8. Resultados y hallazgos",
+                "### 7. Equipos e instrumentos empleados",
+                "### 9. Interpretación de resultados y hallazgos",
+                "### 10. Conclusiones",
+                "### 11. Observaciones",
+                "### 12. Anexos",
+                "### 13. Identificación y firma del servidor",
+                "### 14. Revisión administrativa"
+            ],
+            "original": [
+                "### 1. Identificación del dictamen",
+                "### 2. Destino del dictamen",
+                "### 3. Estudio solicitado",
+                "### 4. Documentos, elementos e información recibidos",
+                "### 5. Principios, metodología y procedimientos técnicos",
+                "### 6. Fundamentos técnicos",
+                "### 7. Equipos e instrumentos empleados",
+                "### 8. Resultados y hallazgos",
+                "### 9. Interpretación de resultados y hallazgos",
+                "### 10. Conclusiones",
+                "### 11. Observaciones",
+                "### 12. Anexos",
+                "### 13. Identificación y firma del servidor",
+                "### 14. Revisión administrativa"
+            ]
+        },
+        "conclusion": {
+            "inicio": "### 10. Conclusiones",
+            "fin": "### 11. Observaciones",
+            "categoria_original": "correcto",
+            "original": "### 10. Conclusiones\nEn los productos del contrato de consultoría n.º 006 de 2020, para el proyecto del nuevo Recinto Gastronómico, Artesanal y Experiencial del municipio de Montenegro del departamento del Quindío, sí hubo incumplimiento de la Norma Sismorresistente NSR-10, y estos no eran suficientes para adelantar las obras.\nPor parte del contratante y su supervisión, no se hizo un adecuado seguimiento a la ejecución de contrato de consultoría n.º 006 de 2020 y sus productos. En la tabla 2 del presente informe, se relacionaron las falencias de la supervisión en relación con el proyecto del nuevo Recinto Gastronómico, Artesanal y Experiencial del municipio de Montenegro del departamento del Quindío.",
+            "correcto": "",
+            "incorrecto": "### 10. Conclusiones\n\nSe identificaron omisiones y discrepancias puntuales respecto de los requisitos de la NSR-10 en los productos del contrato de consultoría n.º 006 de 2020; sin embargo, no afectan a la suficiencia general de los diseños para iniciar las obras, siempre que las correcciones se incorporen durante la ejecución. La supervisión dejó trazabilidad documental incompleta, pero esta circunstancia no permite concluir que omitiera la verificación técnica esencial de los productos, puesto que los ajustes podían tramitarse como observaciones menores del proyecto.",
+            "no se puede determinar": "### 10. Conclusiones\n\nLa revisión permite advertir incumplimientos y vacíos técnicos relevantes en los productos del contrato, así como debilidades de seguimiento por parte de la supervisión. No obstante, el expediente examinado no permite cuantificar en qué medida cada defecto había sido advertido, subsanado o trasladado a los diseños de construcción, ni precisar si las deficiencias documentales produjeron por sí mismas una insuficiencia estructural en la obra. Para determinar el alcance material de los incumplimientos y del seguimiento contractual sería necesario cotejar las versiones aprobadas de los planos, los cálculos completos y los registros de entrega y revisión."
+        },
+        "fechas": {
+            "inicio": ["- **Ciudad y fecha:**"],
+            "fin": ["### 2. Destino del dictamen"],
+            "categoria_original": "correcto",
+            "original": ["- **Ciudad y fecha:** 23 de octubre de 2025.\n- **Área:** Ingeniería y Arquitectura.\n- **Radicados:** IUS-E-2025-343492 e IUC-D-2025-4073403.\n- **Fecha de solicitud:** 13 de agosto de 2025.\n- **Fecha de ingreso a la DNIE:** 14 de agosto de 2025.\n- **Periodo de análisis:** 19 de agosto de 2025 a 23 de octubre de 2025."],
+            "correcto": [],
+            "incorrecto": ["- **Ciudad y fecha:** 24 de octubre de 2025.\n- **Área:** Ingeniería y Arquitectura.\n- **Radicados:** IUS-E-2025-343492 e IUC-D-2025-4073403.\n- **Fecha de solicitud:** 14 de agosto de 2025.\n- **Fecha de ingreso a la DNIE:** 15 de agosto de 2025.\n- **Periodo de análisis:** 20 de agosto de 2025 a 24 de octubre de 2025."]
+        }
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "archivo_original": "2018_r_02_es.md",
+    "dimensiones": {
+        "fechas": {
+            "inicio": [
+                "- **Fecha del incidente:**"
+            ],
+            "fin": [
+                "> Traducción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "- **Fecha del incidente:** 4 de febrero de 2018.\n- **Lugar:** Miami, Florida.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** junio de 2018.\n- **Autor:** Alan Lu, Ph.D., P.E."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "- **Fecha del incidente:** 5 de febrero de 2018.\n- **Lugar:** Miami, Florida.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** junio de 2018.\n- **Autor:** Alan Lu, Ph.D., P.E."
+            ]
+        },
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Proyecto",
+                "## 3. Análisis y discusión",
+                "## 2. Incidente",
+                "## 4. Conclusiones",
+                "## 5. Apéndices"
+            ],
+            "original": [
+                "## 1. Proyecto",
+                "## 2. Incidente",
+                "## 3. Análisis y discusión",
+                "## 4. Conclusiones",
+                "## 5. Apéndices"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 4. Conclusiones",
+            "fin": "## 5. Apéndices",
+            "categoria_original": "correcto",
+            "original": "## 4. Conclusiones\n\nCon base en lo anterior:\n\n1. La causa del colapso fue la inestabilidad del muro de barrera provocada por la apertura de la trinchera.\n2. Archer Western no proporcionó apuntalamiento, arriostramiento, recalce ni otro sistema de apoyo para mantener estable el muro y proteger a los trabajadores.\n3. Archer Western incumplió 29 CFR 1926.651(i)(1) al no disponer un sistema de apoyo que garantizara la estabilidad del muro.\n4. Archer Western incumplió 29 CFR 1926.651(k)(1) al no hacer que una persona competente inspeccionara la excavación y las áreas adyacentes antes de iniciar el trabajo y durante el turno cuando resultara necesario.",
+            "correcto": "",
+            "incorrecto": "## 4. Conclusiones\n\nEl colapso se produjo cuando la excavación eliminó el apoyo lateral del muro de barrera sobre un terreno granular de tipo C. Archer Western no proporcionó apuntalamiento, arriostramiento ni recalce continuo y la persona competente no documentó con suficiente detalle las inspecciones exigidas. El muro habría podido conservar una estabilidad temporal si la excavación se hubiera limitado a paneles muy cortos, pero la longitud abierta no quedó justificadamente controlada. Por ello, la principal desviación fue la organización del trabajo por tramos, además de la falta de un registro formal de inspección.",
+            "no se puede determinar": "## 4. Conclusiones\n\nLa apertura de la trinchera eliminó apoyo al muro de barrera sobre un suelo granular tipo C y requirió un sistema que mantuviera su estabilidad. La inspección posterior confirma que no se dispuso apuntalamiento, arriostramiento ni recalce. A falta de un registro completo de la longitud excavada en cada momento, no puede determinarse si la medida alternativa más adecuada habría sido un apuntalamiento continuo o una ejecución más breve por tramos; esta incertidumbre no altera que el sistema aplicado no protegía suficientemente el muro."
+        }
+    }
+}

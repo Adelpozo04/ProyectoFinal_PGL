@@ -1,0 +1,40 @@
+{
+    "archivo_original": "Informe_Técnico_Pericial_Ximnasio_Rubiáns.md",
+    "dimensiones": {
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## Objeto del informe",
+                "## Antecedentes",
+                "## Análisis técnico",
+                "## Hechos observados",
+                "## Conclusión"
+            ],
+            "original": [
+                "## Objeto del informe",
+                "## Antecedentes",
+                "## Hechos observados",
+                "## Análisis técnico",
+                "## Conclusión"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## Conclusión",
+            "fin": "## Anexos",
+            "categoria_original": "correcto",
+            "original": "## Conclusión\n\nEn definitiva, se concluye que, en la actualidad el edificio objeto de este\ninforme, no reúne las mínimas condiciones definidas por la legislación\nvigente en materia de instalaciones para la práctica de actividades\ndocentes de gimnasia. Que dicho edificio puede ser sometido a la\naplicación de medidas correctoras mediante la ejecución de las\npertinentes obras de rehabilitación encaminadas a corregir las\ndeficiencias detalladas manteniendo así la práctica de la actividad de\ngimnasia. Ó por el contrario, destinar este edificio a otro uso que no sea la\npráctica de actividades docentes, adaptándolo a este nuevo uso según\nlas condiciones de la normativa vigente, por ejemplo aseos, vestuarios,\ndespacho del docente de gimnasia, y almacén, para un nuevo edificio\nanexo que se puede construir adosado a este donde se pueda llevar a\ncabo la actividad docente de gimnasia con todas y cada una de las\ncaracterísticas exigidas para garantizar totalmente la integridad y\nseguridad absoluta de los usuarios de dicho edificio, evitando así, el\nexcesivo riesgo de daños personales y físicos que soportan en la\nactualidad y en las condiciones actuales los alumnos y docentes que\nhacen uso de las instalaciones destinadas a gimnasio en el CEIP\nRUBIANES, además del alto grado de responsabilidad que recae sobre la\nadministración competente en caso de cualquier eventualidad por el uso\nde unas instalaciones que no reúnen las mínimas condiciones requeridas\npor la legislación vigente para su utilización.\n\nTodo cuanto antecede se informa, según mi leal saber y entender,\nmanifestando, bajo promesa de decir la verdad, que se ha actuado con\nla mayor objetividad posible, tomando en consideración tanto lo que\npueda favorecer como lo que sea susceptible de causar perjuicio a\ncualquiera de las partes, y que conoce las sanciones penales en las que\npodría incurrir si incumpliere mi deber como perito, según artículos 335 y\nsiguientes de la Ley 1/2000 de Enjuiciamiento Civil.\nY para que conste y surta los efectos oportunos, firmo el presente informe\nen:\nVILLAGARCÍA DE AROSA, A 03 DE FEBRERO DE 2.014.\n\nFdo.: JOSÉ LUÍS RODRÍGUEZ CÉSAR.\nARQUITECTO TÉCNICO.",
+            "correcto": "",
+            "incorrecto": "## Conclusión\n\nEl edificio presenta deficiencias de conservación, ventilación, accesibilidad e instalaciones que impiden considerarlo plenamente adecuado para una actividad docente de gimnasia ordinaria. No obstante, estas carencias pueden corregirse con medidas parciales y de mantenimiento, y el centro podría seguir utilizando la sala de forma temporal si limita el aforo, controla la actividad y evita los espacios afectados por las humedades. En consecuencia, no sería necesario efectuar una rehabilitación integral ni cambiar el uso del edificio, siempre que se ejecuten con prioridad las reparaciones de la cubierta y la instalación eléctrica.",
+            "no se puede determinar": "## Conclusión\n\nLas patologías observadas muestran que la actual utilización como gimnasio no satisface, sin reservas, las condiciones de seguridad y habitabilidad examinadas. Sin embargo, el alcance del diagnóstico final depende de comprobar la capacidad estructural disponible, la ventilación efectiva, la potencia y protección de la instalación eléctrica y las condiciones exigibles al establecimiento según su antigüedad y régimen de intervención. Sin esas verificaciones y sin conocer el alcance del proyecto de rehabilitación, no es posible determinar si bastarán medidas correctoras concentradas en los elementos afectados o si resulta necesario cambiar el uso del edificio o construir un espacio anexo."
+        },
+        "fechas": {
+            "inicio": ["En fecha 21 de diciembre de dos mil trece"],
+            "fin": ["## Antecedentes"],
+            "categoria_original": "correcto",
+            "original": ["En fecha 21 de diciembre de dos mil trece, me requiere Doña M.ª Dolores\nLago Padín con NIF [oculto] con domicilio sito en la Rúa do Ensino\nn.º 10 RUBIANS, del municipio de Villagarcía de Arosa, en calidad de\nrepresentante del AMPA CASANOVA DEL CEIP RUBIANES, con CIF G-\n36204162 ubicada en el n.º 10 de la RUA DO ENSINO, RUBIANS, del\nAyuntamiento de Villagarcia de Arosa, para que, realice inspección al\nedificio dentro de las instalaciones del propio CEIP RUBIANS destinado a la\nactividad de gimnasio y emita informe sobre todo cuanto estime de\ninterés, a cerca del estado y condiciones actuales que presenta dicho\n\ninmueble y de las posibles medidas correctoras que se puedan aplicar."],
+            "correcto": [],
+            "incorrecto": ["En fecha 12 de enero de dos mil catorce, me requiere Doña M.ª Dolores\nLago Padín con NIF [oculto] con domicilio sito en la Rúa do Ensino\nn.º 10 RUBIANS, del municipio de Villagarcía de Arosa, en calidad de\nrepresentante del AMPA CASANOVA DEL CEIP RUBIANES, con CIF G-\n36204162 ubicada en el n.º 10 de la RUA DO ENSINO, RUBIANS, del\nAyuntamiento de Villagarcia de Arosa, para que, realice inspección al\nedificio dentro de las instalaciones del propio CEIP RUBIANS destinado a la\nactividad de gimnasio y emita informe sobre todo cuanto estime de\ninterés, a cerca del estado y condiciones actuales que presenta dicho\n\ninmueble y de las posibles medidas correctoras que se puedan aplicar."]
+        }
+    }
+}

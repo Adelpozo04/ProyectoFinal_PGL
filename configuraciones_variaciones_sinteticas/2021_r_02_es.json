@@ -1,0 +1,56 @@
+{
+    "archivo_original": "2021_r_02_es.md",
+    "dimensiones": {
+        "fechas": {
+            "inicio": [
+                "- **Fecha del incidente:**"
+            ],
+            "fin": [
+                "> Traducción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "- **Fecha del incidente:** 19 de octubre de 2021.\n- **Lugar:** Orange City, Florida.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** mayo de 2022.\n- **Autor:** Alan Lu, Ph.D., P.E."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "- **Fecha del incidente:** 20 de octubre de 2021.\n- **Lugar:** Orange City, Florida.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** mayo de 2022.\n- **Autor:** Alan Lu, Ph.D., P.E."
+            ]
+        },
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Introducción",
+                "## 3. Actividades de construcción",
+                "## 2. Proyecto de construcción",
+                "## 4. Relato de los testigos",
+                "## 5. Observaciones de campo",
+                "## 6. Evaluación de ingeniería",
+                "## 7. Discusión",
+                "## 8. Conclusiones",
+                "## 9. Referencias y anexos"
+            ],
+            "original": [
+                "## 1. Introducción",
+                "## 2. Proyecto de construcción",
+                "## 3. Actividades de construcción",
+                "## 4. Relato de los testigos",
+                "## 5. Observaciones de campo",
+                "## 6. Evaluación de ingeniería",
+                "## 7. Discusión",
+                "## 8. Conclusiones",
+                "## 9. Referencias y anexos"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 8. Conclusiones",
+            "fin": "## 9. Referencias y anexos",
+            "categoria_original": "correcto",
+            "original": "## 8. Conclusiones\n\n1. Las cerchas fallaron por pandeo fuera del plano debido a arriostramientos insuficientes.\n2. El montador no consultó a un ingeniero para dimensionar y situar los arriostramientos temporales, exigidos por la práctica profesional para cerchas de más de 60 pies. Las cerchas fallidas tenían 70 pies.\n3. Los arriostramientos temporales fueron insuficientes incluso según los criterios aplicables a cerchas de 60 pies o menos.\n4. Los muros portantes no causaron el colapso.\n5. Las cerchas, tal como estaban instaladas, eran inestables y no podían utilizarse como anclajes para protección contra caídas.\n6. El viento no fue un factor causal.",
+            "correcto": "",
+            "incorrecto": "## 8. Conclusiones\n\nLas cerchas fallaron por pandeo fuera del plano al quedar insuficientemente estabilizadas durante el montaje. El montador no consultó a un ingeniero para dimensionar y situar los arriostramientos temporales, pese a que las piezas fallidas tenían 70 pies. La disposición ejecutada se aproximaba a la prevista para cerchas de menor luz, pero la retirada o modificación localizada de tirantes durante los trabajos redujo su sujeción lateral y desencadenó el desplazamiento. Los muros portantes y el viento no fueron factores causales.",
+            "no se puede determinar": "## 8. Conclusiones\n\nLas cerchas fallaron por pandeo fuera del plano y los arriostramientos temporales ejecutados no proporcionaban la estabilidad necesaria para piezas de 70 pies. Los muros portantes y el viento no explican el colapso. La secuencia de montaje y la información fotográfica no permiten identificar con certeza si el fallo se inició por una fila de tirantes omitida, por el desplazamiento de una conexión o por la pérdida simultánea de varios estabilizadores, aunque todas esas condiciones responden a la insuficiencia común del sistema temporal."
+        }
+    }
+}

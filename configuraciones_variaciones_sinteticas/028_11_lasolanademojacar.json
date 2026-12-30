@@ -1,0 +1,46 @@
+{
+    "archivo_original": "028_11_lasolanademojacar.md",
+    "dimensiones": {
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Autor del informe pericial y autor del encargo",
+                "## 2. Antecedentes",
+                "## 4. Comprobaciones realizadas",
+                "## 3. Descripción de la edificación",
+                "## 5. Descripción de daños",
+                "## 7. Valoración de la reparación",
+                "## 6. Causas y propuestas de reparación",
+                "## 8. Dictamen"
+            ],
+            "original": [
+                "## 1. Autor del informe pericial y autor del encargo",
+                "## 2. Antecedentes",
+                "## 3. Descripción de la edificación",
+                "## 4. Comprobaciones realizadas",
+                "## 5. Descripción de daños",
+                "## 6. Causas y propuestas de reparación",
+                "## 7. Valoración de la reparación",
+                "## 8. Dictamen"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 8. Dictamen",
+            "fin": "## 9. Reportaje fotográfico",
+            "categoria_original": "correcto",
+            "original": "## 8. Dictamen \n \nSegún lo expuesto, es evidente que nos encontramos con una \nserie de patologías que podemos dividir en dos grupos, las que afectan \na las viviendas y las que afectan a las zonas comunes. \n \nSegún la división anterior, en el primer grupo incluyo los problemas \nde humedades generalizadas que existen en las viviendas de planta \nbaja, que como se especifica en los apartados anteriores, se deben a \nuna ejecución defectuosa por no haber realizado un forjado sanitario \ncon cámara de aire para la ventilación. Al situar la solera de las \nviviendas directamente sobre el terreno tenemos afectadas a todas las \nviviendas de planta baja. Este problema solo se resuelve realizando una \nimpermeabilización total de la solera de apoyo. \n \nEn el otro grupo se encuentran los problemas de humedades, \ngrietas y fisuras y funcionamiento de la piscina. Todos estos defectos se \nencuentran en las zonas comunitarias. En apartados anteriores se ha \nexplicado las causas y la soluciones para la reparación de las distintas \npatologías.\n\nMerece especial atención el incumplimiento del “Reglamento \nSanitario de Piscinas de Uso Colectivo 23/99”, que claramente indica \nque para superficies de lámina de agua superiores a 300 m2 la \ndepuración de aguas debe realizarse mediante rebosadero perimetral. \nEsto supone la modificación total del sistema construido y obliga a la \nejecución de un nuevo recinto donde ubicar la cámara de \ncompensación. Los problemas del incumplimiento de este Reglamento lo \nvemos en la mala depuración de las aguas, quedando una zona en un \nlateral sin depurar. \n \nEn el presente Informe Pericial, de acuerdo con el artículo 335.2 \nde la Ley de Enjuiciamiento Civil, manifiesto bajo juramento decir la \nverdad, que en la emisión del dictamen pericial sobre deficiencias en la \nedificación situada en La Solana de Mojácar, en el término municipal \nde Mojácar, he actuado y en su caso actuaré con la mayor objetividad \nposible, tomando en consideración tanto lo que pueda favorecer como \nlo que sea susceptible de causar perjuicio a cualquiera de las partes y \nque conozco las sanciones penales en las que podría incurrir si \nincumpliere mi deber de perito. \nFirmo el presente en Almería a veinte de noviembre de dos mil \nnueve. \n \nARQUITECTO TÉCNICO",
+            "correcto": "",
+            "incorrecto": "## 8. Dictamen\n\nLas humedades de las viviendas de planta baja pueden relacionarse con la ausencia de cámara de aire, aunque la afección observada parece compatible con una corrección localizada del encuentro entre la solera y los cerramientos. En cuanto a la piscina, la falta de rebosadero perimetral repercute en la uniformidad de la depuración, pero puede resolverse mediante un refuerzo puntual de la aspiración y el ajuste de las bombas, manteniendo el sistema existente. Las fisuras de las zonas comunes presentan un carácter diferencial y no requieren una intervención conjunta con las restantes patologías.",
+            "no se puede determinar": "## 8. Dictamen\n\nLa distribución de las humedades y la disposición constructiva apuntan a un problema de humedad procedente del apoyo de la solera, si bien la inspección no permite establecer con la misma certeza si su causa principal es la falta de cámara ventilada, una discontinuidad de la impermeabilización o la concurrencia de ambas. En la piscina se ha constatado una zona de menor depuración y una configuración que podría incumplir el Reglamento, pero habría que contrastar la geometría efectiva de la lámina y los caudales de los equipos antes de precisar si es necesaria una reforma integral o una modificación parcial."
+        },
+        "fechas": {
+            "inicio": ["- Examen del certificado final de la dirección de obra"],
+            "fin": ["## 5. Descripción de daños"],
+            "categoria_original": "correcto",
+            "original": ["- Examen del certificado final de la dirección de obra, expedido \npor el Arquitecto José M. Villar Alarcón y el Arquitecto Técnico \nVíctor Pérez López con fecha veintiocho de octubre de dos mil \ncinco. \n- Examen in situ de la edificación, en visita de reconocimiento \nrealizada durante los meses de agosto, septiembre y octubre."],
+            "correcto": [],
+            "incorrecto": ["- Examen del certificado final de la dirección de obra, expedido \npor el Arquitecto José M. Villar Alarcón y el Arquitecto Técnico \nVíctor Pérez López con fecha veintiocho de noviembre de dos mil \ncinco. \n- Examen in situ de la edificación, en visita de reconocimiento \nrealizada durante los meses de septiembre, octubre, noviembre y diciembre."]
+        }
+    }
+}

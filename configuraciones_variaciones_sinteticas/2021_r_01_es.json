@@ -1,0 +1,56 @@
+{
+    "archivo_original": "2021_r_01_es.md",
+    "dimensiones": {
+        "fechas": {
+            "inicio": [
+                "- **Fecha del incidente:**"
+            ],
+            "fin": [
+                "> Traducción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "- **Fecha del incidente:** 14 de abril de 2021.\n- **Lugar:** Dare County, Carolina del Norte.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** diciembre de 2021.\n- **Autor:** Alan Lu, Ph.D., P.E."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "- **Fecha del incidente:** 15 de abril de 2021.\n- **Lugar:** Dare County, Carolina del Norte.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** diciembre de 2021.\n- **Autor:** Alan Lu, Ph.D., P.E."
+            ]
+        },
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Introducción",
+                "## 3. La estructura",
+                "## 2. El proyecto",
+                "## 4. Plan de demolición",
+                "## 5. Actividades reales de demolición",
+                "## 6. Estructura colapsada",
+                "## 7. Análisis estructural y discusión",
+                "## 8. Resultados y discusión",
+                "## 9. Conclusiones"
+            ],
+            "original": [
+                "## 1. Introducción",
+                "## 2. El proyecto",
+                "## 3. La estructura",
+                "## 4. Plan de demolición",
+                "## 5. Actividades reales de demolición",
+                "## 6. Estructura colapsada",
+                "## 7. Análisis estructural y discusión",
+                "## 8. Resultados y discusión",
+                "## 9. Conclusiones"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 9. Conclusiones",
+            "fin": null,
+            "categoria_original": "correcto",
+            "original": "## 9. Conclusiones\n\n1. El contratista contrató a una empresa de ingeniería estructural para elaborar un plan de demolición, pero no siguió dicho plan.\n2. El contratista utilizó secuencias diferentes, elaboró planes propios y no realizó los cálculos necesarios para verificar la estabilidad durante la demolición. Cargó los elementos estructurales por encima de su capacidad, provocando el colapso prematuro del tramo de navegación.",
+            "correcto": "",
+            "incorrecto": "## 9. Conclusiones\n\nPCL contrató un plan de demolición, pero ejecutó una secuencia distinta y sin los cálculos necesarios para acreditar la estabilidad en cada fase. El tramo se sometió a condiciones cercanas a su capacidad; sin embargo, el colapso se produjo principalmente por la pérdida de apoyo ocasionada al cortar la última conexión antes de retirar por completo el tramo adyacente. La secuencia alternativa no habría generado por sí sola una sobrecarga generalizada de las vigas y pilas si los cortes y las grúas se hubieran coordinado según los planes propios del contratista.",
+            "no se puede determinar": "## 9. Conclusiones\n\nPCL no siguió el plan de demolición y ejecutó una secuencia sin cálculos que acreditaran la estabilidad del tramo 145. Los análisis muestran que las vigas de placa y las pilas quedaron sobrecargadas y que la secuencia adoptada permitió el colapso prematuro. Sin una reproducción más precisa de las posiciones de las grúas y de la descarga en cada corte, no puede establecerse qué elemento, entre las vigas o las pilas, agotó primero su capacidad ni la contribución exacta de los cortes finales al avance del fallo."
+        }
+    }
+}

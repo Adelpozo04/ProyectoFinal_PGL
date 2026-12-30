@@ -1,0 +1,38 @@
+{
+    "archivo_original": "zalla-fronton.md",
+    "dimensiones": {
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "# INDICE",
+                "## 1. DECLARACION PRELIMINAR.",
+                "## 2. DATOS GENERALES.",
+                "## 4. DESCRIPCION DEL EDIFICIO.",
+                "## 3. ANTECEDENTES.",
+                "## 5. DESCRIPCION DE LOS DAÑOS Y DEFICIENCIAS OBSERVADAS.",
+                "# 6. POSIBLES SOLUCIONES Y VALORACION DE LAS MISMAS.",
+                "# 7. CONSIDERACIONES FINALES."
+            ],
+            "original": [
+                "# INDICE",
+                "## 1. DECLARACION PRELIMINAR.",
+                "## 2. DATOS GENERALES.",
+                "## 3. ANTECEDENTES.",
+                "## 4. DESCRIPCION DEL EDIFICIO.",
+                "## 5. DESCRIPCION DE LOS DAÑOS Y DEFICIENCIAS OBSERVADAS.",
+                "# 6. POSIBLES SOLUCIONES Y VALORACION DE LAS MISMAS.",
+                "# 7. CONSIDERACIONES FINALES."
+            ]
+        },
+        "conclusion": {
+            "inicio": "# 7. CONSIDERACIONES FINALES.",
+            "fin": "# ANEXOS",
+            "categoria_original": "correcto",
+            "original": "# 7. CONSIDERACIONES FINALES.\n\nPodemos concluir que los daños y defectos observados son importantes e invalidan el uso al que se destina el edificio que no es otro que el de Frontón con posibilidad de práctica de deporte profesional. Por otro lado, existen aspectos de la construcción que contravienen la normativa de obligado cumplimiento existente que le es de aplicación, poniendo en peligro a sus usuarios y que deben adecuarse a la misma.\n\nEs lo que tiene a bien informar de acuerdo con su mejor leal saber y entender, según los medios de investigación disponibles y salvo mejor peritación.\n\nEl presente informe consta de 40 páginas numeradas y los anexos correspondientes con los informes del laboratotio Saiatek y las facturas y presupuestos mencionados.\n\nEn Bilbao a 7 de Marzo del 2.012\n\nFdo.: D. Oscar Gómez Madrazo  \nArquitecto\n\n---",
+            "correcto": "",
+            "incorrecto": "# 7. CONSIDERACIONES FINALES.\n\nLos daños y defectos observados son menores, no afectan al uso profesional del frontón y pueden mantenerse indefinidamente sin riesgo para sus usuarios. Las características de la construcción se ajustan plenamente a la normativa y no requieren actuaciones de adecuación.",
+            "no se puede determinar": "# 7. CONSIDERACIONES FINALES.\n\nLos daños y defectos observados parecen relevantes para el uso profesional del frontón, pero su alcance operativo completo no puede determinarse sin contrastar todos los ensayos y valorar la evolución de las patologías. Existen aspectos que podrían incumplir la normativa vigente, aunque la necesidad y urgencia de adecuación deben confirmarse mediante una revisión técnica complementaria."
+        }
+    }
+}

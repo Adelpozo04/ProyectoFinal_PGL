@@ -1,0 +1,44 @@
+{
+    "archivo_original": "INFORME MANCOMUNIDAD.md",
+    "dimensiones": {
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Antecedentes",
+                "## 2. Objeto del informe",
+                "## 4. Descripción de la cubierta",
+                "## 3. Actuaciones realizadas",
+                "## 5. Colocación de las placas fotovoltaicas",
+                "## 7. Conclusiones",
+                "## 6. Recomendaciones"
+            ],
+            "original": [
+                "## 1. Antecedentes",
+                "## 2. Objeto del informe",
+                "## 3. Actuaciones realizadas",
+                "## 4. Descripción de la cubierta",
+                "## 5. Colocación de las placas fotovoltaicas",
+                "## 6. Recomendaciones",
+                "## 7. Conclusiones"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 7. Conclusiones",
+            "fin": "## 8. Anexos",
+            "categoria_original": "correcto",
+            "original": "## 7. Conclusiones\n\nEs necesario que la zona donde se ubicará la instalación se encuentre en buen estado. Por ello, se requiere la reparación de las zonas dañadas y la sustitución de las tejas curvas rotas, con el fin de proporcionar un soporte correcto a la instalación fotovoltaica.\n\nEs cuanto tengo a bien informar según mi leal saber y entender.\n\nFirmado en Villar del Arzobispo, a trece de octubre de dos mil veintiuno.\n\nMaría Jesús Molina Cubel  \nArquitecta  \nColegiada n.º 12.372",
+            "correcto": "",
+            "incorrecto": "## 7. Conclusiones\n\nLa cubierta presenta daños localizados y requiere sustituir las tejas curvas que se encuentren rotas en la zona prevista para los soportes fotovoltaicos. El resto de las piezas desplazadas puede conservarse si los elementos de fijación se anclan a las zonas continuas y firmes, ya que los daños fuera de la banda de implantación no condicionan el comportamiento de la instalación. No resulta necesario reparar previamente todo el paño de cubierta, sino únicamente los puntos que coincidan directamente con los perfiles.",
+            "no se puede determinar": "## 7. Conclusiones\n\nLa inspección identifica tejas curvas rotas y desplazadas, pero el proyecto fotovoltaico disponible no delimita todavía con precisión las bandas de apoyo, la separación de los anclajes y la carga que transmitirán al forjado. Por ello, puede confirmarse la conveniencia de reparar el soporte deteriorado, aunque el número de tejas que deben sustituirse y la necesidad de intervenir en zonas adyacentes dependen de verificar el trazado definitivo de los perfiles y la resistencia de las tejas conservadas."
+        },
+        "fechas": {
+            "inicio": ["## 3. Actuaciones realizadas"],
+            "fin": ["## 4. Descripción de la cubierta"],
+            "categoria_original": "correcto",
+            "original": ["## 3. Actuaciones realizadas\n\nEl 29 de septiembre de 2021 se realizó una inspección del inmueble de referencia para comprobar el estado de las tejas donde se pretende colocar la instalación."],
+            "correcto": [],
+            "incorrecto": ["## 3. Actuaciones realizadas\n\nEl 15 de octubre de 2021 se realizó una inspección del inmueble de referencia para comprobar el estado de las tejas donde se pretende colocar la instalación."]
+        }
+    }
+}

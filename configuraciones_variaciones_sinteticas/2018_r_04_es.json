@@ -1,0 +1,52 @@
+{
+    "archivo_original": "2018_r_04_es.md",
+    "dimensiones": {
+        "fechas": {
+            "inicio": [
+                "- **Fecha del incidente:**"
+            ],
+            "fin": [
+                "> Traducción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "- **Fecha del incidente:** 19 de abril de 2018.\n- **Lugar:** Fordland, Missouri.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** octubre de 2018.\n- **Autores:** Bryan D. Ewing, Ph.D., P.E.; Mohammad Ayub, P.E., S.E."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "- **Fecha del incidente:** 20 de abril de 2018.\n- **Lugar:** Fordland, Missouri.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** octubre de 2018.\n- **Autores:** Bryan D. Ewing, Ph.D., P.E.; Mohammad Ayub, P.E., S.E."
+            ]
+        },
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Resumen ejecutivo",
+                "## 3. Descripción del incidente",
+                "## 2. Introducción",
+                "## 4. Observaciones de la torre colapsada",
+                "## 5. Análisis estructural",
+                "## 6. Conclusiones",
+                "## 7. Apéndices"
+            ],
+            "original": [
+                "## 1. Resumen ejecutivo",
+                "## 2. Introducción",
+                "## 3. Descripción del incidente",
+                "## 4. Observaciones de la torre colapsada",
+                "## 5. Análisis estructural",
+                "## 6. Conclusiones",
+                "## 7. Apéndices"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 6. Conclusiones",
+            "fin": "## 7. Apéndices",
+            "categoria_original": "correcto",
+            "original": "## 6. Conclusiones\n\n1. El procedimiento de sustitución de TCI era defectuoso porque retiraba pernos compartidos entre las diagonales y el tirante horizontal redundante.\n2. La retirada de esos pernos duplicó la longitud no arriostrada de los montantes y redujo su capacidad de compresión, causando el colapso.\n3. Lemay utilizó un come-along de capacidad insuficiente.\n4. Lemay no aportó el diseño del bastidor temporal requerido y TCI no confirmó ni aprobó su uso conforme a su propia documentación.",
+            "correcto": "",
+            "incorrecto": "## 6. Conclusiones\n\nEl procedimiento de sustitución de TCI retiraba pernos compartidos entre las diagonales y el tirante horizontal redundante, con lo que duplicaba la longitud no arriostrada de los montantes y reducían su capacidad de compresión. Lemay utilizó además un come-along de capacidad insuficiente. Aunque el diseño del bastidor temporal no fue aportado ni aprobado por TCI, la documentación de la erección permitía diferirlo hasta alcanzar el nivel superior, y la omisión no alteró la estabilidad de la bahía donde ocurrió el colapso.",
+            "no se puede determinar": "## 6. Conclusiones\n\nEl procedimiento retiraba pernos compartidos entre diagonales y tirante horizontal, duplicaba la longitud no arriostrada de los montantes y reducía su capacidad de compresión. El come-along empleado tampoco tenía capacidad suficiente y el bastidor temporal exigible no había sido diseñado ni aprobado. Los datos permiten atribuir el colapso a la pérdida de estabilidad durante esa secuencia, aunque no permiten medir por separado cuánto incrementó la demanda el tensado con el come-along ni distinguir qué montante alcanzó primero el pandeo."
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "archivo_original": "Peritaje-oficial-ejemplo.md",
+    "dimensiones": {
+        "conclusion": {
+            "inicio": "RESPUESTA: este punto puede considerarse respondido",
+            "fin": "Habiendo respondido a los puntos de pericia presentados",
+            "categoria_original": "correcto",
+            "original": "RESPUESTA: este punto puede considerarse respondido en los puntos propuestos\npor la PARTE DEMANDADA, preguntas 1 y 2, mas sobre su presupuesto, se detalla\ndel modo que sigue, teniendo en cuenta que la superficie del muro (ver croquis 2) es\nde 15,22 m2:\n\n| Sector / tarea | Materiales y mano de obra | Superficie o volumen | Subtotal 1 | Gastos generales y beneficio (30 %) | Subtotal 2 | IVA (21 %) | Total |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| Picado de revoque existente, lateral vecino; 5,26 m × 2,96 m | $ 5,00/m² | 15,56 m² | $ 77,80 | $ 23,34 | $ 101,14 | $ 21,23 | $ 122,37 |\n| Aislación hidrófuga vertical | $ 11,19/m² | 15,56 m² | $ 174,11 | $ 52,23 | $ 226,34 | $ 47,53 | $ 273,87 |\n| Revoque grueso y revoque fino | $ 20,24/m² | 15,56 m² | $ 314,93 | $ 94,48 | $ 409,41 | $ 85,97 | $ 495,38 |\n| Pintura total | $ 22,36/m² | 15,56 m² | $ 347,92 | $ 104,37 | $ 452,29 | $ 94,98 | $ 547,27 |\n| **Total** | | | | | | | **$ 1.438,89** |\n\nAl total obtenido se le incorpora un 9 % de honorarios por dirección de obra a cargo de profesional arquitecto (Art. 50 inc. 1, Dec. 7887/55), con más un suplemento del 50% por ser obra de refacción (Art. 54, Dec. 7887/55), lo que resulta entonces:\n\n$ 1438,89x9% =$ 129,50; $ 129,50 x 50% = $ 64,75 y queda entonces:\nHonorarios Profesionales: $ 129,50 + $ 64,75 = $ 194,25\nAsí, al costo obtenido por planilla se tiene: $ 1438,89 + $ 194,25 = $ 1633,14\n\n(Pesos Un Mil Seiscientos Treinta y tres con 14/100).",
+            "correcto": "",
+            "incorrecto": "RESPUESTA: este punto puede considerarse respondido respecto de la necesidad de reparar el paramento afectado, con la salvedad de que el presupuesto debe ajustarse a los 15,22 m² indicados en el croquis y no a los 15,56 m² utilizados en la planilla. Aplicando ese criterio, la intervención comprende el picado del revestimiento, la colocación de la aislación hidrófuga vertical, los revoques y la pintura. Los gastos generales y el beneficio pueden incluirse en el importe material, mientras que el porcentaje del 21 % se incorpora únicamente sobre el costo directo; de este modo, el total inicial resulta próximo a $ 1.200. A ese importe debe sumarse la dirección técnica y el suplemento por refacción, sin modificar el alcance de los trabajos descritos.",
+            "no se puede determinar": "RESPUESTA: la inspección permite proponer una reparación del paramento mediante picado de revestimiento, aislamiento hidrófugo, revoques y pintura, pero el valor definitivo no puede establecerse a partir de las mediciones disponibles porque el croquis asigna 15,22 m² al muro y la planilla utiliza 15,56 m². Asimismo, deben verificarse el espesor y estado del soporte una vez removido el revestimiento y confirmar cuáles de las zonas deterioradas requieren recambio o solo regularización. El presupuesto presentado puede emplearse como estimación preliminar, aunque la cuantificación final y los honorarios de dirección deben recalcularse una vez cotejadas las mediciones y abierta la superficie afectada."
+        },
+        "fechas": {
+            "inicio": ["3) La forma de presupuestar"],
+            "fin": ["Informar si en el muro"],
+            "categoria_original": "correcto",
+            "original": ["3) La forma de presupuestar, por considerar valores de mercado, se ajusta a los precios reales en plaza (Fuente: Precios de Abril de 2006,\nwww.arquitectuba.com.ar/precios.asp). Los rendimientos considerados son\naplicables a obras de la Capital Federal y alrededores. Los costos de los rubros son\nindicativos y sirven para elaborar presupuestos estimativos de viviendas unifamiliares y edificios de propiedad horizontal."],
+            "correcto": [],
+            "incorrecto": ["3) La forma de presupuestar, por considerar valores de mercado, se ajusta a los precios reales en plaza (Fuente: Precios de Abril de 2006,\nwww.arquitectuba.com.ar/precios.asp), actualizados a los importes vigentes en marzo de 2006. Los rendimientos considerados son\naplicables a obras de la Capital Federal y alrededores. Los costos de los rubros son\nindicativos y sirven para elaborar presupuestos estimativos de viviendas unifamiliares y edificios de propiedad horizontal."]
+        }
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "archivo_original": "2017_r_02_es.md",
+    "dimensiones": {
+        "fechas": {
+            "inicio": [
+                "- **Fecha del incidente:**"
+            ],
+            "fin": [
+                "> Traducción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "- **Fecha del incidente:** 1 de septiembre de 2016.\n- **Lugar:** West Palm Beach, Florida.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** febrero de 2017.\n- **Autores:** Mohammad Ayub, P.E., S.E.; Gopal Menon, P.E.\n- **Colaborador:** Luis San Miguel, ingeniero de seguridad de la Oficina del Área de Fort Lauderdale."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "- **Fecha del incidente:** 2 de septiembre de 2016.\n- **Lugar:** West Palm Beach, Florida.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** febrero de 2017.\n- **Autores:** Mohammad Ayub, P.E., S.E.; Gopal Menon, P.E.\n- **Colaborador:** Luis San Miguel, ingeniero de seguridad de la Oficina del Área de Fort Lauderdale."
+            ]
+        },
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Antecedentes",
+                "## 3. El incidente",
+                "## 2. El proyecto",
+                "## 4. Análisis técnico",
+                "## 5. Conclusiones"
+            ],
+            "original": [
+                "## 1. Antecedentes",
+                "## 2. El proyecto",
+                "## 3. El incidente",
+                "## 4. Análisis técnico",
+                "## 5. Conclusiones"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 5. Conclusiones",
+            "fin": null,
+            "categoria_original": "correcto",
+            "original": "## 5. Conclusiones\n\n1. La mesa de encofrado fracasó debido a las inadecuadas fijaciones de las patas de encofrado en sus bases, y a la falta de continuidad de la vaina en la parte superior del encofrado para proporcionar un diafragma que resistiera las cargas laterales. Las cargas laterales surgieron de la ráfaga de vientos altos aproximadamente 150 pies sobre el suelo.\n2. La mesa de encofrado de 16 pies x 12 pies era poco simétrica, y tenía proyecciones en voladizo de 6 pies en dos lados debido a los requisitos arquitectónicos. La ráfaga de viento produjo una fuerza de elevación en las patas traseras, rebotando el encofrado del piso.\n3. CECO no verificó la estabilidad del encofrado ni lo diseñó para las diferentes fases de construcción.\n4. La cuerda de alambre del empleado auto-retractador del fallecido se enredó con el encofrado en caída y cortó la cuerda de alambre 3/16\" resultando así en su muerte.\n\n5. CECO no siguió sus mejores prácticas para asegurar las patas del encofrado a la losa de hormigón.\n6. Dos empleados anclaron su equipo de protección contra caídas a los refuerzos de la mesa de encofrado sin determinar la capacidad de los encofrados para soportar una fuerza de 5.000 libras o mantener un factor de seguridad de dos.",
+            "correcto": "",
+            "incorrecto": "## 5. Conclusiones\n\nLa pérdida de estabilidad de la mesa se produjo por la combinación de la ráfaga de viento, el voladizo de su geometría y la falta de continuidad del diafragma superior. Las fijaciones de las patas habían sido instaladas de acuerdo con la práctica habitual, aunque su capacidad frente a fuerzas laterales no quedó convenientemente documentada. CECO comprobó la estabilidad para la fase de hormigonado, pero no para todas las configuraciones temporales del montaje. La cuerda autorretráctil del trabajador se enredó con el encofrado durante la caída, agravando el resultado del accidente.",
+            "no se puede determinar": "## 5. Conclusiones\n\nLa configuración en voladizo, las fijaciones de las patas y la falta de continuidad del diafragma crearon una solución sensible a las cargas laterales, y el desprendimiento durante la ráfaga de viento confirma la pérdida de estabilidad del encofrado. La documentación disponible permite atribuir el fallo al conjunto de esas condiciones, pero no fija qué conexión cedió primero ni en qué proporción contribuyó la ráfaga frente al error de montaje. Sí queda acreditado que la cuerda autorretráctil se vio implicada durante la caída; debe verificarse el punto exacto del enganche para establecer su función en el resultado mortal."
+        }
+    }
+}

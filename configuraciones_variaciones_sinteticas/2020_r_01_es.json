@@ -1,0 +1,52 @@
+{
+    "archivo_original": "2020_r_01_es.md",
+    "dimensiones": {
+        "fechas": {
+            "inicio": [
+                "- **Fecha del incidente:**"
+            ],
+            "fin": [
+                "> Traducción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "- **Fecha del incidente:** 10 de enero de 2020.\n- **Lugar:** Saipan, Mancomunidad de las Islas Marianas del Norte.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** julio de 2020.\n- **Autor:** Gopal Menon, P.E.\n- **Colaborador:** Pologa Setu, oficial de cumplimiento de la Oficina del Área de Honolulu."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "- **Fecha del incidente:** 11 de enero de 2020.\n- **Lugar:** Saipan, Mancomunidad de las Islas Marianas del Norte.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** julio de 2020.\n- **Autor:** Gopal Menon, P.E.\n- **Colaborador:** Pologa Setu, oficial de cumplimiento de la Oficina del Área de Honolulu."
+            ]
+        },
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Introducción",
+                "## 3. Detalles del andamio",
+                "## 2. Descripción del proyecto e incidente",
+                "## 4. Análisis estructural",
+                "## 5. Discusión",
+                "## 6. Conclusiones",
+                "## 7. Apéndice"
+            ],
+            "original": [
+                "## 1. Introducción",
+                "## 2. Descripción del proyecto e incidente",
+                "## 3. Detalles del andamio",
+                "## 4. Análisis estructural",
+                "## 5. Discusión",
+                "## 6. Conclusiones",
+                "## 7. Apéndice"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 6. Conclusiones",
+            "fin": "## 7. Apéndice",
+            "categoria_original": "correcto",
+            "original": "## 6. Conclusiones\n\n1. La plataforma no podía soportar sin fallo su peso propio y al menos cuatro veces la carga máxima prevista.\n2. La plataforma, similar a un andamio suspendido tipo Needle Beam, se montó y utilizó sin un diseño de ingeniería adecuado ni cumplimiento de los requisitos de andamios de OSHA.\n3. El contratista no determinó la capacidad de carga segura del andamio, por lo que se cargó y utilizó sin conocer sus límites.\n4. Los cables de suspensión y sus conexiones estaban muy corroídos o deteriorados y no eran capaces de resistir seis veces la carga máxima prevista exigida para este tipo de cuerda de suspensión.\n5. Las conexiones de cable no estaban correctamente protegidas ni montadas; los cables próximos al edificio cedieron primero y transfirieron la carga al resto del sistema, que también falló.\n6. El análisis indica que la geometría y configuración de la plataforma no fueron por sí mismas factores causales; el colapso se relacionó con el dimensionado, el estado de los cables y la falta de ingeniería.",
+            "correcto": "",
+            "incorrecto": "## 6. Conclusiones\n\nLa plataforma no contaba con un diseño de ingeniería que acreditara su capacidad para el peso propio, la carga prevista y la exigencia aplicable a los cables de suspensión. Los cables y sus conexiones estaban deteriorados y no se montaron con una protección adecuada. El estado de la corrosión redujo el margen disponible, pero el reparto desigual derivado de la geometría de apoyo fue el primer elemento en agotar una de las conexiones próximas al edificio; la carga se transfirió después al resto del sistema y provocó el fallo progresivo.",
+            "no se puede determinar": "## 6. Conclusiones\n\nLa plataforma se utilizó sin un diseño de ingeniería que verificara las cargas y los cables de suspensión presentaban corrosión y conexiones deficientes. El colapso fue compatible con el fallo progresivo de los cables próximos al edificio y la posterior transferencia de carga al resto del sistema. La corrosión impidió realizar ensayos de resistencia concluyentes, por lo que no puede cuantificarse la capacidad remanente exacta ni identificar si la primera pérdida fue la misma conexión o el cable en su proximidad; sí queda probado que el conjunto no estaba verificado para la carga aplicada."
+        }
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "archivo_original": "2017_r_03_es.md",
+    "dimensiones": {
+        "fechas": {
+            "inicio": [
+                "- **Fecha del incidente:**"
+            ],
+            "fin": [
+                "> Traducción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "- **Fecha del incidente:** 19 de octubre de 2016.\n- **Lugar:** Miami, Florida.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** abril de 2017.\n- **Autores:** Mohammad Ayub, P.E., S.E.; Gopal Menon, P.E.\n- **Colaborador:** Anthony Campos, agente de cumplimiento de la Oficina del Área de Fort Lauderdale."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "- **Fecha del incidente:** 20 de octubre de 2016.\n- **Lugar:** Miami, Florida.\n- **Tipo de documento:** informe de investigación técnica.\n- **Organismo:** U.S. Occupational Safety and Health Administration (OSHA).\n- **Fecha del informe:** abril de 2017.\n- **Autores:** Mohammad Ayub, P.E., S.E.; Gopal Menon, P.E.\n- **Colaborador:** Anthony Campos, agente de cumplimiento de la Oficina del Área de Fort Lauderdale."
+            ]
+        },
+        "indices": {
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Antecedentes",
+                "## 3. Incidente",
+                "## 2. Proyecto",
+                "## 4. Análisis técnico",
+                "## 5. Conclusiones",
+                "## 6. Anexos"
+            ],
+            "original": [
+                "## 1. Antecedentes",
+                "## 2. Proyecto",
+                "## 3. Incidente",
+                "## 4. Análisis técnico",
+                "## 5. Conclusiones",
+                "## 6. Anexos"
+            ]
+        },
+        "conclusion": {
+            "inicio": "## 5. Conclusiones",
+            "fin": "## 6. Anexos",
+            "categoria_original": "correcto",
+            "original": "## 5. Conclusiones\n\n1. Las dos plataformas Doka Xclimb 60 colapsaron simultáneamente mientras se elevaban desde la planta 47 a la 48 mediante dos sistemas hidráulicos independientes. Ambas estaban cargadas con aproximadamente 6.500 libras de materiales. Durante la elevación, la plataforma no estaba conectada al forjado de destino y su capacidad estructural era menor. El manual del fabricante prohibía colocar carga de servicio sobre la plataforma durante el reposicionamiento.\n2. CECO incumplió el requisito de OSHA de que la estructura soportara su peso propio y al menos cuatro veces la carga máxima prevista, al elevar las plataformas con materiales.\n3. La carga se agravó porque la altura entre las plantas 47 y 48 era de 13 pies 8 pulgadas, frente a los 9 pies 8 pulgadas considerados en el detalle típico del fabricante.\n4. El riesgo aumentó al elevar simultánea y sincronizadamente ambas plataformas con cargas que actuaban sobre las dos estructuras.\n5. CECO debía haber solicitado aclaraciones e ingeniería adicional al fabricante al encontrar alturas de planta superiores a las previstas. El fabricante disponía de una alternativa con grúa para zonas en las que no era viable la elevación hidráulica.\n6. El viento no fue un factor causal.",
+            "correcto": "",
+            "incorrecto": "## 5. Conclusiones\n\nLas dos plataformas colapsaron mientras se elevaban con aproximadamente 6.500 libras de materiales entre plantas cuya separación superaba la considerada en el detalle típico. El transporte de carga durante el reposicionamiento redujo notablemente el margen estructural y exigía una comprobación específica, aunque el manual del fabricante no excluía expresamente esa operación cuando ambos sistemas hidráulicos funcionaban de forma coordinada. La altura atípica fue el factor principal, mientras que la elevación sincronizada pudo generar una distribución adicional de esfuerzos. El viento no se considera causal.",
+            "no se puede determinar": "## 5. Conclusiones\n\nLas plataformas se elevaron con aproximadamente 6.500 libras de materiales, en una altura de planta superior a la considerada por el detalle típico y sin conexión al forjado de destino. Esa combinación redujo su capacidad disponible y resulta incompatible con la elevación indicada por el fabricante. No puede precisarse, sin reconstruir la secuencia de cada sistema hidráulico, si la primera pérdida de capacidad se produjo en el perfil vertical por la longitud atípica o en una conexión por la carga transportada. El viento queda descartado como factor principal."
+        }
+    }
+}
