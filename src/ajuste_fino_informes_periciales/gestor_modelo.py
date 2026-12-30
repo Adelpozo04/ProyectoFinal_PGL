@@ -8,6 +8,7 @@ from .utils.logger import logger
 import torch
 from huggingface_hub import snapshot_download
 from huggingface_hub.errors import HfHubHTTPError
+from peft import PeftModel
 from transformers import (
     AutoConfig,
     AutoModelForCausalLM,
@@ -234,3 +235,26 @@ class GestorModelo:
             dtype=dtype,
             max_tokens_prompt=max_tokens,
         )
+
+    def cargar_adaptador(self, modelo):
+        """Carga sobre el modelo base el adaptador LoRA indicado por ADAPTER_DIR."""
+
+        ruta_adaptador = self.configuracion.adapter_dir
+        configuracion_adaptador = ruta_adaptador / 'adapter_config.json'
+        if not configuracion_adaptador.is_file():
+            raise FileNotFoundError(
+                'No se encontró un adaptador LoRA en '
+                f'{ruta_adaptador}. Entrena primero o corrige ADAPTER_DIR.'
+            )
+
+        modelo_lora = PeftModel.from_pretrained(
+            modelo,
+            str(ruta_adaptador),
+            is_trainable=False,
+        ).eval()
+        logger.info(
+            'Adaptador LoRA cargado',
+            ruta=ruta_adaptador,
+            modelo_base=self.configuracion.model_name,
+        )
+        return modelo_lora

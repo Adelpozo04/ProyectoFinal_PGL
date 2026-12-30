@@ -113,6 +113,37 @@ class CargarInformesTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'exactamente las dimensiones'):
                 cargador.cargar(ruta_manifest)
 
+    def test_completa_dimensiones_faltantes_como_correctas_para_inferencia(self):
+        with tempfile.TemporaryDirectory() as temporal:
+            ruta_dataset = Path(temporal)
+            ruta_informe = ruta_dataset / 'sinteticos' / 'informe.md'
+            ruta_informe.parent.mkdir()
+            ruta_informe.write_text('Informe pericial.', encoding='utf-8')
+            ruta_manifest = ruta_dataset / 'validacion.json'
+            ruta_manifest.write_text(
+                json.dumps([{
+                    'path': 'sinteticos/informe.md',
+                    'evaluacion_dimensiones': {'fechas': 'incorrecto'},
+                    'tipo': 'sintetico',
+                }]),
+                encoding='utf-8',
+            )
+            cargador = CargadorInformes(
+                ruta_dataset,
+                [
+                    DimensionSpec('fechas', ('correcto', 'incorrecto')),
+                    DimensionSpec('indices', ('correcto', 'incorrecto')),
+                ],
+                completar_dimensiones_correctas=True,
+            )
+
+            casos = cargador.cargar(ruta_manifest)
+
+            self.assertEqual(casos[0]['salida'], {
+                'indices': 'correcto',
+                'fechas': 'incorrecto',
+            })
+
     def test_carga_evaluacion_sin_acceder_al_test(self):
         with tempfile.TemporaryDirectory() as temporal:
             ruta_dataset = Path(temporal)

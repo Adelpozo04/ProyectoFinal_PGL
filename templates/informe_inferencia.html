@@ -36,12 +36,16 @@
     .metric { margin: .3rem 0; }
     .dimensions { padding-left: 1.2rem; }
     .dimensions li { display: flex; justify-content: space-between; gap: 1rem; }
-    .matrices { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; }
-    table { width: 100%; border-collapse: collapse; }
+    .matrices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    .matrix-card { min-width: 0; overflow: hidden; }
+    table { width: 100%; border-collapse: collapse; table-layout: auto; }
     th, td { border: 1px solid #dce3ed; padding: .65rem; text-align: left; vertical-align: top; }
     th { background: #eef3fa; }
-    .matrix th, .matrix td { text-align: center; }
-    .table-wrap { margin-top: 1rem; overflow-x: auto; }
+    .matrix { min-width: 560px; }
+    .matrix th, .matrix td { text-align: center; white-space: normal; overflow-wrap: anywhere; }
+    .matrix-card { overflow-x: auto; }
+    .matrix-card h4 { position: sticky; left: 0; }
+    .table-wrap { margin-top: 1rem; overflow-x: auto; max-width: 100%; }
     .prediction { border-left: 4px solid; padding: .35rem .5rem; margin: .25rem 0; }
     .prediction span, .prediction small { display: block; overflow-wrap: anywhere; }
     .correcta { border-color: #198754; background: #edf9f3; }
@@ -52,11 +56,16 @@
     .case-expected { margin: .75rem 0; padding: .75rem; background: #eef3fa; border-radius: 8px; }
     .case-models { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .75rem; }
     .prediction pre { margin: .5rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .diagnostic { margin-top: 1rem; overflow-x: auto; }
+    .diagnostic table { margin-top: .5rem; }
+    .diagnostic-ok { color: #176b4d; font-weight: 700; }
+    .diagnostic-error { color: #a62121; font-weight: 700; }
     .summary-view[hidden] { display: none; }
     @media (max-width: 800px) {
       body { display: block; height: auto; }
       aside { width: auto; max-height: 35vh; }
       main { overflow: visible; }
+      .matrix { min-width: 520px; }
     }
   </style>
 </head>

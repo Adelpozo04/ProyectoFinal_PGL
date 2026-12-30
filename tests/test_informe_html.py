@@ -56,6 +56,10 @@ class InformeHtmlTest(unittest.TestCase):
             self.assertIn('Matrices de confusión', contenido)
             self.assertIn('data-target="case-0"', contenido)
             self.assertIn('Salida esperada', contenido)
+            self.assertIn('Diagnóstico por dimensión', contenido)
+            self.assertIn('Todas las dimensiones son correctas.', contenido)
+            self.assertIn('<th>conclusion</th>', contenido)
+            self.assertIn('Correcto</td>', contenido)
 
     def test_usa_una_plantilla_externa_y_rechaza_marcadores_incompletos(self):
         dimension = DimensionSpec(
@@ -91,6 +95,40 @@ class InformeHtmlTest(unittest.TestCase):
             plantilla.write_text('<h1>Incompleta</h1>{{CASOS}}', encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'marcadores requeridos'):
                 InformeHtml(modelos, [dimension], plantilla).generar(ruta_html)
+
+    def test_modo_individual_oculta_comparacion_y_salida_esperada(self):
+        dimension = DimensionSpec(
+            id='conclusion',
+            valores_permitidos=('correcto', 'incorrecto'),
+        )
+        modelos = [{
+            'nombre_completo': 'Modelo ajustado',
+            'abreviatura': 'LORA',
+            'resultados': [{
+                'id': 'informe.md',
+                'esperada': {'conclusion': 'correcto'},
+                'evaluacion': {'conclusion': 'correcto'},
+                'texto': '{"conclusion":"correcto"}',
+                'error': None,
+            }],
+        }]
+
+        with tempfile.TemporaryDirectory() as temporal:
+            ruta = Path(temporal) / 'informe.html'
+            InformeHtml(
+                modelos,
+                [dimension],
+                comparativo=False,
+            ).generar(ruta)
+            contenido = ruta.read_text(encoding='utf-8')
+
+            self.assertIn('Resultado del modelo', contenido)
+            self.assertNotIn('Salida esperada', contenido)
+            self.assertNotIn('<strong>LORA</strong>', contenido)
+            self.assertIn('Diagnóstico por dimensión', contenido)
+            self.assertIn('<th>conclusion</th>', contenido)
+            self.assertIn('<td>correcto</td>', contenido)
+            self.assertIn('Correcto</td>', contenido)
 
 
 if __name__ == '__main__':

@@ -13,6 +13,7 @@ class CargadorInformes:
         self,
         ruta_dataset: Path,
         dimension_specs: Iterable[DimensionSpec] | None = None,
+        completar_dimensiones_correctas: bool = False,
     ):
         """Inicializa las rutas y las especificaciones de dimensiones.
 
@@ -25,6 +26,7 @@ class CargadorInformes:
         self.ruta_entrenamiento = self.ruta_dataset / 'entrenamiento.json'
         self.ruta_validacion = self.ruta_dataset / 'validacion.json'
         self.ruta_test = self.ruta_dataset / 'test.json'
+        self.completar_dimensiones_correctas = completar_dimensiones_correctas
         if dimension_specs is None:
             dimension_specs = (
                 handler.spec for handler in DimensionFactory().CreateDimensions()
@@ -62,11 +64,35 @@ class CargadorInformes:
                     f'{ruta}, entrada {numero}: evaluacion_dimensiones inválida.'
                 )
             dimensiones_esperadas = set(self._especificaciones)
-            if set(evaluaciones) != dimensiones_esperadas:
+            dimensiones_registro = set(evaluaciones)
+            desconocidas = dimensiones_registro - dimensiones_esperadas
+            faltantes = dimensiones_esperadas - dimensiones_registro
+            if desconocidas or (
+                faltantes and not self.completar_dimensiones_correctas
+            ):
                 raise ValueError(
                     f'{ruta}, entrada {numero}: se esperaban exactamente las '
                     f'dimensiones {sorted(dimensiones_esperadas)}.'
                 )
+            if faltantes:
+                sin_categoria_correcta = [
+                    dimension_id
+                    for dimension_id in faltantes
+                    if 'correcto'
+                    not in self._especificaciones[dimension_id].valores_permitidos
+                ]
+                if sin_categoria_correcta:
+                    raise ValueError(
+                        f'{ruta}, entrada {numero}: no se pueden completar las '
+                        f'dimensiones {sorted(sin_categoria_correcta)} como correcto.'
+                    )
+                evaluaciones = {
+                    **{
+                        dimension_id: 'correcto'
+                        for dimension_id in faltantes
+                    },
+                    **evaluaciones,
+                }
             for dimension_id, valor in evaluaciones.items():
                 if valor not in self._especificaciones[
                     dimension_id

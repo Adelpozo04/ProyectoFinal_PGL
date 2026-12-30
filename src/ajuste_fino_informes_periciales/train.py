@@ -23,6 +23,7 @@ def preparar_datos(
     train_ratio: float = 0.7,
     validation_ratio: float = 0.15,
     test_ratio: float = 0.15,
+    completar_dimensiones_correctas: bool = False,
 ) -> tuple[list[dict], list[dict]]:
     """
     Carga entrenamiento y validación sin acceder al conjunto de test.
@@ -46,6 +47,7 @@ def preparar_datos(
     cargador = CargadorInformes(
         settings.dataset_dir,
         (dimension.spec for dimension in dimensiones),
+        completar_dimensiones_correctas=completar_dimensiones_correctas,
     )
     entrenamiento, validacion = cargador.cargar_entrenamiento_validacion()
 
@@ -97,6 +99,7 @@ def entrenar(
         configuracion.train_ratio,
         configuracion.validation_ratio,
         configuracion.test_ratio,
+        completar_dimensiones_correctas=not configuracion.train_lora,
     )
     if (
         max_archivos_validacion is not None
@@ -110,10 +113,11 @@ def entrenar(
 
     constructor = PromptManager(dimensiones)
 
-    cargado = GestorModelo(
+    gestor_modelo = GestorModelo(
         settings,
         offload_activations=configuracion.offload_activations,
-    ).cargar()
+    )
+    cargado = gestor_modelo.cargar()
 
     modelo_base = cargado.modelo
     tokenizador = cargado.tokenizador
@@ -158,6 +162,23 @@ def entrenar(
         })
 
     if not configuracion.train_lora:
+        if configuracion.evaluate_lora:
+            logger.info('Cargando adaptador LoRA guardado para inferencia')
+            modelo_lora = gestor_modelo.cargar_adaptador(modelo_base)
+            resultados_lora = evaluar(
+                modelo_lora,
+                tokenizador,
+                constructor,
+                cargado.dispositivo,
+                validacion,
+                prompt_engineering=False,
+                configuracion=configuracion,
+            )
+            comparaciones.append({
+                'nombre_completo': 'Modelo con adaptador LoRA',
+                'abreviatura': 'LORA',
+                'resultados': resultados_lora,
+            })
         _finalizar_evaluacion(configuracion, comparaciones, dimensiones)
         return
 
@@ -229,10 +250,30 @@ def _finalizar_evaluacion(
         mostrar_matrices=configuracion.show_confusion_matrices
     )
     if configuracion.generate_html_report:
+        es_entrenamiento = configuracion.train_lora
+        ruta_plantilla = (
+            settings.report_template_file
+            if es_entrenamiento
+            else settings.inference_report_template_file
+        )
+        nombre_informe = (
+            'informe-comparacion.html'
+            if es_entrenamiento
+            else 'informe-inferencia.html'
+        )
         ruta_json, ruta_html = InformeHtml(
             comparaciones,
             especificaciones,
-        ).generar(settings.report_output_dir / 'informe-inferencia.html')
+            ruta_plantilla=ruta_plantilla,
+            comparativo=es_entrenamiento,
+        ).generar(
+            settings.report_output_dir / nombre_informe,
+            settings.report_output_dir / (
+                'resultados-comparacion.json'
+                if es_entrenamiento
+                else 'resultados-inferencia.json'
+            ),
+        )
         logger.info('Resultados de inferencia guardados', ruta=ruta_json)
         logger.info('Informe HTML generado', ruta=ruta_html)
 
@@ -277,10 +318,19 @@ def create_parser() -> argparse.ArgumentParser:
         help='Archivo JSON o directorio que contiene config.json.',
     )
 
-    parser.add_argument(
+    grupo_inferencia = parser.add_mutually_exclusive_group()
+    grupo_inferencia.add_argument(
         '--solo-inferencia',
         action='store_true',
         help='Evalúa el modelo base sin entrenar ni evaluar un adaptador LoRA.',
+    )
+    grupo_inferencia.add_argument(
+        '--solo-inferencia-lora',
+        action='store_true',
+        help=(
+            'Evalúa el adaptador guardado en ADAPTER_DIR sobre MODEL_NAME, '
+            'sin entrenar.'
+        ),
     )
 
     parser.add_argument(
@@ -357,6 +407,14 @@ def main() -> None:
             'evaluate_base': True,
             'train_lora': False,
             'evaluate_lora': False,
+            'regenerate_synthetic_data': False,
+        })
+    elif argumentos.solo_inferencia_lora:
+        configuracion = configuracion.model_copy(update={
+            'evaluate_base': False,
+            'train_lora': False,
+            'evaluate_lora': True,
+            'regenerate_synthetic_data': False,
         })
 
     logger.info(

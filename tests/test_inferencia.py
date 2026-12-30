@@ -97,7 +97,7 @@ class InferenciaTest(unittest.TestCase):
                 train,
                 'preparar_datos',
                 return_value=(casos_entrenamiento, casos_validacion),
-            ),
+            ) as preparar,
             mock.patch.object(train, 'PromptManager'),
             mock.patch.object(train, 'GestorModelo') as gestor,
             mock.patch.object(train, 'PromptTokensStats'),
@@ -109,6 +109,14 @@ class InferenciaTest(unittest.TestCase):
             train.main()
 
         entrenador.assert_not_called()
+        preparar.assert_called_once_with(
+            False,
+            mock.ANY,
+            mock.ANY,
+            mock.ANY,
+            mock.ANY,
+            completar_dimensiones_correctas=True,
+        )
         evaluar.assert_called_once()
         self.assertTrue(evaluar.call_args.kwargs['prompt_engineering'])
         self.assertIs(evaluar.call_args.args[4], casos_validacion)
@@ -159,7 +167,7 @@ class InferenciaTest(unittest.TestCase):
                 train,
                 'preparar_datos',
                 return_value=([], validacion),
-            ),
+            ) as preparar,
             mock.patch.object(train, 'PromptManager'),
             mock.patch.object(train, 'GestorModelo') as gestor,
             mock.patch.object(train, 'PromptTokensStats'),
@@ -171,6 +179,61 @@ class InferenciaTest(unittest.TestCase):
 
         self.assertEqual(evaluar.call_args.args[4], validacion[:2])
         self.assertEqual(len(validacion), 3)
+
+    def test_solo_inferencia_lora_carga_adaptador_sin_entrenar(self):
+        config = self._configuracion_base()
+        cargado = SimpleNamespace(
+            modelo=object(),
+            tokenizador=object(),
+            modo_memoria='ram',
+            dispositivo='cpu',
+            max_tokens_prompt=1024,
+        )
+        modelo_lora = object()
+        validacion = [{'id': 'validacion'}]
+        with (
+            mock.patch.object(
+                sys,
+                'argv',
+                ['train-lora', '--solo-inferencia-lora'],
+            ),
+            mock.patch.object(
+                train,
+                'cargar_input_config_con_fallback',
+                return_value=config,
+            ),
+            mock.patch.object(
+                train,
+                'preparar_datos',
+                return_value=([], validacion),
+            ) as preparar,
+            mock.patch.object(train, 'PromptManager'),
+            mock.patch.object(train, 'GestorModelo') as gestor,
+            mock.patch.object(train, 'PromptTokensStats'),
+            mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
+            mock.patch.object(train, 'ComparadorResultados'),
+            mock.patch.object(train, 'EntrenadorLoRA') as entrenador,
+        ):
+            gestor.return_value.cargar.return_value = cargado
+            gestor.return_value.cargar_adaptador.return_value = modelo_lora
+            train.main()
+
+        entrenador.assert_not_called()
+        preparar.assert_called_once_with(
+            False,
+            mock.ANY,
+            mock.ANY,
+            mock.ANY,
+            mock.ANY,
+            completar_dimensiones_correctas=True,
+        )
+        gestor.return_value.cargar_adaptador.assert_called_once_with(cargado.modelo)
+        evaluar.assert_called_once()
+        self.assertIs(evaluar.call_args.args[0], modelo_lora)
+        self.assertFalse(evaluar.call_args.kwargs['prompt_engineering'])
+        self.assertFalse(evaluar.call_args.kwargs['configuracion'].evaluate_base)
+        self.assertFalse(evaluar.call_args.kwargs['configuracion'].train_lora)
+        self.assertTrue(evaluar.call_args.kwargs['configuracion'].evaluate_lora)
 
     def test_finalizar_evaluacion_genera_informe_cuando_esta_activado(self):
         config = self._configuracion_base(generate_html_report=True)
@@ -195,16 +258,29 @@ class InferenciaTest(unittest.TestCase):
             mock.patch.object(
                 train,
                 'settings',
-                SimpleNamespace(report_output_dir=mock.Mock(
-                    __truediv__=mock.Mock(return_value='salida.html'),
-                )),
+                SimpleNamespace(
+                    report_output_dir=mock.Mock(
+                        __truediv__=mock.Mock(return_value='salida.html'),
+                    ),
+                    report_template_file='comparativa.html',
+                    inference_report_template_file='individual.html',
+                ),
             ),
         ):
             informe.return_value.generar.return_value = ('salida.json', 'salida.html')
             train._finalizar_evaluacion(config, comparaciones, dimensiones)
 
         informe.assert_called_once()
-        informe.return_value.generar.assert_called_once_with('salida.html')
+        informe.assert_called_once_with(
+            comparaciones,
+            [dimensiones[0].spec],
+            ruta_plantilla='comparativa.html',
+            comparativo=True,
+        )
+        informe.return_value.generar.assert_called_once_with(
+            'salida.html',
+            'salida.html',
+        )
 
     def test_rechaza_limite_de_validacion_invalido(self):
         parser = train.create_parser()

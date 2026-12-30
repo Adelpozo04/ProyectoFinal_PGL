@@ -72,6 +72,10 @@ class Settings(BaseSettings):
         default=Path('templates/informe_inferencia.html'),
         validation_alias='REPORT_TEMPLATE_FILE',
     )
+    inference_report_template_file: Path = Field(
+        default=Path('templates/informe_inferencia_individual.html'),
+        validation_alias='INFERENCE_REPORT_TEMPLATE_FILE',
+    )
     report_output_dir: Path = Field(
         default=Path('output/informes'),
         validation_alias='REPORT_OUTPUT_DIR',
@@ -123,6 +127,7 @@ class Settings(BaseSettings):
             'prompts_dir',
             'adapter_dir',
             'report_template_file',
+            'inference_report_template_file',
             'report_output_dir',
             'default_config_file',
         ):

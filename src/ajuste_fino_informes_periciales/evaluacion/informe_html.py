@@ -19,11 +19,13 @@ class InformeHtml:
         modelos: list[dict],
         dimension_specs: Iterable[DimensionSpec],
         ruta_plantilla: Path | None = None,
+        comparativo: bool | None = None,
     ) -> None:
         self.modelos = modelos
         self.metricas = Metricas(dimension_specs)
         self.dimension_specs = self.metricas.dimension_specs
         self.ruta_plantilla = ruta_plantilla or settings.report_template_file
+        self.comparativo = True if comparativo is None else comparativo
 
     def generar(
         self,
@@ -101,6 +103,40 @@ class InformeHtml:
             return json.dumps(valor, ensure_ascii=False)
         return str(valor)
 
+    def _renderizar_diagnostico(self, resultado: dict) -> str:
+        filas = []
+        errores = []
+        for spec in self.dimension_specs:
+            esperado = self.metricas.valor_esperado(resultado, spec.id)
+            predicho = self.metricas.obtener_prediccion(resultado, spec.id)
+            acierto = self.metricas.acierta(resultado, spec.id)
+            if not acierto:
+                errores.append(spec.id)
+            filas.append(
+                '<tr>'
+                f'<th>{escape(spec.id)}</th>'
+                f'<td>{escape(self._texto(esperado))}</td>'
+                f'<td>{escape(self._texto(predicho))}</td>'
+                f'<td class="{"diagnostic-ok" if acierto else "diagnostic-error"}">'
+                f'{"Correcto" if acierto else "Error"}</td>'
+                '</tr>'
+            )
+        return (
+            '<div class="diagnostic">'
+            '<strong>Diagnóstico por dimensión</strong>'
+            '<p class="diagnostic-summary">'
+            + (
+                f'Dimensiones con error: {escape(", ".join(errores))}'
+                if errores
+                else 'Todas las dimensiones son correctas.'
+            )
+            + '</p>'
+            '<table><thead><tr><th>Dimensión</th><th>Esperado</th>'
+            '<th>Predicho</th><th>Resultado</th></tr></thead>'
+            f'<tbody>{"".join(filas)}</tbody></table>'
+            '</div>'
+        )
+
     def _renderizar_filas(self, modelos: list[dict]) -> str:
         casos = []
         referencia = modelos[0]['resultados'] if modelos else []
@@ -111,24 +147,35 @@ class InformeHtml:
                 correcta = self.metricas.acierta_todas(resultado)
                 valida = self.metricas.salida_valida(resultado)
                 estado = 'correcta' if correcta else 'incorrecta'
+                nombre = (
+                    f'<strong>{escape(modelo["abreviatura"])}</strong>'
+                    if self.comparativo
+                    else '<strong>Resultado del modelo</strong>'
+                )
                 celdas_modelos.append(
                     '<div class="prediction '
                     f'{estado}">'
-                    f'<strong>{escape(modelo["abreviatura"])}</strong>'
+                    f'{nombre}'
                     f'<pre>{escape(self._texto(resultado.get("evaluacion")))}</pre>'
                     f'<small>Salida cruda: {escape(self._texto(resultado.get("texto")))}</small>'
                     f'<small>JSON válido: {"sí" if valida else "no"}</small>'
                     f'<small>Error: {escape(self._texto(resultado.get("error")))}</small>'
+                    f'{self._renderizar_diagnostico(resultado)}'
                     '</div>'
                 )
-            casos.append(
-                f'<article id="case-{indice}" class="case-card" hidden>'
-                f'<h2 class="case-title">Caso {indice + 1}</h2>'
-                f'<p class="meta">{escape(self._texto(caso.get("id")))}</p>'
+            salida_esperada = (
                 '<div class="case-expected">'
                 '<strong>Salida esperada</strong>'
                 f'<pre>{escape(self._texto(caso.get("esperada")))}</pre>'
                 '</div>'
+                if self.comparativo
+                else ''
+            )
+            casos.append(
+                f'<article id="case-{indice}" class="case-card" hidden>'
+                f'<h2 class="case-title">Caso {indice + 1}</h2>'
+                f'<p class="meta">{escape(self._texto(caso.get("id")))}</p>'
+                f'{salida_esperada}'
                 '<div class="case-models">'
                 f'{"".join(celdas_modelos)}'
                 '</div>'
@@ -149,10 +196,20 @@ class InformeHtml:
                 f'<button class="menu-item" data-target="case-{indice}">'
                 f'Caso {indice + 1}'
                 f'<small>{escape(self._texto(caso.get("id")))}</small>'
-                f'<small>{escape(estados)}</small>'
+                f'<small>{escape(estados) if self.comparativo else self._estado_individual(modelos, indice)}</small>'
                 '</button>'
             )
         return ''.join(elementos)
+
+    def _estado_individual(self, modelos: list[dict], indice: int) -> str:
+        resultado = modelos[0]['resultados'][indice]
+        if self.metricas.acierta_todas(resultado):
+            return 'Todas las dimensiones correctas'
+        errores = sum(
+            not self.metricas.acierta(resultado, spec.id)
+            for spec in self.dimension_specs
+        )
+        return f'{errores} dimensión{"es" if errores != 1 else ""} con error'
 
     def _renderizar_resumenes(self, modelos: list[dict]) -> str:
         tarjetas = []
@@ -203,7 +260,7 @@ class InformeHtml:
                 secciones.append(
                     '<article class="matrix-card">'
                     f'<h4>{escape(modelo["abreviatura"])} · {escape(spec.id)}</h4>'
-                    '<table class="matrix">'
+                    '<table class="matrix" aria-label="Matriz de confusión">'
                     f'<thead><tr><th>Esperada \\ Predicha</th>{encabezados}</tr></thead>'
                     f'<tbody>{cuerpo}</tbody>'
                     '</table>'
