@@ -81,13 +81,14 @@ class InformeHtml:
             'dimensiones': {},
         }
         for spec in self.dimension_specs:
+            evaluables = self.metricas.filas_evaluables(resultados, spec.id)
             aciertos = sum(
-                self.metricas.acierta(fila, spec.id) for fila in resultados
+                self.metricas.acierta(fila, spec.id) for fila in evaluables
             )
             resumen['dimensiones'][spec.id] = {
                 'aciertos': aciertos,
-                'total': total,
-                'porcentaje': self._porcentaje(aciertos, total),
+                'total': len(evaluables),
+                'porcentaje': self._porcentaje(aciertos, len(evaluables)),
             }
         return resumen
 
@@ -106,15 +107,15 @@ class InformeHtml:
     def _renderizar_diagnostico(self, resultado: dict) -> str:
         filas = []
         errores = []
-        for spec in self.dimension_specs:
-            esperado = self.metricas.valor_esperado(resultado, spec.id)
-            predicho = self.metricas.obtener_prediccion(resultado, spec.id)
-            acierto = self.metricas.acierta(resultado, spec.id)
+        for dimension_id in self.metricas.dimensiones_fila(resultado):
+            esperado = self.metricas.valor_esperado(resultado, dimension_id)
+            predicho = self.metricas.obtener_prediccion(resultado, dimension_id)
+            acierto = self.metricas.acierta(resultado, dimension_id)
             if not acierto:
-                errores.append(spec.id)
+                errores.append(dimension_id)
             filas.append(
                 '<tr>'
-                f'<th>{escape(spec.id)}</th>'
+                f'<th>{escape(dimension_id)}</th>'
                 f'<td>{escape(self._texto(esperado))}</td>'
                 f'<td>{escape(self._texto(predicho))}</td>'
                 f'<td class="{"diagnostic-ok" if acierto else "diagnostic-error"}">'
@@ -206,8 +207,8 @@ class InformeHtml:
         if self.metricas.acierta_todas(resultado):
             return 'Todas las dimensiones correctas'
         errores = sum(
-            not self.metricas.acierta(resultado, spec.id)
-            for spec in self.dimension_specs
+            not self.metricas.acierta(resultado, dimension_id)
+            for dimension_id in self.metricas.dimensiones_fila(resultado)
         )
         return f'{errores} dimensión{"es" if errores != 1 else ""} con error'
 
@@ -219,8 +220,13 @@ class InformeHtml:
             dimensiones = ''.join(
                 '<li>'
                 f'<span>{escape(dimension_id)}</span>'
-                f'<strong>{datos["aciertos"]}/{datos["total"]} '
-                f'({datos["porcentaje"]:.1f}%)</strong>'
+                + (
+                    f'<strong>{datos["aciertos"]}/{datos["total"]} '
+                    f'({datos["porcentaje"]:.1f}%)</strong>'
+                    if datos['total']
+                    else '<strong>sin casos</strong>'
+                )
+                +
                 '</li>'
                 for dimension_id, datos in resumen['dimensiones'].items()
             )
@@ -244,6 +250,8 @@ class InformeHtml:
         for spec in self.dimension_specs:
             etiquetas = self.metricas.etiquetas_matriz(spec.id)
             for modelo in modelos:
+                if not self.metricas.filas_evaluables(modelo['resultados'], spec.id):
+                    continue
                 matriz = self.metricas.matriz_confusion(
                     modelo['resultados'], spec.id
                 )

@@ -72,7 +72,7 @@ class ComparadorResultados:
 
     def _validar_esperada(self, fila: dict, abreviatura: str) -> None:
         try:
-            for dimension_id in self.metricas.ids_dimensiones:
+            for dimension_id in self.metricas.dimensiones_fila(fila):
                 self.metricas.valor_esperado(fila, dimension_id)
         except ValueError as error:
             raise ValueError(
@@ -84,6 +84,7 @@ class ComparadorResultados:
         return tuple(
             (dimension_id, esperada[dimension_id])
             for dimension_id in self.metricas.ids_dimensiones
+            if dimension_id in esperada
         )
 
     def resumir(self, modelo: dict) -> None:
@@ -101,19 +102,24 @@ class ComparadorResultados:
         varias_dimensiones = len(self.metricas.ids_dimensiones) > 1
         for dimension_id in self.metricas.ids_dimensiones:
             especificacion = self.metricas.especificacion(dimension_id)
+            evaluables = self.metricas.filas_evaluables(resultados, dimension_id)
+            total_dimension = len(evaluables)
+            if not evaluables:
+                logger.info(f'  {dimension_id}: sin casos')
+                continue
             aciertos_dimension = sum(
-                self.metricas.acierta(fila, dimension_id) for fila in resultados
+                self.metricas.acierta(fila, dimension_id) for fila in evaluables
             )
             sangria = '  '
             if varias_dimensiones:
                 logger.info(
-                    f'  {dimension_id}: aciertos {aciertos_dimension}/{total}'
+                    f'  {dimension_id}: aciertos {aciertos_dimension}/{total_dimension}'
                 )
                 sangria = '    '
             for valor in sorted(especificacion.valores_permitidos):
                 esperadas = [
                     fila
-                    for fila in resultados
+                    for fila in evaluables
                     if self.metricas.valor_esperado(fila, dimension_id) == valor
                 ]
                 aciertos = sum(
@@ -121,11 +127,11 @@ class ComparadorResultados:
                 )
                 predicciones = sum(
                     self.metricas.obtener_prediccion(fila, dimension_id) == valor
-                    for fila in resultados
+                    for fila in evaluables
                 )
                 logger.info(
                     f'{sangria}{valor}: aciertos {aciertos}/{len(esperadas)}; '
-                    f'predicciones {predicciones}/{total}'
+                    f'predicciones {predicciones}/{total_dimension}'
                 )
 
     def _mostrar_matrices_confusion(self) -> None:
@@ -134,7 +140,7 @@ class ComparadorResultados:
     def _formatear_prediccion(self, fila: dict) -> str:
         predicciones = {
             dimension_id: self.metricas.obtener_prediccion(fila, dimension_id)
-            for dimension_id in self.metricas.ids_dimensiones
+            for dimension_id in self.metricas.dimensiones_fila(fila)
         }
         if len(predicciones) == 1:
             return next(iter(predicciones.values()))

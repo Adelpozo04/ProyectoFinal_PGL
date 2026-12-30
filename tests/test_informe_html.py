@@ -61,6 +61,34 @@ class InformeHtmlTest(unittest.TestCase):
             self.assertIn('<th>conclusion</th>', contenido)
             self.assertIn('Correcto</td>', contenido)
 
+    def test_informe_omite_dimensiones_sin_etiqueta(self):
+        dimensiones = [
+            DimensionSpec(i, ('correcto', 'incorrecto'))
+            for i in ('conclusion', 'antecedentes')
+        ]
+        modelos = [{
+            'nombre_completo': 'Modelo',
+            'abreviatura': 'M',
+            'resultados': [{
+                'id': 'informe.md',
+                'esperada': {'conclusion': 'correcto'},
+                'evaluacion': {'conclusion': 'correcto'},
+                'texto': '{"conclusion":"correcto"}',
+                'error': None,
+            }],
+        }]
+
+        with tempfile.TemporaryDirectory() as temporal:
+            ruta = Path(temporal) / 'informe.html'
+            InformeHtml(modelos, dimensiones).generar(ruta)
+            contenido = ruta.read_text(encoding='utf-8')
+
+        self.assertIn(
+            '<span>antecedentes</span><strong>sin casos</strong></li>', contenido
+        )
+        self.assertNotIn('<th>antecedentes</th>', contenido)
+        self.assertNotIn('M · antecedentes', contenido)
+
     def test_usa_una_plantilla_externa_y_rechaza_marcadores_incompletos(self):
         dimension = DimensionSpec(
             id='conclusion',

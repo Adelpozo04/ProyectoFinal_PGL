@@ -17,6 +17,10 @@ class MatricesConfusion:
 
 
         for dimension_id in self.metricas.ids_dimensiones:
+            if not self.metricas.filas_evaluables(
+                modelos[0]['resultados'], dimension_id
+            ):
+                continue
             etiquetas = self.metricas.etiquetas_matriz(dimension_id)
             columnas = min(2, len(modelos))
             filas = (len(modelos) + columnas - 1) // columnas

@@ -19,7 +19,15 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from ..config.combinations_config import CombinationsConfig, MixingConfig
 from ..core import DimensionHandler
+from ..utils.logger import logger
+from .conflictos_configuracion_error import ConflictosConfiguracionError
+from .selector_combinaciones import (
+    Combinacion,
+    OpcionVarianteDimension,
+    seleccionar_combinaciones,
+)
 
 SPLITS = ('entrenamiento', 'validacion', 'test')
 RUTA_INFORMES_ORIGINALES = Path('datos') / 'informes' / 'originales'
@@ -32,7 +40,8 @@ class ConfiguracionGeneracion:
 
     ``dimensiones`` contiene únicamente bloques que tienen handler y generador
     utilizables. ``contenido_original`` se lee una sola vez para que todas las
-    combinaciones partan exactamente del mismo documento.
+    combinaciones partan exactamente del mismo documento. ``mezclas`` restringe la
+    política global solo para este informe.
     """
 
     ruta_configuracion: Path
@@ -40,18 +49,8 @@ class ConfiguracionGeneracion:
     archivo_original: str
     dimensiones: dict[str, dict[str, Any]]
     contenido_original: str
+    mezclas: MixingConfig = MixingConfig()
 
-
-@dataclass(frozen=True)
-class OpcionVarianteDimension:
-    """Representa una opción concreta de generación de una dimensión.
-
-    Una categoría puede tener varias opciones identificadas. El identificador
-    permite distinguirlas y conservar su trazabilidad.
-    """
-
-    categoria: str
-    identificador: str | None = None
 
 @dataclass(frozen=True)
 class PlanVariante:
@@ -103,15 +102,16 @@ class GeneradorManager:
     """Coordina la generación completa de variantes multidimensionales.
 
     El manager recibe todos los handlers disponibles y mantiene un índice por
-    ``DimensionSpec.id``. Esa lista define qué dimensiones puede procesar y en qué
-    orden se aplican sus generadores durante una combinación.
+    ``DimensionSpec.id``. La prioridad declarada por cada ``DimensionSpec`` define
+    en qué orden se aplican sus generadores durante una combinación; el identificador
+    resuelve empates de forma determinista.
 
     Responsabilidades del manager:
 
     - validar el contenedor común de los JSON de configuración;
     - seleccionar el validador y el generador correspondiente a cada dimensión;
     - dividir los informes originales entre entrenamiento, validación y test;
-    - generar por ahora el producto cartesiano de categorías;
+    - elegir las combinaciones de categorías según ``CombinationsConfig``;
     - asignar un UID determinista a cada combinación;
     - escribir los Markdown y los tres manifiestos.
 
@@ -120,10 +120,20 @@ class GeneradorManager:
     entre distintos splits.
     """
 
-    def __init__(self, dimension_handlers: list[DimensionHandler]) -> None:
-        """Indexa los handlers y rechaza identificadores de dimensión duplicados."""
+    def __init__(
+        self,
+        dimension_handlers: list[DimensionHandler],
+        combinaciones: CombinationsConfig | None = None,
+    ) -> None:
+        """Indexa los handlers y valida la política de combinaciones.
 
-        self.dimension_handlers = list(dimension_handlers)
+        Sin ``combinaciones`` se genera el producto cartesiano completo.
+        """
+
+        self.dimension_handlers = sorted(
+            dimension_handlers,
+            key=lambda handler: (handler.spec.prioridad, handler.spec.id),
+        )
         self._handlers_por_id: dict[str, DimensionHandler] = {}
         for handler in self.dimension_handlers:
             if handler.spec.id in self._handlers_por_id:
@@ -131,6 +141,19 @@ class GeneradorManager:
                     f'Handler de dimensión duplicado: {handler.spec.id!r}.'
                 )
             self._handlers_por_id[handler.spec.id] = handler
+
+        self.combinaciones = combinaciones or CombinationsConfig()
+        desconocidas = {
+            dimension_id
+            for grupo in self.combinaciones.groups
+            for dimension_id in grupo
+        } - set(self._handlers_por_id)
+        if desconocidas:
+            raise ValueError(
+                'Los grupos de combinaciones usan dimensiones no registradas: '
+                f'{sorted(desconocidas)}. Disponibles: '
+                f'{sorted(self._handlers_por_id)}.'
+            )
 
     @staticmethod
     def _validar_configuracion_global(
@@ -310,9 +333,40 @@ class GeneradorManager:
                     archivo_original=nombre,
                     dimensiones=dimensiones,
                     contenido_original=ruta_original.read_text(encoding='utf-8-sig'),
+                    mezclas=self._validar_mezclas(
+                        datos,
+                        dimensiones,
+                        ruta_configuracion,
+                    ),
                 )
             )
         return configuraciones
+
+    @staticmethod
+    def _validar_mezclas(
+        datos: dict[str, Any],
+        dimensiones: dict[str, dict[str, Any]],
+        ruta_configuracion: Path,
+    ) -> MixingConfig:
+        """Valida el bloque ``combinations`` opcional de un informe.
+
+        Sus grupos solo pueden nombrar dimensiones configuradas en el propio informe.
+        Las configuradas que no se van a generar se retiran de los grupos.
+        """
+
+        try:
+            mezclas = MixingConfig.model_validate(datos.get('combinations', {}))
+        except ValueError as error:
+            raise ValueError(f'{ruta_configuracion}, combinations: {error}') from error
+        desconocidas = {
+            dimension_id for grupo in mezclas.groups for dimension_id in grupo
+        } - set(datos['dimensiones'])
+        if desconocidas:
+            raise ValueError(
+                f'{ruta_configuracion}, combinations: groups usa dimensiones que el '
+                f'informe no configura: {sorted(desconocidas)}.'
+            )
+        return mezclas.sin_dimensiones(set(datos['dimensiones']) - set(dimensiones))
 
     @staticmethod
     def _cantidades_por_split(
@@ -490,38 +544,18 @@ class GeneradorManager:
         ]
 
 
-    def _planificar_variantes(
+    def _combinaciones_permitidas(
         self,
         configuracion: ConfiguracionGeneracion,
-        split: str,
-    ) -> list[PlanVariante]:
-        """Crea en memoria todas las variantes de un informe original.
-
-        Calcula el producto cartesiano de las opciones concretas de generación
-        de cada dimensión. Conserva los identificadores de las variantes que
-        ofrecen múltiples alternativas dentro de una misma categoría.
-        """
+    ) -> list[Combinacion]:
+        """Enumera las combinaciones que admiten la política global y la del informe."""
 
         handlers = [
             handler
             for handler in self.dimension_handlers
             if handler.spec.id in configuracion.dimensiones
         ]
-
-        if not handlers:
-            uid = self._uid(configuracion.archivo_original, {})
-            return [
-                PlanVariante(
-                    split=split,
-                    archivo_original=configuracion.archivo_original,
-                    nombre=f'{Path(configuracion.archivo_original).stem}__{uid}.md',
-                    contenido=configuracion.contenido_original,
-                    tipo='original',
-                    evaluacion_dimensiones={},
-                    identificadores_variantes={},
-                )
-            ]
-
+        dimension_ids = tuple(handler.spec.id for handler in handlers)
         opciones_por_dimension = [
             self._obtener_opciones_dimension(
                 handler,
@@ -530,10 +564,196 @@ class GeneradorManager:
             for handler in handlers
         ]
 
-        combinaciones = itertools.product(*opciones_por_dimension)
+        permitidas = []
+        for opciones in itertools.product(*opciones_por_dimension):
+            alteradas = tuple(
+                dimension_id
+                for dimension_id, opcion in zip(dimension_ids, opciones)
+                if opcion.identificador is not None
+                or opcion.categoria
+                != configuracion.dimensiones[dimension_id]['categoria_original']
+            )
+            if self.combinaciones.permite(
+                alteradas
+            ) and configuracion.mezclas.permite(alteradas):
+                permitidas.append(
+                    Combinacion(
+                        configuracion.archivo_original,
+                        dimension_ids,
+                        opciones,
+                        alteradas,
+                    )
+                )
+        return permitidas
+
+    def _comprobar_conflictos(
+        self,
+        configuraciones: list[ConfiguracionGeneracion],
+    ) -> None:
+        """Prueba cada cambio y cada pareja permitida, y lanza todos los problemas.
+
+        Se comprueban aunque el máximo por split fuera a descartarlos, de modo que el
+        resultado no dependa de la selección. Una pareja también es incompatible si
+        aplicar los dos cambios da el mismo texto que aplicar solo uno.
+        """
+
+        problemas = [
+            problema
+            for configuracion in configuraciones
+            for problema in self._problemas_informe(configuracion)
+        ]
+        if problemas:
+            raise ConflictosConfiguracionError(problemas)
+
+    def _problemas_informe(
+        self,
+        configuracion: ConfiguracionGeneracion,
+    ) -> list[str]:
+        """Devuelve un problema por cada cambio o pareja que no se puede aplicar."""
+
+        nombre = configuracion.ruta_configuracion.name
+        original = configuracion.contenido_original
+        individuales: dict[tuple[str, OpcionVarianteDimension], str] = {}
+        problemas: dict[tuple[str, ...], str] = {}
+
+        combinaciones = sorted(
+            (
+                combinacion
+                for combinacion in self._combinaciones_permitidas(configuracion)
+                if len(combinacion.alteradas) <= 2
+            ),
+            key=lambda combinacion: len(combinacion.alteradas),
+        )
+        for combinacion in combinaciones:
+            alteradas = combinacion.alteradas
+            if () in problemas:
+                break
+            if alteradas in problemas or any(
+                (dimension_id,) in problemas for dimension_id in alteradas
+            ):
+                continue
+
+            cambios = [
+                cambio
+                for cambio in zip(combinacion.dimension_ids, combinacion.opciones)
+                if cambio[0] in alteradas
+            ]
+            try:
+                contenido = self._planificar_variantes(
+                    configuracion, '', [combinacion]
+                )[0].contenido
+            except ValueError as error:
+                motivo = str(error).removeprefix(
+                    f'{configuracion.ruta_configuracion}, '
+                )
+            else:
+                if len(cambios) == 1:
+                    individuales[cambios[0]] = contenido
+                    continue
+                perdidos = [
+                    dimension_id
+                    for (dimension_id, opcion), otro in zip(cambios, reversed(cambios))
+                    if contenido == individuales[otro]
+                    and individuales[dimension_id, opcion] != original
+                ]
+                if not perdidos:
+                    continue
+                motivo = f'el cambio de {perdidos[0]!r} se pierde'
+
+            if len(alteradas) == 2:
+                descripcion = (
+                    f'{alteradas[0]!r} y {alteradas[1]!r} no se pueden cambiar juntas'
+                )
+            elif alteradas:
+                descripcion = f'no se puede aplicar un cambio de {alteradas[0]!r}'
+            else:
+                descripcion = 'la configuración no coincide con el informe original'
+            problemas[alteradas] = f'{nombre}: {descripcion} ({motivo})'
+
+        return list(problemas.values())
+
+    def _seleccionar_por_split(
+        self,
+        configuraciones: list[ConfiguracionGeneracion],
+        asignaciones: dict[Path, str],
+    ) -> dict[str, list[Combinacion]]:
+        """Elige las combinaciones de cada informe respetando el máximo por split."""
+
+        permitidas: dict[str, list[Combinacion]] = {split: [] for split in SPLITS}
+        for configuracion in configuraciones:
+            permitidas[asignaciones[configuracion.ruta_configuracion]].extend(
+                self._combinaciones_permitidas(configuracion)
+            )
+
+        por_informe: dict[str, list[Combinacion]] = {
+            configuracion.archivo_original: [] for configuracion in configuraciones
+        }
+        for split, candidatas in permitidas.items():
+            try:
+                elegidas = seleccionar_combinaciones(
+                    candidatas,
+                    self.combinaciones.limite(split),
+                    self.combinaciones.min_per_change,
+                    self.combinaciones.seed,
+                )
+            except ValueError as error:
+                raise ValueError(f'Split {split!r}: {error}') from error
+            for combinacion in elegidas:
+                por_informe[combinacion.archivo_original].append(combinacion)
+            logger.info(
+                'Combinaciones seleccionadas',
+                split=split,
+                permitidas=len(candidatas),
+                seleccionadas=len(elegidas),
+            )
+
+        self._avisar_ausentes_en_entrenamiento(permitidas)
+        return por_informe
+
+    @staticmethod
+    def _avisar_ausentes_en_entrenamiento(
+        permitidas: dict[str, list[Combinacion]],
+    ) -> None:
+        """Avisa de categorías que solo existen en informes de otros splits."""
+
+        categorias = {
+            split: {
+                categoria
+                for combinacion in combinaciones
+                for categoria in combinacion.categorias
+            }
+            for split, combinaciones in permitidas.items()
+        }
+        ausentes = set().union(*categorias.values()) - categorias['entrenamiento']
+        if categorias['entrenamiento'] and ausentes:
+            logger.warning(
+                'Hay categorías que no aparecen en ningún informe de entrenamiento',
+                ausentes=[' / '.join(categoria) for categoria in sorted(ausentes)],
+            )
+
+    def _planificar_variantes(
+        self,
+        configuracion: ConfiguracionGeneracion,
+        split: str,
+        combinaciones: list[Combinacion] | None = None,
+    ) -> list[PlanVariante]:
+        """Crea en memoria las variantes de un informe original.
+
+        Genera las combinaciones indicadas o, si se omiten, todas las permitidas.
+        Conserva los identificadores de las variantes que ofrecen múltiples
+        alternativas dentro de una misma categoría.
+        """
+
+        if combinaciones is None:
+            combinaciones = self._combinaciones_permitidas(configuracion)
         planes = []
 
-        for opciones in combinaciones:
+        for combinacion in combinaciones:
+            opciones = combinacion.opciones
+            handlers = [
+                self._handlers_por_id[dimension_id]
+                for dimension_id in combinacion.dimension_ids
+            ]
             contenido = configuracion.contenido_original
 
             evaluacion_dimensiones = {
@@ -816,6 +1036,37 @@ class GeneradorManager:
             )
         return manifiestos
 
+    def comprobar_configuraciones(
+        self,
+        ruta_configuraciones: Path,
+        ruta_originales: Path,
+        ignorar_dimensiones_sin_handler: bool = False,
+    ) -> None:
+        """Muestra qué cubre y mezcla cada informe y lanza sus conflictos.
+
+        No escribe ningún archivo.
+        """
+
+        configuraciones = self._cargar_configuraciones(
+            ruta_configuraciones.resolve(),
+            ruta_originales.resolve(),
+            ignorar_dimensiones_sin_handler,
+        )
+        for configuracion in configuraciones:
+            permitidas = self._combinaciones_permitidas(configuracion)
+            logger.info(
+                'Informe',
+                informe=configuracion.archivo_original,
+                dimensiones=list(configuracion.dimensiones),
+                mezclas=sorted({
+                    ' + '.join(combinacion.alteradas)
+                    for combinacion in permitidas
+                    if len(combinacion.alteradas) == 2
+                }),
+                variantes=len(permitidas),
+            )
+        self._comprobar_conflictos(configuraciones)
+
     def generar_variaciones_sinteticas(
         self,
         ruta_configuraciones: Path,
@@ -839,7 +1090,7 @@ class GeneradorManager:
                 configuradas que no pueden gestionarse. Si es falso, lanza un error.
 
         La función carga y valida todos los originales, calcula el reparto, planifica
-        todas las combinaciones y únicamente entonces escribe. Devuelve los mismos
+        las combinaciones elegidas y únicamente entonces escribe. Devuelve los mismos
         contenidos que quedaron serializados en los tres manifiestos.
         """
 
@@ -859,12 +1110,16 @@ class GeneradorManager:
         )
         asignaciones = self._split_por_configuracion(configuraciones, cantidades)
 
+        self._comprobar_conflictos(configuraciones)
+        combinaciones = self._seleccionar_por_split(configuraciones, asignaciones)
+
         planes = []
         for configuracion in configuraciones:
             planes.extend(
                 self._planificar_variantes(
                     configuracion,
                     asignaciones[configuracion.ruta_configuracion],
+                    combinaciones[configuracion.archivo_original],
                 )
             )
 

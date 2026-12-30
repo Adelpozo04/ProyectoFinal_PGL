@@ -6,6 +6,8 @@ from typing import Any
 
 from pydantic import BaseModel, Field, ValidationError, model_validator
 
+from .combinations_config import CombinationsConfig
+
 
 class InputConfig(BaseModel):
     """Configuración completa de entrenamiento y evaluación LoRA."""
@@ -28,9 +30,11 @@ class InputConfig(BaseModel):
     regenerate_synthetic_data: bool
     show_confusion_matrices: bool
     generate_html_report: bool = False
+    fail_on_token_limit: bool = False
     train_ratio: float = Field(default=0.7, ge=0, le=1)
     validation_ratio: float = Field(default=0.15, ge=0, le=1)
     test_ratio: float = Field(default=0.15, ge=0, le=1)
+    combinations: CombinationsConfig = Field(default_factory=CombinationsConfig)
 
     @model_validator(mode='after')
     def validar_ratios(self) -> 'InputConfig':

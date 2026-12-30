@@ -10,10 +10,23 @@
     "evaluate_base": true,
     "train_lora": true,
     "evaluate_lora": true,
-    "regenerate_synthetic_data": false,
+    "regenerate_synthetic_data": true,
     "show_confusion_matrices": false,
     "generate_html_report": true,
-    "train_ratio": 0.7,
-    "validation_ratio": 0.15,
-    "test_ratio": 0.15
+    "fail_on_token_limit": false,
+    "train_ratio": 0.8,
+    "validation_ratio": 0.2,
+    "test_ratio": 0.0,
+    "combinations": {
+        "mixing": "groups",
+        "groups": [
+            ["conclusion", "fechas", "registro_linguistico", "indices"],
+            ["antecedentes", "fechas", "registro_linguistico", "indices"]
+        ],
+        "max_train": null,
+        "max_validation": null,
+        "max_test": null,
+        "min_per_change": 1,
+        "seed": 1
+    }
 }

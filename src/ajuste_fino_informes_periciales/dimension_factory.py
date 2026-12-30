@@ -133,6 +133,7 @@ class DimensionFactory:
         spec = DimensionSpec(
             id=CONCLUSION_DIMENSION_ID,
             valores_permitidos=CONCLUSION_VALUES,
+            prioridad=10,
         )
         return DimensionHandler(
             spec=spec,
@@ -151,6 +152,7 @@ class DimensionFactory:
         spec = DimensionSpec(
             id=INDICES_DIMENSION_ID,
             valores_permitidos=INDICES_VALUES,
+            prioridad=50,
         )
         return DimensionHandler(
             spec=spec,
@@ -169,6 +171,7 @@ class DimensionFactory:
         spec = DimensionSpec(
             id=FECHA_DIMENSION_ID,
             valores_permitidos=FECHAS_VALUES,
+            prioridad=20,
         )
         return DimensionHandler(
             spec=spec,
@@ -187,6 +190,7 @@ class DimensionFactory:
         spec = DimensionSpec(
             id=ANTECEDENTES_DIMENSION_ID,
             valores_permitidos=ANTECEDENTES_VALUES,
+            prioridad=30,
         )
         return DimensionHandler(
             spec=spec,
@@ -205,6 +209,7 @@ class DimensionFactory:
         spec = DimensionSpec(
             id=REGISTRO_LINGUISTICO_DIMENSION_ID,
             valores_permitidos=REGISTRO_LINGUISTICO_VALUES,
+            prioridad=40,
         )
         return DimensionHandler(
             spec=spec,

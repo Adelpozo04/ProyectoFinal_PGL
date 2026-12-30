@@ -19,6 +19,9 @@ class TokenizadorSimulado:
 
 
 class ConstructorPromptSimulado:
+    def para(self, dimension_ids):
+        return self
+
     def mensajes(self, informe):
         return [
             {'role': 'system', 'content': 'Evalúa coherencia.'},

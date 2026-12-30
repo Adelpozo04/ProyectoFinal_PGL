@@ -3,6 +3,7 @@
 import argparse
 from pathlib import Path
 
+from .config.combinations_config import CombinationsConfig
 from .config.input_config import InputConfig, cargar_input_config_con_fallback
 from .config.settings import settings
 from .core import DimensionHandler
@@ -13,6 +14,7 @@ from .utils.prompt_manager import PromptManager
 from .entrenador_lora import EntrenadorLoRA
 from .evaluador_modelo import EvaluadorModelo
 from .gestor_modelo import GestorModelo
+from .utils.limite_tokens_error import LimiteTokensError
 from .utils.prompt_tokens_stats import PromptTokensStats
 from .utils.logger import logger
 
@@ -23,7 +25,7 @@ def preparar_datos(
     train_ratio: float = 0.7,
     validation_ratio: float = 0.15,
     test_ratio: float = 0.15,
-    completar_dimensiones_correctas: bool = False,
+    combinaciones: CombinationsConfig | None = None,
 ) -> tuple[list[dict], list[dict]]:
     """
     Carga entrenamiento y validación sin acceder al conjunto de test.
@@ -33,7 +35,7 @@ def preparar_datos(
     if dimensiones is None:
         dimensiones = DimensionFactory().CreateDimensions()
     if regenerar:
-        manager = GeneradorManager(dimensiones)
+        manager = GeneradorManager(dimensiones, combinaciones)
         manager.generar_variaciones_sinteticas(
             ruta_configuraciones=settings.configurations_dir,
             ruta_originales=settings.original_reports_dir,
@@ -47,7 +49,6 @@ def preparar_datos(
     cargador = CargadorInformes(
         settings.dataset_dir,
         (dimension.spec for dimension in dimensiones),
-        completar_dimensiones_correctas=completar_dimensiones_correctas,
     )
     entrenamiento, validacion = cargador.cargar_entrenamiento_validacion()
 
@@ -99,7 +100,7 @@ def entrenar(
         configuracion.train_ratio,
         configuracion.validation_ratio,
         configuracion.test_ratio,
-        completar_dimensiones_correctas=not configuracion.train_lora,
+        combinaciones=configuracion.combinations,
     )
     if (
         max_archivos_validacion is not None
@@ -132,14 +133,27 @@ def entrenar(
         dispositivo=cargado.dispositivo,
     )
 
-    conteos = PromptTokensStats(
+    estadisticas = PromptTokensStats(
         tokenizador,
         constructor,
         settings.model_name,
-    ).contar(entrenamiento)
+    )
+    conteos = estadisticas.contar(entrenamiento)
 
     # mostrar las stats de los informes y sus prompts
-    PromptTokensStats(tokenizador, constructor, settings.model_name).mostrar(conteos)
+    estadisticas.mostrar(conteos)
+
+    if configuracion.fail_on_token_limit:
+        usados = conteos if configuracion.train_lora else []
+        if configuracion.evaluate_base or configuracion.evaluate_lora:
+            usados = usados + estadisticas.contar(validacion)
+        excedidos = [
+            conteo
+            for conteo in usados
+            if conteo['total_tokens'] > cargado.max_tokens_prompt
+        ]
+        if excedidos:
+            raise LimiteTokensError(excedidos, cargado.max_tokens_prompt)
 
     comparaciones = []
     
@@ -194,6 +208,7 @@ def entrenar(
         lora_alpha=configuracion.lora_alpha,
         lora_dropout=configuracion.lora_dropout,
         offload_activaciones=configuracion.offload_activations,
+        recortar_informes=not configuracion.fail_on_token_limit,
     )
 
     logger.info(

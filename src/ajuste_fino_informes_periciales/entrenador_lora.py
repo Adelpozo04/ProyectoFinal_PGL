@@ -24,6 +24,7 @@ class EntrenadorLoRA:
         lora_alpha: int = 16,
         lora_dropout: float = 0.0,
         offload_activaciones: bool = False,
+        recortar_informes: bool = True,
     ):
         """Inicializa el entrenamiento sobre un modelo y tokenizador ya cargados.
 
@@ -39,6 +40,7 @@ class EntrenadorLoRA:
             lora_alpha: factor de escala del adaptador.
             lora_dropout: abandono aplicado por LoRA.
             offload_activaciones: guarda activaciones de GPU en CPU/RAM.
+            recortar_informes: si es falso, un informe que supere el máximo lanza un error.
         """
         # Convertimos las variables recibidas en estado propio del entrenador.
         self.modelo_base = modelo_base
@@ -52,6 +54,7 @@ class EntrenadorLoRA:
         self.lora_alpha = lora_alpha
         self.lora_dropout = lora_dropout
         self.offload_activaciones = offload_activaciones
+        self.recortar_informes = recortar_informes
 
         #Creamos nuestro modelo especializado en el problema concreto
         # `_crear_modelo` aplica LoRA; si el modelo base está cuantizado, el resultado es QLoRA.
@@ -104,7 +107,8 @@ class EntrenadorLoRA:
     def _objetivo(self, caso: dict) -> torch.Tensor:
         """Tokeniza la salida JSON esperada para un caso de entrenamiento."""
 
-        salida = self.constructor_prompt.formato_salida.validar_salida(
+        constructor = self.constructor_prompt.para(caso['salida'])
+        salida = constructor.formato_salida.validar_salida(
             json.dumps(caso['salida'], ensure_ascii=False)
         )
         return self.tokenizador(
@@ -113,11 +117,12 @@ class EntrenadorLoRA:
             add_special_tokens=False,
         )['input_ids'][0] #Ponemos 0 ya que el tokenizador devuelve en [1] el tamanyo del lote
 
-    def _prompt_tokens(self, informe_markdown: str) -> torch.Tensor:
+    def _prompt_tokens(self, informe_markdown: str, caso: dict) -> torch.Tensor:
         """Metodo encargado de tokenizar las llamadas al sistema y al usuario del informe en especifico
                 
         Parámetros:
             informe_markdown: texto del informe en formato markdown
+            caso: caso al que pertenece; su salida determina las dimensiones pedidas
 
         Devuelve:
             Tensor de pytorch con el conjunto de identificadores del texto del informe tokenizado
@@ -128,7 +133,7 @@ class EntrenadorLoRA:
         # especiales propios para referirse a sistema y usuario
         return self.tokenizador.apply_chat_template(
             # mensajes construye los roles system y user del modelo.
-            self.constructor_prompt.mensajes(informe_markdown),
+            self.constructor_prompt.para(caso['salida']).mensajes(informe_markdown),
             add_generation_prompt=True,
             enable_thinking=False,
             return_tensors='pt',
@@ -189,7 +194,7 @@ class EntrenadorLoRA:
         tokens_objetivo = self._objetivo(caso).numel()
 
         #Sacamos el numero de tokens que ocupa las directivas prompt que se envian al modelo + el numero de tokens de la salida esperada
-        tokens_estructura = self._prompt_tokens('[INFORME]').numel() + tokens_objetivo + 1
+        tokens_estructura = self._prompt_tokens('[INFORME]', caso).numel() + tokens_objetivo + 1
 
         #Una vez que tomamos la informacion vital se calcula cuantos tokens nos quedan del maximo especificado para rellenar
         presupuesto_informe = max(0, self.max_tokens_prompt - tokens_estructura)
@@ -201,7 +206,7 @@ class EntrenadorLoRA:
         # hacerlo se ira reduciendo el texto del informe en un 10% cada vez
         while (
             #Se suma 1 ya que hay que contar con el token de End of Sequence
-            self._prompt_tokens(fragmento).numel() + tokens_objetivo + 1
+            self._prompt_tokens(fragmento, caso).numel() + tokens_objetivo + 1
             > self.max_tokens_prompt
         ):
             #TODO, habria que hacer parametrizable o por lo menos colocarlo arriba claramente tanto la reduccion que se hace por cada 
@@ -223,8 +228,12 @@ class EntrenadorLoRA:
         Devuelve:
             Devolvemos el tensor con toda la informacion y las etiquetas para el calculo de la perdida.
         """
-        #Primero se compacta el informe para que no supere el limite de tokens
-        informe_compactado = self._compactar_informe(caso['markdown'], caso)
+        #Primero se compacta el informe para que no supere el limite de tokens, salvo que el recorte este desactivado
+        informe_compactado = (
+            self._compactar_informe(caso['markdown'], caso)
+            if self.recortar_informes
+            else caso['markdown']
+        )
 
         logger.debug(
             'Informe compacto preparado',
@@ -235,7 +244,7 @@ class EntrenadorLoRA:
         print(f"informe: {len(informe_compactado)} {informe_compactado[:50]}")
 
         #Despues se saca los datos de entrada que recibira el modelo
-        prompt = self._prompt_tokens(informe_compactado)
+        prompt = self._prompt_tokens(informe_compactado, caso)
 
         #Despues generamos los datos de salida que debe predecir el modelo y sobre los que aprendera
         objetivo = self._objetivo(caso)

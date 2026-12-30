@@ -87,7 +87,7 @@ class CargarInformesTest(unittest.TestCase):
                 'indices': {'correcto': 1, 'incorrecto': 0},
             })
 
-    def test_rechaza_manifiesto_incompleto_en_una_dimension(self):
+    def test_rechaza_dimensiones_desconocidas(self):
         with tempfile.TemporaryDirectory() as temporal:
             ruta_dataset = Path(temporal)
             ruta_informe = ruta_dataset / 'sinteticos' / 'informe.md'
@@ -97,7 +97,10 @@ class CargarInformesTest(unittest.TestCase):
             ruta_manifest.write_text(
                 json.dumps([{
                     'path': 'sinteticos/informe.md',
-                    'evaluacion_dimensiones': {'fechas': 'correcto'},
+                    'evaluacion_dimensiones': {
+                        'fechas': 'correcto',
+                        'tono': 'correcto',
+                    },
                     'tipo': 'sintetico',
                 }]),
                 encoding='utf-8',
@@ -110,10 +113,10 @@ class CargarInformesTest(unittest.TestCase):
                 ],
             )
 
-            with self.assertRaisesRegex(ValueError, 'exactamente las dimensiones'):
+            with self.assertRaisesRegex(ValueError, 'dimensiones desconocidas'):
                 cargador.cargar(ruta_manifest)
 
-    def test_completa_dimensiones_faltantes_como_correctas_para_inferencia(self):
+    def test_excluye_dimensiones_que_el_informe_no_configura(self):
         with tempfile.TemporaryDirectory() as temporal:
             ruta_dataset = Path(temporal)
             ruta_informe = ruta_dataset / 'sinteticos' / 'informe.md'
@@ -125,6 +128,7 @@ class CargarInformesTest(unittest.TestCase):
                     'path': 'sinteticos/informe.md',
                     'evaluacion_dimensiones': {'fechas': 'incorrecto'},
                     'tipo': 'sintetico',
+                    'identificadores_variantes': {'fechas': 'fechas_01'},
                 }]),
                 encoding='utf-8',
             )
@@ -134,15 +138,14 @@ class CargarInformesTest(unittest.TestCase):
                     DimensionSpec('fechas', ('correcto', 'incorrecto')),
                     DimensionSpec('indices', ('correcto', 'incorrecto')),
                 ],
-                completar_dimensiones_correctas=True,
             )
 
             casos = cargador.cargar(ruta_manifest)
 
-            self.assertEqual(casos[0]['salida'], {
-                'indices': 'correcto',
-                'fechas': 'incorrecto',
-            })
+            self.assertEqual(casos[0]['salida'], {'fechas': 'incorrecto'})
+            self.assertEqual(
+                cargador.resumen(casos)['indices'], {'correcto': 0, 'incorrecto': 0}
+            )
 
     def test_carga_evaluacion_sin_acceder_al_test(self):
         with tempfile.TemporaryDirectory() as temporal:

@@ -43,29 +43,57 @@ class Metricas:
         except KeyError as error:
             raise ValueError(f'Dimensión desconocida: {dimension_id!r}.') from error
 
+    def dimensiones_fila(self, fila: dict) -> tuple[str, ...]:
+        """Devuelve las dimensiones etiquetadas en un caso, en orden de contrato.
+
+        Un informe puede no cubrir todas las dimensiones; las ausentes no se evalúan.
+        """
+
+        esperada = fila.get('esperada')
+        if (
+            not isinstance(esperada, dict)
+            or not esperada
+            or not set(esperada) <= set(self._especificaciones)
+        ):
+            raise ValueError(
+                'Cada resultado debe incluir la salida esperada de sus dimensiones.'
+            )
+        return tuple(
+            dimension_id
+            for dimension_id in self._especificaciones
+            if dimension_id in esperada
+        )
+
+    def filas_evaluables(self, resultados: list[dict], dimension_id: str) -> list[dict]:
+        """Filtra los casos que tienen etiqueta para una dimensión."""
+
+        self.especificacion(dimension_id)
+        return [
+            fila for fila in resultados if dimension_id in self.dimensiones_fila(fila)
+        ]
+
     def salida_valida(self, fila: dict) -> bool:
-        """Indica si la respuesta completa cumple el contrato de todas las dimensiones."""
+        """Indica si la respuesta cumple el contrato de las dimensiones del caso."""
 
         evaluacion = fila.get('evaluacion')
         if not isinstance(evaluacion, dict):
             return False
-        if set(evaluacion) != set(self._especificaciones):
+        dimension_ids = self.dimensiones_fila(fila)
+        if set(evaluacion) != set(dimension_ids):
             return False
         return all(
-            evaluacion[dimension_id] in especificacion.valores_permitidos
-            for dimension_id, especificacion in self._especificaciones.items()
+            evaluacion[dimension_id]
+            in self._especificaciones[dimension_id].valores_permitidos
+            for dimension_id in dimension_ids
         )
 
     def valor_esperado(self, fila: dict, dimension_id: str) -> str:
         """Obtiene y valida la etiqueta esperada de una dimensión."""
 
         especificacion = self.especificacion(dimension_id)
-        esperada = fila.get('esperada')
-        if not isinstance(esperada, dict) or set(esperada) != set(self._especificaciones):
-            raise ValueError(
-                'Cada resultado debe incluir la salida esperada completa por dimensión.'
-            )
-        valor = esperada[dimension_id]
+        if dimension_id not in self.dimensiones_fila(fila):
+            raise ValueError(f'El caso no tiene etiqueta para {dimension_id!r}.')
+        valor = fila['esperada'][dimension_id]
         if valor not in especificacion.valores_permitidos:
             raise ValueError(
                 f'Etiqueta esperada no permitida para {dimension_id}: {valor!r}.'
@@ -92,7 +120,7 @@ class Metricas:
 
         return self.salida_valida(fila) and all(
             self.acierta(fila, dimension_id)
-            for dimension_id in self._especificaciones
+            for dimension_id in self.dimensiones_fila(fila)
         )
 
     def matriz_confusion(
@@ -109,7 +137,7 @@ class Metricas:
         ]
         indices = {etiqueta: indice for indice, etiqueta in enumerate(etiquetas)}
         matriz = [[0 for _ in etiquetas] for _ in etiquetas]
-        for fila in resultados:
+        for fila in self.filas_evaluables(resultados, dimension_id):
             esperada = self.valor_esperado(fila, dimension_id)
             prediccion = self.obtener_prediccion(fila, dimension_id)
             matriz[indices[esperada]][indices[prediccion]] += 1

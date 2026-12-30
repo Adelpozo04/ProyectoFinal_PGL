@@ -5,6 +5,7 @@ ya construidos, carga el prompt común y combina con él la configuración
 descriptiva de cada dimensión.
 """
 
+from collections.abc import Iterable
 from pathlib import Path
 from typing import Any
 
@@ -150,6 +151,32 @@ class PromptManager:
                 )
         self.directrices_dimensiones = self._directrices_dimensiones()
         self.formato_salida = FormatoSalida(dimensiones)
+        self._parciales: dict[tuple[str, ...], 'PromptManager'] = {}
+
+    def para(self, dimension_ids: Iterable[str]) -> 'PromptManager':
+        """Devuelve un manager limitado a las dimensiones que cubre un informe.
+
+        El prompt y el contrato JSON resultantes solo mencionan esas dimensiones.
+
+        Raises:
+            ValueError: si no se indica ninguna o alguna no está activa.
+        """
+        solicitadas = set(dimension_ids)
+        activas = [
+            dimension
+            for dimension in self.dimensiones
+            if dimension.spec.id in solicitadas
+        ]
+        ids = tuple(dimension.spec.id for dimension in activas)
+        if not solicitadas or solicitadas != set(ids):
+            raise ValueError(
+                f'Dimensiones no válidas para el prompt: {sorted(solicitadas)}.'
+            )
+        if len(activas) == len(self.dimensiones):
+            return self
+        if ids not in self._parciales:
+            self._parciales[ids] = PromptManager(activas, self.ruta_prompt_comun)
+        return self._parciales[ids]
 
     def _cargar_prompt_comun(self) -> PromptTemplate:
         """Carga y valida el archivo YAML de instrucciones comunes.

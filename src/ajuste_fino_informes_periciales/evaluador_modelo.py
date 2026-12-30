@@ -1,4 +1,5 @@
 import json
+from collections.abc import Iterable
 from typing import Any
 
 import torch
@@ -28,8 +29,16 @@ class EvaluadorModelo:
         self,
         informe_markdown: str,
         prompt_engineering: bool = False,
+        dimension_ids: Iterable[str] | None = None,
     ) -> tuple[str, dict | None, str | None]:
-        mensajes = self.constructor_prompt.mensajes(
+        """Consulta al modelo; sin ``dimension_ids`` se piden todas las activas."""
+
+        constructor = (
+            self.constructor_prompt
+            if dimension_ids is None
+            else self.constructor_prompt.para(dimension_ids)
+        )
+        mensajes = constructor.mensajes(
             informe_markdown,
             prompt_engineering=prompt_engineering,
         )
@@ -66,7 +75,7 @@ class EvaluadorModelo:
         try:
             return (
                 texto,
-                self.constructor_prompt.formato_salida.validar_salida(texto),
+                constructor.formato_salida.validar_salida(texto),
                 None,
             )
         except (json.JSONDecodeError, TypeError, ValueError) as error:
@@ -100,6 +109,7 @@ class EvaluadorModelo:
             texto, evaluacion, error = self.responder(
                 caso['markdown'],
                 prompt_engineering=prompt_engineering,
+                dimension_ids=caso['salida'],
             )
 
             logger.info('Respuesta del modelo', caso=caso['path'], respuesta=texto)

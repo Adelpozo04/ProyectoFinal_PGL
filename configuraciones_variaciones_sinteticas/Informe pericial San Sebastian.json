@@ -1,5 +1,12 @@
 {
     "archivo_original": "Informe pericial San Sebastian.md",
+    "combinations": {
+        "mixing": "groups",
+        "groups": [
+            ["conclusion", "fechas", "indices"],
+            ["antecedentes", "indices"]
+        ]
+    },
     "dimensiones": {
         "indices": {
             "categoria_original": "correcto",

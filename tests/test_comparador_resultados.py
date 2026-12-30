@@ -186,6 +186,50 @@ class ComparadorResultadosTest(unittest.TestCase):
         self.assertIn('\\"fechas\\": \\"correcto\\"', texto)
         self.assertEqual(mostrar_figura.call_count, 2)
 
+    def test_mide_cada_dimension_solo_en_los_casos_que_la_etiquetan(self):
+        valores = ('correcto', 'incorrecto')
+        specs = [DimensionSpec(i, valores) for i in ('conclusion', 'fechas', 'indices')]
+        filas = [
+            {
+                'id': 'completo',
+                'esperada': {'conclusion': 'correcto', 'fechas': 'correcto'},
+                'evaluacion': {'conclusion': 'correcto', 'fechas': 'incorrecto'},
+            },
+            {
+                'id': 'parcial',
+                'esperada': {'conclusion': 'correcto'},
+                'evaluacion': {'conclusion': 'correcto'},
+            },
+            {
+                'id': 'sobra-una-clave',
+                'esperada': {'conclusion': 'correcto'},
+                'evaluacion': {'conclusion': 'correcto', 'fechas': 'correcto'},
+            },
+        ]
+        metricas = Metricas(specs)
+
+        self.assertTrue(metricas.acierta_todas(filas[1]))
+        self.assertFalse(metricas.salida_valida(filas[2]))
+        self.assertEqual(sum(map(sum, metricas.matriz_confusion(filas, 'fechas'))), 1)
+        with self.assertRaises(ValueError):
+            metricas.valor_esperado(filas[1], 'fechas')
+
+        salida = io.StringIO()
+        with contextlib.redirect_stdout(salida):
+            ComparadorResultados(
+                [{
+                    'nombre_completo': 'Modelo',
+                    'abreviatura': 'M',
+                    'resultados': filas,
+                }],
+                specs,
+            ).mostrar(mostrar_matrices=False)
+        texto = salida.getvalue()
+        self.assertIn('Modelo (M): 1/3 correctos', texto)
+        self.assertIn('conclusion: aciertos 2/3', texto)
+        self.assertIn('fechas: aciertos 0/1', texto)
+        self.assertIn('indices: sin casos', texto)
+
     def test_rechaza_salida_parcial_y_la_contabiliza_como_invalida(self):
         specs = [
             DimensionSpec('conclusion', ('correcto', 'incorrecto')),

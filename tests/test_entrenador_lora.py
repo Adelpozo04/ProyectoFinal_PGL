@@ -36,12 +36,15 @@ class EntrenadorLoRATest(unittest.TestCase):
         validador = mock.Mock(side_effect=json.loads)
         entrenador = EntrenadorLoRA.__new__(EntrenadorLoRA)
         entrenador.tokenizador = tokenizador
-        entrenador.constructor_prompt = SimpleNamespace(
+        constructor = SimpleNamespace(
             formato_salida=SimpleNamespace(validar_salida=validador),
         )
+        constructor.para = mock.Mock(return_value=constructor)
+        entrenador.constructor_prompt = constructor
 
         objetivo = entrenador._objetivo({'salida': salida})
 
+        constructor.para.assert_called_once_with(salida)
         validador.assert_called_once_with(json.dumps(salida, ensure_ascii=False))
         tokenizador.assert_called_once_with(
             '{"conclusion":"correcto","fechas":"incorrecto"}',
@@ -94,6 +97,40 @@ class EntrenadorLoRATest(unittest.TestCase):
             'Progreso 2/2; tiempo restante estimado: 00:00:00',
             texto,
         )
+
+    def test_sin_recorte_lanza_error_si_el_informe_supera_el_limite(self):
+        class Tokenizador:
+            eos_token_id = 0
+
+            def __call__(self, texto, return_tensors=None, **kwargs):
+                ids = [ord(caracter) for caracter in texto]
+                return {'input_ids': torch.tensor([ids]) if return_tensors else ids}
+
+            def apply_chat_template(self, mensajes, **kwargs):
+                return self(mensajes[0]['content'], return_tensors='pt')
+
+            def decode(self, ids, **kwargs):
+                return ''.join(chr(int(i)) for i in ids)
+
+        constructor = SimpleNamespace(
+            formato_salida=SimpleNamespace(validar_salida=json.loads),
+            mensajes=lambda informe: [{'content': informe}],
+        )
+        constructor.para = lambda dimension_ids: constructor
+        entrenador = EntrenadorLoRA.__new__(EntrenadorLoRA)
+        entrenador.tokenizador = Tokenizador()
+        entrenador.constructor_prompt = constructor
+        entrenador.max_tokens_prompt = 120
+        caso = {'informe': 'largo.md', 'markdown': 'x' * 300, 'salida': {'a': 'b'}}
+
+        with contextlib.redirect_stdout(io.StringIO()):
+            entrenador.recortar_informes = True
+            tokens, _ = entrenador.ejemplo_entrenamiento(caso)
+            self.assertLessEqual(tokens.numel(), 120)
+
+            entrenador.recortar_informes = False
+            with self.assertRaisesRegex(ValueError, 'largo.md.*superan el máximo 120'):
+                entrenador.ejemplo_entrenamiento(caso)
 
 #Se ejecutan todos los test de la clase recien creada
 if __name__ == '__main__':

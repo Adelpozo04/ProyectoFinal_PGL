@@ -13,6 +13,7 @@ from ajuste_fino_informes_periciales.config.input_config import InputConfig
 from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
 from ajuste_fino_informes_periciales.evaluador_modelo import EvaluadorModelo
 from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
+from ajuste_fino_informes_periciales.utils.limite_tokens_error import LimiteTokensError
 from ajuste_fino_informes_periciales.utils.prompt_manager import PromptManager
 
 class InferenciaTest(unittest.TestCase):
@@ -47,6 +48,25 @@ class InferenciaTest(unittest.TestCase):
         self.assertIn('Dimensión conclusion\nObjetivo:', sistema)
         self.assertIn('Dimensión indices\nObjetivo:', sistema)
         self.assertNotIn('- - Dimensión', sistema)
+
+    def test_para_limita_prompt_y_contrato_a_las_dimensiones_del_informe(self):
+        manager = PromptManager(DimensionFactory().CreateDimensions())
+
+        parcial = manager.para({'indices': 'correcto', 'conclusion': 'correcto'})
+
+        texto = '\n'.join(m['content'] for m in parcial.mensajes('Informe.'))
+        self.assertIn('Dimensión indices', texto)
+        self.assertNotIn('Dimensión antecedentes', texto)
+        self.assertNotIn('fechas:', texto)
+        respuesta = {'conclusion': 'correcto', 'indices': 'incorrecto'}
+        self.assertEqual(
+            parcial.formato_salida.validar_salida(json.dumps(respuesta)), respuesta
+        )
+        with self.assertRaises(ValueError):
+            manager.formato_salida.validar_salida(json.dumps(respuesta))
+        for invalidas in ([], ['tono']):
+            with self.assertRaises(ValueError):
+                manager.para(invalidas)
 
     def test_configuracion_admite_generar_sin_test(self):
         config = self._configuracion_base(
@@ -115,7 +135,7 @@ class InferenciaTest(unittest.TestCase):
             mock.ANY,
             mock.ANY,
             mock.ANY,
-            completar_dimensiones_correctas=True,
+            combinaciones=mock.ANY,
         )
         evaluar.assert_called_once()
         self.assertTrue(evaluar.call_args.kwargs['prompt_engineering'])
@@ -225,7 +245,7 @@ class InferenciaTest(unittest.TestCase):
             mock.ANY,
             mock.ANY,
             mock.ANY,
-            completar_dimensiones_correctas=True,
+            combinaciones=mock.ANY,
         )
         gestor.return_value.cargar_adaptador.assert_called_once_with(cargado.modelo)
         evaluar.assert_called_once()
@@ -282,6 +302,55 @@ class InferenciaTest(unittest.TestCase):
             'salida.html',
         )
 
+    def test_limite_de_tokens_falla_antes_de_evaluar_y_entrenar(self):
+        entrenamiento = [{'id': 'entrenamiento'}]
+        validacion = [{'id': 'validacion'}]
+        conteos = {
+            'entrenamiento': [
+                {'nombre': 'largo__a1.md', 'total_tokens': 1500},
+                {'nombre': 'largo__b2.md', 'total_tokens': 1200},
+                {'nombre': 'justo__c3.md', 'total_tokens': 1024},
+            ],
+            'validacion': [{'nombre': 'otro__d4.md', 'total_tokens': 1025}],
+        }
+
+        def ejecutar(**cambios):
+            with (
+                mock.patch.object(
+                    train, 'preparar_datos', return_value=(entrenamiento, validacion)
+                ),
+                mock.patch.object(train, 'PromptManager'),
+                mock.patch.object(train, 'GestorModelo') as gestor,
+                mock.patch.object(train, 'PromptTokensStats') as estadisticas,
+                mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
+                mock.patch.object(train, '_finalizar_evaluacion'),
+                mock.patch.object(train, 'EntrenadorLoRA') as entrenador,
+            ):
+                gestor.return_value.cargar.return_value.max_tokens_prompt = 1024
+                entrenador.return_value.modelo.parameters.return_value = []
+                estadisticas.return_value.contar.side_effect = (
+                    lambda casos: conteos[casos[0]['id']]
+                )
+                error = None
+                try:
+                    train.entrenar(self._configuracion_base(**cambios))
+                except LimiteTokensError as capturado:
+                    error = capturado
+                return error, evaluar, entrenador
+
+        error, evaluar, entrenador = ejecutar(fail_on_token_limit=True)
+        self.assertEqual(error.excedidos, {'largo': [1500, 1200], 'otro': [1025]})
+        self.assertIn('largo: hasta 1500 tokens (2 variantes)', str(error))
+        evaluar.assert_not_called()
+        entrenador.assert_not_called()
+
+        error, _, _ = ejecutar(fail_on_token_limit=True, train_lora=False)
+        self.assertEqual(error.excedidos, {'otro': [1025]})
+
+        error, _, entrenador = ejecutar()
+        self.assertIsNone(error)
+        self.assertTrue(entrenador.call_args.kwargs['recortar_informes'])
+
     def test_rechaza_limite_de_validacion_invalido(self):
         parser = train.create_parser()
 
@@ -304,6 +373,7 @@ class InferenciaTest(unittest.TestCase):
             formato_salida=SimpleNamespace(validar_salida=json.loads),
         )
         constructor.mensajes = mock.Mock(return_value=[])
+        constructor.para = mock.Mock(return_value=constructor)
         evaluador = EvaluadorModelo(modelo, tokenizador, constructor, 'cpu')
         casos = [
             {
@@ -334,6 +404,7 @@ class InferenciaTest(unittest.TestCase):
             {'conclusion': 'correcto', 'fechas': 'incorrecto'},
         )
         self.assertIsNone(resultados[1]['evaluacion'])
+        constructor.para.assert_called_with(casos[1]['salida'])
 
 
 if __name__ == '__main__':

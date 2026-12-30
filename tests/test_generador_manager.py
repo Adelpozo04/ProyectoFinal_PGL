@@ -31,6 +31,14 @@ class GeneradorPrueba(SinteticGenerator):
         )
 
 
+class GeneradorOrdenPrueba(SinteticGenerator):
+    def __init__(self, dimension_id):
+        self.dimension_id = dimension_id
+
+    def generar(self, contenido, configuracion, categoria):
+        return f'{contenido}[{self.dimension_id}:{categoria}]'
+
+
 class GeneradorManagerTest(unittest.TestCase):
     @staticmethod
     def _handler(dimension_id):
@@ -125,6 +133,68 @@ class GeneradorManagerTest(unittest.TestCase):
                         set(registro['evaluacion_dimensiones']),
                         {'conclusion', 'fechas'},
                     )
+
+    def test_dimensiones_se_ejecutan_por_prioridad_y_desempate_por_id(self):
+        with tempfile.TemporaryDirectory() as temporal:
+            raiz = Path(temporal)
+            configuraciones = raiz / 'configuraciones'
+            originales = raiz / 'originales'
+            dataset = raiz / 'dataset'
+            configuraciones.mkdir()
+            originales.mkdir()
+            (originales / 'informe.md').write_text('inicio', encoding='utf-8')
+
+            dimensiones = {}
+            for dimension_id in ('zeta', 'beta', 'alfa'):
+                dimensiones[dimension_id] = {
+                    'id': dimension_id,
+                    'categoria_original': 'correcto',
+                    'correcto': '',
+                    'incorrecto': '',
+                }
+            self._escribir_configuracion(
+                configuraciones,
+                'informe.md',
+                dimensiones,
+            )
+
+            handlers = [
+                DimensionHandler(
+                    spec=DimensionSpec(
+                        id=dimension_id,
+                        valores_permitidos=('correcto', 'incorrecto'),
+                        prioridad=prioridad,
+                    ),
+                    config_validator=ConfigValidator(
+                        ('id', 'categoria_original', 'correcto', 'incorrecto')
+                    ),
+                    variant_generator=GeneradorOrdenPrueba(dimension_id),
+                )
+                for dimension_id, prioridad in (
+                    ('zeta', 20),
+                    ('beta', 10),
+                    ('alfa', 10),
+                )
+            ]
+
+            GeneradorManager(handlers).generar_variaciones_sinteticas(
+                configuraciones,
+                originales,
+                dataset,
+                train=1,
+                validation=0,
+                test=0,
+            )
+
+            contenidos = [
+                ruta.read_text(encoding='utf-8')
+                for ruta in (dataset / 'sinteticos').glob('*.md')
+            ]
+            combinacion_incorrecta = (
+                'inicio[alfa:incorrecto][beta:incorrecto]'
+                '[zeta:incorrecto]\n'
+            )
+            self.assertIn(combinacion_incorrecta, contenidos)
     """
     def test_uid_es_determinista_y_representa_todas_las_dimensiones(self):
         evaluacion = {'conclusion': 'correcto', 'fechas': 'incorrecto'}

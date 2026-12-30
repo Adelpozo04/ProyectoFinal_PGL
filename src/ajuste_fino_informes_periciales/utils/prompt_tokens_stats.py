@@ -29,10 +29,11 @@ class PromptTokensStats:
         conteos = []
         for indice, caso in enumerate(casos, 1):
             informe = caso['markdown']
-            mensajes = self.constructor_prompt.mensajes(informe)
+            mensajes = self.constructor_prompt.para(caso['salida']).mensajes(informe)
             texto_prompt = self.tokenizador.apply_chat_template(
                 mensajes,
                 add_generation_prompt=True,
+                enable_thinking=False,
                 tokenize=False,
             )
             tokens_informe = self.tokenizador(
@@ -42,6 +43,7 @@ class PromptTokensStats:
             tokens_prompt = self.tokenizador.apply_chat_template(
                 mensajes,
                 add_generation_prompt=True,
+                enable_thinking=False,
                 return_tensors='pt',
                 return_dict=True,
             )['input_ids'][0]
