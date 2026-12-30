@@ -82,18 +82,53 @@ Variables principales:
 - `PROJECT_ROOT`: raíz absoluta del proyecto.
 - `MODEL_NAME`: identificador del modelo de Hugging Face.
 - `MEMORY_MODE`: `auto`, `gpu`, `qlora` o `ram`.
-- `MODEL_TEMPERATURE`: `0.0` para generación determinista; mayor que cero para muestreo.
-- `OUTPUT_TOKENS`: máximo de tokens generados.
 - `DATASET_DIR`: carpeta de datos, incluida en el ejemplo.
 - `CONFIGURATIONS_DIR`: carpeta con los JSON de variaciones sintéticas.
 - `ORIGINAL_REPORTS_DIR`: carpeta con los informes originales.
 - `PROMPTS_DIR`: carpeta con las plantillas YAML.
 - `COMMON_PROMPT_FILE`: nombre de la plantilla YAML con las instrucciones comunes.
+- `PROMPT_TOKENS_DESIRED`: máximo de tokens por caso (prompt, informe y respuesta).
+- `PROMPT_TOKENS_RAM`: máximo de tokens en CPU/RAM. Se aplica el menor de los dos.
+- `PROMPT_TOKENS_MIN`: mínimo de tokens que deben caber para cargar el modelo.
 - `ADAPTER_DIR`: carpeta donde se guarda el adaptador entrenado.
+- `REPORT_TEMPLATE_FILE`: plantilla HTML comparativa utilizada tras entrenar.
+- `INFERENCE_REPORT_TEMPLATE_FILE`: plantilla individual utilizada en solo inferencia.
+- `REPORT_OUTPUT_DIR`: carpeta donde se guardan el HTML y el JSON de inferencia.
 - `HF_HOME`: caché opcional de Hugging Face. Si se omite, se usa la caché predeterminada.
 - `HF_TOKEN`: token opcional de Hugging Face.
-- `REGENERATE_SYNTHETIC_DATA`: genera los datos sintéticos con `true`; reutiliza los existentes con `false`.
+- `DEFAULT_CONFIG_FILE` (obligatoria): JSON con la configuración de ejecución.
 - `LOG_LEVEL`: `DEBUG`, `INFO`, `WARNING` o `ERROR`.
+
+### Configuración de ejecución
+
+Las opciones de entrenamiento y evaluación no están en `.env`, sino en el JSON indicado en
+`DEFAULT_CONFIG_FILE`, normalmente `assets/config.json`. Para usar otro en una ejecución:
+
+```powershell
+train-lora --config-file ruta\a\config.json
+```
+
+El JSON debe estar completo: si faltan campos obligatorios, se usa el predeterminado.
+
+- `epochs`, `learning_rate`: épocas y ritmo de aprendizaje.
+- `lora_rank`, `lora_alpha`, `lora_dropout`: parámetros del adaptador LoRA.
+- `output_tokens`: máximo de tokens generados.
+- `model_temperature`: `0.0` para generación determinista; mayor que cero para muestreo.
+- `offload_activations`: guarda activaciones de la GPU en RAM durante el entrenamiento.
+- `evaluate_base`, `train_lora`, `evaluate_lora`: pasos que se ejecutan.
+- `regenerate_synthetic_data`: con `true` regenera los datos sintéticos y sustituye los
+  existentes; con `false` los reutiliza.
+- `show_confusion_matrices`: muestra las matrices de confusión.
+
+Las siguientes son opcionales y se explican en su apartado:
+
+- `train_ratio`, `validation_ratio`, `test_ratio`:
+  [proporción de los conjuntos](#proporción-de-los-conjuntos).
+- `fail_on_token_limit`:
+  [informes que superan el límite de tokens](#informes-que-superan-el-límite-de-tokens).
+- `combinations`:
+  [mezcla de dimensiones](#mezcla-de-dimensiones-y-tamaño-del-dataset).
+- `generate_html_report`: [informe HTML](#informe-html-de-inferencia).
 
 ## Compilación del paquete
 
@@ -139,7 +174,7 @@ python -m ajuste_fino_informes_periciales.train --solo-inferencia --max-archivos
 evaluaciones del modelo base y LoRA a los primeros `N` casos de validación, sin
 limitar los casos de entrenamiento ni acceder al conjunto de test.
 
-El flujo realiza, según `.env`:
+El flujo realiza, según el JSON de configuración:
 
 1. Regenera o reutiliza los datos sintéticos.
 2. Carga entrenamiento y validación.
@@ -151,6 +186,203 @@ El flujo realiza, según `.env`:
 
 El adaptador no incluye el modelo base completo. Normalmente contiene archivos como `adapter_config.json` y `adapter_model.safetensors`, además de los archivos del tokenizador.
 
+### Inferencia sin entrenamiento
+
+Para evaluar únicamente el modelo base definido por `MODEL_NAME`:
+
+```bash
+train-lora --solo-inferencia
+```
+
+Para evaluar un adaptador ya entrenado, carga `MODEL_NAME` desde `.env` y monta
+sobre él el adaptador ubicado en `ADAPTER_DIR`:
+
+```bash
+train-lora --solo-inferencia-lora
+```
+
+Las dos opciones son excluyentes. El modo LoRA requiere que `ADAPTER_DIR`
+contenga `adapter_config.json` y los pesos del adaptador. Si la configuración
+de ejecución usa `train_lora: false` y `evaluate_lora: true`, también se carga
+automáticamente el adaptador guardado. Ambos modos `solo-inferencia` reutilizan
+los datos sintéticos existentes y no validan ni regeneran las configuraciones,
+aunque `regenerate_synthetic_data` esté activado en el JSON.
+
+### Proporción de los conjuntos
+
+Al regenerar datos, el reparto se controla con `train_ratio`, `validation_ratio` y
+`test_ratio` en el JSON de configuración. Deben sumar `1`. Para generar únicamente
+entrenamiento y validación:
+
+```json
+{
+  "train_ratio": 0.8,
+  "validation_ratio": 0.2,
+  "test_ratio": 0.0
+}
+```
+
+También se pueden sustituir desde la línea de comandos:
+
+```powershell
+train-lora --train-ratio 0.8 --validation-ratio 0.2 --test-ratio 0
+```
+
+Un ratio de test igual a cero produce `test.json` vacío y no asigna informes originales
+a dicho conjunto. Los ratios se aplican únicamente si `regenerate_synthetic_data` es
+`true`.
+
+### Informes que superan el límite de tokens
+
+El límite es el menor valor entre `PROMPT_TOKENS_DESIRED` y lo que cabe en memoria
+(`PROMPT_TOKENS_RAM` en CPU). Por defecto, al entrenar se recorta el centro de los
+informes que lo superan. Para que se lance un error en su lugar:
+
+```json
+{
+  "fail_on_token_limit": true
+}
+```
+
+La comprobación se hace tras cargar el modelo y antes de evaluar o entrenar. Incluye los
+casos de validación que se vayan a evaluar, que nunca se recortan. `LimiteTokensError`
+lista todos los informes afectados y sus tokens.
+
+### Mezcla de dimensiones y tamaño del dataset
+
+El bloque `combinations` del JSON de configuración decide qué dimensiones pueden
+alterarse a la vez en una variante y cuántas variantes se generan:
+
+```json
+{
+  "combinations": {
+    "mixing": "groups",
+    "groups": [
+      ["conclusion", "fechas", "registro_linguistico", "indices"],
+      ["antecedentes", "fechas", "registro_linguistico", "indices"]
+    ],
+    "max_train": 150,
+    "max_validation": 40,
+    "max_test": null,
+    "min_per_change": 5,
+    "seed": 42
+  }
+}
+```
+
+- `mixing`: `all` mezcla todas las dimensiones (valor si se omite el bloque), `none`
+  altera como máximo una por variante y `groups` solo mezcla dimensiones que compartan
+  un grupo.
+- `groups`: grupos permitidos. Los del ejemplo son los de `assets/config.json`:
+  `antecedentes` no se altera junto a `conclusion`, porque una afecta a la otra. Una
+  dimensión que no esté en ningún grupo se altera siempre sola.
+- `max_train`, `max_validation`, `max_test`: máximo de variantes de cada conjunto,
+  incluidos los originales. `null` significa sin límite.
+- `min_per_change`: veces que aparece como mínimo cada cambio en cada conjunto limitado.
+  Un cambio es una categoría de una dimensión o, en `antecedentes` y
+  `registro_linguistico`, cada variante con `id`. Si hay menos disponibles, se incluyen
+  todas. Si el máximo no permite cumplirlo, la generación falla indicando cuántas
+  variantes necesita.
+- `seed`: cambia la selección; con la misma semilla el resultado es idéntico.
+
+La selección solo actúa si las variantes permitidas superan el máximo del conjunto; en
+otro caso se generan todas, sin equilibrar. Tras cubrir el mínimo, el cupo restante se
+reparte entre informes y se equilibran las categorías. La garantía se limita a los informes de cada conjunto: si una categoría solo
+existe en informes de validación o test, se muestra un aviso.
+
+El bloque se aplica en `train-lora` con `regenerate_synthetic_data: true` y también en
+`python -m ajuste_fino_informes_periciales.generar`, que admite `--config-file`.
+
+Los cambios se aplican siempre en este orden: `conclusion`, `fechas`, `antecedentes`,
+`registro_linguistico` e `indices`. Reordenar los apartados va al final para mover el
+texto ya modificado.
+
+El reparto entre entrenamiento, validación y test **no está estratificado**: se hace por
+orden de nombre de los informes, y todas las variantes de un informe van al mismo
+conjunto. Una dimensión definida en un solo informe estará en un único conjunto.
+
+#### Limitar las mezclas de un informe
+
+El JSON de un informe puede incluir su propio bloque `combinations`, con `mixing` y
+`groups`, para limitar más sus mezclas:
+
+```json
+{
+  "archivo_original": "Informe pericial San Sebastian.md",
+  "combinations": {
+    "mixing": "groups",
+    "groups": [
+      ["conclusion", "fechas", "indices"],
+      ["antecedentes", "indices"]
+    ]
+  },
+  "dimensiones": {}
+}
+```
+
+Una mezcla se genera solo si la permiten la configuración global y la del informe, por
+lo que un informe no puede ampliar la global. Sus grupos solo pueden nombrar dimensiones
+que el informe configure. Sin el bloque se aplica únicamente la global.
+
+Antes de generar se prueba cada cambio por separado y cada pareja permitida. Si alguno
+no se puede aplicar, o un cambio borra el de otra dimensión, se lanza
+`ConflictosConfiguracionError` con todos los problemas y no se escribe nada. Los
+conflictos de significado, como un antecedente que contradice la conclusión, no se
+detectan y deben limitarse en `groups`.
+
+Para ver las dimensiones y mezclas de cada informe y comprobarlo sin generar:
+
+```bash
+python -m ajuste_fino_informes_periciales.generar --solo-comprobar --ignorar-dimensiones-sin-handler
+```
+
+### Informe HTML de inferencia
+
+Activa `generate_html_report` en el JSON de configuración para persistir los resultados
+de inferencia y crear una vista visual:
+
+```json
+{
+  "generate_html_report": true
+}
+```
+
+También puede activarse o desactivarse desde la línea de comandos:
+
+```powershell
+train-lora --generate-html-report
+train-lora --no-generate-html-report
+```
+
+El paso escribe dos archivos en `output/informes`. Esta ubicación se puede configurar
+con `REPORT_OUTPUT_DIR` en `.env`:
+
+```env
+REPORT_OUTPUT_DIR=C:\ruta\personalizada\informes
+```
+
+En una ejecución con entrenamiento se generan:
+
+- `resultados-comparacion.json`.
+- `informe-comparacion.html`, con los modelos base y LoRA enfrentados caso por caso.
+
+En `--solo-inferencia` o `--solo-inferencia-lora` se generan:
+
+- `resultados-inferencia.json`.
+- `informe-inferencia.html`, con una vista individual del único modelo, sin columnas
+  comparativas ni salida esperada por caso.
+
+Las dimensiones, sus categorías y sus métricas se obtienen de los `DimensionSpec`
+activos, por lo que el informe no necesita cambios al incorporar nuevas dimensiones.
+
+El diseño comparativo está en `templates/informe_inferencia.html`; la vista
+individual está en `templates/informe_inferencia_individual.html`. Pueden
+sustituirse mediante `REPORT_TEMPLATE_FILE` e
+`INFERENCE_REPORT_TEMPLATE_FILE`, respectivamente.
+Debe conservar los marcadores `{{GENERADO_EN}}`, `{{DIMENSIONES}}`, `{{RESUMENES}}`,
+`{{MATRICES}}`, `{{MENU_CASOS}}` y `{{CASOS}}`; Python valida su presencia y únicamente
+reemplaza sus valores.
+
 ## Tests
 
 Ejecutar todas las pruebas:
@@ -158,6 +390,9 @@ Ejecutar todas las pruebas:
 ```bash
 python -m pytest tests
 ```
+
+No definas `LOG_LEVEL=INFO` en la consola al ejecutarlas: dos pruebas esperan mensajes
+de depuración.
 
 Ejecutar las pruebas con cobertura del código en `src`:
 
@@ -217,7 +452,11 @@ Cada manifiesto es una lista:
 
 - `path`: ruta relativa al informe.
 - `tipo`: `original` o `sintetico`.
-- `evaluacion_dimensiones`: categorías finales de cada dimensión del informe.
+- `evaluacion_dimensiones`: categorías finales de las dimensiones que configura el
+  informe. Las que su JSON no define no aparecen: no se modifican, no se piden al modelo
+  y no cuentan en las métricas.
+- `identificadores_variantes` (opcional): `id` de la variante aplicada en `antecedentes`
+  o `registro_linguistico`.
 
 Los valores de `evaluacion_dimensiones` deben ser exactamente los nombres de categoría
 utilizados por la configuración de generación. No se debe introducir un nombre
@@ -227,7 +466,10 @@ gramatical distinto para el campo y otro para la categoría.
 En este punto vamos a establecer los distintos datos que van a tener los json que configuran las distintas variaciones que puede tener un informe para obtener asi una variante sintetica.
 
 - **archivo_original** (str): nombre del Markdown original.
-- **dimensiones** (objeto): configuración separada para cada dimensión registrada.
+- **combinations** (objeto, opcional): limita las mezclas de este informe. Consulta
+  [Limitar las mezclas de un informe](#limitar-las-mezclas-de-un-informe).
+- **dimensiones** (objeto): configuración separada para cada dimensión registrada. Las
+  que no se incluyan no se modifican ni se evalúan en este informe.
 - **conclusion** (objeto dentro de `dimensiones`):
     - *inicio (str)*: frase que se toma como inicio de sección que vaya a cambiarse
     - *fin (str)*: frase que se toma como final de la sección que vaya a cambiarse
@@ -238,31 +480,29 @@ En este punto vamos a establecer los distintos datos que van a tener los json qu
     - *correcto (str)*: texto de la variante correcta.
     - *incorrecto (str)*: texto de la variante incorrecta.
     - *no se puede determinar (str)*: texto de la variante indeterminada.
-- **fecha** (conj):
-    - *inicio (str)*: frase que se toma como inicio de sección que vaya a cambiarse
-    - *fin (str)*: frase que se toma como final de la sección que vaya a cambiarse
+- **fechas** (objeto dentro de `dimensiones`): permite sustituir varios bloques a la vez.
+  Todas las listas deben tener el mismo número de elementos, uno por bloque.
+    - *inicio (lista de str)*: texto con el que empieza cada bloque. Se usa su última
+      aparición en el informe.
+    - *fin (lista de str)*: texto que sigue a cada bloque. No se sustituye.
     - *categoria_original (str)*: estado en el que se encuentra el documento original
         - correcto
         - incorrecto
-        - no se puede determinar
-        - sin fechas
-    - *correcto (str)*: texto de la variante correcta.
-    - *incorrecto (str)*: texto de la variante incorrecta.
-    - *no se puede determinar (str)*: texto de la variante indeterminada.
-- **indices** (conj):
-    - *inicio_seccion_uno (str)*: frase que se toma como inicio de la primera sección entre las que se intercambian
-    - *fin_seccion_uno (str)*: frase que se toma como final de la primera sección entre las que se intercambian
+    - *original (lista de str)*: texto actual de cada bloque, incluido su inicio. Debe
+      coincidir con el informe.
+    - *correcto (lista de str)*: textos de la variante correcta.
+    - *incorrecto (lista de str)*: textos de la variante incorrecta.
+- **indices** (objeto dentro de `dimensiones`): reordena apartados completos.
     - *categoria_original (str)*: estado en el que se encuentra el documento original
         - correcto
         - incorrecto
-    - *correcto (objeto)*: secciones que producen un orden coherente.
-        - *inicio_seccion_dos (str)*: frase que se toma como inicio de la segunda sección entre las que se intercambian
-        - *fin_seccion_dos (str)*: frase que se toma como final de la segunda sección entre las que se intercambian
-    - *incorrecto (objeto)*: secciones que producen un orden incoherente.
-        - *inicio_seccion_dos (str)*: frase que se toma como inicio de la segunda sección entre las que se intercambian
-        - *fin_seccion_dos (str)*: frase que se toma como final de la segunda sección entre las que se intercambian
-- **tono** (conj):
-    - X
+    - *original (lista de str)*: encabezados de los apartados en el orden del informe,
+      escritos igual que en el Markdown y sin repetir.
+    - *correcto (lista de str)*: orden de la variante correcta.
+    - *incorrecto (lista de str)*: orden de la variante incorrecta. Contiene los mismos
+      encabezados que `original` en otro orden; la numeración se ajusta automáticamente.
+- **registro_linguistico** (objeto dentro de `dimensiones`): se describe en
+  [su configuración](#configuración-de-variantes-sintéticas).
 - **antecedentes** (conj):
     - **antecedentes** (objeto dentro de `dimensiones`):
     - `categoria_original` (str): categoría que corresponde al informe original.
@@ -287,6 +527,37 @@ En este punto vamos a establecer los distintos datos que van a tener los json qu
         - `texto_modificado` (str): nuevo contenido que sustituirá al fragmento original. Si está vacío, se elimina el fragmento.
         - `justificacion` (str): explicación del cambio realizado y del motivo por el que representa la categoría asignada.
 
+
+En `conclusion`, `fechas` e `indices`, el campo de la categoría original puede quedar vacío
+(`""` o `[]`), porque se conserva el texto del informe.
+
+### Ejemplo de configuración de fechas e índices
+
+```json
+{
+  "archivo_original": "informe-pericial.md",
+  "dimensiones": {
+    "fechas": {
+      "inicio": ["La primera visita se realizó"],
+      "fin": ["## 2. Antecedentes"],
+      "categoria_original": "correcto",
+      "original": ["La primera visita se realizó el 23 de diciembre de 2016."],
+      "correcto": [],
+      "incorrecto": ["La primera visita se realizó el 23 de diciembre de 2018."]
+    },
+    "indices": {
+      "categoria_original": "correcto",
+      "original": ["## 1. Objeto", "## 2. Antecedentes", "## 3. Conclusiones"],
+      "correcto": [],
+      "incorrecto": ["## 1. Objeto", "## 3. Conclusiones", "## 2. Antecedentes"]
+    }
+  }
+}
+```
+
+Cada apartado abarca hasta el siguiente encabezado declarado, y el último, hasta el final del
+documento. Declara también los apartados posteriores a los que se intercambian para que no se
+muevan con ellos.
 
 ### Ejemplo de configuración de antecedentes
 
@@ -420,11 +691,13 @@ La dimensión de antecedentes cuenta con los siguientes componentes:
 
 **Tareas pendientes:**
 
-- Integrar la generación de variantes múltiples de antecedentes en el flujo general de generación, una vez esté implementado el soporte para evaluación de múltiples dimensiones (issue #1).
-- Preparar las configuraciones JSON de los informes originales disponibles en `configuraciones_variaciones_sinteticas`.
-- Comprobar el funcionamiento de la dimensión dentro del flujo completo de generación y evaluación con informes reales.
+- Configurar la dimensión en más informes originales. Ahora solo la define
+  `Informe pericial San Sebastian.json`, por lo que no hay casos de validación.
+- Comprobar la calidad del modelo entrenado en esta dimensión con informes reales.
 
-La implementación de los componentes específicos de la dimensión está realizada, pero su integración completa en el proceso general de generación sigue pendiente.
+La generación de variantes múltiples está integrada en el flujo general: cada variante
+se combina con las demás dimensiones según la
+[política de mezclas](#mezcla-de-dimensiones-y-tamaño-del-dataset).
 
 ## Dimensión de evaluación: registro lingüístico
 
