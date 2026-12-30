@@ -5,22 +5,26 @@
             "categoria_original": "correcto",
             "correcto": [],
             "incorrecto": [
+                "## Índice",
                 "## 1. Antecedentes",
                 "## 2. Objeto del informe",
                 "## 4. Descripción de la cubierta",
                 "## 3. Actuaciones realizadas",
                 "## 5. Colocación de las placas fotovoltaicas",
                 "## 7. Conclusiones",
-                "## 6. Recomendaciones"
+                "## 6. Recomendaciones",
+                "## 8. Anexos"
             ],
             "original": [
+                "## Índice",
                 "## 1. Antecedentes",
                 "## 2. Objeto del informe",
                 "## 3. Actuaciones realizadas",
                 "## 4. Descripción de la cubierta",
                 "## 5. Colocación de las placas fotovoltaicas",
                 "## 6. Recomendaciones",
-                "## 7. Conclusiones"
+                "## 7. Conclusiones",
+                "## 8. Anexos"
             ]
         },
         "conclusion": {

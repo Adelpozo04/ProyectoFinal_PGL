@@ -21,6 +21,7 @@
             "categoria_original": "correcto",
             "correcto": [],
             "incorrecto": [
+                "## Índice",
                 "## 1. Resumen ejecutivo",
                 "## 3. Descripción del incidente",
                 "## 2. Introducción",
@@ -30,6 +31,7 @@
                 "## 7. Apéndices"
             ],
             "original": [
+                "## Índice",
                 "## 1. Resumen ejecutivo",
                 "## 2. Introducción",
                 "## 3. Descripción del incidente",

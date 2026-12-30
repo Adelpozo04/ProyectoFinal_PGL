@@ -5,6 +5,7 @@
             "categoria_original": "correcto",
             "correcto": [],
             "incorrecto": [
+                "## Índice",
                 "## 1. Autor del informe pericial y autor del encargo",
                 "## 2. Antecedentes",
                 "## 4. Comprobaciones realizadas",
@@ -12,9 +13,11 @@
                 "## 5. Descripción de daños",
                 "## 7. Valoración de la reparación",
                 "## 6. Causas y propuestas de reparación",
-                "## 8. Dictamen"
+                "## 8. Dictamen",
+                "## 9. Reportaje fotográfico"
             ],
             "original": [
+                "## Índice",
                 "## 1. Autor del informe pericial y autor del encargo",
                 "## 2. Antecedentes",
                 "## 3. Descripción de la edificación",
@@ -22,7 +25,8 @@
                 "## 5. Descripción de daños",
                 "## 6. Causas y propuestas de reparación",
                 "## 7. Valoración de la reparación",
-                "## 8. Dictamen"
+                "## 8. Dictamen",
+                "## 9. Reportaje fotográfico"
             ]
         },
         "conclusion": {

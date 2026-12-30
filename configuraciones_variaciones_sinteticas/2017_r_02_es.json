@@ -21,6 +21,7 @@
             "categoria_original": "correcto",
             "correcto": [],
             "incorrecto": [
+                "## Índice",
                 "## 1. Antecedentes",
                 "## 3. El incidente",
                 "## 2. El proyecto",
@@ -28,6 +29,7 @@
                 "## 5. Conclusiones"
             ],
             "original": [
+                "## Índice",
                 "## 1. Antecedentes",
                 "## 2. El proyecto",
                 "## 3. El incidente",
