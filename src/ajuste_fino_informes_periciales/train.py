@@ -195,10 +195,15 @@ def entrenar(
             'resultados': resultados_base,
         })
 
+    ruta_adaptador = settings.adapter_dir / configuracion.experiment_name.strip()
+
     if not configuracion.executions.train_lora:
         if configuracion.executions.evaluate_lora:
             logger.info('Cargando adaptador LoRA guardado para inferencia')
-            modelo_lora = gestor_modelo.cargar_adaptador(modelo_base)
+            modelo_lora = gestor_modelo.cargar_adaptador(
+                modelo_base,
+                ruta_adaptador=ruta_adaptador,
+            )
             resultados_lora = evaluar(
                 modelo_lora,
                 tokenizador,
@@ -242,10 +247,10 @@ def entrenar(
 
     modelo_lora = entrenador.entrenar(entrenamiento)
 
-    settings.adapter_dir.mkdir(parents=True, exist_ok=True)
-    modelo_lora.save_pretrained(settings.adapter_dir)
-    tokenizador.save_pretrained(settings.adapter_dir)
-    logger.info('Adaptador guardado', ruta=settings.adapter_dir)
+    ruta_adaptador.mkdir(parents=True, exist_ok=True)
+    modelo_lora.save_pretrained(ruta_adaptador)
+    tokenizador.save_pretrained(ruta_adaptador)
+    logger.info('Adaptador guardado', ruta=ruta_adaptador)
 
     if configuracion.executions.evaluate_lora:
 

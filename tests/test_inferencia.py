@@ -371,7 +371,10 @@ class InferenciaTest(unittest.TestCase):
             mock.ANY,
             combinaciones=mock.ANY,
         )
-        gestor.return_value.cargar_adaptador.assert_called_once_with(cargado.modelo)
+        gestor.return_value.cargar_adaptador.assert_called_once_with(
+            cargado.modelo,
+            ruta_adaptador=settings.adapter_dir / 'test_exp',
+        )
         evaluar.assert_called_once()
         self.assertIs(evaluar.call_args.args[0], modelo_lora)
         self.assertFalse(evaluar.call_args.kwargs['prompt_engineering'])

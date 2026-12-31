@@ -243,10 +243,14 @@ class GestorModelo:
             max_tokens_prompt=max_tokens,
         )
 
-    def cargar_adaptador(self, modelo):
-        """Carga sobre el modelo base el adaptador LoRA indicado por ADAPTER_DIR."""
+    def cargar_adaptador(self, modelo, ruta_adaptador: Path | None = None):
+        """Carga sobre el modelo base el adaptador LoRA indicado o ADAPTER_DIR."""
 
-        ruta_adaptador = self.configuracion.adapter_dir
+        ruta_adaptador = (
+            ruta_adaptador.expanduser().resolve()
+            if ruta_adaptador is not None
+            else self.configuracion.adapter_dir
+        )
         configuracion_adaptador = ruta_adaptador / 'adapter_config.json'
         if not configuracion_adaptador.is_file():
             raise FileNotFoundError(
