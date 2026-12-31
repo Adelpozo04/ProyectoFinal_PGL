@@ -48,6 +48,8 @@ class EvaluadorModelo:
         ]
         logger.info(
             'Prompt enviado al modelo sin informe completo',
+            log_file='prompts',
+            stdout=False,
             mensajes=mensajes_para_log,
             longitud_informe=len(informe_markdown),
         )

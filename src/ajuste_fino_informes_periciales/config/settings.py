@@ -88,6 +88,14 @@ class Settings(BaseSettings):
     log_level: Literal['DEBUG', 'INFO', 'WARNING', 'ERROR'] = Field(
         default='DEBUG', validation_alias='LOG_LEVEL'
     )
+    log_dir: Path = Field(
+        default=Path('output/logs'),
+        validation_alias='LOG_DIR',
+    )
+    global_log_file: str | None = Field(
+        default='ALL_LOGS',
+        validation_alias='GLOBAL_LOG_FILE',
+    )
     default_config_file: Path = Field(validation_alias='DEFAULT_CONFIG_FILE')
 
     model_config = SettingsConfigDict(
@@ -99,7 +107,7 @@ class Settings(BaseSettings):
         populate_by_name=True,
     )
 
-    @field_validator('hf_home', 'hf_token', mode='before')
+    @field_validator('hf_home', 'hf_token', 'global_log_file', mode='before')
     @classmethod
     def normalizar_valores_opcionales(cls, valor):
         if valor is None:
@@ -129,6 +137,7 @@ class Settings(BaseSettings):
             'report_template_file',
             'inference_report_template_file',
             'report_output_dir',
+            'log_dir',
             'default_config_file',
         ):
             object.__setattr__(self, campo, self._resolver_ruta(getattr(self, campo)))
@@ -150,7 +159,11 @@ settings = Settings()
 
 from ..utils.logger import logger
 
-logger.setup_logger(settings.log_level)
+logger.setup_logger(
+    settings.log_level,
+    log_dir=settings.log_dir,
+    global_log_file=settings.global_log_file,
+)
 logger.debug(
     'Detección de configuración',
     execution_dir=settings.project_root,

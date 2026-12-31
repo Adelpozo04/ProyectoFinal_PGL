@@ -1,7 +1,11 @@
 import contextlib
 import io
+import logging
+import tempfile
 import unittest
+from pathlib import Path
 
+from ajuste_fino_informes_periciales.utils.logger import logger
 from ajuste_fino_informes_periciales.utils.prompt_tokens_stats import PromptTokensStats
 
 
@@ -31,11 +35,30 @@ class ConstructorPromptSimulado:
 
 class PromptTokensStatsTest(unittest.TestCase):
     def setUp(self):
+        self._tmp_dir = tempfile.TemporaryDirectory()
+        self.log_dir = Path(self._tmp_dir.name)
+        self._prev_log_dir = logger.log_dir
+        self._prev_global_log_file = (
+            logger.global_log_path.name if logger.global_log_path else None
+        )
+        self._prev_level = logging.getLevelName(logger._logger.level)
+        logger.close()
+        logger.setup_logger('DEBUG', log_dir=self.log_dir, global_log_file='ALL_LOGS')
+
         self.estadisticas = PromptTokensStats(
             TokenizadorSimulado(),
             ConstructorPromptSimulado(),
             'modelo-simulado',
         )
+
+    def tearDown(self):
+        logger.close()
+        logger.setup_logger(
+            self._prev_level,
+            log_dir=self._prev_log_dir,
+            global_log_file=self._prev_global_log_file,
+        )
+        self._tmp_dir.cleanup()
 
     def test_cuenta_componentes_y_total_incluyendo_token_eos(self):
         casos = [{
@@ -82,7 +105,8 @@ class PromptTokensStatsTest(unittest.TestCase):
         with contextlib.redirect_stdout(salida):
             self.estadisticas.mostrar(conteos)
 
-        texto = salida.getvalue()
+        self.assertEqual(salida.getvalue(), '')
+        texto = (self.log_dir / 'tokens_stats.log').read_text(encoding='utf-8')
         self.assertLess(texto.index('primero.md'), texto.index('inf_car'))
         self.assertLess(texto.index('segundo.md'), texto.index('inf_car'))
         self.assertIn('1: primero.md', texto)
@@ -108,7 +132,8 @@ class PromptTokensStatsTest(unittest.TestCase):
         with contextlib.redirect_stdout(salida):
             self.estadisticas.mostrar(conteos)
 
-        texto = salida.getvalue()
+        self.assertEqual(salida.getvalue(), '')
+        texto = (self.log_dir / 'tokens_stats.log').read_text(encoding='utf-8')
         self.assertIn('Estadísticas de tokens por sección:', texto)
         lineas_con_tabla = [linea for linea in texto.splitlines() if '|' in linea]
         self.assertTrue(any(
@@ -133,10 +158,9 @@ class PromptTokensStatsTest(unittest.TestCase):
         with contextlib.redirect_stdout(salida):
             self.estadisticas.mostrar([])
 
-        self.assertIn(
-            'Estadísticas de tokens sin datos',
-            salida.getvalue(),
-        )
+        self.assertEqual(salida.getvalue(), '')
+        texto = (self.log_dir / 'tokens_stats.log').read_text(encoding='utf-8')
+        self.assertIn('Estadísticas de tokens sin datos', texto)
 
 #Se ejecutan todos los test de la clase recien creada
 if __name__ == '__main__':

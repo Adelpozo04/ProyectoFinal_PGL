@@ -80,15 +80,17 @@ class PromptTokensStats:
         return conteos
 
     def mostrar(self, conteos: list[dict]) -> None:
-        """Imprime primero los nombres y después una tabla identificada por índice."""
-        logger.info(f'Conteo de prompts con {self.nombre_modelo}:')
-        logger.info('Informes:')
+        """Registra primero los nombres y después las tablas en ``tokens_stats.log``."""
+        destino = {'log_file': 'tokens_stats', 'stdout': False}
+        logger.info(f'Conteo de prompts con {self.nombre_modelo}:', **destino)
+        logger.info('Informes:', **destino)
         for fila in conteos:
-            logger.debug(f'  {fila["indice"]}: {fila["nombre"]}')
+            logger.debug(f'  {fila["indice"]}: {fila["nombre"]}', **destino)
 
         logger.debug(
             'Columnas: inf=informe, pro=prompt, obj=objetivo, tot=total; '
-            'car=caracteres, lin=líneas, tok=tokens.'
+            'car=caracteres, lin=líneas, tok=tokens.',
+            **destino,
         )
         columnas = ['indice'] + [
             f'{campo}_{metrica}'
@@ -109,21 +111,27 @@ class PromptTokensStats:
             if filas else len(encabezado)
             for indice, encabezado in enumerate(encabezados)
         ]
-        logger.debug(' | '.join(
-            encabezado.rjust(ancho)
-            for encabezado, ancho in zip(encabezados, anchos)
-        ))
-        logger.debug('-+-'.join('-' * ancho for ancho in anchos))
+        logger.debug(
+            ' | '.join(
+                encabezado.rjust(ancho)
+                for encabezado, ancho in zip(encabezados, anchos)
+            ),
+            **destino,
+        )
+        logger.debug('-+-'.join('-' * ancho for ancho in anchos), **destino)
         for fila in filas:
-            logger.debug(' | '.join(
-                valor.rjust(ancho)
-                for valor, ancho in zip(fila, anchos)
-            ))
+            logger.debug(
+                ' | '.join(
+                    valor.rjust(ancho)
+                    for valor, ancho in zip(fila, anchos)
+                ),
+                **destino,
+            )
 
         if not conteos:
-            logger.info('Estadísticas de tokens sin datos')
+            logger.info('Estadísticas de tokens sin datos', **destino)
             return
-        logger.info('Estadísticas de tokens por sección:')
+        logger.info('Estadísticas de tokens por sección:', **destino)
         encabezados = ['Sección', 'Media', 'Mínimo', 'Máximo']
         filas_estadisticas = []
         for campo in self.CAMPOS:
@@ -139,13 +147,19 @@ class PromptTokensStats:
             max(len(encabezado), *(len(fila[indice]) for fila in filas_estadisticas))
             for indice, encabezado in enumerate(encabezados)
         ]
-        logger.debug(' | '.join(
-            encabezado.ljust(ancho)
-            for encabezado, ancho in zip(encabezados, anchos)
-        ))
-        logger.debug('-+-'.join('-' * ancho for ancho in anchos))
+        logger.debug(
+            ' | '.join(
+                encabezado.ljust(ancho)
+                for encabezado, ancho in zip(encabezados, anchos)
+            ),
+            **destino,
+        )
+        logger.debug('-+-'.join('-' * ancho for ancho in anchos), **destino)
         for fila in filas_estadisticas:
-            logger.debug(' | '.join(
-                valor.ljust(ancho)
-                for valor, ancho in zip(fila, anchos)
-            ))
+            logger.debug(
+                ' | '.join(
+                    valor.ljust(ancho)
+                    for valor, ancho in zip(fila, anchos)
+                ),
+                **destino,
+            )
