@@ -27,6 +27,31 @@ class InformeHtml:
         self.ruta_plantilla = ruta_plantilla or settings.report_template_file
         self.comparativo = True if comparativo is None else comparativo
 
+    def guardar_resultados(
+        self,
+        ruta_resultados: Path,
+        metadatos: dict | None = None,
+    ) -> Path:
+        """Guarda los resultados en formato JSON sin generar HTML."""
+
+        ruta_resultados = ruta_resultados.expanduser().resolve()
+        ruta_resultados.parent.mkdir(parents=True, exist_ok=True)
+        documento = self._documento_resultados(metadatos=metadatos)
+        ruta_resultados.write_text(
+            json.dumps(documento, ensure_ascii=False, indent=2) + '\n',
+            encoding='utf-8',
+        )
+        return ruta_resultados
+
+    def generar_solo_html(self, ruta_informe: Path) -> Path:
+        """Genera únicamente el informe HTML directamente desde los resultados."""
+
+        ruta_informe = ruta_informe.expanduser().resolve()
+        ruta_informe.parent.mkdir(parents=True, exist_ok=True)
+        documento = self._documento_resultados()
+        ruta_informe.write_text(self._renderizar(documento), encoding='utf-8')
+        return ruta_informe
+
     def generar(
         self,
         ruta_informe: Path,
@@ -52,9 +77,13 @@ class InformeHtml:
         ruta_informe.write_text(self._renderizar(fuente), encoding='utf-8')
         return ruta_resultados, ruta_informe
 
-    def _documento_resultados(self) -> dict:
-        return {
+    def _documento_resultados(self, metadatos: dict | None = None) -> dict:
+        documento = {
             'generado_en': datetime.now(timezone.utc).isoformat(),
+        }
+        if metadatos:
+            documento.update(metadatos)
+        documento.update({
             'dimensiones': [
                 {
                     'id': spec.id,
@@ -63,7 +92,8 @@ class InformeHtml:
                 for spec in self.dimension_specs
             ],
             'modelos': self.modelos,
-        }
+        })
+        return documento
 
     def _resumen_modelo(self, modelo: dict) -> dict:
         resultados = modelo['resultados']

@@ -70,6 +70,10 @@ class Settings(BaseSettings):
         default=Path('output/informes'),
         validation_alias='REPORT_OUTPUT_DIR',
     )
+    results_output_dir: Path = Field(
+        default=Path('output/resultados'),
+        validation_alias='RESULTS_OUTPUT_DIR',
+    )
     hf_home: Path | None = Field(
         default=None,
         validation_alias='HF_HOME',
@@ -127,6 +131,7 @@ class Settings(BaseSettings):
             'report_template_file',
             'inference_report_template_file',
             'report_output_dir',
+            'results_output_dir',
             'log_dir',
             'default_config_file',
         ):

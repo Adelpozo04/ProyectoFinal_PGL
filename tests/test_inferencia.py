@@ -170,6 +170,7 @@ class InferenciaTest(unittest.TestCase):
                 mock.patch.object(train, 'PromptTokensStats'),
                 mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
                 mock.patch.object(train, 'ComparadorResultados'),
+                mock.patch.object(train, 'InformeHtml'),
             ):
                 gestor.return_value.cargar.return_value = cargado
                 train.entrenar(config)
@@ -252,6 +253,7 @@ class InferenciaTest(unittest.TestCase):
             mock.patch.object(train, 'PromptTokensStats'),
             mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
             mock.patch.object(train, 'ComparadorResultados') as comparador,
+            mock.patch.object(train, 'InformeHtml'),
             mock.patch.object(train, 'EntrenadorLoRA') as entrenador,
         ):
             gestor.return_value.cargar.return_value = cargado
@@ -313,6 +315,7 @@ class InferenciaTest(unittest.TestCase):
             mock.patch.object(train, 'PromptTokensStats'),
             mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
             mock.patch.object(train, 'ComparadorResultados'),
+            mock.patch.object(train, 'InformeHtml'),
         ):
             gestor.return_value.cargar.return_value = cargado
             train.main()
@@ -352,6 +355,7 @@ class InferenciaTest(unittest.TestCase):
             mock.patch.object(train, 'PromptTokensStats'),
             mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
             mock.patch.object(train, 'ComparadorResultados'),
+            mock.patch.object(train, 'InformeHtml'),
             mock.patch.object(train, 'EntrenadorLoRA') as entrenador,
         ):
             gestor.return_value.cargar.return_value = cargado
@@ -380,7 +384,7 @@ class InferenciaTest(unittest.TestCase):
         dimensiones = [SimpleNamespace(
             spec=SimpleNamespace(id='conclusion', valores_permitidos=('correcto',)),
         )]
-        comparaciones = [{
+        comparacion_base = {
             'nombre_completo': 'Modelo base',
             'abreviatura': 'BASE',
             'resultados': [{
@@ -390,7 +394,19 @@ class InferenciaTest(unittest.TestCase):
                 'evaluacion': {'conclusion': 'correcto'},
                 'error': None,
             }],
-        }]
+        }
+        comparacion_lora = {
+            'nombre_completo': 'Modelo LoRA',
+            'abreviatura': 'LORA',
+            'resultados': [{
+                'id': 'informe.md',
+                'esperada': {'conclusion': 'correcto'},
+                'texto': '{"conclusion":"correcto"}',
+                'evaluacion': {'conclusion': 'correcto'},
+                'error': None,
+            }],
+        }
+        comparaciones = [comparacion_base, comparacion_lora]
 
         with (
             mock.patch.object(train, 'ComparadorResultados'),
@@ -399,27 +415,45 @@ class InferenciaTest(unittest.TestCase):
                 train,
                 'settings',
                 SimpleNamespace(
+                    results_output_dir=mock.Mock(
+                        __truediv__=mock.Mock(side_effect=lambda nombre: f'resultados/{nombre}'),
+                    ),
                     report_output_dir=mock.Mock(
-                        __truediv__=mock.Mock(return_value='salida.html'),
+                        __truediv__=mock.Mock(side_effect=lambda nombre: f'informes/{nombre}'),
                     ),
                     report_template_file='comparativa.html',
                     inference_report_template_file='individual.html',
                 ),
             ),
         ):
-            informe.return_value.generar.return_value = ('salida.json', 'salida.html')
+            informe.return_value.guardar_resultados.side_effect = lambda ruta, metadatos=None: ruta
+            informe.return_value.generar_solo_html.side_effect = lambda ruta: ruta
             train._finalizar_evaluacion(config, comparaciones, dimensiones)
 
-        informe.assert_called_once()
-        informe.assert_called_once_with(
+        self.assertEqual(informe.call_count, 3)
+        informe.assert_any_call([comparacion_base], [dimensiones[0].spec])
+        informe.assert_any_call([comparacion_lora], [dimensiones[0].spec])
+        informe.assert_any_call(
             comparaciones,
             [dimensiones[0].spec],
             ruta_plantilla='comparativa.html',
             comparativo=True,
         )
-        informe.return_value.generar.assert_called_once_with(
-            'salida.html',
-            'salida.html',
+        metadatos_esperados = {
+            'experiment_name': 'test_exp',
+            'description': '',
+            'model_name': 'Qwen/Qwen2.5-0.5B-Instruct',
+        }
+        informe.return_value.guardar_resultados.assert_any_call(
+            'resultados/resultados-base-test_exp.json',
+            metadatos=metadatos_esperados,
+        )
+        informe.return_value.guardar_resultados.assert_any_call(
+            'resultados/resultados-lora-test_exp.json',
+            metadatos=metadatos_esperados,
+        )
+        informe.return_value.generar_solo_html.assert_called_once_with(
+            'informes/informe-comparacion-test_exp.html',
         )
 
     def test_limite_de_tokens_falla_antes_de_evaluar_y_entrenar(self):

@@ -284,32 +284,45 @@ def _finalizar_evaluacion(
     ComparadorResultados(comparaciones, especificaciones).mostrar(
         mostrar_matrices=configuracion.output.show_confusion_matrices
     )
+
+    sufijo = configuracion.experiment_name.strip()
+    metadatos = {
+        'experiment_name': configuracion.experiment_name,
+        'description': configuracion.description,
+        'model_name': configuracion.model.model_name,
+    }
+    for comparacion in comparaciones:
+        tipo_resultado = comparacion['abreviatura'].lower()
+        ruta_json = InformeHtml(
+            [comparacion],
+            especificaciones,
+        ).guardar_resultados(
+            settings.results_output_dir
+            / f'resultados-{tipo_resultado}-{sufijo}.json',
+            metadatos=metadatos,
+        )
+        logger.info('Resultados de inferencia guardados', ruta=ruta_json)
+
     if configuracion.output.generate_html_report:
-        es_entrenamiento = configuracion.executions.train_lora
+        es_comparativo = len(comparaciones) > 1
         ruta_plantilla = (
             settings.report_template_file
-            if es_entrenamiento
+            if es_comparativo
             else settings.inference_report_template_file
         )
-        nombre_informe = (
-            'informe-comparacion.html'
-            if es_entrenamiento
-            else 'informe-inferencia.html'
+        prefijo_informe = (
+            'informe-comparacion'
+            if es_comparativo
+            else 'informe-inferencia'
         )
-        ruta_json, ruta_html = InformeHtml(
+        ruta_html = InformeHtml(
             comparaciones,
             especificaciones,
             ruta_plantilla=ruta_plantilla,
-            comparativo=es_entrenamiento,
-        ).generar(
-            settings.report_output_dir / nombre_informe,
-            settings.report_output_dir / (
-                'resultados-comparacion.json'
-                if es_entrenamiento
-                else 'resultados-inferencia.json'
-            ),
+            comparativo=es_comparativo,
+        ).generar_solo_html(
+            settings.report_output_dir / f'{prefijo_informe}-{sufijo}.html',
         )
-        logger.info('Resultados de inferencia guardados', ruta=ruta_json)
         logger.info('Informe HTML generado', ruta=ruta_html)
 
 # TODO: pasar a una clase a parte en utils?
