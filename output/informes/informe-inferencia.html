@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resultados de inferencia</title>
+  <style>
+    :root { color-scheme: light; font-family: Segoe UI, Arial, sans-serif; }
+    body { margin: 0; background: #f4f7fb; color: #172033; display: flex; height: 100vh; }
+    aside { width: 320px; flex: 0 0 320px; overflow: auto; background: #18304a; color: white; padding: 18px; }
+    main { flex: 1; overflow: auto; }
+    .content { max-width: 1050px; margin: auto; padding: 2rem 1rem 4rem; }
+    h1 { margin: 0 0 .25rem; }
+    .meta { color: #607089; margin-top: 0; }
+    aside .meta, aside small { color: #b9cad9; }
+    .menu { margin-top: 1.25rem; }
+    .menu-item { display: block; width: 100%; padding: 10px 12px; margin: 4px 0; border: 0; border-radius: 7px; background: transparent; color: #eef4fb; text-align: left; cursor: pointer; }
+    .menu-item:hover, .menu-item.active { background: #315778; }
+    .menu-item small { display: block; margin-top: 3px; }
+    .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0; }
+    .chip { background: #dce8ff; color: #173f86; border-radius: 999px; padding: .4rem .8rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+    .matrices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    .model-card, .matrix-card, .case-card { background: white; border: 1px solid #dce3ed; border-radius: 12px; box-shadow: 0 3px 12px rgba(27, 45, 76, .08); padding: 1rem; }
+    .score { font-size: 2.5rem; font-weight: 700; color: #176b4d; }
+    .metric { margin: .3rem 0; }
+    .dimensions { padding-left: 1.2rem; }
+    .dimensions li { display: flex; justify-content: space-between; gap: 1rem; }
+    .matrix-card { min-width: 0; overflow-x: auto; }
+    .matrix-card h4 { position: sticky; left: 0; }
+    table { width: 100%; border-collapse: collapse; table-layout: auto; }
+    th, td { border: 1px solid #dce3ed; padding: .65rem; text-align: center; }
+    th { background: #eef3fa; }
+    .matrix { min-width: 560px; }
+    .matrix th, .matrix td { white-space: normal; overflow-wrap: anywhere; }
+    .case-card { margin: 1rem 0; }
+    .case-card[hidden], .summary-view[hidden] { display: none; }
+    .case-title { overflow-wrap: anywhere; }
+    .prediction { border-left: 4px solid; padding: .75rem; }
+    .correcta { border-color: #198754; background: #edf9f3; }
+    .incorrecta { border-color: #c33; background: #fff1f1; }
+    .prediction small { display: block; overflow-wrap: anywhere; margin-top: .35rem; }
+    .prediction pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .diagnostic { margin-top: 1rem; overflow-x: auto; }
+    .diagnostic-summary { font-weight: 700; color: #a62121; }
+    .diagnostic table { margin-top: .5rem; }
+    .diagnostic-ok { color: #176b4d; font-weight: 700; }
+    .diagnostic-error { color: #a62121; font-weight: 700; }
+    @media (max-width: 800px) {
+      body { display: block; height: auto; }
+      aside { width: auto; max-height: 35vh; }
+      main { overflow: visible; }
+      .matrix { min-width: 520px; }
+    }
+  </style>
+</head>
+<body>
+<aside>
+  <h1>Casos evaluados</h1>
+  <p class="meta">Generado: 2026-12-31T17:27:05.308757+00:00</p>
+  <nav class="menu" aria-label="Casos del informe">
+    <button class="menu-item active" data-target="summary">Resumen</button>
+    <button class="menu-item" data-target="case-0">Caso 1<small>sinteticos/informe-pericial__8f08d1e2fbe08c54.md</small><small>Todas las dimensiones correctas</small></button><button class="menu-item" data-target="case-1">Caso 2<small>sinteticos/informe-pericial__4c3333ef692694c0.md</small><small>1 dimensión con error</small></button><button class="menu-item" data-target="case-2">Caso 3<small>sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__b5e9945848cf8638.md</small><small>Todas las dimensiones correctas</small></button><button class="menu-item" data-target="case-3">Caso 4<small>sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__aabf96b3a09196a2.md</small><small>1 dimensión con error</small></button><button class="menu-item" data-target="case-4">Caso 5<small>sinteticos/Informe_Técnico_Pericial_Ximnasio_Rubiáns__7c7a6d60e5564667.md</small><small>1 dimensión con error</small></button>
+  </nav>
+</aside>
+<main>
+  <div class="content">
+    <section id="summary" class="summary-view">
+      <h1>Resultados del modelo</h1>
+      <p class="meta">Generado: 2026-12-31T17:27:05.308757+00:00</p>
+      <section class="chips"><span class="chip"><strong>fechas</strong>: correcto, incorrecto</span></section>
+      <h2>Resumen</h2>
+      <section class="cards"><article class="model-card"><h3>Modelo base con prompt engineering</h3><div class="score">40.0%</div><div class="metric">Correctos: 2/5</div><div class="metric">JSON válido: 5/5</div><ul class="dimensions"><li><span>fechas</span><strong>2/5 (40.0%)</strong></li></ul></article></section>
+      <h2>Matrices de confusión</h2>
+      <section class="matrices"><article class="matrix-card"><h4>BASE · fechas</h4><table class="matrix" aria-label="Matriz de confusión"><thead><tr><th>Esperada \ Predicha</th><th>correcto</th><th>incorrecto</th><th>sin JSON válido</th></tr></thead><tbody><tr><th>correcto</th><td>2</td><td>1</td><td>0</td></tr><tr><th>incorrecto</th><td>2</td><td>0</td><td>0</td></tr><tr><th>sin JSON válido</th><td>0</td><td>0</td><td>0</td></tr></tbody></table></article></section>
+    </section>
+    <section aria-live="polite"><article id="case-0" class="case-card" hidden><h2 class="case-title">Caso 1</h2><p class="meta">sinteticos/informe-pericial__8f08d1e2fbe08c54.md</p><div class="case-models"><div class="prediction correcta"><strong>Resultado del modelo</strong><pre>{&quot;fechas&quot;: &quot;correcto&quot;}</pre><small>Salida cruda: ```json
+{
+  &quot;fechas&quot;: &quot;correcto&quot;
+}
+```</small><small>JSON válido: sí</small><small>Error: </small><div class="diagnostic"><strong>Diagnóstico por dimensión</strong><p class="diagnostic-summary">Todas las dimensiones son correctas.</p><table><thead><tr><th>Dimensión</th><th>Esperado</th><th>Predicho</th><th>Resultado</th></tr></thead><tbody><tr><th>fechas</th><td>correcto</td><td>correcto</td><td class="diagnostic-ok">Correcto</td></tr></tbody></table></div></div></div></article><article id="case-1" class="case-card" hidden><h2 class="case-title">Caso 2</h2><p class="meta">sinteticos/informe-pericial__4c3333ef692694c0.md</p><div class="case-models"><div class="prediction incorrecta"><strong>Resultado del modelo</strong><pre>{&quot;fechas&quot;: &quot;correcto&quot;}</pre><small>Salida cruda: ```json
+{
+  &quot;fechas&quot;: &quot;correcto&quot;
+}
+```</small><small>JSON válido: sí</small><small>Error: </small><div class="diagnostic"><strong>Diagnóstico por dimensión</strong><p class="diagnostic-summary">Dimensiones con error: fechas</p><table><thead><tr><th>Dimensión</th><th>Esperado</th><th>Predicho</th><th>Resultado</th></tr></thead><tbody><tr><th>fechas</th><td>incorrecto</td><td>correcto</td><td class="diagnostic-error">Error</td></tr></tbody></table></div></div></div></article><article id="case-2" class="case-card" hidden><h2 class="case-title">Caso 3</h2><p class="meta">sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__b5e9945848cf8638.md</p><div class="case-models"><div class="prediction correcta"><strong>Resultado del modelo</strong><pre>{&quot;fechas&quot;: &quot;correcto&quot;}</pre><small>Salida cruda: ```json
+{
+  &quot;fechas&quot;: &quot;correcto&quot;
+}
+```</small><small>JSON válido: sí</small><small>Error: </small><div class="diagnostic"><strong>Diagnóstico por dimensión</strong><p class="diagnostic-summary">Todas las dimensiones son correctas.</p><table><thead><tr><th>Dimensión</th><th>Esperado</th><th>Predicho</th><th>Resultado</th></tr></thead><tbody><tr><th>fechas</th><td>correcto</td><td>correcto</td><td class="diagnostic-ok">Correcto</td></tr></tbody></table></div></div></div></article><article id="case-3" class="case-card" hidden><h2 class="case-title">Caso 4</h2><p class="meta">sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__aabf96b3a09196a2.md</p><div class="case-models"><div class="prediction incorrecta"><strong>Resultado del modelo</strong><pre>{&quot;fechas&quot;: &quot;correcto&quot;}</pre><small>Salida cruda: ```json
+{
+  &quot;fechas&quot;: &quot;correcto&quot;
+}
+```</small><small>JSON válido: sí</small><small>Error: </small><div class="diagnostic"><strong>Diagnóstico por dimensión</strong><p class="diagnostic-summary">Dimensiones con error: fechas</p><table><thead><tr><th>Dimensión</th><th>Esperado</th><th>Predicho</th><th>Resultado</th></tr></thead><tbody><tr><th>fechas</th><td>incorrecto</td><td>correcto</td><td class="diagnostic-error">Error</td></tr></tbody></table></div></div></div></article><article id="case-4" class="case-card" hidden><h2 class="case-title">Caso 5</h2><p class="meta">sinteticos/Informe_Técnico_Pericial_Ximnasio_Rubiáns__7c7a6d60e5564667.md</p><div class="case-models"><div class="prediction incorrecta"><strong>Resultado del modelo</strong><pre>{&quot;fechas&quot;: &quot;incorrecto&quot;}</pre><small>Salida cruda: ```json
+{
+  &quot;fechas&quot;: &quot;incorrecto&quot;
+}
+```</small><small>JSON válido: sí</small><small>Error: </small><div class="diagnostic"><strong>Diagnóstico por dimensión</strong><p class="diagnostic-summary">Dimensiones con error: fechas</p><table><thead><tr><th>Dimensión</th><th>Esperado</th><th>Predicho</th><th>Resultado</th></tr></thead><tbody><tr><th>fechas</th><td>correcto</td><td>incorrecto</td><td class="diagnostic-error">Error</td></tr></tbody></table></div></div></div></article></section>
+  </div>
+</main>
+<script>
+  const items = [...document.querySelectorAll('.menu-item')];
+  const panels = [...document.querySelectorAll('#summary, .case-card')];
+  function show(target) {
+    panels.forEach(panel => { panel.hidden = panel.id !== target; });
+    items.forEach(item => item.classList.toggle('active', item.dataset.target === target));
+  }
+  items.forEach(item => item.addEventListener('click', () => show(item.dataset.target)));
+  panels.filter(panel => panel.id !== 'summary').forEach(panel => { panel.hidden = true; });
+</script>
+</body>
+</html>

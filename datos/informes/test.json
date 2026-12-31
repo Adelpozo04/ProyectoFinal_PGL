@@ -1,41 +1,69 @@
 [
   {
-    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__4f6918fc21cf31dd.md",
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__89c378e84dd31b44.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
       "fechas": "correcto"
     }
   },
   {
-    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__fc9fceeb16c4fe8c.md",
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__e243a54dc1072200.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
       "fechas": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/NT_Informe pericial sobre humedades__22151e4944ea1445.md",
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__eff527daf1efa31d.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
       "fechas": "correcto"
     }
   },
   {
-    "path": "sinteticos/NT_Informe pericial sobre humedades__d515fe09ac432ca1.md",
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__986ec1d7d8b5065c.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
       "fechas": "incorrecto"
     }
   },
   {
-    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__5e387b525443fede.md",
+    "path": "sinteticos/NT_Informe pericial sobre humedades__ff6b76fb7fdcd0eb.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
       "fechas": "correcto"
     }
   },
   {
-    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__66f8859f717a9f3e.md",
+    "path": "sinteticos/NT_Informe pericial sobre humedades__3de595171d4972d5.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "fechas": "incorrecto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__fe20c9b1da2b050d.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "fechas": "correcto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__5258f3abd6f388eb.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "fechas": "incorrecto"
+    }
+  },
+  {
+    "path": "sinteticos/Peritaje-oficial-ejemplo__28196701b2a8be00.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "fechas": "correcto"
+    }
+  },
+  {
+    "path": "sinteticos/Peritaje-oficial-ejemplo__8c1adebd18746355.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
       "fechas": "incorrecto"

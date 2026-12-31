@@ -4,7 +4,11 @@ import argparse
 from pathlib import Path
 
 from .config.combinations_config import CombinationsConfig
-from .config.input_config import InputConfig, cargar_input_config_con_fallback
+from .config.input_config import (
+    GenerationConfig,
+    InputConfig,
+    cargar_input_config_con_fallback,
+)
 from .config.settings import settings
 from .core import DimensionHandler
 from .datos import CargadorInformes, GeneradorManager
@@ -80,8 +84,8 @@ def evaluar(
         tokenizador=tokenizador,
         constructor_prompt=constructor,
         dispositivo=dispositivo,
-        max_tokens_salida=configuracion.output_tokens,
-        temperatura=configuracion.model_temperature,
+        max_tokens_salida=configuracion.model.output_tokens,
+        temperatura=configuracion.model.model_temperature,
     )
     return evaluador.evaluar_conjunto(
         casos,
@@ -93,30 +97,43 @@ def entrenar(
     max_archivos_validacion: int | None = None,
 ) -> None:
 
-    dimensiones = DimensionFactory().CreateDimensions()
+    factory = DimensionFactory()
+    dimensiones = factory.CreateDimensions(configuracion.dimensions)
+    no_seleccionadas = {
+        handler.spec.id for handler in factory.CreateDimensions()
+    } - {handler.spec.id for handler in dimensiones}
+    combinaciones = configuracion.generation.combinations.sin_dimensiones(
+        no_seleccionadas
+    )
     entrenamiento, validacion = preparar_datos(
-        configuracion.regenerate_synthetic_data,
+        configuracion.generation.regenerate_synthetic_data,
         dimensiones,
-        configuracion.train_ratio,
-        configuracion.validation_ratio,
-        configuracion.test_ratio,
-        combinaciones=configuracion.combinations,
+        configuracion.generation.train_ratio,
+        configuracion.generation.validation_ratio,
+        configuracion.generation.test_ratio,
+        combinaciones=combinaciones,
+    )
+    limite_validacion = (
+        max_archivos_validacion
+        if max_archivos_validacion is not None
+        else configuracion.executions.limite_validacion
     )
     if (
-        max_archivos_validacion is not None
-        and max_archivos_validacion < len(validacion)
+        limite_validacion is not None
+        and limite_validacion < len(validacion)
     ):
-        validacion = validacion[:max_archivos_validacion]
+        validacion = validacion[:limite_validacion]
         logger.info(
             'Evaluación limitada',
-            max_archivos_validacion=max_archivos_validacion,
+            max_archivos_validacion=limite_validacion,
         )
 
     constructor = PromptManager(dimensiones)
 
     gestor_modelo = GestorModelo(
         settings,
-        offload_activations=configuracion.offload_activations,
+        configuracion.model,
+        offload_activations=configuracion.training.offload_activations,
     )
     cargado = gestor_modelo.cargar()
 
@@ -125,10 +142,10 @@ def entrenar(
 
     logger.info(
         'Configuración del modelo',
-        modelo=settings.model_name,
+        modelo=configuracion.model.model_name,
         modo_memoria=cargado.modo_memoria,
-        temperatura=configuracion.model_temperature,
-        output_tokens=configuracion.output_tokens,
+        temperatura=configuracion.model.model_temperature,
+        output_tokens=configuracion.model.output_tokens,
         prompt_tokens=cargado.max_tokens_prompt,
         dispositivo=cargado.dispositivo,
     )
@@ -136,16 +153,19 @@ def entrenar(
     estadisticas = PromptTokensStats(
         tokenizador,
         constructor,
-        settings.model_name,
+        configuracion.model.model_name,
     )
     conteos = estadisticas.contar(entrenamiento)
 
     # mostrar las stats de los informes y sus prompts
     estadisticas.mostrar(conteos)
 
-    if configuracion.fail_on_token_limit:
-        usados = conteos if configuracion.train_lora else []
-        if configuracion.evaluate_base or configuracion.evaluate_lora:
+    if configuracion.model.fail_on_token_limit:
+        usados = conteos if configuracion.executions.train_lora else []
+        if (
+            configuracion.executions.evaluate_base
+            or configuracion.executions.evaluate_lora
+        ):
             usados = usados + estadisticas.contar(validacion)
         excedidos = [
             conteo
@@ -157,7 +177,7 @@ def entrenar(
 
     comparaciones = []
     
-    if configuracion.evaluate_base:
+    if configuracion.executions.evaluate_base:
 
         logger.info('Evaluando modelo base')
         resultados_base = evaluar(
@@ -175,8 +195,8 @@ def entrenar(
             'resultados': resultados_base,
         })
 
-    if not configuracion.train_lora:
-        if configuracion.evaluate_lora:
+    if not configuracion.executions.train_lora:
+        if configuracion.executions.evaluate_lora:
             logger.info('Cargando adaptador LoRA guardado para inferencia')
             modelo_lora = gestor_modelo.cargar_adaptador(modelo_base)
             resultados_lora = evaluar(
@@ -201,14 +221,14 @@ def entrenar(
         tokenizador=tokenizador,
         constructor_prompt=constructor,
         dispositivo=cargado.dispositivo,
-        epocas=configuracion.epochs,
-        ritmo_aprendizaje=configuracion.learning_rate,
+        epocas=configuracion.training.epochs,
+        ritmo_aprendizaje=configuracion.training.learning_rate,
         max_tokens_prompt=cargado.max_tokens_prompt,
-        lora_rank=configuracion.lora_rank,
-        lora_alpha=configuracion.lora_alpha,
-        lora_dropout=configuracion.lora_dropout,
-        offload_activaciones=configuracion.offload_activations,
-        recortar_informes=not configuracion.fail_on_token_limit,
+        lora_rank=configuracion.training.lora_rank,
+        lora_alpha=configuracion.training.lora_alpha,
+        lora_dropout=configuracion.training.lora_dropout,
+        offload_activaciones=configuracion.training.offload_activations,
+        recortar_informes=not configuracion.model.fail_on_token_limit,
     )
 
     logger.info(
@@ -227,7 +247,7 @@ def entrenar(
     tokenizador.save_pretrained(settings.adapter_dir)
     logger.info('Adaptador guardado', ruta=settings.adapter_dir)
 
-    if configuracion.evaluate_lora:
+    if configuracion.executions.evaluate_lora:
 
         logger.info('Evaluando modelo con adaptador LoRA')
         resultados_lora = evaluar(
@@ -254,7 +274,7 @@ def _finalizar_evaluacion(
     dimensiones: list[DimensionHandler],
 ) -> None:
     if not comparaciones:
-        if configuracion.generate_html_report:
+        if configuracion.output.generate_html_report:
             logger.warning(
                 'No se ha generado el informe HTML porque no hay resultados de inferencia.'
             )
@@ -262,10 +282,10 @@ def _finalizar_evaluacion(
 
     especificaciones = [dimension.spec for dimension in dimensiones]
     ComparadorResultados(comparaciones, especificaciones).mostrar(
-        mostrar_matrices=configuracion.show_confusion_matrices
+        mostrar_matrices=configuracion.output.show_confusion_matrices
     )
-    if configuracion.generate_html_report:
-        es_entrenamiento = configuracion.train_lora
+    if configuracion.output.generate_html_report:
+        es_entrenamiento = configuracion.executions.train_lora
         ruta_plantilla = (
             settings.report_template_file
             if es_entrenamiento
@@ -343,8 +363,8 @@ def create_parser() -> argparse.ArgumentParser:
         '--solo-inferencia-lora',
         action='store_true',
         help=(
-            'Evalúa el adaptador guardado en ADAPTER_DIR sobre MODEL_NAME, '
-            'sin entrenar.'
+            'Evalúa el adaptador guardado en ADAPTER_DIR sobre el modelo '
+            'configurado, sin entrenar.'
         ),
     )
 
@@ -405,31 +425,44 @@ def main() -> None:
     }
     if cambios_ratios:
         try:
-            configuracion = InputConfig.model_validate({
-                **configuracion.model_dump(),
+            generacion = GenerationConfig.model_validate({
+                **configuracion.generation.model_dump(),
                 **cambios_ratios,
+            })
+            configuracion = configuracion.model_copy(update={
+                'generation': generacion,
             })
         except ValueError as error:
             parser.error(str(error))
 
     if argumentos.generate_html_report is not None:
         configuracion = configuracion.model_copy(update={
-            'generate_html_report': argumentos.generate_html_report,
+            'output': configuracion.output.model_copy(update={
+                'generate_html_report': argumentos.generate_html_report,
+            }),
         })
 
     if argumentos.solo_inferencia:
         configuracion = configuracion.model_copy(update={
-            'evaluate_base': True,
-            'train_lora': False,
-            'evaluate_lora': False,
-            'regenerate_synthetic_data': False,
+            'executions': configuracion.executions.model_copy(update={
+                'evaluate_base': True,
+                'train_lora': False,
+                'evaluate_lora': False,
+            }),
+            'generation': configuracion.generation.model_copy(update={
+                'regenerate_synthetic_data': False,
+            }),
         })
     elif argumentos.solo_inferencia_lora:
         configuracion = configuracion.model_copy(update={
-            'evaluate_base': False,
-            'train_lora': False,
-            'evaluate_lora': True,
-            'regenerate_synthetic_data': False,
+            'executions': configuracion.executions.model_copy(update={
+                'evaluate_base': False,
+                'train_lora': False,
+                'evaluate_lora': True,
+            }),
+            'generation': configuracion.generation.model_copy(update={
+                'regenerate_synthetic_data': False,
+            }),
         })
 
     logger.info(

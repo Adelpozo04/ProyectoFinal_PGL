@@ -43,7 +43,7 @@ def create_parser() -> argparse.ArgumentParser:
         type=Path,
         metavar='RUTA',
         help=(
-            'JSON de configuración del que se lee el bloque combinations. '
+            'JSON de configuración del que se lee el bloque generation.combinations. '
             'Si se omite, se usa la configuración predeterminada.'
         ),
     )
@@ -70,13 +70,18 @@ def main() -> None:
     except (FileNotFoundError, ValueError) as error:
         parser.error(str(error))
     factory = DimensionFactory()
-    handlers = factory.CreateDimensions(argumentos.dimensions)
+    dimensiones_objetivo = (
+        argumentos.dimensions
+        if argumentos.dimensions is not None
+        else configuracion.dimensions
+    )
+    handlers = factory.CreateDimensions(dimensiones_objetivo)
     no_seleccionadas = {
         handler.spec.id for handler in factory.CreateDimensions()
     } - {handler.spec.id for handler in handlers}
     manager = GeneradorManager(
         handlers,
-        configuracion.combinations.sin_dimensiones(no_seleccionadas),
+        configuracion.generation.combinations.sin_dimensiones(no_seleccionadas),
     )
     if argumentos.solo_comprobar:
         manager.comprobar_configuraciones(

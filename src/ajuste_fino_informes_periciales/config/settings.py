@@ -23,17 +23,7 @@ class Settings(BaseSettings):
         default=DEFAULT_PROJECT_ROOT,
         validation_alias='PROJECT_ROOT',
     )
-    model_name: str = Field(
-        default='Qwen/Qwen2.5-0.5B-Instruct',
-        validation_alias='MODEL_NAME',
-    )
     memory_mode: MemoryMode = Field(default='auto', validation_alias='MEMORY_MODE')
-    prompt_tokens_desired: int = Field(
-        default=10000, ge=1, validation_alias='PROMPT_TOKENS_DESIRED'
-    )
-    prompt_tokens_min: int = Field(
-        default=1024, ge=1, validation_alias='PROMPT_TOKENS_MIN'
-    )
     prompt_tokens_ram: int = Field(
         default=10000, ge=1, validation_alias='PROMPT_TOKENS_RAM'
     )

@@ -4,9 +4,82 @@ import json
 from pathlib import Path
 from typing import Any
 
-from pydantic import BaseModel, Field, ValidationError, model_validator
+from pydantic import BaseModel, Field, ValidationError, field_validator, model_validator
 
 from .combinations_config import CombinationsConfig
+
+
+class ModelConfig(BaseModel):
+    """Configuración del modelo base, presupuesto de tokens y generación."""
+
+    model_name: str = Field(min_length=1)
+    prompt_tokens_desired: int = Field(default=10000, ge=1)
+    prompt_tokens_min: int = Field(default=1024, ge=1)
+    output_tokens: int = Field(ge=1)
+    model_temperature: float = Field(ge=0, le=2)
+    fail_on_token_limit: bool = False
+
+
+class TrainingConfig(BaseModel):
+    """Hiperparámetros del entrenamiento LoRA."""
+
+    epochs: int = Field(ge=1)
+    learning_rate: float = Field(gt=0)
+    lora_rank: int = Field(ge=1)
+    lora_alpha: int = Field(ge=1)
+    lora_dropout: float = Field(ge=0, le=1)
+    offload_activations: bool
+
+
+class ExecutionsConfig(BaseModel):
+    """Fases de ejecución y límites de evaluación."""
+
+    evaluate_base: bool
+    train_lora: bool
+    evaluate_lora: bool
+    max_validation_data: int | None = None
+
+    @field_validator('max_validation_data')
+    @classmethod
+    def validar_max_validation_data(cls, valor: int | None) -> int | None:
+        if valor is None or valor == -1:
+            return valor
+        if valor < 1:
+            raise ValueError(
+                'max_validation_data debe ser mayor que cero, -1 o null.'
+            )
+        return valor
+
+    @property
+    def limite_validacion(self) -> int | None:
+        """Devuelve el límite efectivo de validación o None si se ignora."""
+        if self.max_validation_data is None or self.max_validation_data == -1:
+            return None
+        return self.max_validation_data
+
+
+class GenerationConfig(BaseModel):
+    """Opciones de regeneración, reparto y combinaciones del dataset sintético."""
+
+    regenerate_synthetic_data: bool
+    train_ratio: float = Field(default=0.7, ge=0, le=1)
+    validation_ratio: float = Field(default=0.15, ge=0, le=1)
+    test_ratio: float = Field(default=0.15, ge=0, le=1)
+    combinations: CombinationsConfig = Field(default_factory=CombinationsConfig)
+
+    @model_validator(mode='after')
+    def validar_ratios(self) -> 'GenerationConfig':
+        total = self.train_ratio + self.validation_ratio + self.test_ratio
+        if abs(total - 1.0) > 1e-9:
+            raise ValueError('Las proporciones train/validation/test deben sumar 1.')
+        return self
+
+
+class OutputConfig(BaseModel):
+    """Opciones de presentación y generación de informes."""
+
+    show_confusion_matrices: bool = False
+    generate_html_report: bool = False
 
 
 class InputConfig(BaseModel):
@@ -16,32 +89,31 @@ class InputConfig(BaseModel):
     # gt = greater than
     # le = less or equal
 
-    epochs: int = Field(ge=1)
-    learning_rate: float = Field(gt=0)
-    output_tokens: int = Field(ge=1)
-    model_temperature: float = Field(ge=0, le=2)
-    lora_rank: int = Field(ge=1)
-    lora_alpha: int = Field(ge=1)
-    lora_dropout: float = Field(ge=0, le=1)
-    offload_activations: bool
-    evaluate_base: bool
-    train_lora: bool
-    evaluate_lora: bool
-    regenerate_synthetic_data: bool
-    show_confusion_matrices: bool
-    generate_html_report: bool = False
-    fail_on_token_limit: bool = False
-    train_ratio: float = Field(default=0.7, ge=0, le=1)
-    validation_ratio: float = Field(default=0.15, ge=0, le=1)
-    test_ratio: float = Field(default=0.15, ge=0, le=1)
-    combinations: CombinationsConfig = Field(default_factory=CombinationsConfig)
+    experiment_name: str = Field(default='default', min_length=1)
+    description: str = ''
+    dimensions: list[str] | None = None
+    executions: ExecutionsConfig
+    model: ModelConfig
+    training: TrainingConfig
+    generation: GenerationConfig
+    output: OutputConfig
 
-    @model_validator(mode='after')
-    def validar_ratios(self) -> 'InputConfig':
-        total = self.train_ratio + self.validation_ratio + self.test_ratio
-        if abs(total - 1.0) > 1e-9:
-            raise ValueError('Las proporciones train/validation/test deben sumar 1.')
-        return self
+    @field_validator('dimensions')
+    @classmethod
+    def validar_dimensions(cls, valor: list[str] | None) -> list[str] | None:
+        if valor is None:
+            return None
+        if not valor:
+            raise ValueError(
+                'dimensions no puede ser una lista vacía; usa null para todas.'
+            )
+        if any(not isinstance(d, str) or not d.strip() for d in valor):
+            raise ValueError(
+                'Cada elemento de dimensions debe ser un identificador no vacío.'
+            )
+        if len(set(valor)) != len(valor):
+            raise ValueError('dimensions no puede contener valores repetidos.')
+        return valor
 
 
 def cargar_input_config(

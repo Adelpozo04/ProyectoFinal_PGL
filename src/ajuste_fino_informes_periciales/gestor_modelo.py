@@ -2,6 +2,7 @@ from dataclasses import dataclass
 import importlib.util
 from pathlib import Path
 
+from .config.input_config import ModelConfig
 from .config.settings import MemoryMode, Settings
 from .utils.logger import logger
 
@@ -29,8 +30,14 @@ class ModeloCargado:
 
 
 class GestorModelo:
-    def __init__(self, configuracion: Settings, offload_activations: bool):
+    def __init__(
+        self,
+        configuracion: Settings,
+        model_config: ModelConfig,
+        offload_activations: bool,
+    ):
         self.configuracion = configuracion
+        self.model_config = model_config
         self.offload_activations = offload_activations
 
     def _argumentos_huggingface(self) -> dict:
@@ -43,11 +50,11 @@ class GestorModelo:
         from huggingface_hub.constants import HF_HOME
 
         cache_dir = Path(self.configuracion.hf_home or HF_HOME).expanduser().resolve()
-        repositorio = self.configuracion.model_name.replace('/', '--')
+        repositorio = self.model_config.model_name.replace('/', '--')
         snapshots = cache_dir / 'hub' / f'models--{repositorio}' / 'snapshots'
         logger.debug(
             'Parámetros de resolución del modelo',
-            repositorio=self.configuracion.model_name,
+            repositorio=self.model_config.model_name,
             cache_huggingface=cache_dir,
             token_hf_configurado=bool(self.configuracion.hf_token),
         )
@@ -60,7 +67,7 @@ class GestorModelo:
         self._mostrar_diagnostico_cache()
         try:
             snapshot_download(
-                repo_id=self.configuracion.model_name,
+                repo_id=self.model_config.model_name,
                 allow_patterns=['config.json'],
                 **self._argumentos_huggingface(),
             )
@@ -68,13 +75,13 @@ class GestorModelo:
             raise RuntimeError(
                 'No se puede resolver el modelo en Hugging Face. '
                 f'Status={error.response.status_code if error.response else "sin respuesta"}; '
-                f'repositorio={self.configuracion.model_name!r}. '
+                f'repositorio={self.model_config.model_name!r}. '
                 'Comprueba el nombre del modelo, la conectividad y HF_TOKEN.'
             ) from error
         except OSError as error:
             raise RuntimeError(
                 'No se encontró config.json localmente ni se pudo descargar. '
-                f'Repositorio={self.configuracion.model_name!r}; '
+                f'Repositorio={self.model_config.model_name!r}; '
                 'comprueba la red, el DNS/proxy y la caché Hugging Face mostrada arriba.'
             ) from error
 
@@ -94,7 +101,7 @@ class GestorModelo:
 
     def estimar_memoria(self, modo: str) -> tuple[float, float]:
         config = AutoConfig.from_pretrained(
-            self.configuracion.model_name,
+            self.model_config.model_name,
             **self._argumentos_huggingface(),
         )
         with torch.device('meta'):
@@ -154,7 +161,7 @@ class GestorModelo:
                 modo=candidato,
                 tokens_aproximados=caben,
             )
-            if caben >= self.configuracion.prompt_tokens_min:
+            if caben >= self.model_config.prompt_tokens_min:
                 return candidato
         return 'ram'
 
@@ -163,10 +170,10 @@ class GestorModelo:
         self._configurar_memoria_gpu()
         modo = self.seleccionar_modo()
         max_tokens = min(
-            self.configuracion.prompt_tokens_desired,
+            self.model_config.prompt_tokens_desired,
             self.tokens_que_caben(modo),
         )
-        if max_tokens < self.configuracion.prompt_tokens_min:
+        if max_tokens < self.model_config.prompt_tokens_min:
             raise MemoryError(
                 f'Con MEMORY_MODE={modo!r} solo caben {max_tokens} tokens. '
                 'Prueba qlora o ram.'
@@ -183,7 +190,7 @@ class GestorModelo:
             )
 
         tokenizador = AutoTokenizer.from_pretrained(
-            self.configuracion.model_name,
+            self.model_config.model_name,
             **self._argumentos_huggingface(),
         )
         if tokenizador.pad_token_id is None:
@@ -205,7 +212,7 @@ class GestorModelo:
             )
 
         modelo = AutoModelForCausalLM.from_pretrained(
-            self.configuracion.model_name,
+            self.model_config.model_name,
             **argumentos_carga,
         ).eval()
         if dispositivo == 'cuda':
@@ -255,6 +262,6 @@ class GestorModelo:
         logger.info(
             'Adaptador LoRA cargado',
             ruta=ruta_adaptador,
-            modelo_base=self.configuracion.model_name,
+            modelo_base=self.model_config.model_name,
         )
         return modelo_lora

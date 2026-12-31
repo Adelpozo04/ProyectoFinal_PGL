@@ -9,33 +9,171 @@ from unittest import mock
 import torch
 
 from ajuste_fino_informes_periciales import train
-from ajuste_fino_informes_periciales.config.input_config import InputConfig
+from ajuste_fino_informes_periciales.config.input_config import (
+    ExecutionsConfig,
+    GenerationConfig,
+    InputConfig,
+    ModelConfig,
+    OutputConfig,
+    TrainingConfig,
+    cargar_input_config,
+)
+from ajuste_fino_informes_periciales.config.settings import settings
 from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
 from ajuste_fino_informes_periciales.evaluador_modelo import EvaluadorModelo
-from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
 from ajuste_fino_informes_periciales.utils.limite_tokens_error import LimiteTokensError
 from ajuste_fino_informes_periciales.utils.prompt_manager import PromptManager
 
 class InferenciaTest(unittest.TestCase):
     @staticmethod
     def _configuracion_base(**cambios):
-        valores = {
-            'epochs': 1,
-            'learning_rate': 0.0001,
+        model_campos = {
+            'model_name': 'Qwen/Qwen2.5-0.5B-Instruct',
+            'prompt_tokens_desired': 20000,
+            'prompt_tokens_min': 8000,
             'output_tokens': 200,
             'model_temperature': 0.0,
+            'fail_on_token_limit': False,
+        }
+        training_campos = {
+            'epochs': 1,
+            'learning_rate': 0.0001,
             'lora_rank': 8,
             'lora_alpha': 16,
             'lora_dropout': 0.0,
             'offload_activations': True,
+        }
+        executions_campos = {
             'evaluate_base': True,
             'train_lora': True,
             'evaluate_lora': True,
-            'regenerate_synthetic_data': False,
-            'show_confusion_matrices': False,
+            'max_validation_data': None,
         }
-        valores.update(cambios)
-        return InputConfig(**valores)
+        generation_campos = {
+            'regenerate_synthetic_data': False,
+            'train_ratio': 0.7,
+            'validation_ratio': 0.15,
+            'test_ratio': 0.15,
+        }
+        output_campos = {
+            'show_confusion_matrices': False,
+            'generate_html_report': False,
+        }
+        valores = {
+            'experiment_name': 'test_exp',
+        }
+        for clave, valor in cambios.items():
+            if clave in model_campos:
+                model_campos[clave] = valor
+            elif clave in training_campos:
+                training_campos[clave] = valor
+            elif clave in executions_campos:
+                executions_campos[clave] = valor
+            elif clave in generation_campos:
+                generation_campos[clave] = valor
+            elif clave in output_campos:
+                output_campos[clave] = valor
+            else:
+                valores[clave] = valor
+        return InputConfig(
+            model=ModelConfig(**model_campos),
+            training=TrainingConfig(**training_campos),
+            executions=ExecutionsConfig(**executions_campos),
+            generation=GenerationConfig(**generation_campos),
+            output=OutputConfig(**output_campos),
+            **valores,
+        )
+
+    def test_config_json_predeterminado_es_valido(self):
+        config = cargar_input_config(json_path=settings.default_config_file)
+        self.assertEqual(config.experiment_name, 'default')
+        self.assertEqual(config.description, '')
+        self.assertIsNone(config.dimensions)
+        self.assertEqual(config.model.model_name, 'Qwen/Qwen2.5-0.5B-Instruct')
+        self.assertEqual(config.model.prompt_tokens_desired, 20000)
+        self.assertEqual(config.model.prompt_tokens_min, 8000)
+        self.assertEqual(config.training.epochs, 10)
+        self.assertTrue(config.training.offload_activations)
+        self.assertTrue(config.executions.evaluate_base)
+        self.assertIsNone(config.executions.max_validation_data)
+        self.assertTrue(config.generation.regenerate_synthetic_data)
+        self.assertEqual(config.generation.train_ratio, 0.8)
+        self.assertEqual(config.generation.combinations.mixing, 'groups')
+        self.assertTrue(config.output.generate_html_report)
+
+    def test_dimensions_valida_y_filtra_factory_y_combinaciones(self):
+        self.assertEqual(
+            self._configuracion_base(dimensions=['fechas']).dimensions,
+            ['fechas'],
+        )
+        with self.assertRaises(ValueError):
+            self._configuracion_base(dimensions=[])
+        with self.assertRaises(ValueError):
+            self._configuracion_base(dimensions=['fechas', 'fechas'])
+
+        config = self._configuracion_base(
+            dimensions=['fechas'],
+            evaluate_base=False,
+            train_lora=False,
+            evaluate_lora=False,
+        )
+        cargado = SimpleNamespace(
+            modelo=object(),
+            tokenizador=object(),
+            modo_memoria='ram',
+            dispositivo='cpu',
+            max_tokens_prompt=1024,
+        )
+        with (
+            mock.patch.object(
+                train, 'preparar_datos', return_value=([], [])
+            ) as preparar,
+            mock.patch.object(train, 'PromptManager'),
+            mock.patch.object(train, 'GestorModelo') as gestor,
+            mock.patch.object(train, 'PromptTokensStats'),
+            mock.patch.object(train, '_finalizar_evaluacion'),
+        ):
+            gestor.return_value.cargar.return_value = cargado
+            train.entrenar(config)
+
+        dimensiones_pasadas = preparar.call_args.args[1]
+        self.assertEqual([d.spec.id for d in dimensiones_pasadas], ['fechas'])
+
+    def test_max_validation_data_ignora_none_y_menos_uno_y_limita_ejecucion(self):
+        self.assertIsNone(self._configuracion_base(max_validation_data=None).executions.limite_validacion)
+        self.assertIsNone(self._configuracion_base(max_validation_data=-1).executions.limite_validacion)
+        self.assertEqual(self._configuracion_base(max_validation_data=3).executions.limite_validacion, 3)
+        with self.assertRaises(ValueError):
+            self._configuracion_base(max_validation_data=0)
+        with self.assertRaises(ValueError):
+            self._configuracion_base(max_validation_data=-2)
+
+        validacion = [{'id': 'v1'}, {'id': 'v2'}, {'id': 'v3'}]
+        cargado = SimpleNamespace(
+            modelo=object(),
+            tokenizador=object(),
+            modo_memoria='ram',
+            dispositivo='cpu',
+            max_tokens_prompt=1024,
+        )
+        for valor_config, esperado in ((2, validacion[:2]), (-1, validacion), (None, validacion)):
+            config = self._configuracion_base(
+                evaluate_base=True,
+                train_lora=False,
+                evaluate_lora=False,
+                max_validation_data=valor_config,
+            )
+            with (
+                mock.patch.object(train, 'preparar_datos', return_value=([], validacion)),
+                mock.patch.object(train, 'PromptManager'),
+                mock.patch.object(train, 'GestorModelo') as gestor,
+                mock.patch.object(train, 'PromptTokensStats'),
+                mock.patch.object(train, 'evaluar', return_value=[]) as evaluar,
+                mock.patch.object(train, 'ComparadorResultados'),
+            ):
+                gestor.return_value.cargar.return_value = cargado
+                train.entrenar(config)
+            self.assertEqual(evaluar.call_args.args[4], esperado)
 
     def test_directrices_no_imitan_la_estructura_json_de_salida(self):
         manager = PromptManager(DimensionFactory().CreateDimensions())
@@ -75,7 +213,7 @@ class InferenciaTest(unittest.TestCase):
             test_ratio=0.0,
         )
 
-        self.assertEqual(config.test_ratio, 0.0)
+        self.assertEqual(config.generation.test_ratio, 0.0)
 
     def test_configuracion_rechaza_ratios_que_no_suman_uno(self):
         with self.assertRaisesRegex(ValueError, 'deben sumar 1'):
@@ -86,20 +224,11 @@ class InferenciaTest(unittest.TestCase):
             )
 
     def test_solo_inferencia_evalua_base_sin_entrenar(self):
-        config = InputConfig(
-            epochs=1,
-            learning_rate=0.0001,
-            output_tokens=200,
-            model_temperature=0,
-            lora_rank=8,
-            lora_alpha=16,
-            lora_dropout=0,
-            offload_activations=True,
+        config = self._configuracion_base(
             evaluate_base=False,
             train_lora=True,
             evaluate_lora=True,
             regenerate_synthetic_data=False,
-            show_confusion_matrices=False,
         )
         cargado = SimpleNamespace(
             modelo=object(),
@@ -140,24 +269,15 @@ class InferenciaTest(unittest.TestCase):
         evaluar.assert_called_once()
         self.assertTrue(evaluar.call_args.kwargs['prompt_engineering'])
         self.assertIs(evaluar.call_args.args[4], casos_validacion)
-        self.assertFalse(evaluar.call_args.kwargs['configuracion'].train_lora)
+        self.assertFalse(evaluar.call_args.kwargs['configuracion'].executions.train_lora)
         comparador.return_value.mostrar.assert_called_once()
 
     def test_limita_casos_de_validacion_para_la_evaluacion(self):
-        config = InputConfig(
-            epochs=1,
-            learning_rate=0.0001,
-            output_tokens=200,
-            model_temperature=0,
-            lora_rank=8,
-            lora_alpha=16,
-            lora_dropout=0,
-            offload_activations=True,
+        config = self._configuracion_base(
             evaluate_base=True,
             train_lora=False,
             evaluate_lora=False,
             regenerate_synthetic_data=False,
-            show_confusion_matrices=False,
         )
         cargado = SimpleNamespace(
             modelo=object(),
@@ -251,9 +371,9 @@ class InferenciaTest(unittest.TestCase):
         evaluar.assert_called_once()
         self.assertIs(evaluar.call_args.args[0], modelo_lora)
         self.assertFalse(evaluar.call_args.kwargs['prompt_engineering'])
-        self.assertFalse(evaluar.call_args.kwargs['configuracion'].evaluate_base)
-        self.assertFalse(evaluar.call_args.kwargs['configuracion'].train_lora)
-        self.assertTrue(evaluar.call_args.kwargs['configuracion'].evaluate_lora)
+        self.assertFalse(evaluar.call_args.kwargs['configuracion'].executions.evaluate_base)
+        self.assertFalse(evaluar.call_args.kwargs['configuracion'].executions.train_lora)
+        self.assertTrue(evaluar.call_args.kwargs['configuracion'].executions.evaluate_lora)
 
     def test_finalizar_evaluacion_genera_informe_cuando_esta_activado(self):
         config = self._configuracion_base(generate_html_report=True)

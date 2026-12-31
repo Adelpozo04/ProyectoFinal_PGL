@@ -127,3 +127,7 @@ dmypy.json
 
 # Cython debug symbols
 cython_debug/
+
+# Informes sintéticos 
+datos/informes/sinteticos/
+

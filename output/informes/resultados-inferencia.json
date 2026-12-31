@@ -1,0 +1,75 @@
+{
+  "generado_en": "2026-12-31T17:27:05.308757+00:00",
+  "dimensiones": [
+    {
+      "id": "fechas",
+      "valores_permitidos": [
+        "correcto",
+        "incorrecto"
+      ]
+    }
+  ],
+  "modelos": [
+    {
+      "nombre_completo": "Modelo base con prompt engineering",
+      "abreviatura": "BASE",
+      "resultados": [
+        {
+          "id": "sinteticos/informe-pericial__8f08d1e2fbe08c54.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null
+        },
+        {
+          "id": "sinteticos/informe-pericial__4c3333ef692694c0.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null
+        },
+        {
+          "id": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__b5e9945848cf8638.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null
+        },
+        {
+          "id": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__aabf96b3a09196a2.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null
+        },
+        {
+          "id": "sinteticos/Informe_Técnico_Pericial_Ximnasio_Rubiáns__7c7a6d60e5564667.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null
+        }
+      ]
+    }
+  ]
+}

@@ -278,16 +278,12 @@ class GeneradorManagerTest(unittest.TestCase):
                 configuraciones,
                 originales,
                 raiz / 'dataset',
-                train=1,
-                validation=0,
-                test=0,
+                train=1.0,
+                validation=0.0,
+                test=0.0,
                 ignorar_dimensiones_sin_handler=True,
             )
-            self.assertEqual(len(manifiestos['entrenamiento']), 1)
-            self.assertEqual(
-                manifiestos['entrenamiento'][0]['evaluacion_dimensiones'],
-                {},
-            )
+            self.assertEqual(manifiestos['entrenamiento'], [])
 
     def test_proporciones_fraccionarias_suman_uno_y_reparten_sin_perder_ficheros(self):
         cantidades = GeneradorManager._cantidades_por_split(

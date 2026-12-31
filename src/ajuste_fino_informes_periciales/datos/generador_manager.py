@@ -326,6 +326,12 @@ class GeneradorManager:
                 ruta_configuracion,
                 ignorar_dimensiones_sin_handler,
             )
+            if not dimensiones:
+                logger.debug(
+                    'Informe omitido por no configurar ninguna dimensión activa',
+                    configuracion=ruta_configuracion.name,
+                )
+                continue
             configuraciones.append(
                 ConfiguracionGeneracion(
                     ruta_configuracion=ruta_configuracion,
