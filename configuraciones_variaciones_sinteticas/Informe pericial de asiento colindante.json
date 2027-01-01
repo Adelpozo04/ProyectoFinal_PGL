@@ -40,6 +40,41 @@
             "original": [
                 "Con esta actuación esta empresa asume responsabilidades de\npromotor-constructor en esta partida de obra.\n\nEstos trabajos de contención de las medianeras, comienza\ncon los trabajos en el extremo del solar, que da a calle Galdopar,\ncon fecha 16 Octubre de 2.007, según consta en el acta de\nreplanteo-inicio de la obra."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "## 0. Antecedentes"
+            ],
+            "fin": [
+                "## 1. Identificación"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## 0. Antecedentes\n\n0.- ANTECEDENTES:\n\nLa promotora Alicar Proyectos S.l. propietaria de los terrenos sita en C/Galdopar nº 10 y nº 12, C/ Las Cruces nº 11 en Antequera, encarga el proyecto de 10 viviendas, local y aparcamientos al arquitecto superior D. Jesús Pedro Pacheco Orellana.\nLa promotora Alicar Proyectos S.l. encarga el estudio geotécnico a la empresa Geomax (Laboratorio de Control de Calidad Geomax S.l.), para poder conocer la fisonomía, capacidad portante del terreno, condiciones geotécnicas y geomecánicas del terreno. Este informe se redacta previamente para poder realizar el proyecto de ejecución del edificio de viviendas.\n\nEl informe geotécnico está redactado por el geólogo D. Antero J. Cañada Castillo, fecha de visado 04/06/07 por el Colegio Oficial de Geólogos de Andalucía.\n\nLa fachada del edificio proyectado por el Arquitecto D. Jesús Pedro Pacheco Orellana tiene fachada a dos calles opuestas, C/Galdopar y C/Cruces, tiene un desnivel entre ellas de 4,70 metros de altura, siendo la Calle Galdopar el punto mas alto. La problemática más relevante que presenta esta parcela, es el importante desnivel existente entre los dos puntos extremos del solar (entre las dos calles opuestas). Esta circunstancia ha dado lugar, a una importante excavación en la parte topográfica mas elevada. Este hecho, ha implicado prever en el proyecto, la utilización de elementos de contención, para la correcta realización de la edificación.\n\nEl informe geotécnico de GEOMAX, entre las soluciones propuestas, para este fin, de contención de calle Galdopar y Medianeras durante la ejecución de la obra, recomienda la “pantalla de pilotes”.\n\nDebido a las características del solar, el proyecto contempla la ejecución de 3 plantas de sótano en la C/ C/Galdopar y un sótano en la C/ Calle Cruces, aprovechando el desnivel existente entre ambas calles opuestas, con un desnivel de 4,70 metros de altura. En el proyecto de ejecución, se prevé la contención de las medianeras y la C/Galdopar, mediante la ejecución de una pantalla de micropilotes, para evitar movimientos en las mismas.\n\nEn el proyecto de ejecución, viene contemplada la contención de las medianeras de la Calle Galdopar, mediante una pantalla de micropilotes.\n\nUna vez realizado el proyecto, por el arquitecto superior D. Jesús Pedro Pacheco Orellana, la promotora de la obra, encarga directamente la construcción de la pantalla de micropilotes para la contención de medianeras, a una empresa especialista en cimentaciones especiales, la empresa Andpil, Andaluza de Pilotes S.L.. Con esta actuación esta empresa asume responsabilidades de promotor-constructor en esta partida de obra.\n\nEstos trabajos de contención de las medianeras, comienza con los trabajos en el extremo del solar, que da a calle Galdopar, con fecha 16 Octubre de 2.007, según consta en el acta de replanteo-inicio de la obra.\n\nLa promotora adjudica la obra como contrata general, a la mercantil Construcciones y Encofrados Carbonero S.L., esta empresa empieza ha realizar la losa de cimentación, pero abandona la obra, sin la terminación de la misma. Posteriormente la promotora contrata con fecha de 2 de Junio de 2.008, a un nueva contrata general, concretamente la empresa constructora Conportec S.l., según consta en el contrato de obras aportado, esta empresa es la que actualmente esta ejecutando la obra.\n\nEsta mercantil Conportec S.l. siguió y termino los trabajos de cimentación y muros, iniciados por la primera contrata. Es de destacar, el tiempo transcurrido, entre el inicio de la obra por la empresa de Micropilotes y la continuación de los trabajos por parte de la 2º Contrata.\n\nLos propietarios del nº 8 de La Calle Galdopar, manifiestan “........... que debido a las obras realizadas en los solares nº 10 y nº 12 de la misma calle y nº 11 de la Calle Las Cruces, se han producido unos daños en su edificación...........”. De ahí la redacción del presente informe."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## 0. Antecedentes\n\n0.- ANTECEDENTES:\n\nLa promotora Alicar Proyectos S.L., propietaria de los terrenos situados en C/Galdopar nº 10 y nº 12 y C/ Las Cruces nº 11, en Antequera, encarga el proyecto de 10 viviendas, un local y aparcamientos al arquitecto D. Jesús Pedro Pacheco Orellana. Sin embargo, no encarga ningún estudio geotécnico y el proyecto se realiza sin analizar las características ni la capacidad portante del terreno.\n\nEl solar no presenta desniveles relevantes entre las calles Galdopar y Cruces, por lo que no es necesario realizar excavaciones importantes ni prever elementos de contención. El proyecto contempla una única planta de sótano y no incluye pantallas de pilotes ni micropilotes.\n\nLa promotora encarga la ejecución de toda la obra a una única empresa constructora, que realiza los trabajos de cimentación y estructura sin abandonar la obra ni cambiar de contratista.\n\nLos propietarios del número 8 de la calle Galdopar no manifiestan daños relacionados con las obras de los solares colindantes, por lo que el presente informe se redacta únicamente como una revisión preventiva del proyecto."
+            ],
+            "no se puede determinar": [
+                "## 0. Antecedentes\n\n0.- ANTECEDENTES:\n\nLa promotora Alicar Proyectos S.L., propietaria de los terrenos situados en C/Galdopar nº 10 y nº 12 y C/ Las Cruces nº 11, en Antequera, encarga el proyecto de 10 viviendas, un local y aparcamientos al arquitecto D. Jesús Pedro Pacheco Orellana. También se encarga un estudio geotécnico a la empresa Geomax para analizar las características del terreno, aunque no se dispone de información suficiente para determinar todos los datos que se utilizaron en el proyecto.\n\nEl solar presenta un desnivel entre las calles Galdopar y Cruces. Se prevén excavaciones y elementos de contención para la ejecución del edificio, aunque no se puede determinar con precisión si todas las soluciones inicialmente estudiadas se ejecutaron finalmente tal como estaban previstas.\n\nLa promotora encarga la construcción de la pantalla de micropilotes a la empresa Andpil y adjudica la obra general a una empresa constructora. Posteriormente se produce un cambio de contratista, aunque no se dispone de información suficiente para establecer con detalle cómo afectó este cambio al desarrollo de todos los trabajos.\n\nLos propietarios del número 8 de la calle Galdopar manifiestan que han aparecido daños en su edificio relacionados con las obras realizadas en los solares colindantes. No se dispone aquí de información suficiente para determinar el alcance completo de esos daños ni su causa."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Debido a estas dos circunstancias, se utiliza la pa ntalla de micropilotes (pequeños diámetro),"
+            ],
+            "fin": [
+                "El informe geotécnico, define el sustrato de apoyo de la cimentación"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Debido a estas dos circunstancias, se utiliza la pa ntalla de micropilotes (pequeños diámetro), que es un método menos agresivo en la ejecución, que una contención tradic ional, mediante la realización de bataches."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Por estos dos motivos, se decide utilizar una pantalla de micropilotes, que es una forma de sujetar el terreno menos agresiva que el sistema tradicional de excavación por bataches."
+            ]
         }
     }
 }

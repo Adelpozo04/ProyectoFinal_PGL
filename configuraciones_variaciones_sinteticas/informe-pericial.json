@@ -44,6 +44,41 @@
             "original": [
                 "## FUNDAMENTOS\n\nEn este apartado realizamos una descripción general de la inspección que habremos hecho al inmueble, con lo que observamos en dicha inspección, sin entrar en valoraciones de ningún tipo. También podemos indicar aquellos documentos que se nos hayan proporcionado relacionados con el informe (escritura, catastro, contratos…).\n\nEl pasado día 17 de julio de 2019, me persono en la vivienda sita en la Calle José XXXXXXX XXXXXXX nº 5, escalera 1, planta 00, puerta 0A, 46XXX XXXXXXXX [VALENCIA], realizando una inspección visual de la vivienda."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "## ANTECEDENTES"
+            ],
+            "fin": [
+                "## FUNDAMENTOS"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## ANTECEDENTES\n\nSon los datos de todos los agentes intervinientes, técnico redactor del informe, propietario y cualquier otro que pudiera intervenir en el encargo que se nos hace.\n\nXXXXXXX XXXXXXX XXXXXXX, arquitecto colegiado número XXXXX en el Colegio Oficial de Arquitectos de Valencia, a petición de D. XXX XXXXXX XXXXXX, como respuesta al Dictamen Pericial de Patologías Detectadas en Vivienda Unifamiliar sita en Calle José XXXXXXXXXX nº 5, escalera 1, planta 00, puerta 0A, 46XXX XXXXXXXXX [VALENCIA], recibe el encargo de emitir el presente informe pericial."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## ANTECEDENTES\n\nEl presente informe ha sido encargado por el propio arquitecto redactor, que actúa por iniciativa propia y sin solicitud de ningún propietario o tercero. El documento no responde a ningún dictamen previo ni a una reclamación relacionada con patologías detectadas en una vivienda."
+            ],
+            "no se puede determinar": [
+                "## ANTECEDENTES\n\nSe identifica a un arquitecto colegiado en el Colegio Oficial de Arquitectos de Valencia como redactor del informe. Sin embargo, no se dispone de información suficiente para determinar quién solicitó el encargo ni si el informe responde a un dictamen pericial previo sobre patologías en una vivienda."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Asimismo, la instalación no dispone de protección mediante toma de tierra."
+            ],
+            "fin": [
+                "Si, por ejemplo, alguno de tus aparatos eléctricos"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Asimismo, la instalación no dispone de protección mediante toma de tierra. Esto puede ocasionar, en caso de pérdidas de tensión o derivaciones, sobrecargas de tensión. Es decir, el diferencial es el encargado de que se corte el suministro de luz cuando hay una derivación a tierra. Al no encontrarse instalada la toma de tierra, este diferencial no actúa, conllevando un alto riesgo de accidente."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Además, la instalación no tiene toma de tierra. Esto puede provocar problemas eléctricos si se produce una fuga de corriente. El diferencial debería cortar la luz cuando detecta una derivación, pero, como no hay toma de tierra, no funciona correctamente. Por eso existe un riesgo importante de accidente."
+            ]
         }
     }
 }
