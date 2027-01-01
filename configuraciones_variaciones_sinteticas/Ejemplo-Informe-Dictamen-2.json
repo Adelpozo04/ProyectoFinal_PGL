@@ -35,6 +35,25 @@
             "incorrecto": ["## 1.- INTRODUCCIÓN\n\nPara la redacción del presente dictamen, además de la visita de reconocimiento pericial realizada al piso 5º1ª el 16 de febrero de 2022, piso superior y cubierta general del edificio, se ha consultado documentación escrita proporcionada por la ___________ y se han atendido las explicaciones y antecedentes por ella relatados."],
             "original": ["## 1.- INTRODUCCIÓN\n\nPara la redacción del presente dictamen, además de la visita de reconocimiento pericial realizada al piso 5º1ª, piso superior y cubierta general del edificio, se ha consultado documentación escrita proporcionada por la ___________ y se han atendido las explicaciones y antecedentes por ella relatados."]
         },
+        "antecedentes": {
+            "inicio": [
+                "Según las pruebas realizadas por el perito Sr. __________ se determina que existen filtraciones a través del zócalo de la terraza superior."
+            ],
+            "fin": [
+                "Por todo lo expuesto, cabe considerar la posibilidad de que el origen de las filtraciones que se manifiestan en la dependencia junto al patio de luces, sean consecuencia de un defecto en el tubo de recogida bajo el sumidero;"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Según las pruebas realizadas por el perito Sr. __________ se determina que existen filtraciones a través del zócalo de la terraza superior. Sin embargo, el estado en que se encuentra el zócalo de la terraza es aparentemente bueno. Únicamente puede observarse una junta de retracción entre el mortero del zócalo y la pared; normal en estos casos, como consecuencia de los movimientos térmicos de la terraza.\n\nCabe tener en cuenta que según se deduce del alcance de la afectación, de la información consultada así como de los comentarios de la propietaria del piso afectado, la filtración es importante, es decir, produce goteo frecuente y continuado en el piso inferior. También se considera importante tener en cuenta que el tramo de tubo de recogida del agua desde el sumidero hasta el conducto vertical que discurre por el patio debe ser el original, ya que no resulta accesible y su substitución comporta una actuación prescindible cuando se realizan operaciones de reimpermeabilización de la cubierta."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Según las pruebas realizadas por el perito Sr. __________ se determina que no existen filtraciones a través del zócalo de la terraza superior. Además, el zócalo presenta un deterioro evidente y no se observa ninguna junta de retracción entre el mortero y la pared.\n\nLa filtración no produce goteo frecuente ni continuado en el piso inferior. Asimismo, se ha comprobado que el tramo de tubo de recogida del agua desde el sumidero hasta el conducto vertical es una instalación reciente, accesible y sustituida durante las últimas operaciones de impermeabilización de la cubierta."
+            ],
+            "no se puede determinar": [
+                "Según las pruebas realizadas por el perito Sr. __________ se han detectado filtraciones relacionadas con la zona del zócalo de la terraza superior, aunque no se dispone de información suficiente para determinar con exactitud su estado ni el origen de las mismas.\n\nLa información disponible apunta a que la filtración afecta al piso inferior, pero no permite establecer con precisión su frecuencia ni continuidad. Tampoco se puede determinar si el tramo de tubo de recogida del agua desde el sumidero hasta el conducto vertical es el original o si ha sido sustituido anteriormente."
+            ]
+        },
         "registro_linguistico": {
             "categoria_original": "correcto",
             "inicio": [
