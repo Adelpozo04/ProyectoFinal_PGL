@@ -1,10 +1,12 @@
 import json
+import time
 from collections.abc import Iterable
 from typing import Any
 
 import torch
 
 from .utils.logger import logger
+from .utils.metricas_rendimiento import MetricasRendimiento
 
 class EvaluadorModelo:
     """Ejecuta inferencias y valida las respuestas del modelo para un conjunto de informes."""
@@ -24,6 +26,7 @@ class EvaluadorModelo:
         self.dispositivo = dispositivo
         self.max_tokens_salida = max_tokens_salida
         self.temperatura = temperatura
+        self.metricas_inferencia: dict[str, Any] = {}
 
     def responder(
         self,
@@ -107,14 +110,30 @@ class EvaluadorModelo:
         prompt_engineering: bool = False,
     ) -> list[dict]:
         resultados = []
+        tiempos_casos: list[float] = []
+        metricas = MetricasRendimiento(self.dispositivo)
+        metricas.reiniciar_pico_vram()
+        metricas.sincronizar()
+        inicio_total = time.perf_counter()
+
         for caso in casos:
+            metricas.sincronizar()
+            inicio_caso = time.perf_counter()
             texto, evaluacion, error = self.responder(
                 caso['markdown'],
                 prompt_engineering=prompt_engineering,
                 dimension_ids=caso['salida'],
             )
+            metricas.sincronizar()
+            duracion_caso = round(time.perf_counter() - inicio_caso, 4)
+            tiempos_casos.append(duracion_caso)
 
-            logger.info('Respuesta del modelo', caso=caso['path'], respuesta=texto)
+            logger.info(
+                'Respuesta del modelo',
+                caso=caso['path'],
+                respuesta=texto,
+                tiempo_s=duracion_caso,
+            )
             if error is not None:
                 logger.warning('Respuesta no válida', caso=caso['path'], error=error)
 
@@ -124,5 +143,18 @@ class EvaluadorModelo:
                 'texto': texto,
                 'evaluacion': evaluacion,
                 'error': error,
+                'tiempo_s': duracion_caso,
             })
+
+        metricas.sincronizar()
+        duracion_total = round(time.perf_counter() - inicio_total, 4)
+        self.metricas_inferencia = {
+            'total_s': duracion_total,
+            'casos': len(casos),
+            'por_caso_s': metricas.resumir_tiempos(
+                tiempos_casos,
+                incluir_percentiles=True,
+            ),
+            'vram_pico_mb': metricas.obtener_pico_vram_mb(),
+        }
         return resultados

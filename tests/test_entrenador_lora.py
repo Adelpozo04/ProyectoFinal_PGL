@@ -132,6 +132,37 @@ class EntrenadorLoRATest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'largo.md.*superan el máximo 120'):
                 entrenador.ejemplo_entrenamiento(caso)
 
+    def test_entrenar_restaura_use_cache_y_desactiva_gradient_checkpointing(self):
+        entrenador = EntrenadorLoRA.__new__(EntrenadorLoRA)
+        entrenador.epocas = 1
+        entrenador.dispositivo = 'cpu'
+        entrenador.modelo = SimpleNamespace(
+            config=SimpleNamespace(use_cache=False),
+            train=mock.Mock(),
+            eval=mock.Mock(),
+            gradient_checkpointing_disable=mock.Mock(),
+        )
+        entrenador.modelo_base = SimpleNamespace(
+            config=SimpleNamespace(_name_or_path='modelo-simulado')
+        )
+        entrenador.optimizador = OptimizadorSimulado()
+
+        with (
+            mock.patch.object(
+                entrenador,
+                'ejemplo_entrenamiento',
+                return_value=(torch.tensor([1]), torch.tensor([1])),
+            ),
+            mock.patch.object(entrenador, '_paso', return_value=torch.tensor(0.5)),
+            mock.patch('ajuste_fino_informes_periciales.entrenador_lora.torch.cuda.is_available', return_value=False),
+            contextlib.redirect_stdout(io.StringIO()),
+        ):
+            entrenador.entrenar([{'informe': 'uno.md'}])
+
+        entrenador.modelo.gradient_checkpointing_disable.assert_called_once()
+        self.assertTrue(entrenador.modelo.config.use_cache)
+        entrenador.modelo.eval.assert_called_once()
+
 #Se ejecutan todos los test de la clase recien creada
 if __name__ == '__main__':
     unittest.main()

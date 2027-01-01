@@ -6,6 +6,7 @@ import torch
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 
 from .utils.logger import logger
+from .utils.metricas_rendimiento import MetricasRendimiento
 
 
 class EntrenadorLoRA:
@@ -371,7 +372,13 @@ class EntrenadorLoRA:
         )
         total_casos = self.epocas * len(casos)
         casos_completados = 0
+        tiempos_epocas: list[float] = []
+        loss_por_epoca: list[float] = []
+        metricas = MetricasRendimiento(self.dispositivo)
+        metricas.reiniciar_pico_vram()
+        metricas.sincronizar()
         inicio_entrenamiento = time.perf_counter()
+        tiempo_transcurrido = 0.0
         for epoca in range(1, self.epocas + 1):
             logger.info(
                 'Inicio de época',
@@ -380,7 +387,10 @@ class EntrenadorLoRA:
                 casos=len(casos),
             )
             perdida_total = 0.0
+            duracion_epoca = 0.0
             for numero, caso in enumerate(casos, 1):
+                metricas.dispositivo = self.dispositivo
+                metricas.sincronizar()
                 inicio_caso = time.perf_counter()
                 logger.info(
                     f'Procesando informe {numero}/{len(casos)} '
@@ -400,7 +410,10 @@ class EntrenadorLoRA:
                 if torch.cuda.is_available():
                     torch.cuda.empty_cache()
                 casos_completados += 1
+                metricas.dispositivo = self.dispositivo
+                metricas.sincronizar()
                 duracion_caso = time.perf_counter() - inicio_caso
+                duracion_epoca += duracion_caso
                 tiempo_transcurrido = time.perf_counter() - inicio_entrenamiento
                 tiempo_restante = (
                     tiempo_transcurrido / casos_completados
@@ -414,6 +427,39 @@ class EntrenadorLoRA:
                     f'{self._formatear_duracion(tiempo_restante)} '
                     f'(entrenamiento en {self.dispositivo})'
                 )
-            logger.info(f'Época {epoca}: pérdida {perdida_total / len(casos):.4f}')
+            duracion_epoca_redondeada = round(duracion_epoca, 4)
+            perdida_media = round(perdida_total / len(casos), 6)
+            tiempos_epocas.append(duracion_epoca_redondeada)
+            loss_por_epoca.append(perdida_media)
+            logger.info(
+                f'Época {epoca}: pérdida {perdida_media:.4f} '
+                f'({self._formatear_duracion(duracion_epoca_redondeada)})'
+            )
+        duracion_total = round(tiempo_transcurrido, 4)
+        metricas.dispositivo = self.dispositivo
+        self.metricas_entrenamiento = {
+            'total_s': duracion_total,
+            'epocas': self.epocas,
+            'casos_entrenamiento': len(casos),
+            'tiempo_medio_por_caso_s': round(duracion_total / total_casos, 4),
+            'por_epoca_s': {
+                **metricas.resumir_tiempos(
+                    tiempos_epocas,
+                    incluir_percentiles=False,
+                ),
+                'valores': tiempos_epocas,
+            },
+            'loss_por_epoca': loss_por_epoca,
+            'vram_pico_mb': metricas.obtener_pico_vram_mb(),
+        }
+        # Restauramos el modo inferencia: durante el entrenamiento se desactivó la KV-cache
+        # (use_cache=False) por ser incompatible con gradient_checkpointing y no aportar nada
+        # en teacher forcing. Al terminar hay que desactivar el checkpointing y reactivar
+        # use_cache=True para que model.generate() en la evaluación LoRA reutilice los K/V
+        # del prompt en lugar de recalcular toda la secuencia en cada token generado.
+        if hasattr(self.modelo, 'gradient_checkpointing_disable'):
+            self.modelo.gradient_checkpointing_disable()
+        if getattr(self.modelo, 'config', None) is not None:
+            self.modelo.config.use_cache = True
         self.modelo.eval()
         return self.modelo

@@ -17,6 +17,7 @@ from ajuste_fino_informes_periciales.config.input_config import (
     OutputConfig,
     TrainingConfig,
     cargar_input_config,
+    cargar_input_config_con_fallback,
 )
 from ajuste_fino_informes_periciales.config.settings import settings
 from ajuste_fino_informes_periciales.dimension_factory import DimensionFactory
@@ -373,7 +374,7 @@ class InferenciaTest(unittest.TestCase):
         )
         gestor.return_value.cargar_adaptador.assert_called_once_with(
             cargado.modelo,
-            ruta_adaptador=settings.adapter_dir / 'test_exp',
+            ruta_adaptador=settings.adapter_dir / config.identificador_salida,
         )
         evaluar.assert_called_once()
         self.assertIs(evaluar.call_args.args[0], modelo_lora)
@@ -442,21 +443,25 @@ class InferenciaTest(unittest.TestCase):
             ruta_plantilla='comparativa.html',
             comparativo=True,
         )
+        sufijo = config.identificador_salida
         metadatos_esperados = {
             'experiment_name': 'test_exp',
+            'experiment_id': sufijo,
+            'config_hash': config.config_hash,
             'description': '',
             'model_name': 'Qwen/Qwen2.5-0.5B-Instruct',
+            'config': config.model_dump(mode='json'),
         }
         informe.return_value.guardar_resultados.assert_any_call(
-            'resultados/resultados-base-test_exp.json',
+            f'resultados/resultados-base-{sufijo}.json',
             metadatos=metadatos_esperados,
         )
         informe.return_value.guardar_resultados.assert_any_call(
-            'resultados/resultados-lora-test_exp.json',
+            f'resultados/resultados-lora-{sufijo}.json',
             metadatos=metadatos_esperados,
         )
         informe.return_value.generar_solo_html.assert_called_once_with(
-            'informes/informe-comparacion-test_exp.html',
+            f'informes/informe-comparacion-{sufijo}.html',
         )
 
     def test_limite_de_tokens_falla_antes_de_evaluar_y_entrenar(self):
@@ -562,6 +567,135 @@ class InferenciaTest(unittest.TestCase):
         )
         self.assertIsNone(resultados[1]['evaluacion'])
         constructor.para.assert_called_with(casos[1]['salida'])
+
+    def test_experiment_name_valida_nombres_windows(self):
+        self.assertEqual(
+            self._configuracion_base(experiment_name='train_all_fechas').experiment_name,
+            'train_all_fechas',
+        )
+        invalidos = [
+            '   ',
+            'exp:1',
+            'exp/1',
+            'exp\\1',
+            'exp*1',
+            'exp?1',
+            'exp"1',
+            'exp<1>',
+            'exp|1',
+            'exp.',
+            ' exp',
+            'exp ',
+            '.',
+            '..',
+            'CON',
+            'nul',
+            'COM1',
+            'LPT9.json',
+            'exp\n1',
+        ]
+        for nombre in invalidos:
+            with self.subTest(nombre=nombre):
+                with self.assertRaises(ValueError):
+                    self._configuracion_base(experiment_name=nombre)
+
+    def test_identificador_salida_usa_experiment_name_y_hash_config(self):
+        config_a = self._configuracion_base(
+            experiment_name='train_all_fechas',
+            model_name='Qwen/Qwen2.5-0.5B-Instruct',
+            generate_html_report=True,
+        )
+        config_a_copia = self._configuracion_base(
+            experiment_name='train_all_fechas',
+            description='Otra descripcion distinta',
+            evaluate_base=False,
+            train_lora=False,
+            evaluate_lora=True,
+            regenerate_synthetic_data=True,
+            model_name='Qwen/Qwen2.5-0.5B-Instruct',
+            generate_html_report=False,
+            show_confusion_matrices=True,
+        )
+        config_b = self._configuracion_base(
+            experiment_name='train_all_fechas',
+            model_name='Qwen/Qwen2.5-1.5B-Instruct',
+            generate_html_report=True,
+        )
+
+        self.assertEqual(len(config_a.config_hash), 8)
+        self.assertEqual(config_a.config_hash, config_a_copia.config_hash)
+        self.assertNotEqual(config_a.config_hash, config_b.config_hash)
+        self.assertEqual(
+            config_a.identificador_salida,
+            f'train_all_fechas-{config_a.config_hash}',
+        )
+
+        dimensiones = [SimpleNamespace(
+            spec=SimpleNamespace(id='fechas', valores_permitidos=('correcto',)),
+        )]
+        comparaciones = [{
+            'nombre_completo': 'Modelo base',
+            'abreviatura': 'BASE',
+            'resultados': [{
+                'id': 'informe.md',
+                'esperada': {'fechas': 'correcto'},
+                'texto': '{"fechas":"correcto"}',
+                'evaluacion': {'fechas': 'correcto'},
+                'error': None,
+            }],
+        }]
+        with (
+            mock.patch.object(train, 'ComparadorResultados'),
+            mock.patch.object(train, 'InformeHtml') as informe,
+            mock.patch.object(
+                train,
+                'settings',
+                SimpleNamespace(
+                    results_output_dir=mock.Mock(
+                        __truediv__=mock.Mock(side_effect=lambda nombre: f'resultados/{nombre}'),
+                    ),
+                    report_output_dir=mock.Mock(
+                        __truediv__=mock.Mock(side_effect=lambda nombre: f'informes/{nombre}'),
+                    ),
+                    report_template_file='comparativa.html',
+                    inference_report_template_file='individual.html',
+                ),
+            ),
+        ):
+            informe.return_value.guardar_resultados.side_effect = lambda r, metadatos=None: r
+            informe.return_value.generar_solo_html.side_effect = lambda r: r
+            train._finalizar_evaluacion(config_a, comparaciones, dimensiones)
+
+        sufijo = config_a.identificador_salida
+        informe.return_value.guardar_resultados.assert_called_once_with(
+            f'resultados/resultados-base-{sufijo}.json',
+            metadatos={
+                'experiment_name': 'train_all_fechas',
+                'experiment_id': sufijo,
+                'config_hash': config_a.config_hash,
+                'description': '',
+                'model_name': 'Qwen/Qwen2.5-0.5B-Instruct',
+                'config': config_a.model_dump(mode='json'),
+            },
+        )
+        informe.return_value.generar_solo_html.assert_called_once_with(
+            f'informes/informe-inferencia-{sufijo}.html',
+        )
+
+    def test_fallback_config_incompleta_registra_warning(self):
+        with mock.patch(
+            'ajuste_fino_informes_periciales.config.input_config.logger.warning'
+        ) as warning_mock:
+            config = cargar_input_config_con_fallback(
+                json_value='{"experiment_name": "incompleto"}',
+                json_path=None,
+                ruta_predeterminada=settings.default_config_file,
+            )
+
+        self.assertEqual(config.experiment_name, 'default')
+        warning_mock.assert_called_once()
+        self.assertIn('fallback', warning_mock.call_args.args[0].lower())
+        self.assertTrue(warning_mock.call_args.kwargs['campos_faltantes'])
 
 
 if __name__ == '__main__':

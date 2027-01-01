@@ -1,12 +1,46 @@
 """Configuración opcional de entrenamiento recibida por línea de comandos."""
 
+import hashlib
 import json
+import re
 from pathlib import Path
 from typing import Any
 
 from pydantic import BaseModel, Field, ValidationError, field_validator, model_validator
 
 from .combinations_config import CombinationsConfig
+from ..utils.logger import logger
+
+_CARACTERES_INVALIDOS_WINDOWS = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
+_NOMBRES_RESERVADOS_WINDOWS = frozenset({
+    'CON',
+    'PRN',
+    'AUX',
+    'NUL',
+    *(f'COM{i}' for i in range(1, 10)),
+    *(f'LPT{i}' for i in range(1, 10)),
+})
+
+
+def _validar_nombre_windows(valor: str, campo: str) -> str:
+    if not valor or not valor.strip():
+        raise ValueError(f'{campo} no puede estar vacío ni contener solo espacios.')
+    if valor != valor.strip() or valor.endswith('.'):
+        raise ValueError(
+            f'{campo} no puede empezar ni terminar con espacios ni terminar en punto.'
+        )
+    if valor in {'.', '..'}:
+        raise ValueError(f'{campo} no puede ser "." ni "..".')
+    if _CARACTERES_INVALIDOS_WINDOWS.search(valor):
+        raise ValueError(
+            f'{campo} contiene caracteres no válidos para nombres de archivo en Windows.'
+        )
+    base_sin_extension = valor.split('.', 1)[0].upper()
+    if base_sin_extension in _NOMBRES_RESERVADOS_WINDOWS:
+        raise ValueError(
+            f'{campo} utiliza un nombre reservado de Windows ({base_sin_extension}).'
+        )
+    return valor
 
 
 class ModelConfig(BaseModel):
@@ -98,6 +132,42 @@ class InputConfig(BaseModel):
     generation: GenerationConfig
     output: OutputConfig
 
+    @field_validator('experiment_name')
+    @classmethod
+    def validar_experiment_name(cls, valor: str) -> str:
+        return _validar_nombre_windows(valor, 'experiment_name')
+
+    @property
+    def config_hash(self) -> str:
+        """Hash determinista corto (SHA-256) de la configuración relevante del experimento.
+
+        Excluye ``description``, ``output``, ``executions`` y
+        ``generation.regenerate_synthetic_data`` para que cambios de documentación,
+        presentación o flags de ejecución (como ``--solo-inferencia-lora``) no
+        alteren el identificador ni rompan la localización del adaptador.
+        """
+        datos_relevantes = self.model_dump(
+            mode='json',
+            exclude={
+                'description': True,
+                'output': True,
+                'executions': True,
+                'generation': {'regenerate_synthetic_data'},
+            },
+        )
+        canonico = json.dumps(
+            datos_relevantes,
+            sort_keys=True,
+            ensure_ascii=False,
+            separators=(',', ':'),
+        )
+        return hashlib.sha256(canonico.encode('utf-8')).hexdigest()[:8]
+
+    @property
+    def identificador_salida(self) -> str:
+        """Identificador único para archivos de salida (<experiment_name>-<hash>)."""
+        return f'{self.experiment_name}-{self.config_hash}'
+
     @field_validator('dimensions')
     @classmethod
     def validar_dimensions(cls, valor: list[str] | None) -> list[str] | None:
@@ -162,6 +232,17 @@ def cargar_input_config_con_fallback(
         faltan_campos = any(detalle['type'] == 'missing' for detalle in error.errors())
         if not faltan_campos:
             raise
+        campos_faltantes = [
+            '.'.join(str(parte) for parte in detalle['loc'])
+            for detalle in error.errors()
+            if detalle['type'] == 'missing'
+        ]
+        logger.warning(
+            'Configuración incompleta; se usará la configuración predeterminada como fallback',
+            origen=str(json_path) if json_path is not None else '--config-json',
+            campos_faltantes=campos_faltantes,
+            ruta_predeterminada=str(ruta_predeterminada),
+        )
 
     try:
         return cargar_input_config(json_path=ruta_predeterminada)

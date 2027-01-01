@@ -1,0 +1,48 @@
+{
+    "experiment_name": "base_10_conclusion",
+    "description": "Solo inferencia base (max 10 validacion) con Qwen 2.5 0.5B - dimension conclusion.",
+    "dimensions": [
+        "conclusion"
+    ],
+    "executions": {
+        "evaluate_base": true,
+        "train_lora": false,
+        "evaluate_lora": false,
+        "max_validation_data": 10
+    },
+    "model": {
+        "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+        "prompt_tokens_desired": 20000,
+        "prompt_tokens_min": 8000,
+        "output_tokens": 200,
+        "model_temperature": 0.0,
+        "fail_on_token_limit": false
+    },
+    "training": {
+        "epochs": 10,
+        "learning_rate": 0.0001,
+        "lora_rank": 8,
+        "lora_alpha": 16,
+        "lora_dropout": 0.0,
+        "offload_activations": true
+    },
+    "generation": {
+        "regenerate_synthetic_data": true,
+        "train_ratio": 0.8,
+        "validation_ratio": 0.2,
+        "test_ratio": 0.0,
+        "combinations": {
+            "mixing": "none",
+            "groups": [],
+            "max_train": null,
+            "max_validation": null,
+            "max_test": null,
+            "min_per_change": 1,
+            "seed": 1
+        }
+    },
+    "output": {
+        "show_confusion_matrices": false,
+        "generate_html_report": true
+    }
+}

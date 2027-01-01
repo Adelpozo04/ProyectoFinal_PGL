@@ -131,3 +131,7 @@ cython_debug/
 # Informes sintéticos 
 datos/informes/sinteticos/
 
+# Adaptadores LoRA entrenados
+output/lora-adapter/
+
+

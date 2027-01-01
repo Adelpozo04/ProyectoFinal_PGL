@@ -1,6 +1,7 @@
 """Punto de entrada para preparar datos, entrenar LoRA/QLoRA y evaluar el adaptador."""
 
 import argparse
+import time
 from pathlib import Path
 
 from .config.combinations_config import CombinationsConfig
@@ -78,6 +79,7 @@ def evaluar(
     casos: list[dict],
     prompt_engineering: bool,
     configuracion: InputConfig,
+    metricas_salida: dict | None = None,
 ) -> list[dict]:
     evaluador = EvaluadorModelo(
         modelo=modelo,
@@ -87,10 +89,13 @@ def evaluar(
         max_tokens_salida=configuracion.model.output_tokens,
         temperatura=configuracion.model.model_temperature,
     )
-    return evaluador.evaluar_conjunto(
+    resultados = evaluador.evaluar_conjunto(
         casos,
         prompt_engineering=prompt_engineering,
     )
+    if metricas_salida is not None:
+        metricas_salida.update(evaluador.metricas_inferencia)
+    return resultados
 
 def entrenar(
     configuracion: InputConfig,
@@ -105,6 +110,7 @@ def entrenar(
     combinaciones = configuracion.generation.combinations.sin_dimensiones(
         no_seleccionadas
     )
+    inicio_datos = time.perf_counter()
     entrenamiento, validacion = preparar_datos(
         configuracion.generation.regenerate_synthetic_data,
         dimensiones,
@@ -113,6 +119,7 @@ def entrenar(
         configuracion.generation.test_ratio,
         combinaciones=combinaciones,
     )
+    tiempo_preparacion_datos_s = round(time.perf_counter() - inicio_datos, 4)
     limite_validacion = (
         max_archivos_validacion
         if max_archivos_validacion is not None
@@ -135,7 +142,9 @@ def entrenar(
         configuracion.model,
         offload_activations=configuracion.training.offload_activations,
     )
+    inicio_carga_modelo = time.perf_counter()
     cargado = gestor_modelo.cargar()
+    tiempo_carga_modelo_s = round(time.perf_counter() - inicio_carga_modelo, 4)
 
     modelo_base = cargado.modelo
     tokenizador = cargado.tokenizador
@@ -176,10 +185,16 @@ def entrenar(
             raise LimiteTokensError(excedidos, cargado.max_tokens_prompt)
 
     comparaciones = []
+    metricas_por_abreviatura: dict[str, dict] = {}
+    tiempos_generales = {
+        'tiempo_preparacion_datos_s': tiempo_preparacion_datos_s,
+        'tiempo_carga_modelo_s': tiempo_carga_modelo_s,
+    }
     
     if configuracion.executions.evaluate_base:
 
         logger.info('Evaluando modelo base')
+        metricas_inferencia_base: dict = {}
         resultados_base = evaluar(
             modelo_base,
             tokenizador,
@@ -188,22 +203,32 @@ def entrenar(
             validacion,
             prompt_engineering=True,
             configuracion=configuracion,
+            metricas_salida=metricas_inferencia_base,
         )
         comparaciones.append({
             'nombre_completo': 'Modelo base con prompt engineering',
             'abreviatura': 'BASE',
             'resultados': resultados_base,
         })
+        metricas_por_abreviatura['BASE'] = {
+            **tiempos_generales,
+            'inferencia': metricas_inferencia_base,
+        }
 
-    ruta_adaptador = settings.adapter_dir / configuracion.experiment_name.strip()
+    ruta_adaptador = settings.adapter_dir / configuracion.identificador_salida
 
     if not configuracion.executions.train_lora:
         if configuracion.executions.evaluate_lora:
             logger.info('Cargando adaptador LoRA guardado para inferencia')
+            inicio_carga_adaptador = time.perf_counter()
             modelo_lora = gestor_modelo.cargar_adaptador(
                 modelo_base,
                 ruta_adaptador=ruta_adaptador,
             )
+            tiempo_carga_adaptador_s = round(
+                time.perf_counter() - inicio_carga_adaptador, 4
+            )
+            metricas_inferencia_lora: dict = {}
             resultados_lora = evaluar(
                 modelo_lora,
                 tokenizador,
@@ -212,13 +237,24 @@ def entrenar(
                 validacion,
                 prompt_engineering=False,
                 configuracion=configuracion,
+                metricas_salida=metricas_inferencia_lora,
             )
             comparaciones.append({
                 'nombre_completo': 'Modelo con adaptador LoRA',
                 'abreviatura': 'LORA',
                 'resultados': resultados_lora,
             })
-        _finalizar_evaluacion(configuracion, comparaciones, dimensiones)
+            metricas_por_abreviatura['LORA'] = {
+                **tiempos_generales,
+                'tiempo_carga_adaptador_s': tiempo_carga_adaptador_s,
+                'inferencia': metricas_inferencia_lora,
+            }
+        _finalizar_evaluacion(
+            configuracion,
+            comparaciones,
+            dimensiones,
+            metricas_por_abreviatura=metricas_por_abreviatura,
+        )
         return
 
     entrenador = EntrenadorLoRA(
@@ -246,6 +282,7 @@ def entrenar(
     )
 
     modelo_lora = entrenador.entrenar(entrenamiento)
+    metricas_entrenamiento = getattr(entrenador, 'metricas_entrenamiento', None)
 
     ruta_adaptador.mkdir(parents=True, exist_ok=True)
     modelo_lora.save_pretrained(ruta_adaptador)
@@ -255,6 +292,7 @@ def entrenar(
     if configuracion.executions.evaluate_lora:
 
         logger.info('Evaluando modelo con adaptador LoRA')
+        metricas_inferencia_lora = {}
         resultados_lora = evaluar(
             modelo_lora,
             tokenizador,
@@ -263,20 +301,34 @@ def entrenar(
             validacion,
             prompt_engineering=False,
             configuracion=configuracion,
+            metricas_salida=metricas_inferencia_lora,
         )
         comparaciones.append({
             'nombre_completo': 'Modelo con adaptador LoRA',
             'abreviatura': 'LORA',
             'resultados': resultados_lora,
         })
+        metricas_lora = {
+            **tiempos_generales,
+            'inferencia': metricas_inferencia_lora,
+        }
+        if isinstance(metricas_entrenamiento, dict):
+            metricas_lora['entrenamiento'] = metricas_entrenamiento
+        metricas_por_abreviatura['LORA'] = metricas_lora
 
-    _finalizar_evaluacion(configuracion, comparaciones, dimensiones)
+    _finalizar_evaluacion(
+        configuracion,
+        comparaciones,
+        dimensiones,
+        metricas_por_abreviatura=metricas_por_abreviatura,
+    )
 
 
 def _finalizar_evaluacion(
     configuracion: InputConfig,
     comparaciones: list[dict],
     dimensiones: list[DimensionHandler],
+    metricas_por_abreviatura: dict[str, dict] | None = None,
 ) -> None:
     if not comparaciones:
         if configuracion.output.generate_html_report:
@@ -290,14 +342,26 @@ def _finalizar_evaluacion(
         mostrar_matrices=configuracion.output.show_confusion_matrices
     )
 
-    sufijo = configuracion.experiment_name.strip()
-    metadatos = {
+    sufijo = configuracion.identificador_salida
+    metadatos_base = {
         'experiment_name': configuracion.experiment_name,
+        'experiment_id': sufijo,
+        'config_hash': configuracion.config_hash,
         'description': configuracion.description,
         'model_name': configuracion.model.model_name,
+        'config': configuracion.model_dump(mode='json'),
     }
     for comparacion in comparaciones:
-        tipo_resultado = comparacion['abreviatura'].lower()
+        abreviatura = comparacion['abreviatura']
+        tipo_resultado = abreviatura.lower()
+        metadatos = dict(metadatos_base)
+        if (
+            metricas_por_abreviatura
+            and abreviatura in metricas_por_abreviatura
+        ):
+            metadatos['metricas_rendimiento'] = metricas_por_abreviatura[
+                abreviatura
+            ]
         ruta_json = InformeHtml(
             [comparacion],
             especificaciones,

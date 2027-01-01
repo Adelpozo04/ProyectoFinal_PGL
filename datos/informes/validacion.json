@@ -1,47 +1,5 @@
 [
   {
-    "path": "sinteticos/informe-pericial__8f08d1e2fbe08c54.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/informe-pericial__4c3333ef692694c0.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__b5e9945848cf8638.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__aabf96b3a09196a2.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe_Técnico_Pericial_Ximnasio_Rubiáns__7c7a6d60e5564667.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe_Técnico_Pericial_Ximnasio_Rubiáns__d2d9408576008a0a.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
     "path": "sinteticos/MODELO-INFORME-PERICIAL-DEF__797934111042efc8.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
@@ -64,6 +22,76 @@
   },
   {
     "path": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__374d368913058a0d.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "fechas": "incorrecto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__89c378e84dd31b44.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "fechas": "correcto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__e243a54dc1072200.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "fechas": "incorrecto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__eff527daf1efa31d.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "fechas": "correcto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__986ec1d7d8b5065c.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "fechas": "incorrecto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Informe pericial sobre humedades__ff6b76fb7fdcd0eb.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "fechas": "correcto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Informe pericial sobre humedades__3de595171d4972d5.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "fechas": "incorrecto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__fe20c9b1da2b050d.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "fechas": "correcto"
+    }
+  },
+  {
+    "path": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__5258f3abd6f388eb.md",
+    "tipo": "sintetico",
+    "evaluacion_dimensiones": {
+      "fechas": "incorrecto"
+    }
+  },
+  {
+    "path": "sinteticos/Peritaje-oficial-ejemplo__28196701b2a8be00.md",
+    "tipo": "original",
+    "evaluacion_dimensiones": {
+      "fechas": "correcto"
+    }
+  },
+  {
+    "path": "sinteticos/Peritaje-oficial-ejemplo__8c1adebd18746355.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
       "fechas": "incorrecto"
