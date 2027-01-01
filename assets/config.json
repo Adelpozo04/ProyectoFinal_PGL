@@ -14,6 +14,7 @@
         "prompt_tokens_min": 8000,
         "output_tokens": 200,
         "model_temperature": 0.0,
+        "model_seed": 1,
         "fail_on_token_limit": false
     },
     "training": {
@@ -32,18 +33,8 @@
         "combinations": {
             "mixing": "groups",
             "groups": [
-                [
-                    "conclusion",
-                    "fechas",
-                    "registro_linguistico",
-                    "indices"
-                ],
-                [
-                    "antecedentes",
-                    "fechas",
-                    "registro_linguistico",
-                    "indices"
-                ]
+                ["conclusion", "fechas", "registro_linguistico", "indices"],
+                ["antecedentes", "fechas", "registro_linguistico", "indices"]
             ],
             "max_train": null,
             "max_validation": null,

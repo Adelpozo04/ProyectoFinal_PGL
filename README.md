@@ -80,16 +80,13 @@ Copy-Item .env.example .env
 Variables principales:
 
 - `PROJECT_ROOT`: raíz absoluta del proyecto.
-- `MODEL_NAME`: identificador del modelo de Hugging Face.
 - `MEMORY_MODE`: `auto`, `gpu`, `qlora` o `ram`.
 - `DATASET_DIR`: carpeta de datos, incluida en el ejemplo.
 - `CONFIGURATIONS_DIR`: carpeta con los JSON de variaciones sintéticas.
 - `ORIGINAL_REPORTS_DIR`: carpeta con los informes originales.
 - `PROMPTS_DIR`: carpeta con las plantillas YAML.
 - `COMMON_PROMPT_FILE`: nombre de la plantilla YAML con las instrucciones comunes.
-- `PROMPT_TOKENS_DESIRED`: máximo de tokens por caso (prompt, informe y respuesta).
-- `PROMPT_TOKENS_RAM`: máximo de tokens en CPU/RAM. Se aplica el menor de los dos.
-- `PROMPT_TOKENS_MIN`: mínimo de tokens que deben caber para cargar el modelo.
+- `PROMPT_TOKENS_RAM`: máximo de tokens por caso en CPU/RAM.
 - `ADAPTER_DIR`: carpeta donde se guarda el adaptador entrenado.
 - `REPORT_TEMPLATE_FILE`: plantilla HTML comparativa utilizada tras entrenar.
 - `INFERENCE_REPORT_TEMPLATE_FILE`: plantilla individual utilizada en solo inferencia.
@@ -110,25 +107,37 @@ train-lora --config-file ruta\a\config.json
 
 El JSON debe estar completo: si faltan campos obligatorios, se usa el predeterminado.
 
-- `epochs`, `learning_rate`: épocas y ritmo de aprendizaje.
-- `lora_rank`, `lora_alpha`, `lora_dropout`: parámetros del adaptador LoRA.
-- `output_tokens`: máximo de tokens generados.
-- `model_temperature`: `0.0` para generación determinista; mayor que cero para muestreo.
-- `offload_activations`: guarda activaciones de la GPU en RAM durante el entrenamiento.
-- `evaluate_base`, `train_lora`, `evaluate_lora`: pasos que se ejecutan.
-- `regenerate_synthetic_data`: con `true` regenera los datos sintéticos y sustituye los
-  existentes; con `false` los reutiliza.
-- `show_confusion_matrices`: muestra las matrices de confusión.
+El JSON se organiza en secciones. Un campo fuera de su sección se ignora sin avisar.
 
-Las siguientes son opcionales y se explican en su apartado:
-
-- `train_ratio`, `validation_ratio`, `test_ratio`:
-  [proporción de los conjuntos](#proporción-de-los-conjuntos).
-- `fail_on_token_limit`:
-  [informes que superan el límite de tokens](#informes-que-superan-el-límite-de-tokens).
-- `combinations`:
-  [mezcla de dimensiones](#mezcla-de-dimensiones-y-tamaño-del-dataset).
-- `generate_html_report`: [informe HTML](#informe-html-de-inferencia).
+- `experiment_name`, `description`: nombre y descripción del experimento. El nombre y un hash
+  de la configuración identifican el adaptador y los archivos de salida.
+- `dimensions`: dimensiones que se usan; `null` para todas.
+- `executions`:
+    - `evaluate_base`, `train_lora`, `evaluate_lora`: pasos que se ejecutan.
+    - `max_validation_data`: máximo de casos de validación; `null` o `-1` para todos.
+- `model`:
+    - `model_name`: identificador del modelo de Hugging Face.
+    - `prompt_tokens_desired`: máximo de tokens por caso (prompt, informe y respuesta).
+    - `prompt_tokens_min`: mínimo de tokens que deben caber para cargar el modelo.
+    - `output_tokens`: máximo de tokens generados.
+    - `model_temperature`: `0.0` para generación determinista; mayor que cero para muestreo.
+    - `model_seed` (opcional, `1` por defecto): semilla del entrenamiento LoRA y de la
+      inferencia. Consulta [reproducibilidad](#reproducibilidad).
+    - `fail_on_token_limit`: consulta
+      [informes que superan el límite de tokens](#informes-que-superan-el-límite-de-tokens).
+- `training`:
+    - `epochs`, `learning_rate`: épocas y ritmo de aprendizaje.
+    - `lora_rank`, `lora_alpha`, `lora_dropout`: parámetros del adaptador LoRA.
+    - `offload_activations`: guarda activaciones de la GPU en RAM durante el entrenamiento.
+- `generation`:
+    - `regenerate_synthetic_data`: con `true` regenera los datos sintéticos y sustituye los
+      existentes; con `false` los reutiliza.
+    - `train_ratio`, `validation_ratio`, `test_ratio`:
+      [proporción de los conjuntos](#proporción-de-los-conjuntos).
+    - `combinations`: [mezcla de dimensiones](#mezcla-de-dimensiones-y-tamaño-del-dataset).
+- `output`:
+    - `show_confusion_matrices`: muestra las matrices de confusión.
+    - `generate_html_report`: [informe HTML](#informe-html-de-inferencia).
 
 ## Compilación del paquete
 
@@ -188,20 +197,20 @@ El adaptador no incluye el modelo base completo. Normalmente contiene archivos c
 
 ### Inferencia sin entrenamiento
 
-Para evaluar únicamente el modelo base definido por `MODEL_NAME`:
+Para evaluar únicamente el modelo base definido por `model.model_name`:
 
 ```bash
 train-lora --solo-inferencia
 ```
 
-Para evaluar un adaptador ya entrenado, carga `MODEL_NAME` desde `.env` y monta
-sobre él el adaptador ubicado en `ADAPTER_DIR`:
+Para evaluar un adaptador ya entrenado, carga `model.model_name` y monta sobre él el
+adaptador guardado en `ADAPTER_DIR/<experiment_name>-<hash>`:
 
 ```bash
 train-lora --solo-inferencia-lora
 ```
 
-Las dos opciones son excluyentes. El modo LoRA requiere que `ADAPTER_DIR`
+Las dos opciones son excluyentes. El modo LoRA requiere que esa carpeta
 contenga `adapter_config.json` y los pesos del adaptador. Si la configuración
 de ejecución usa `train_lora: false` y `evaluate_lora: true`, también se carga
 automáticamente el adaptador guardado. Ambos modos `solo-inferencia` reutilizan
@@ -216,9 +225,11 @@ entrenamiento y validación:
 
 ```json
 {
-  "train_ratio": 0.8,
-  "validation_ratio": 0.2,
-  "test_ratio": 0.0
+  "generation": {
+    "train_ratio": 0.8,
+    "validation_ratio": 0.2,
+    "test_ratio": 0.0
+  }
 }
 ```
 
@@ -232,15 +243,37 @@ Un ratio de test igual a cero produce `test.json` vacío y no asigna informes or
 a dicho conjunto. Los ratios se aplican únicamente si `regenerate_synthetic_data` es
 `true`.
 
+### Reproducibilidad
+
+Hay dos semillas independientes en el JSON de configuración:
+
+- `generation.combinations.seed`: qué variantes se eligen cuando se supera un máximo.
+- `model.model_seed`: pesos iniciales y dropout de LoRA, y muestreo al generar respuestas si
+  `model_temperature` es mayor que cero.
+
+`model_seed` se fija de nuevo antes de entrenar y antes de cada evaluación, por lo que
+activar o desactivar `evaluate_base` no cambia el resultado de LoRA. También se solicitan a
+PyTorch operaciones deterministas, lo que puede ralentizar la ejecución en GPU.
+
+Para repetir un resultado deben coincidir además los datos, la configuración, el modelo, las
+versiones de las librerías y el equipo. En GPU pueden quedar pequeñas diferencias: PyTorch
+avisa si una operación no tiene versión determinista.
+
+`model_seed` forma parte del hash de la configuración: cada semilla guarda su propio
+adaptador. Los adaptadores entrenados antes de añadir este campo tienen otro hash, por lo
+que `--solo-inferencia-lora` no los encuentra si no se renombra su carpeta.
+
 ### Informes que superan el límite de tokens
 
-El límite es el menor valor entre `PROMPT_TOKENS_DESIRED` y lo que cabe en memoria
+El límite es el menor valor entre `model.prompt_tokens_desired` y lo que cabe en memoria
 (`PROMPT_TOKENS_RAM` en CPU). Por defecto, al entrenar se recorta el centro de los
 informes que lo superan. Para que se lance un error en su lugar:
 
 ```json
 {
-  "fail_on_token_limit": true
+  "model": {
+    "fail_on_token_limit": true
+  }
 }
 ```
 
@@ -255,17 +288,19 @@ alterarse a la vez en una variante y cuántas variantes se generan:
 
 ```json
 {
-  "combinations": {
-    "mixing": "groups",
-    "groups": [
-      ["conclusion", "fechas", "registro_linguistico", "indices"],
-      ["antecedentes", "fechas", "registro_linguistico", "indices"]
-    ],
-    "max_train": 150,
-    "max_validation": 40,
-    "max_test": null,
-    "min_per_change": 5,
-    "seed": 42
+  "generation": {
+    "combinations": {
+      "mixing": "groups",
+      "groups": [
+        ["conclusion", "fechas", "registro_linguistico", "indices"],
+        ["antecedentes", "fechas", "registro_linguistico", "indices"]
+      ],
+      "max_train": 150,
+      "max_validation": 40,
+      "max_test": null,
+      "min_per_change": 5,
+      "seed": 42
+    }
   }
 }
 ```
@@ -343,7 +378,9 @@ de inferencia y crear una vista visual:
 
 ```json
 {
-  "generate_html_report": true
+  "output": {
+    "generate_html_report": true
+  }
 }
 ```
 

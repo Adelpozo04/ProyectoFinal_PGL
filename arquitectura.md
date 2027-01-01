@@ -512,10 +512,17 @@ La plantilla común utiliza estos placeholders:
 
 ### Límite de tokens
 
-El límite es el menor valor entre `PROMPT_TOKENS_DESIRED` y lo que cabe en memoria. Por
+El límite es el menor valor entre `model.prompt_tokens_desired` y lo que cabe en memoria. Por
 defecto, `EntrenadorLoRA` recorta el centro de los informes que lo superan; la evaluación no
 recorta. Con `fail_on_token_limit`, `train.py` comprueba los casos que va a usar antes de
 evaluar y entrenar, y lanza `LimiteTokensError` con todos los informes afectados.
+
+### Reproducibilidad
+
+`train.py` llama a `activar_determinismo` antes de cargar el modelo y a `fijar_semilla` con
+`model_seed` antes de crear `EntrenadorLoRA` y de cada evaluación. Así, cada etapa es
+independiente de las anteriores. La semilla de `CombinationsConfig` solo afecta a la
+selección de variantes.
 
 ### `EvaluationManager`
 

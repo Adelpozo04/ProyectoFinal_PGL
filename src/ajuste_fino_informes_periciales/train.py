@@ -21,6 +21,7 @@ from .evaluador_modelo import EvaluadorModelo
 from .gestor_modelo import GestorModelo
 from .utils.limite_tokens_error import LimiteTokensError
 from .utils.prompt_tokens_stats import PromptTokensStats
+from .utils.reproducibilidad import activar_determinismo, fijar_semilla
 from .utils.logger import logger
 
 
@@ -89,6 +90,7 @@ def evaluar(
         max_tokens_salida=configuracion.model.output_tokens,
         temperatura=configuracion.model.model_temperature,
     )
+    fijar_semilla(configuracion.model.model_seed)
     resultados = evaluador.evaluar_conjunto(
         casos,
         prompt_engineering=prompt_engineering,
@@ -102,6 +104,7 @@ def entrenar(
     max_archivos_validacion: int | None = None,
 ) -> None:
 
+    activar_determinismo()
     factory = DimensionFactory()
     dimensiones = factory.CreateDimensions(configuracion.dimensions)
     no_seleccionadas = {
@@ -257,6 +260,8 @@ def entrenar(
         )
         return
 
+    # Los pesos iniciales de LoRA y el dropout dependen de la semilla.
+    fijar_semilla(configuracion.model.model_seed)
     entrenador = EntrenadorLoRA(
         modelo_base=modelo_base,
         tokenizador=tokenizador,

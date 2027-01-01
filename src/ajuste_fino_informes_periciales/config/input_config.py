@@ -51,6 +51,7 @@ class ModelConfig(BaseModel):
     prompt_tokens_min: int = Field(default=1024, ge=1)
     output_tokens: int = Field(ge=1)
     model_temperature: float = Field(ge=0, le=2)
+    model_seed: int = Field(default=1, ge=0, le=2**32 - 1)
     fail_on_token_limit: bool = False
 
 
