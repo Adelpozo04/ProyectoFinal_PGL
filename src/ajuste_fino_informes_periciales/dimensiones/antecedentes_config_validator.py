@@ -7,10 +7,7 @@ from ..core import ConfigValidator
 from .antecedentes_data import (
     ANTECEDENTES_BASE_FIELDS,
     ANTECEDENTES_CONFIG_FIELDS,
-    ANTECEDENTES_ERROR_TYPES,
-    ANTECEDENTES_LOCATION_FIELDS,
     ANTECEDENTES_VALUES,
-    ANTECEDENTES_VARIANT_FIELDS,
 )
 
 
@@ -25,116 +22,18 @@ class AntecedentesConfigValidator(ConfigValidator):
             campos_permitidos=ANTECEDENTES_CONFIG_FIELDS,
         )
 
-    @staticmethod
-    def _validar_ubicacion(ubicacion: Any) -> dict:
-        """Valida el apartado y las anclas de localización."""
-
-        if not isinstance(ubicacion, dict):
-            raise ValueError('ubicacion debe ser un objeto JSON.')
-
-        ausentes = set(ANTECEDENTES_LOCATION_FIELDS) - set(ubicacion)
-        desconocidos = set(ubicacion) - set(ANTECEDENTES_LOCATION_FIELDS)
-
-        if ausentes:
-            raise ValueError(
-                f'Faltan campos de ubicacion: {", ".join(sorted(ausentes))}.'
-            )
-
-        if desconocidos:
-            raise ValueError(
-                f'Campos de ubicacion no permitidos: '
-                f'{", ".join(sorted(desconocidos))}.'
-            )
-
-        apartado = ubicacion['apartado']
-        if not isinstance(apartado, str) or not apartado.strip():
-            raise ValueError('apartado debe ser texto no vacío.')
-
-        for campo in ('texto_anterior', 'texto_posterior'):
-            if not isinstance(ubicacion[campo], str):
-                raise ValueError(f'{campo} debe ser una cadena de texto.')
-
-        if not (
-            ubicacion['texto_anterior'].strip()
-            or ubicacion['texto_posterior'].strip()
-        ):
-            raise ValueError(
-                'Debe proporcionarse al menos una de las dos anclas de texto.'
-            )
-
-        return dict(ubicacion)
-
-    @staticmethod
-    def _validar_variante(variante: Any) -> dict:
-        """Valida una modificación independiente."""
-
-        if not isinstance(variante, dict):
-            raise ValueError('Cada variante debe ser un objeto JSON.')
-
-        ausentes = set(ANTECEDENTES_VARIANT_FIELDS) - set(variante)
-        desconocidos = set(variante) - set(ANTECEDENTES_VARIANT_FIELDS)
-
-        if ausentes:
-            raise ValueError(
-                f'Faltan campos de variante: {", ".join(sorted(ausentes))}.'
-            )
-
-        if desconocidos:
-            raise ValueError(
-                f'Campos de variante no permitidos: '
-                f'{", ".join(sorted(desconocidos))}.'
-            )
-
-        resultado = dict(variante)
-
-        identificador = resultado['id']
-        if not isinstance(identificador, str) or not identificador.strip():
-            raise ValueError('id debe ser texto no vacío.')
-
-        categoria = resultado['categoria']
-        if not isinstance(categoria, str) or categoria not in ANTECEDENTES_VALUES:
-            raise ValueError(f'Categoria no permitida: {categoria!r}.')
-
-        tipo_error = resultado['tipo_error']
-        if (
-            not isinstance(tipo_error, str)
-            or tipo_error not in ANTECEDENTES_ERROR_TYPES
-        ):
-            raise ValueError(f'Tipo de error no permitido: {tipo_error!r}.')
-
-        if tipo_error == 'informacion_insuficiente':
-            if categoria != 'no se puede determinar':
-                raise ValueError(
-                    'informacion_insuficiente debe tener la categoría '
-                    "'no se puede determinar'."
-                )
-        elif categoria != 'incorrecto':
-            raise ValueError(
-                f'El tipo de error {tipo_error!r} debe tener la categoría '
-                "'incorrecto'."
-            )
-
-        resultado['ubicacion'] = AntecedentesConfigValidator._validar_ubicacion(
-            resultado['ubicacion']
-        )
-
-        texto_original = resultado['texto_original']
-        if not isinstance(texto_original, str) or not texto_original.strip():
-            raise ValueError('texto_original debe ser texto no vacío.')
-
-        if not isinstance(resultado['texto_modificado'], str):
-            raise ValueError('texto_modificado debe ser una cadena de texto.')
-
-        justificacion = resultado['justificacion']
-        if not isinstance(justificacion, str) or not justificacion.strip():
-            raise ValueError('justificacion debe ser texto no vacío.')
-
-        return resultado
-
     def validar(self, datos: Any) -> dict:
-        """Valida y devuelve una configuración normalizada."""
+        """Valida y normaliza una configuración de antecedentes."""
 
         configuracion = super().validar(datos)
+
+        inicio = configuracion['inicio']
+        if not isinstance(inicio, str) or not inicio.strip():
+            raise ValueError('inicio debe ser un texto no vacío.')
+
+        fin = configuracion['fin']
+        if fin is not None and not isinstance(fin, str):
+            raise ValueError('fin debe ser un texto o None.')
 
         categoria_original = configuracion['categoria_original']
         if (
@@ -145,25 +44,43 @@ class AntecedentesConfigValidator(ConfigValidator):
                 f'categoria_original no permitida: {categoria_original!r}.'
             )
 
-        variantes = configuracion['variantes']
-        if not isinstance(variantes, list) or not variantes:
-            raise ValueError('variantes debe ser una lista no vacía.')
+        categorias_alternativas = (
+            set(ANTECEDENTES_VALUES) - {categoria_original}
+        )
+        faltantes = categorias_alternativas - set(configuracion)
 
-        variantes_validadas = []
-        identificadores = set()
+        if faltantes:
+            raise ValueError(
+                'Faltan textos para las categorías alternativas: '
+                f'{", ".join(sorted(faltantes))}.'
+            )
 
-        for variante in variantes:
-            variante_validada = self._validar_variante(variante)
-            identificador = variante_validada['id']
+        for campo in (*ANTECEDENTES_VALUES, 'original'):
+            if campo not in configuracion:
+                continue
 
-            if identificador in identificadores:
+            valor = configuracion[campo]
+
+            if isinstance(valor, list):
+                if not all(isinstance(linea, str) for linea in valor):
+                    raise ValueError(
+                        f'{campo} debe contener únicamente cadenas de texto.'
+                    )
+                valor = '\n'.join(valor)
+
+            if not isinstance(valor, str):
                 raise ValueError(
-                    f'Identificador de variante duplicado: {identificador!r}.'
+                    f'{campo} debe ser una cadena de texto o una lista de líneas.'
                 )
 
-            identificadores.add(identificador)
-            variantes_validadas.append(variante_validada)
+            if (
+                campo not in ('original', categoria_original)
+                and not valor.strip()
+            ):
+                raise ValueError(
+                    f'{campo} debe contener el texto alternativo de antecedentes.'
+                )
 
-        configuracion['variantes'] = variantes_validadas
+            configuracion[campo] = valor
 
         return configuracion
