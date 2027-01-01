@@ -26,17 +26,49 @@
             "incorrecto": "4.- CONCLUSIONES\n\n- Se ha realizado un análisis exhaustivo de las deficiencias reclamadas, las obras realizadas en la vivienda 2º2ª, y la tipología edificatoria del edificio, y se ha determinado de forma concluyente que la causa de las 3 fisuras que se reclaman en los paramentos verticales de la vivienda 3º2ª fue exclusivamente la intervención en la vivienda inferior.\n- Los defectos en los pavimentos de la vivienda reclamante se atribuyen directamente a un problema de ejecución negligente del pavimento flotante sin nivelación previa del soporte, y no a cuestiones de planeidad de la base.\n- La aparición de fisuras en paramentos enyesados puede no ser habitual en edificaciones antiguas, especialmente cuando la reforma ha causado movimientos diferenciales significativos en la estructura.\n- Para obtener un precio de mercado de lo que se reclama, se realizado una valoración de las partidas de obra reclamadas, según medición detallada y aplicación de precios unitarios.",
             "no se puede determinar": "4.- CONCLUSIONES\n\n- Se ha realizado un análisis exhaustivo de las deficiencias reclamadas, las obras realizadas en la vivienda 2º2ª, y la tipología edificatoria del edificio, pero la causa específica de las 3 fisuras que se reclaman en los paramentos verticales de la vivienda 3º2ª podría estar relacionada con múltiples factores, siendo la intervención inferior una posibilidad no completamente descartada.\n- Los defectos en los pavimentos de la vivienda reclamante podrían atribuirse a un problema de planeidad y estabilidad de la base sobre la que se colocó, aunque la contribución relativa de este factor frente al proceso de colocación del pavimento flotante no queda completamente cuantificada.\n- La aparición de fisuras en paramentos enyesados es habitual en edificaciones antiguas como la que nos ocupa, de más de un siglo. Las observadas en la vivienda reformada (2º2ª) sugieren que la antigüedad del edificio es factor relevante, aunque no se ha descartado por completo una posible influencia de las obras.\n- Para obtener un precio de mercado de lo que se reclama, se realizado una valoración de las partidas de obra reclamadas, según medición detallada y aplicación de precios unitarios, aunque algunos ajustes podrían considerarse según la extensión que se confirme en inspecciones adicionales."
         },
-        "fechas": {
-            "inicio": ["1.- INTRODUCCIÓN Y ANTECEDENTES "],
-            "fin": ["En el siguiente apartado se realizará un análisis detallado de los defectos reclamados para así tratar de determinar la causa o concausas que los han provocado."],
+    "fechas": {
+            "inicio": [
+                "Según consta en el expediente,",
+                "Para la redacción del presente dictamen"
+            ],
+            "fin": [
+                "Se desconoce el estado de la vivienda reclamante con anterioridad a la ejecución de dichas obras de reforma.",
+                "También se ha consultado el proyecto de obras redactado por el técnico X, y la ficha catastral de la finca."
+            ],
             "categoria_original": "correcto",
-
             "correcto": [],
             "incorrecto": [
-                "1.- INTRODUCCIÓN Y ANTECEDENTES \n \nEl presente  dictamen pretende detallar el alcance de las deficiencias que se reclaman en la vivienda 3º2ª de la calle X de Barcelona, así como si existe relación entre estas y las obras de reforma realizadas en el piso inferior (2º2ª).  \n \nSegún consta en el expediente, se realizaron obras de reforma en la vivienda 2º2ª durante unos meses de la primera mitad del año 2023. Se desconoce el estado de la vivienda reclamante con anterioridad a la ejecución de dichas obras de reforma.  \n \nSe realizará un estudio de los aspectos a los que hace referencia la demanda, y que se encuentran recogidos en el i nforme técnico aportado junto con la misma, redactado por la Sra. X. Se hará una propuesta de reparación y finalmente se realizará una valoración detallada de los trabajos que se consideren necesarios para solventar los puntos que se reclaman, y evitar que estos se reproduzcan.  \n \nPara la redacción del presente dictamen , se han estudiado los documentos aportados a los autos y se ha realizado una visita de reconocimiento pericial, en fecha 21 de marzo de 2022. Se ha reconocido la vivienda 3º 2ª y la vivienda 2º 2ª. También se ha consultado el proyecto de obras redactado por el técnico X, y la ficha catastral de la finca.  "
+                "Según consta en el expediente, se realizaron obras de reforma en la vivienda 2º2ª durante unos meses de la primera mitad del año 2023. Se desconoce el estado de la vivienda reclamante con anterioridad a la ejecución de dichas obras de reforma.",
+                "Para la redacción del presente dictamen, se han estudiado los documentos aportados a los autos y se ha realizado una visita de reconocimiento pericial, en fecha 21 de marzo de 2022. Se ha reconocido la vivienda 3º 2ª y la vivienda 2º 2ª. También se ha consultado el proyecto de obras redactado por el técnico X, y la ficha catastral de la finca."
             ],
             "original": [
-                "1.- INTRODUCCIÓN Y ANTECEDENTES \n \nEl presente  dictamen pretende detallar el alcance de las deficiencias que se reclaman en la vivienda 3º2ª de la calle X de Barcelona, así como si existe relación entre estas y las obras de reforma realizadas en el piso inferior (2º2ª).  \n \nSegún consta en el expediente, se realizaron obras de reforma en la vivienda 2º2ª durante unos meses de la primera mitad del año 2015. Se desconoce el estado de la vivienda reclamante con anterioridad a la ejecución de dichas obras de reforma.  \n \nSe realizará un estudio de los aspectos a los que hace referencia la demanda, y que se encuentran recogidos en el i nforme técnico aportado junto con la misma, redactado por la Sra. X. Se hará una propuesta de reparación y finalmente se realizará una valoración detallada de los trabajos que se consideren necesarios para solventar los puntos que se reclaman, y evitar que estos se reproduzcan.  \n \nPara la redacción del presente dictamen , se han estudiado los documentos aportados a los autos y se ha realizado una visita de reconocimiento pericial, en fecha 21 de marzo de 2018. Se ha reconocido la vivienda 3º 2ª y la vivienda 2º 2ª. También se ha consultado el proyecto de obras redactado por el técnico X, y la ficha catastral de la finca.  "
+                "Según consta en el expediente, se realizaron obras de reforma en la vivienda 2º2ª durante unos meses de la primera mitad del año 2015. Se desconoce el estado de la vivienda reclamante con anterioridad a la ejecución de dichas obras de reforma.",
+                "Para la redacción del presente dictamen , se han estudiado los documentos aportados a los autos y se ha realizado una visita de reconocimiento pericial, en fecha 21 de marzo de 2018. Se ha reconocido la vivienda 3º 2ª y la vivienda 2º 2ª. También se ha consultado el proyecto de obras redactado por el técnico X, y la ficha catastral de la finca."
+            ]
+        },
+        "antecedentes": {
+            "inicio": "1.- INTRODUCCIÓN Y ANTECEDENTES",
+            "fin": "Según consta en el expediente,",
+            "categoria_original": "correcto",
+            "correcto": "",
+            "incorrecto": "1.- INTRODUCCIÓN Y ANTECEDENTES\n\nEste dictamen tiene como objetivo explicar los problemas que se han reclamado en la vivienda 3º2ª de la calle X de Barcelona y analizar si pueden estar relacionados con las obras de reforma realizadas en el piso inferior (2º2ª).",
+            "no se puede determinar": "1.- INTRODUCCIÓN Y ANTECEDENTES\n\nEste dictamen tiene como objetivo describir las deficiencias detectadas en la vivienda 3º2ª de la calle X de Barcelona y valorar su posible relación con las obras realizadas en el piso inferior. No se dispone de información suficiente para establecer el estado previo de la vivienda ni para determinar el origen de las deficiencias.",
+            "original": "1.- INTRODUCCIÓN Y ANTECEDENTES \n \nEl presente  dictamen pretende detallar el alcance de las deficiencias que se reclaman en la vivienda 3º2ª de la calle X de Barcelona, así como si existe relación entre estas y las obras de reforma realizadas en el piso inferior (2º2ª).  "
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Descripción:\nSe muestra al perito fisuras con localización y de características según se muestra a continuación:"
+            ],
+            "fin": [
+                "Análisis:"
+            ],
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "Descripción:\nEl perito ha observado varias fisuras en la vivienda. Su ubicación y características se describen a continuación:\n\n1.- Fisura en el yeso de la pared del pasillo, situada sobre el marco de la puerta del baño. Tiene un recorrido horizontal de 30 cm de longitud.\n\n2.- Dos fisuras en la pared paralela a la fachada, situada en la zona de estar-comedor. Presentan recorridos verticales y oblicuos en la unión entre la pared y los marcos de paso. Se observan en el lado de la pared orientado hacia la fachada.\n\n3.- Fisura en el revestimiento de yeso de la pared de la habitación pequeña, situada junto al baño y orientada hacia la fachada posterior. Presenta un recorrido horizontal y vertical, como se muestra en la siguiente fotografía."
+            ],
+            "original": [
+                "Descripción:\nSe muestra al perito fisuras con localización y de características según se muestra a continuación:\n\n1.- Fisura en el enyesado de la pared del pasillo. Sobre el marco de la puerta del \nbaño. Tiene un recorrido horizontal de 30 cms. de longitud.\n \n2.- Fisuración en la pared paralela a la fachada, existente en la zona de estar-comedor. Dos fisuras de recorrido vertical  y oblicuo en la junta entre la pared y los marcos de paso. Se manifiestan por el lado de la pared que da a la fachada.  \n \n3.- Fisura en el revestimiento de yeso de la pared de la habitación pequeña, existente junto al baño, con frente a la fachada posterior. Se trata de una fisura con recorrido horizontal y vertical, según se muestra en la siguiente fotografía."
             ]
         }
     }

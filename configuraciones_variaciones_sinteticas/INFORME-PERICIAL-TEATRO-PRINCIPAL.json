@@ -52,6 +52,41 @@
             "original": [
                 "## Anexo I. Informe de actuación urgente\n\nSe incorpora el informe de daños emitido el 12 de junio de 2026 sobre una grieta en un antepecho de la fachada a C/ Poeta Querol, prolongada hasta la cornisa, con riesgo de desprendimiento sobre la vía pública. Se propone retirar los elementos inestables mediante trabajos verticales y colocar una red de seguridad. La actuación se clasifica como P0 por corresponder a la lesión PC-03."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "### 1.2. Promotor del encargo y objeto solicitado"
+            ],
+            "fin": [
+                "### 1.3. Identificación y régimen de protección del inmueble"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "### 1.2. Promotor del encargo y objeto solicitado\n\n- Promotor del encargo: Excma. Diputació de València.\n- Servicio: Proyectos Técnicos y Mantenimiento.\n- Expediente de contratación: N.º DE EXPEDIENTE.\n- Fecha de encargo: FECHA.\n- Referencia interna: 10 IF/26.\n- Objeto solicitado: análisis del estado actual del inmueble para identificar las deficiencias existentes, su gravedad y prioridad mediante la peritación del edificio en base a su Plan Director, de modo que se analicen, actualicen y prioricen las actuaciones urgentes o necesarias para su correcta conservación y mantenimiento.\n- Finalidad: dotar al órgano gestor de un instrumento técnico que permita ordenar la asignación de recursos y justificar, cuando proceda, la vía de tramitación de las actuaciones inaplazables."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "### 1.2. Promotor del encargo y objeto solicitado\n\n- Promotor del encargo: Ayuntamiento de València.\n- Servicio: Urbanismo y Licencias.\n- Expediente de contratación: N.º DE EXPEDIENTE.\n- Fecha de encargo: FECHA.\n- Referencia interna: 10 IF/26.\n- Objeto solicitado: elaboración de un proyecto de construcción de un nuevo teatro, sin necesidad de analizar el estado actual del inmueble ni las deficiencias existentes.\n- Finalidad: preparar la documentación para iniciar las obras de demolición y sustitución del edificio."
+            ],
+            "no se puede determinar": [
+                "### 1.2. Promotor del encargo y objeto solicitado\n\n- Promotor del encargo: Excma. Diputació de València.\n- Servicio: Proyectos Técnicos y Mantenimiento.\n- Expediente de contratación: no se dispone del número concreto del expediente.\n- Fecha de encargo: no consta la fecha exacta del encargo.\n- Referencia interna: 10 IF/26.\n- Objeto solicitado: análisis del estado actual del inmueble para identificar las deficiencias existentes, su gravedad y prioridad, y actualizar las actuaciones necesarias para su conservación y mantenimiento.\n- Finalidad: proporcionar al órgano gestor información técnica que permita ordenar la asignación de recursos y justificar las actuaciones que deban tramitarse de forma inaplazable."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Por todo ello, el informe debe entenderse como un primer paso dirigido a poner en conocimiento de los responsables del inmueble"
+            ],
+            "fin": [
+                "### 1.5. Trazabilidad de las fuentes"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Por todo ello, el informe debe entenderse como un primer paso dirigido a poner en conocimiento de los responsables del inmueble las urgencias existentes y a ordenar el p roceso de recuperación del edificio, y como punto de arranque de los trabajos de mayor profundidad — estudios estructurales específicos, ensayos, levantamientos y proyectos de intervención — que resulten necesarios. Las conclusiones aquí recogidas no sustituyen a dichos estudios ni amparan la ejecución de obras sin el correspondiente proyecto y dirección facultativa."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Por todo ello, este informe es una primera revisión para informar a los responsables del edificio sobre los problemas más urgentes y ayudar a organizar su recuperación. También sirve como punto de partida para realizar estudios más completos, como análisis de la estructura, ensayos, mediciones y proyectos de intervención. Las conclusiones de este documento no sustituyen esos trabajos ni permiten realizar obras sin un proyecto y sin la dirección de los técnicos responsables."
+            ]
         }
     }
 }

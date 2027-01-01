@@ -50,6 +50,41 @@
                 "# 2. ANTECEDENTES\n\nLa vivienda objeto de estudio se encuentra situada en la avenida Centenario n.º 690, en el barrio Pueblo Nuevo, distrito de Lircay, provincia de Angaraes, departamento de Huancavelica.\n\nEl inmueble fue construido en el año 2014 y tiene una superficie aproximada de 69,98 m². Su uso es residencial y comercial, distribuyéndose en cuatro plantas y una azotea.",
                 "## 3.1. Características arquitectónicas\n\nEl inmueble presenta una tipología de vivienda-comercio, compuesto por cuatro plantas y una azotea.\n\nLa superficie total indicada por los propietarios es de 69,98 m².\n\nLa edificación dispone de licencia de construcción correspondiente al año 2014."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "La cimentación está formada por zapatas de hormigón armado conectadas mediante vigas de atado."
+            ],
+            "fin": [
+                "# 4. INSPECCIÓN TÉCNICA Y DESCRIPCIÓN DE LOS DAÑOS"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "La cimentación está formada por zapatas de hormigón armado conectadas mediante vigas de atado.\n\nEl informe identifica una zapata situada en una de las esquinas de la edificación como elemento que podría estar afectado por un proceso de asentamiento.\n\nLa función de esta cimentación es transmitir las cargas procedentes de los elementos estructurales hacia el terreno.\n\nEl perito relaciona las filtraciones de agua hacia el subsuelo con una posible alteración de las condiciones de apoyo de la cimentación.\n\nNo obstante, la documentación consultada no incorpora resultados de ensayos geotécnicos que permitan cuantificar la modificación de las propiedades del terreno.\n\n"
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "La cimentación está formada por una losa continua de hormigón armado, sin zapatas individuales ni vigas de atado.\n\nEl informe identifica una zona central de la cimentación como elemento que podría estar afectado por un proceso de levantamiento.\n\nLa función de esta cimentación es distribuir las cargas de la edificación sobre toda la superficie de contacto con el terreno.\n\nEl perito relaciona las filtraciones de agua hacia el subsuelo con una posible alteración de las condiciones de apoyo de la cimentación.\n\nNo obstante, la documentación consultada no incorpora resultados de ensayos geotécnicos que permitan cuantificar la modificación de las propiedades del terreno.\n\n"
+            ],
+            "no se puede determinar": [
+                "La cimentación está formada por elementos de hormigón armado conectados entre sí.\n\nEl informe identifica una zona de la cimentación como posible elemento afectado por un proceso de asentamiento.\n\nLa función de esta cimentación es transmitir las cargas procedentes de los elementos estructurales hacia el terreno.\n\nEl perito relaciona las filtraciones de agua hacia el subsuelo con una posible alteración de las condiciones de apoyo de la cimentación.\n\nNo obstante, la documentación consultada no incorpora resultados de ensayos geotécnicos que permitan cuantificar la modificación de las propiedades del terreno.\n\n"
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "La presencia continuada de agua en contacto con los elementos inferiores de la vivienda favorece la penetración de humedad a través de los materiales porosos."
+            ],
+            "fin": [
+                "## 4.4. Fisuras en las paredes del primer nivel"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "La presencia continuada de agua en contacto con los elementos inferiores de la vivienda favorece la penetración de humedad a través de los materiales porosos.\n\nEsta situación puede provocar el deterioro progresivo de los acabados y facilitar la aparición de moho.\n\n"
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "El contacto continuo del agua con las partes inferiores de la vivienda facilita que la humedad entre por los materiales que pueden absorberla.\n\nEsto puede hacer que los acabados se deterioren poco a poco y que aparezca moho.\n\n"
+            ]
         }
     }
 }

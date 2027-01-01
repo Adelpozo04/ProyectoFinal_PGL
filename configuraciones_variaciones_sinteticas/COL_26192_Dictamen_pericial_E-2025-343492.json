@@ -53,6 +53,68 @@
             "original": ["- **Ciudad y fecha:** 23 de octubre de 2025.\n- **Área:** Ingeniería y Arquitectura.\n- **Radicados:** IUS-E-2025-343492 e IUC-D-2025-4073403.\n- **Fecha de solicitud:** 13 de agosto de 2025.\n- **Fecha de ingreso a la DNIE:** 14 de agosto de 2025.\n- **Periodo de análisis:** 19 de agosto de 2025 a 23 de octubre de 2025."],
             "correcto": [],
             "incorrecto": ["- **Ciudad y fecha:** 24 de octubre de 2025.\n- **Área:** Ingeniería y Arquitectura.\n- **Radicados:** IUS-E-2025-343492 e IUC-D-2025-4073403.\n- **Fecha de solicitud:** 14 de agosto de 2025.\n- **Fecha de ingreso a la DNIE:** 15 de agosto de 2025.\n- **Periodo de análisis:** 20 de agosto de 2025 a 24 de octubre de 2025."]
+        },
+        "antecedentes": {
+            "inicio": [
+                "### 4. Documentos, elementos e información recibidos"
+            ],
+            "fin": [
+                "### 5. Principios, metodología y procedimientos técnicos"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "### 4. Documentos, elementos e información recibidos\n\nLa Procuraduría Regional de Instrucción del Quindío, allegó información técnica del proyecto en formato electrónico.\nA través de los Oficios n.º S.ANT-DNIE-2025-518 y S.ANT-DNIE-2025-519 del 19 de septiembre de 2025, se informó a la Empresa para el Desarrollo Territorial PROYECTA, y a los investigados, de visita a realizarse en las oficinas de PROYECTA y en el sitio de ejecución de las obras.\nEn visita técnica del 29 de septiembre, se realizó visita al sitio de ejecución de las obras, y se levantó un acta."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "### 4. Documentos, elementos e información recibidos\n\nLa Procuraduría Regional de Instrucción del Quindío entregó documentación técnica del proyecto en formato electrónico. Mediante los oficios n.º S.ANT-DNIE-2025-518 y S.ANT-DNIE-2025-519, de 19 de septiembre de 2025, se comunicó a PROYECTA y a las personas investigadas que se realizaría una visita a sus oficinas y al lugar de las obras. Finalmente, el 29 de septiembre se inspeccionó la obra y se elaboró el acta correspondiente."
+            ],
+            "no se puede determinar": "### 4. Documentos, elementos e información recibidos\n\nLa Procuraduría Regional de Instrucción del Quindío aportó documentación técnica del proyecto en formato electrónico. Los oficios n.º S.ANT-DNIE-2025-518 y S.ANT-DNIE-2025-519, de 19 de septiembre de 2025, comunicaron la previsión de una visita a PROYECTA y al lugar de ejecución de las obras. También consta una visita técnica el 29 de septiembre y la elaboración de un acta, aunque no se detallan aquí todos los documentos examinados ni el alcance completo de las actuaciones realizadas."
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "- **1.1. Actividades preliminares y levantamiento topográfico:**",
+                "- **1.2. Levantamiento arquitectónico:**",
+                "- **1.3. Estudio de suelos:**",
+                "- **1.4. Estudio patológico:**",
+                "- **1.5. Proyecto arquitectónico:**",
+                "- **1.6. Diseño y cálculo estructural:**",
+                "- **1.7. Redes hidráulicas y sanitarias:**",
+                "- **1.8. Red contra incendios y red de gas:**"
+            ],
+            "fin": [
+                "- **1.2. Levantamiento arquitectónico:**",
+                "- **1.3. Estudio de suelos:**",
+                "- **1.4. Estudio patológico:**",
+                "- **1.5. Proyecto arquitectónico:**",
+                "- **1.6. Diseño y cálculo estructural:**",
+                "- **1.7. Redes hidráulicas y sanitarias:**",
+                "- **1.8. Red contra incendios y red de gas:**",
+                "- **1.9. Redes eléctricas, iluminación, voz y datos:**"
+            ],
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "- **1.1. Actividades preliminares y levantamiento topográfico:** Se detectó que las carteras de campo estaban fechadas antes de que comenzara oficialmente el contrato.",
+                "- **1.2. Levantamiento arquitectónico:** Los planos indican que hay 11 pórticos, pero en realidad la estructura tiene 7.",
+                "- **1.3. Estudio de suelos:** No se comprobó cómo era la cimentación de la estructura que ya existía.",
+                "- **1.4. Estudio patológico:** Los ensayos de laboratorio se hicieron antes de que empezara el contrato y sus resultados no coinciden con los estudios posteriores de la Sociedad Colombiana de Ingenieros.",
+                "- **1.5. Proyecto arquitectónico:** No se comprobó que el proyecto arquitectónico se ajustara por completo a la estructura existente.",
+                "- **1.6. Diseño y cálculo estructural:** Los cálculos se hicieron tomando como referencia 9 u 11 pórticos, cuando la estructura realmente tiene 7. Además, no se analizó suficientemente su vulnerabilidad ni cómo debía reforzarse.",
+                "- **1.7. Redes hidráulicas y sanitarias:** Los diseños no incluyen comprobaciones suficientes de los cálculos ni de que se correspondan con lo que realmente hay en la obra.",
+                "- **1.8. Red contra incendios y red de gas:** Se encontraron diseños, pero las fechas y las comprobaciones de cumplimiento no demuestran que se hiciera un seguimiento a tiempo."
+            ],
+            "original": [
+                "- **1.1. Actividades preliminares y levantamiento topográfico:** las carteras de campo tienen fecha anterior al acta de inicio del contrato.",
+                "- **1.2. Levantamiento arquitectónico:** los planos muestran 11 pórticos, mientras que la estructura real tiene 7.",
+                "- **1.3. Estudio de suelos:** no se revisó la cimentación de la estructura existente.",
+                "- **1.4. Estudio patológico:** los ensayos de laboratorio se realizaron antes del inicio contractual, y los resultados difieren de los estudios posteriores de la Sociedad Colombiana de Ingenieros.",
+                "- **1.5. Proyecto arquitectónico:** no se verificó su correspondencia completa con la estructura existente.",
+                "- **1.6. Diseño y cálculo estructural:** el modelo se basó en 9 u 11 pórticos en lugar de los 7 reales, sin análisis suficiente de vulnerabilidad y reforzamiento.",
+                "- **1.7. Redes hidráulicas y sanitarias:** los diseños no cuentan con las verificaciones suficientes de cálculo y correspondencia con la realidad de la obra.",
+                "- **1.8. Red contra incendios y red de gas:** se encontraron diseños, pero las fechas y verificaciones de cumplimiento no acreditan seguimiento oportuno."
+            ]
         }
+
     }
 }

@@ -35,50 +35,68 @@
             "incorrecto": ["## 1.- INTRODUCCIÓN\n\nPara la redacción del presente dictamen, además de la visita de reconocimiento pericial realizada al piso 5º1ª el 16 de febrero de 2022, piso superior y cubierta general del edificio, se ha consultado documentación escrita proporcionada por la ___________ y se han atendido las explicaciones y antecedentes por ella relatados."],
             "original": ["## 1.- INTRODUCCIÓN\n\nPara la redacción del presente dictamen, además de la visita de reconocimiento pericial realizada al piso 5º1ª, piso superior y cubierta general del edificio, se ha consultado documentación escrita proporcionada por la ___________ y se han atendido las explicaciones y antecedentes por ella relatados."]
         },
+        "antecedentes": {
+            "inicio": [
+                "Según las pruebas realizadas por el perito Sr. __________ se determina que existen filtraciones a través del zócalo de la terraza superior."
+            ],
+            "fin": [
+                "Por todo lo expuesto, cabe considerar la posibilidad de que el origen de las filtraciones que se manifiestan en la dependencia junto al patio de luces, sean consecuencia de un defecto en el tubo de recogida bajo el sumidero;"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Según las pruebas realizadas por el perito Sr. __________ se determina que existen filtraciones a través del zócalo de la terraza superior. Sin embargo, el estado en que se encuentra el zócalo de la terraza es aparentemente bueno. Únicamente puede observarse una junta de retracción entre el mortero del zócalo y la pared; normal en estos casos, como consecuencia de los movimientos térmicos de la terraza.\n\nCabe tener en cuenta que según se deduce del alcance de la afectación, de la información consultada así como de los comentarios de la propietaria del piso afectado, la filtración es importante, es decir, produce goteo frecuente y continuado en el piso inferior. También se considera importante tener en cuenta que el tramo de tubo de recogida del agua desde el sumidero hasta el conducto vertical que discurre por el patio debe ser el original, ya que no resulta accesible y su substitución comporta una actuación prescindible cuando se realizan operaciones de reimpermeabilización de la cubierta."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Según las pruebas realizadas por el perito Sr. __________ se determina que no existen filtraciones a través del zócalo de la terraza superior. Además, el zócalo presenta un deterioro evidente y no se observa ninguna junta de retracción entre el mortero y la pared.\n\nLa filtración no produce goteo frecuente ni continuado en el piso inferior. Asimismo, se ha comprobado que el tramo de tubo de recogida del agua desde el sumidero hasta el conducto vertical es una instalación reciente, accesible y sustituida durante las últimas operaciones de impermeabilización de la cubierta."
+            ],
+            "no se puede determinar": [
+                "Según las pruebas realizadas por el perito Sr. __________ se han detectado filtraciones relacionadas con la zona del zócalo de la terraza superior, aunque no se dispone de información suficiente para determinar con exactitud su estado ni el origen de las mismas.\n\nLa información disponible apunta a que la filtración afecta al piso inferior, pero no permite establecer con precisión su frecuencia ni continuidad. Tampoco se puede determinar si el tramo de tubo de recogida del agua desde el sumidero hasta el conducto vertical es el original o si ha sido sustituido anteriormente."
+            ]
+        },
         "registro_linguistico": {
-        "categoria_original": "correcto",
-        "inicio": [
-            "Se muestran al perito las zonas donde se producen filtraciones",
-            "Se puede observar una zona donde se ha practicado una obertura",
-            "Una vez observadas las filtraciones en el interior de la vivienda",
-            "Por todo lo expuesto, cabe considerar la posibilidad",
-            "Esta actuación a fondo en el sumidero y tramo de tubo de influencia",
-            "Se dan casos en que el defecto de la impermeabilización",
-            "Deberá existir la supervisión de los trabajos por un técnico facultativo",
-            "Ha quedado demostrado que estas actuaciones de reparación fueron en vano"
-        ],
-        "fin": [
-            "Se puede observar una zona donde se ha practicado una obertura",
-            "**Foto 1.- Detalle obertura",
-            "En la zona de cubierta con acceso desde el piso superior",
-            "Esta actuación a fondo en el sumidero y tramo de tubo de influencia",
-            "Se dan casos en que el defecto de la impermeabilización",
-            "Por lo tanto, en opinión del perito",
-            "Las obras deberán ser promovidas por la Comunidad de Propietarios",
-            "Estas pequeñas actuaciones pueden apreciarse en la fotografía"
-        ],
-        "correcto": [],
-        "incorrecto": [
-            "Le enseñan al perito los sitios donde entra agua y aparecen humedades. Estas zonas están en las habitaciones que quedan entre la fachada principal y el patio interior, cerca de la pared que separa el edificio del número 358 del edificio vecino.",
-            "Se ve una zona donde han abierto un agujero en el falso techo de la habitación. Esa parte está bastante estropeada y tiene manchas que muestran que ha entrado agua. Las vigas de hierro que han quedado al descubierto también están afectadas por el agua de forma repetida, ya que están oxidadas.",
-            "Después de ver las filtraciones dentro de la vivienda, se pasa a revisar el piso de arriba, tanto el cuarto húmedo que está cerca de la zona afectada del piso de abajo como la cubierta.",
-            "Por todo esto, puede que las filtraciones que aparecen en la habitación junto al patio interior se deban a algún problema en la tubería que recoge el agua debajo del desagüe, ya sea en el tramo que llega hasta la bajante principal o en la unión con el propio desagüe. Por eso, como hace falta reparar la instalación, se considera necesario sustituir esa tubería.",
-            "Si revisamos bien el desagüe y el tramo de tubería relacionado con él, podremos comprobar si hay alguna otra filtración en otra parte de la cubierta.",
-            "A veces, el problema de la impermeabilización está en un sitio que al principio nadie sospecha y que queda lejos del desagüe, pero el agua acaba apareciendo allí porque va pasando por debajo de la cubierta hasta que llega al desagüe. Cuando encuentra algo que la frena, empieza a gotear.",
-            "Un técnico tendrá que estar pendiente de los trabajos y decidir cómo seguir según lo que vaya viendo y las pruebas de echar agua que se hagan allí mismo. También tendrá que valorar cómo está la impermeabilización y si se pueden unir o soldar la tela impermeable que ya existe y la nueva que se coloque en la zona reparada.",
-            "Está claro que esos arreglos no sirvieron de nada y que, por eso, hace falta una reparación más completa, con supervisión técnica y a cargo de un constructor de confianza y con experiencia."
-        ],
-        "original": [
-            "Se muestran al perito las zonas donde se producen filtraciones y se manifiestan humedades. Estas zonas se encuentran localizadas en las dependencias situadas entre la fachada principal y el patio de luces lateral y próximas a la medianera del edificio del número 358 de la misma calle.",
-            "Se puede observar una zona donde se ha practicado una obertura en el falso techo de la habitación. En esta zona el falso techo se encuentra deteriorado y afectado por manchas que denotan haber sufrido la presencia de agua. Las vigas de hierro descubiertas también han sido afectadas por la presencia de agua, no puntual sino repetitiva, ya que se encuentran oxidadas.",
-            "Una vez observadas las filtraciones en el interior de la vivienda, se procede con la inspección del piso superior, tanto del cuarto húmedo próximo a la zona afectada en el piso inferior como de la cubierta.",
-            "Por todo lo expuesto, cabe considerar la posibilidad de que el origen de las filtraciones que se manifiestan en la dependencia junto al patio de luces, sean consecuencia de un defecto en el tubo de recogida bajo el sumidero; bien sea en el tramo hasta el bajante principal, bien sea en el encuentro con el sumidero. Es por esto que dada la necesidad de realizar una actuación de reparación, se cree necesaria la substitución de dicho tubo.",
-            "Esta actuación a fondo en el sumidero y tramo de tubo de influencia nos permitirá descartar o determinar si existe o no alguna otra filtración en algún otro punto de la cubierta.",
-            "Se dan casos en que el defecto de la impermeabilización se produce en un punto no sospechado inicialmente y alejado del sumidero pero que se manifiesta en el sumidero ya que el agua va circulando por la parte inferior de la cubierta hasta que se encuentra con éste. Y es allí, al encontrar un obstáculo, donde gotea.",
-            "Deberá existir la supervisión de los trabajos por un técnico facultativo, quién deberá dirigir y reconducir esta intervención en función de lo que se vaya observando y en base a pruebas de vertido de líquidos in situ. De esta manera, deberá también valorarse el estado de la impermeabilización existente así como la viabilidad de realizar las soldaduras o empalmes entre esta tela impermeable y la nueva que debe colocarse en la zona intervenida.",
-            "Ha quedado demostrado que estas actuaciones de reparación fueron en vano y por lo tanto, la intervención debe ser de mayor alcance, bajo supervisión técnica y asume de las obras y ejecutada por un constructor de solvencia contrastada."
-        ]
-    }
-
+            "categoria_original": "correcto",
+            "inicio": [
+                "Se muestran al perito las zonas donde se producen filtraciones",
+                "Se puede observar una zona donde se ha practicado una obertura",
+                "Una vez observadas las filtraciones en el interior de la vivienda",
+                "Por todo lo expuesto, cabe considerar la posibilidad",
+                "Esta actuación a fondo en el sumidero y tramo de tubo de influencia",
+                "Se dan casos en que el defecto de la impermeabilización",
+                "Deberá existir la supervisión de los trabajos por un técnico facultativo",
+                "Ha quedado demostrado que estas actuaciones de reparación fueron en vano"
+            ],
+            "fin": [
+                "Se puede observar una zona donde se ha practicado una obertura",
+                "**Foto 1.- Detalle obertura",
+                "En la zona de cubierta con acceso desde el piso superior",
+                "Esta actuación a fondo en el sumidero y tramo de tubo de influencia",
+                "Se dan casos en que el defecto de la impermeabilización",
+                "Por lo tanto, en opinión del perito",
+                "Las obras deberán ser promovidas por la Comunidad de Propietarios",
+                "Estas pequeñas actuaciones pueden apreciarse en la fotografía"
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Le enseñan al perito los sitios donde entra agua y aparecen humedades. Estas zonas están en las habitaciones que quedan entre la fachada principal y el patio interior, cerca de la pared que separa el edificio del número 358 del edificio vecino.",
+                "Se ve una zona donde han abierto un agujero en el falso techo de la habitación. Esa parte está bastante estropeada y tiene manchas que muestran que ha entrado agua. Las vigas de hierro que han quedado al descubierto también están afectadas por el agua de forma repetida, ya que están oxidadas.",
+                "Después de ver las filtraciones dentro de la vivienda, se pasa a revisar el piso de arriba, tanto el cuarto húmedo que está cerca de la zona afectada del piso de abajo como la cubierta.",
+                "Por todo esto, puede que las filtraciones que aparecen en la habitación junto al patio interior se deban a algún problema en la tubería que recoge el agua debajo del desagüe, ya sea en el tramo que llega hasta la bajante principal o en la unión con el propio desagüe. Por eso, como hace falta reparar la instalación, se considera necesario sustituir esa tubería.",
+                "Si revisamos bien el desagüe y el tramo de tubería relacionado con él, podremos comprobar si hay alguna otra filtración en otra parte de la cubierta.",
+                "A veces, el problema de la impermeabilización está en un sitio que al principio nadie sospecha y que queda lejos del desagüe, pero el agua acaba apareciendo allí porque va pasando por debajo de la cubierta hasta que llega al desagüe. Cuando encuentra algo que la frena, empieza a gotear.",
+                "Un técnico tendrá que estar pendiente de los trabajos y decidir cómo seguir según lo que vaya viendo y las pruebas de echar agua que se hagan allí mismo. También tendrá que valorar cómo está la impermeabilización y si se pueden unir o soldar la tela impermeable que ya existe y la nueva que se coloque en la zona reparada.",
+                "Está claro que esos arreglos no sirvieron de nada y que, por eso, hace falta una reparación más completa, con supervisión técnica y a cargo de un constructor de confianza y con experiencia."
+            ],
+            "original": [
+                "Se muestran al perito las zonas donde se producen filtraciones y se manifiestan humedades. Estas zonas se encuentran localizadas en las dependencias situadas entre la fachada principal y el patio de luces lateral y próximas a la medianera del edificio del número 358 de la misma calle.",
+                "Se puede observar una zona donde se ha practicado una obertura en el falso techo de la habitación. En esta zona el falso techo se encuentra deteriorado y afectado por manchas que denotan haber sufrido la presencia de agua. Las vigas de hierro descubiertas también han sido afectadas por la presencia de agua, no puntual sino repetitiva, ya que se encuentran oxidadas.",
+                "Una vez observadas las filtraciones en el interior de la vivienda, se procede con la inspección del piso superior, tanto del cuarto húmedo próximo a la zona afectada en el piso inferior como de la cubierta.",
+                "Por todo lo expuesto, cabe considerar la posibilidad de que el origen de las filtraciones que se manifiestan en la dependencia junto al patio de luces, sean consecuencia de un defecto en el tubo de recogida bajo el sumidero; bien sea en el tramo hasta el bajante principal, bien sea en el encuentro con el sumidero. Es por esto que dada la necesidad de realizar una actuación de reparación, se cree necesaria la substitución de dicho tubo.",
+                "Esta actuación a fondo en el sumidero y tramo de tubo de influencia nos permitirá descartar o determinar si existe o no alguna otra filtración en algún otro punto de la cubierta.",
+                "Se dan casos en que el defecto de la impermeabilización se produce en un punto no sospechado inicialmente y alejado del sumidero pero que se manifiesta en el sumidero ya que el agua va circulando por la parte inferior de la cubierta hasta que se encuentra con éste. Y es allí, al encontrar un obstáculo, donde gotea.",
+                "Deberá existir la supervisión de los trabajos por un técnico facultativo, quién deberá dirigir y reconducir esta intervención en función de lo que se vaya observando y en base a pruebas de vertido de líquidos in situ. De esta manera, deberá también valorarse el estado de la impermeabilización existente así como la viabilidad de realizar las soldaduras o empalmes entre esta tela impermeable y la nueva que debe colocarse en la zona intervenida.",
+                "Ha quedado demostrado que estas actuaciones de reparación fueron en vano y por lo tanto, la intervención debe ser de mayor alcance, bajo supervisión técnica y asume de las obras y ejecutada por un constructor de solvencia contrastada."
+            ]
+        }
     }
 }

@@ -52,6 +52,68 @@
             "original": [
                 "4.- ANTECEDENTES.\nDurante la visita realizada a la finca con fecha 5 de diciembre de 2016, somos atendidos por la mujer del presidente de la comunidad, Dña. Trinidad Repiso, y por el conserje de la finca, D. Miguel. \n \nNos informan que aproximadamente en el mes de marzo de 2016, comenzó la aparición de mancha de humedad en el salón y dormitorio de la vivienda 5º B, como consecuencia de la ocurrencia de lluvias, por lo que su propietaria comunicó los daños a su aseguradora, Santa Lucía. \n \nEn el mes de abril de 2016 acude profesional de la mencionada entidad, determinando su causa en filtraciones de agua de lluvia a través del suelo de las terrazas de las viviendas superiores 6º A y 6º B, encontrándose el solado de la terraza 6º B deshecho."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "3.- OBJETO DEL INFORME"
+            ],
+            "fin": [
+                "4.- ANTECEDENTES."
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "3.- OBJETO DEL INFORME\nEl presente informe se elabora como consecuencia del procedimiento de reclamación JV 930/2016, en el Juzgado de 1ª Instancia nº 4 de Madrid, de la propietaria de la vivienda 5º B, Dña. Susana Medina Alix, contra el propietario de la vivienda superior 6ºB, D. Damián Navascues Poyo, y la Comunidad de Propietarios de la finca c/ San Bernado, nº 33, en la reclamación de cantidad y obligación de hacer con motivo de las humedades aparecidas en estancias de su vivienda."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "3.- OBJETO DEL INFORME\nEste informe se prepara por el procedimiento JV 930/2016, que se tramita en el Juzgado de Primera Instancia nº 4 de Madrid. La propietaria del piso 5º B, Susana Medina Alix, reclama al propietario del piso 6º B, Damián Navascues Poyo, y a la comunidad de propietarios del número 33 de la calle San Bernardo. El motivo son las humedades que han aparecido en su vivienda y por las que solicita una compensación y que se realicen las reparaciones necesarias."
+            ],
+            "no se puede determinar": "3.- OBJETO DEL INFORME\nEl informe se redacta en el marco del procedimiento de reclamación JV 930/2016, tramitado en el Juzgado de Primera Instancia nº 4 de Madrid. La reclamación se dirige contra el propietario de la vivienda 6º B y la Comunidad de Propietarios del inmueble, a raíz de las humedades detectadas en la vivienda 5º B. La información disponible identifica a la propietaria reclamante, aunque no permite precisar aquí todos los términos de la reclamación ni el alcance de las actuaciones solicitadas."
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Concurriendo, la Comunidad de Propietarios de San Bernardo",
+                "Asimismo, manifiesto expresamente, de acuerdo a lo establecido",
+                "- No ser cónyuge o pariente por consanguinidad",
+                "La finca objeto del presente informe pericial",
+                "Se trata de una finca con planta bajo rasante",
+                "Según consta en la escritura de declaración de obra nueva",
+                "Realizamos visita a las viviendas implicadas 5ºB",
+                "Accedemos a la terraza de la vivienda contigua 6ºA"
+            ],
+            "fin": [
+                "Asimismo, manifiesto expresamente, de acuerdo a lo establecido",
+                "Igualmente, el perito que suscribe manifiesta:",
+                "2.- SITUACIÓN DEL INMUEBLE",
+                "Se trata de una finca con planta bajo rasante",
+                "Según consta en la escritura de declaración de obra nueva",
+                "3.- OBJETO DEL INFORME",
+                "Accedemos a la terraza de la vivienda contigua 6ºA",
+                "Se trata de dos terrazas de forma rectangular"
+            ],
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "Concurriendo la Comunidad de Propietarios de San Bernardo, nº 33 de Madrid, como entidad que encarga este informe, y D. Aníbal Fernández del Pilar, Arquitecto Técnico colegiado con el número 102.530, se redacta el presente informe pericial sobre el inmueble situado en la calle San Bernardo, nº 33 de Madrid. El objetivo es averiguar las causas del siniestro, describir sus circunstancias, valorar los daños y proponer, si procede, una solución económica.",
+                "De acuerdo con el artículo 335.2 de la Ley de Enjuiciamiento Civil, el perito que firma este informe declara que promete decir la verdad y que ha actuado y actuará con la mayor objetividad posible. Para ello, tendrá en cuenta tanto los aspectos que puedan favorecer a cualquiera de las partes como los que puedan perjudicarlas. También declara conocer las sanciones penales que podría recibir si incumple sus obligaciones como perito.",
+                "- El perito no es cónyuge ni familiar, por consanguinidad o afinidad hasta el cuarto grado civil, de ninguna de las partes ni de sus abogados o procuradores.\n- No tiene ningún interés directo o indirecto en este asunto ni en otro similar.\n- No mantiene ni ha mantenido una relación de dependencia o intereses compartidos o enfrentados con ninguna de las partes ni con sus representantes legales.\n- No tiene una amistad íntima ni enemistad con ninguna de las partes, procuradores o abogados.\n- No conoce ninguna otra circunstancia que pueda afectar a su imparcialidad profesional y cuenta con la capacitación necesaria para redactar este informe.",
+                "El inmueble que se analiza en este informe pertenece a la comunidad de propietarios de la calle San Bernardo, nº 33, en Madrid. La parcela ocupa una superficie de 325,75 m2 y el edificio se construyó en 1988.",
+                "El edificio tiene una planta bajo rasante destinada a garaje, una planta baja con el portal y un local comercial, y seis plantas sobre rasante destinadas a viviendas. En cada una de las plantas hay tres viviendas, salvo en la sexta, que tiene dos.",
+                "Según la escritura de declaración de obra nueva y división horizontal (Anexo 1), y como pudimos comprobar durante la visita, la finca limita por delante con la calle San Bernardo. A la derecha, entrando, linda con la casa situada en el número 35; al fondo, con casas y un patio de la Travesía de las Beatas; y a la izquierda, con la casa situada en el número 29 de la misma calle.",
+                "Visitamos las viviendas afectadas, la 5ºB y la superior 6ºB, pero no pudimos entrar porque ni el inquilino de la primera ni el propietario de la segunda se encontraban allí.",
+                "Entramos en la terraza de la vivienda contigua, la 6ºA, desde donde pudimos observar la terraza de la vivienda 6ºB."
+            ],
+            "original": [
+                "Concurriendo, la Comunidad de Propietarios de San Bernardo, nº 33 de Madrid, como contratante del presente informe y D. Aníbal Fernández del Pilar, Arquitecto Técnico, colegiado con el número 102.530, en el Colegio Oficial de Aparejadores, Arquitectos Técnicos e Ingenieros de la Edificación de Madrid, con D.N.I. nº 50221053, se redacta el siguiente informe pericial efectuado sobre la finca situada en la calle San Bernardo, nº 33 de Madrid, propiedad de la contratante del presente informe, para averiguar las causas del siniestro, sus circunstancias, valorar los daños sufridos si procede, y proponer en su caso, la solución económica correspondiente.",
+                "Asimismo, manifiesto expresamente, de acuerdo a lo establecido en el artículo 335.2 de la Ley de Enjuiciamiento Civil, el perito que suscribe como técnico redactor, manifiesta que promete decir la verdad, y que ha actuado, y actuará en la redacción de este informe y en las actuaciones posteriores que del mismo se deriven, con la mayor objetividad posible, tomando en consideración tanto lo que pueda favorecer como lo que sea susceptible de causar perjuicio a cualquiera de las partes, conociendo las sanciones penales en que podría incurrir en caso de incumplimiento de su deber como perito.",
+                "- No ser cónyuge o pariente por consanguinidad o afinidad, dentro del cuarto grado civil, de una de las partes o de sus abogados o procuradores.\n- No tener interés directo o indirecto en el asuntoo en otro semejante.\n- No estar o haber estado en situación de dependencia o de comunidad o contraposición de intereses con algunas de las partes o con sus abogados o procuradores.\n- No tener amistad íntima o enemistad con cualquier a de las partes o sus procuradores o abogados.\n- No creer que exista ninguna otra circunstancia que le haga desmerecer en el concepto profesional, y estar perfectamente facultado como profesional competente para la redacción del presente informe.",
+                "La finca objeto del presente informe pericial, es propiedad de la comunidad de propietarios de la calle San Bernardo, nº33, ubicada en el casco Urban o de Madrid, en la dirección referenciada, con una superficie de ocupación de parcela de 325,75 m2 y su construcción data del año 1988.",
+                "Se trata de una finca con planta bajo rasante destinada a garaje, planta baja con acceso a portal y local comercial, y seis plantas superiores sobre ra santes destinadas a residencial, donde se distribuyen tres viviendas por planta, a excepción de la última planta 6º que cuenta con dos viviendas.",
+                "Según consta en la escritura de declaración de obra nueva y división horizontal, ( Anexo 1 ), y tal y como podemos constatar en la visita, la finca linda en su frente con la misma calle, a la derecha entrando con casa 37 del señor Marqués de Vallejo, actual nº 35 de la misma calle, en el fondo o testero, con casas y patio de la Travesía de las Be atas de Don Manuel Díaz y D. Baltasar Castillo, y por la izquierda, con casa de D. José Hípola, actual nº 29 de la misma calle.",
+                "Realizamos visita a las viviendas implicadas 5ºB y superior 6ºB, a la cuales no podemos acceder al no encontrarse respectivamente, ni el inquilino ni el propietario de las mismas.",
+                "Accedemos a la terraza de la vivienda contigua 6ºA, desde la que podemos visualizar la terraza de la vivienda 6ºB."
+            ]
         }
+
     }
 }

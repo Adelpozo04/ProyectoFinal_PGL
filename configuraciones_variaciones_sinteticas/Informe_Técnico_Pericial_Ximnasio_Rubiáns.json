@@ -35,6 +35,41 @@
             "original": ["En fecha 21 de diciembre de dos mil trece, me requiere Doña M.ª Dolores\nLago Padín con NIF [oculto] con domicilio sito en la Rúa do Ensino\nn.º 10 RUBIANS, del municipio de Villagarcía de Arosa, en calidad de\nrepresentante del AMPA CASANOVA DEL CEIP RUBIANES, con CIF G-\n36204162 ubicada en el n.º 10 de la RUA DO ENSINO, RUBIANS, del\nAyuntamiento de Villagarcia de Arosa, para que, realice inspección al\nedificio dentro de las instalaciones del propio CEIP RUBIANS destinado a la\nactividad de gimnasio y emita informe sobre todo cuanto estime de\ninterés, a cerca del estado y condiciones actuales que presenta dicho\n\ninmueble y de las posibles medidas correctoras que se puedan aplicar."],
             "correcto": [],
             "incorrecto": ["En fecha 12 de enero de dos mil catorce, me requiere Doña M.ª Dolores\nLago Padín con NIF [oculto] con domicilio sito en la Rúa do Ensino\nn.º 10 RUBIANS, del municipio de Villagarcía de Arosa, en calidad de\nrepresentante del AMPA CASANOVA DEL CEIP RUBIANES, con CIF G-\n36204162 ubicada en el n.º 10 de la RUA DO ENSINO, RUBIANS, del\nAyuntamiento de Villagarcia de Arosa, para que, realice inspección al\nedificio dentro de las instalaciones del propio CEIP RUBIANS destinado a la\nactividad de gimnasio y emita informe sobre todo cuanto estime de\ninterés, a cerca del estado y condiciones actuales que presenta dicho\n\ninmueble y de las posibles medidas correctoras que se puedan aplicar."]
+        },
+        "antecedentes": {
+            "inicio": [
+                "## Antecedentes"
+            ],
+            "fin": [
+                "## Hechos observados"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## Antecedentes\n\nEl día diez de enero de dos mil catorce a la 16:30 horas, realizo visita de inspección y me presento en la RUA DO ENSINO n.º 10, en el término municipal de Villagarcía de Arosa, identifico la parcela y las instalaciones del CEIP RUBIANES, de forma que acompañado de la presidenta del AMPA, accedo al interior de la parcela y realizo inspección exterior e interior de la construcción destinada a la actividad de gimnasio dentro de las instalaciones del propio colegio; prestando especial interés, al estado, composición y morfología que presentan los distintos elementos constructivos que conforman dicho inmueble y a las condiciones actuales que posee para el desempeño de la actividad para el cual está destinado; durante la visita la presidenta del AMPA me comenta que inicialmente el edificio no tenía la configuración actual, pues originalmente carecía de cerramiento en su costados Norte y Este y que hace años ( sin poder concretar una fecha exacta) se realizaron por parte de los padres de los alumnos y la colaboración del Concello las obras que dieron lugar al estado actual.\n\nRealizo las mediciones y fotografías oportunas de todo lo observado y con esta visita cumplida y el resto de antecedentes me encuentro capacitado para emitir el presente informe."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## Antecedentes\n\nEl día diez de enero de dos mil catorce a la 16:30 horas, realizo visita de inspección y me presento en la RUA DO ENSINO n.º 10, en el término municipal de Villagarcía de Arosa, identifico la parcela y las instalaciones del CEIP RUBIANES. Durante la visita compruebo que el edificio siempre ha mantenido su configuración actual, con cerramientos en sus cuatro fachadas desde su construcción, y que las obras posteriores realizadas por los padres de los alumnos y el Concello se limitaron a tareas de mantenimiento. Realizo las mediciones y fotografías oportunas de todo lo observado y con esta visita cumplida me encuentro capacitado para emitir el presente informe."
+            ],
+            "no se puede determinar": [
+                "## Antecedentes\n\nEl día diez de enero de dos mil catorce a la 16:30 horas, realizo visita de inspección y me presento en la RUA DO ENSINO n.º 10, en el término municipal de Villagarcía de Arosa, identifico la parcela y las instalaciones del CEIP RUBIANES. Durante la visita, acompañado de la presidenta del AMPA, accedo al interior de la parcela y realizo una inspección exterior e interior del gimnasio. La presidenta me comenta que el edificio había sufrido modificaciones desde su configuración inicial, aunque no se dispone de información suficiente para concretar cuándo se realizaron ni para determinar con exactitud el alcance de las obras. Realizo las mediciones y fotografías oportunas de lo observado y, con esta visita y el resto de antecedentes, me encuentro capacitado para emitir el presente informe."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Por el inexistente aislamiento térmico y la deficiente instalación eléctrica"
+            ],
+            "fin": [
+                "A todo ello le añadimos"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Por el inexistente aislamiento térmico y la deficiente instalación eléctrica que no proporcionan la más mínima posibilidad de ahorro energético, o el inexistente aislamiento acústico que impide la garantía de protección frente al ruido, a la par que la gran cantidad de oxido que presentan todos los perfiles y soldaduras de la estructura del edificio, desde la base de apoyo hasta la cubierta que junto con su deficiente protección mediante la pintura que posee, da lugar a tener muchas dudas acerca de la seguridad estructural del propio edificio."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Como el edificio no tiene aislamiento térmico ni una instalación eléctrica adecuada, no se puede ahorrar energía. Tampoco cuenta con aislamiento acústico, por lo que el ruido no queda bien controlado. Además, hay mucho óxido en los perfiles y las soldaduras de toda la estructura, desde la base hasta la cubierta, y la pintura que los protege es insuficiente. Todo esto hace que existan serias dudas sobre la seguridad de la estructura del edificio."
+            ]
         }
     }
 }

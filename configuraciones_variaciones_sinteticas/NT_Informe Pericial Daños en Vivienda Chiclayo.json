@@ -50,6 +50,41 @@
                 "# 2. ANTECEDENTES\n\nDurante los meses de febrero y marzo de 2017 se registraron precipitaciones pluviales de intensidad considerable en la ciudad de Chiclayo. Como consecuencia de estos episodios de lluvia, el propietario de una vivienda situada en el Condominio Nuestra Señora de la Paz comenzó a observar diferentes manifestaciones de humedad y filtraciones en el interior del inmueble.\n\nLa vivienda, compuesta por dos plantas, presentaba daños en distintos ambientes, especialmente en techos, paredes, revestimientos y pavimentos. Las entradas de agua afectaron tanto a los acabados interiores como a determinados elementos constructivos, produciendo manchas de humedad, deterioro de la pintura, fisuras y desprendimientos.\n\nEntre las lesiones observadas se encontraban grietas en los techos de varias habitaciones, fisuras horizontales y verticales en los muros de albañilería armada y daños en el revestimiento de la escalera. También se detectaron zonas con protuberancias en las superficies de los muros, cuya aparición, según las manifestaciones del propietario, había comenzado antes de los episodios de lluvia.\n\nUno de los problemas que generaba mayor preocupación era la presencia de grietas y rajaduras en distintos elementos de la vivienda, ya que existía la posibilidad de que algunas de estas lesiones estuvieran relacionadas con movimientos o asentamientos de la estructura.\n\nEl inmueble tenía una antigüedad aproximada de tres años y tres meses desde su adquisición. Debido a la aparición y evolución de los daños, el propietario consideró necesario solicitar una evaluación técnica independiente que permitiera identificar el origen de las patologías y determinar las actuaciones necesarias para su reparación.\n\nPor este motivo, se solicitó la intervención del Centro de Peritaje del Colegio de Ingenieros del Consejo Departamental de Lambayeque, que procedió a designar al profesional encargado de realizar la inspección y emitir el correspondiente dictamen técnico.\n\nLa visita de inspección se llevó a cabo el día 8 de agosto de 2017, examinándose los distintos ambientes de la vivienda y los elementos constructivos que podían guardar relación con las filtraciones y lesiones detectadas.",
                 "## 5.1. Origen de las filtraciones\n\nLas filtraciones observadas en la vivienda guardan relación temporal con las precipitaciones registradas durante los meses de febrero y marzo de 2017."       
             ]
+        },
+         "antecedentes": {
+            "inicio": [
+                "# 3. DESCRIPCIÓN GENERAL DEL INMUEBLE"
+            ],
+            "fin": [
+                "# 4. INSPECCIÓN TÉCNICA Y DESCRIPCIÓN DE LOS DAÑOS"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "# 3. DESCRIPCIÓN GENERAL DEL INMUEBLE\n\nEl inmueble objeto del presente análisis corresponde a una vivienda residencial desarrollada en dos niveles, situada en el Condominio Nuestra Señora de la Paz, manzana A, lote 11, en la ciudad de Chiclayo.\n\nLa edificación dispone de diferentes ambientes destinados a uso residencial, entre ellos sala-comedor, dormitorios, escalera de comunicación entre plantas y zonas superiores vinculadas a la cubierta y azotea.\n\nDurante la inspección se prestó especial atención a los elementos horizontales y verticales de la construcción, incluyendo techos, muros de albañilería armada, revestimientos, acabados interiores, pavimentos laminados y elementos de evacuación de aguas pluviales.\n\nTambién se examinó la configuración de la cubierta superior, especialmente la disposición del ladrillo pastelero, los puntos de evacuación de agua y las condiciones de las juntas y encuentros constructivos.\n\n"
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "# 3. DESCRIPCIÓN GENERAL DEL INMUEBLE\n\nEl inmueble objeto del presente análisis corresponde a una vivienda residencial desarrollada en una sola planta, situada en el Condominio Nuestra Señora de la Paz, en la ciudad de Chiclayo.\n\nLa edificación dispone únicamente de sala-comedor y dormitorios, sin escalera de comunicación entre plantas ni zonas superiores vinculadas a una cubierta o azotea.\n\nDurante la inspección se prestó especial atención a elementos de madera y estructuras metálicas, incluyendo techos, muros de ladrillo sin refuerzo, revestimientos exteriores y pavimentos de concreto.\n\nTambién se examinó una cubierta inclinada de tejas, con evacuación de agua mediante canalones exteriores y sin presencia de ladrillo pastelero.\n\n"
+            ],
+            "no se puede determinar": [
+                "# 3. DESCRIPCIÓN GENERAL DEL INMUEBLE\n\nEl inmueble objeto del presente análisis corresponde a una vivienda residencial situada en el Condominio Nuestra Señora de la Paz, en la ciudad de Chiclayo.\n\nLa edificación dispone de diferentes ambientes destinados a uso residencial y cuenta con elementos constructivos horizontales y verticales, así como una zona superior vinculada a la cubierta.\n\nDurante la inspección se examinaron techos, muros, revestimientos, acabados interiores, pavimentos y elementos de evacuación de aguas pluviales.\n\nNo se puede determinar con la información disponible la distribución exacta de todos los ambientes ni las características constructivas completas de la cubierta y de los sistemas de evacuación.\n\n"
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "## 5.3. Protuberancias y alteraciones del concreto"
+            ],
+            "fin": [
+                "## 5.4. Deficiencias constructivas y de ejecución"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## 5.3. Protuberancias y alteraciones del concreto\n\nLas protuberancias circulares observadas en los muros constituyen una patología adicional que requiere un análisis específico.\n\nSu presencia generalizada y la existencia de fisuras en el concreto de las zonas afectadas indican que no se trata únicamente de un problema de acabado o pintura.\n\nEntre las posibles causas deben considerarse deficiencias en la ejecución, alteraciones del material y problemas relacionados con las condiciones de trabajo de los elementos de concreto.\n\nEl informe plantea la necesidad de estudiar posibles problemas de compresión en determinados elementos y de comprobar el estado real del material antes de establecer una solución definitiva.\n\n"
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## 5.3. Protuberancias y alteraciones del concreto\n\nLas protuberancias redondeadas que se han observado en los muros son otro problema que necesita estudiarse con más detalle.\n\nComo aparecen en muchas zonas y también hay fisuras en el concreto, no parece que se trate solamente de un defecto de pintura o de acabado.\n\nEstas alteraciones podrían deberse a errores durante la construcción, a cambios en las propiedades del material o a problemas relacionados con las cargas que soportan los elementos de concreto.\n\nPor eso, es necesario comprobar si existen problemas de compresión en algunos elementos y revisar el estado del material antes de decidir cómo repararlo.\n\n"
+            ]
         }
     }
 }

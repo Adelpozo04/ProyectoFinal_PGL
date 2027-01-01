@@ -50,6 +50,41 @@
                 "## SITUACIÓN ACTUAL\n\nCon fecha 30 de Abril de 2020, se dicta sentencia r especto del Procedimiento Ordinario 0000231/2017, cuyo fallo dice expresamente:",
                 "4-) Si previo examen de los informes emitidos por e l Arquitecto Municipal de fechas 20 de Octubre 2020 y 20 de Mayo de 2021 ( docs. Nº 2 y 6, respectivamente, del escrito de solicitud de ejecuc ión), coincide con su criterio sobre las condiciones en que se halla la actual red de abastecimiento de agua, la imposibilidad de garanti zar con la misma la prestación de dicho servicio en condiciones eficien tes, seguras y salubres y la conveniencia de acometer redes separa tivas para el abastecimiento de agua potable y de riego."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "## ANTECEDENTES"
+            ],
+            "fin": [
+                "## SITUACIÓN ACTUAL"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## ANTECEDENTES\n\nAceptado el encargo para la realización del informe pericial, analizo la documentación aportada por el juzgado para el mismo, y me encuentro que con dicha documentación no es posible poder informar acerca de las cuestiones planteadas ya que se hace necesario acceder a los informes municipales que citan en la solicitud de pericial, así como recabar información a la comunidad de propietarios de los sectores objeto de este informe relativa a las cuestiones planteadas por las partes.\n\nCon fecha 30 de Marzo de 2.022 concierto una visita con el Alcalde de Galindo y Perahuy, a fin de recabar la información necesaria acerca del estado actual de la urbanización y de los avances de la ejecución de sentencia en el Ayuntamiento, así como la solicitud de una reunión técnica con el Arquitecto Municipal.\n\nCon fecha 26 de Abril de 2.022 concierto una visita con el representante de la comunidad de propietarios para que me permita acceder a las partes que requiero comprobar, y que me facilite la documentación que preciso relativa a la solicitud de la pericial.\n\nCon fecha 28 de Abril de 2.022 concierto una visita al Ayuntamiento de la localidad, con su Arquitecto Municipal y el Alcalde, para recabar la documentación y poder así realizar la pericia encargada. Posteriormente, a fecha 12 de Mayo de 2.022 me reúno nuevamente en la urbanización con la parte demandante, a fin de que me muestren determinadas zonas de la misma, sus instalaciones, dotaciones, viarios, alumbrado público, etc… y poder comprobar el estado de las mismas.\n\nPor último, el 19 y 20 de Mayo de 2.022 acudo de nuevo a la urbanización para revisar y ultimar este informe pericial."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## ANTECEDENTES\n\nAceptado el encargo para realizar el informe pericial, el arquitecto analiza la documentación aportada por el juzgado y concluye que es suficiente para responder a todas las cuestiones planteadas, por lo que no necesita consultar informes municipales ni solicitar información a la comunidad de propietarios.\n\nEl 30 de marzo de 2022 visita la urbanización por iniciativa propia, sin reunirse con el alcalde ni solicitar información sobre la ejecución de la sentencia.\n\nEl 26 de abril de 2022 realiza una inspección de las instalaciones municipales sin acceder a las propiedades ni contactar con representantes de la comunidad.\n\nEl 28 de abril de 2022 visita la urbanización acompañado únicamente por el representante de la comunidad, sin reunirse con el arquitecto municipal ni con el alcalde.\n\nFinalmente, no se realizan nuevas visitas durante el mes de mayo y el informe se redacta exclusivamente con la información obtenida en marzo y abril."
+            ],
+            "no se puede determinar": [
+                "## ANTECEDENTES\n\nAceptado el encargo para la realización del informe pericial, el arquitecto analiza la documentación aportada por el juzgado y considera necesario consultar información adicional para poder responder a las cuestiones planteadas. No se dispone de información suficiente para determinar qué documentos concretos faltaban ni qué información adicional se obtuvo de cada una de las partes.\n\nDurante los meses de marzo, abril y mayo de 2022 se realizaron distintas visitas relacionadas con la urbanización de Galindo y Perahuy. Se mantuvieron contactos con representantes del Ayuntamiento y de la comunidad de propietarios, aunque no se puede determinar con exactitud qué información se obtuvo en cada encuentro ni qué comprobaciones concretas se realizaron en cada visita.\n\nEl informe se completó después de las visitas realizadas en mayo de 2022."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "En cuanto a los informes del Arquitecto Municipal, establecen que, de acuerdo a la LBRL,"
+            ],
+            "fin": [
+                "En este sentido coincido plenamente con el Arquitecto Municipal,"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "En cuanto a los informes del Arquitecto Municipal, establecen que, de acuerdo a la LBRL, el Ayuntamiento únicamente debe garantizar el agua destinada al consumo humano, no siendo obligación de éste la destinada a las piscinas, zonas deportivas y zonas verdes. Parece que la principal problemática que plantea es garantizar a cada una de las parcelas privadas que dispongan de agua para riego y de agua para consumo humano. No está tanto el problema en el llenado de las piscinas comunitarias ni de sus zonas verdes comunitarias, que es algo controlado, regulado y cuantificado, si no el problema radica en el consumo privativo de cada parcela con respecto a otros usos no alimenticios o de consumo humano donde hasta ahora no ha existido control alguno de la misma."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Según los informes del Arquitecto Municipal y la Ley de Bases de Régimen Local, el Ayuntamiento solo tiene que garantizar el agua para beber y para el consumo humano. No está obligado a suministrar agua para piscinas, instalaciones deportivas o zonas verdes. El problema principal parece estar en asegurar que cada parcela privada tenga agua tanto para consumo humano como para regar. No se trata tanto del agua que utilizan las piscinas y zonas verdes comunitarias, porque ese consumo ya está controlado, sino del agua que cada propietario utiliza para otros fines, como regar o llenar piscinas privadas, algo que hasta ahora no se había controlado."
+            ]
         }
     }
 }

@@ -43,6 +43,59 @@
             "original": ["## 3. Actuaciones realizadas\n\nEl 29 de septiembre de 2021 se realizó una inspección del inmueble de referencia para comprobar el estado de las tejas donde se pretende colocar la instalación."],
             "correcto": [],
             "incorrecto": ["## 3. Actuaciones realizadas\n\nEl 15 de octubre de 2021 se realizó una inspección del inmueble de referencia para comprobar el estado de las tejas donde se pretende colocar la instalación."]
+        },
+        "antecedentes": {
+            "inicio": [
+                "## 1. Antecedentes"
+            ],
+            "fin": [
+                "## 2. Objeto del informe"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## 1. Antecedentes\n\nSe recibe el encargo de realizar el presente informe sobre el estado de las tejas de la cubierta del edificio para la posible instalación de placas fotovoltaicas. El inmueble se ubica en la calle de las Cruces número 52 de Villar del Arzobispo, con referencia catastral n.º 6406219XK8060E0001XS."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Antecedentes\n\nSe solicita preparar un informe para comprobar cómo están las tejas del tejado del edificio, ya que se está estudiando instalar placas solares. El inmueble está en la calle de las Cruces, número 52, en Villar del Arzobispo, y tiene la referencia catastral n.º 6406219XK8060E0001XS."
+            ],
+            "no se puede determinar": "## 1. Antecedentes\n\nSe encarga un informe para revisar el estado de las tejas de la cubierta ante la posible instalación de placas fotovoltaicas. El edificio está situado en la calle de las Cruces, número 52, en Villar del Arzobispo. La documentación identifica también una referencia catastral, aunque en este fragmento no se aporta información adicional sobre el origen del encargo."
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "El presente informe se redacta con el fin de reflejar el estado observado",
+                "El edificio data de 2003",
+                "La cubierta del edificio está construida sobre un forjado horizontal",
+                "La teja utilizada es curva.",
+                "Este sistema requiere la instalación de una pieza anclada bajo las tejas.",
+                "Para una correcta instalación de las placas, las tejas deben estar correctamente colocadas"
+            ],
+            "fin": [
+                "## 3. Actuaciones realizadas",
+                "La cubierta del edificio está construida sobre un forjado horizontal",
+                "La teja utilizada es curva.",
+                "## 5. Colocación de las placas fotovoltaicas",
+                "### 5.2. Anclaje con perforación de teja",
+                "Al tratarse de teja curva, su sustitución es viable económicamente"
+            ],
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "Este informe recoge el estado de la cubierta tras la inspección, analiza cómo se encuentran las tejas y explica cómo deben colocarse las placas fotovoltaicas.",
+                "El edificio se construyó en 2003 y, desde entonces, no se han realizado trabajos de mantenimiento en la cubierta.",
+                "La cubierta se apoya sobre un forjado horizontal. Encima hay tabiques palomeros que sostienen un tablero de bardos, sobre el que se colocan las tejas. Tiene dos faldones orientados al suroeste, donde se quieren instalar las placas, otros dos orientados al noreste y una zona de cubierta plana.",
+                "La cubierta tiene tejas curvas. Durante la inspección se observó que algunas se han movido de su posición y que otras están rotas.",
+                "Para instalar este sistema hay que colocar una pieza de anclaje debajo de las tejas. Para ello, se deben retirar las piezas necesarias y manipularlas con cuidado para no romperlas.",
+                "Para instalar correctamente las placas, las tejas tienen que estar bien colocadas y sujetas a la cubierta. También habrá que cambiar las que estén deterioradas."
+            ],
+            "original": [
+                "El presente informe se redacta con el fin de reflejar el estado observado tras la inspección de la cubierta del edificio, evaluar el estado de la cubrición de teja y pautar la colocación de las placas fotovoltaicas sobre la cubierta.",
+                "El edificio data de 2003 y, desde su construcción, no se han realizado tareas de mantenimiento en la cubierta.",
+                "La cubierta del edificio está construida sobre un forjado horizontal en el que apoyan tabiques palomeros. Sobre estos apoya el tablero de bardos que sirve de base a las tejas. La cubierta cuenta con dos faldones orientados al suroeste —donde se pretende colocar las placas—, dos faldones orientados al noreste y una cubierta plana.",
+                "La teja utilizada es curva. En varios puntos se observa que las piezas se han desplazado y que algunas se encuentran rotas.",
+                "Este sistema requiere la instalación de una pieza anclada bajo las tejas. Es necesario retirar las piezas bajo las cuales se colocará el anclaje y manipularlas con precaución para evitar su rotura.",
+                "Para una correcta instalación de las placas, las tejas deben estar correctamente colocadas y fijadas al soporte. Será necesario sustituir las piezas que se encuentren en mal estado."
+            ]
         }
     }
 }

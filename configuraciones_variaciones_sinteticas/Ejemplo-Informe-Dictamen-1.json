@@ -31,13 +31,73 @@
             "no se puede determinar": "## 9.- CONCLUSIÓN.\n\nSe ha comprobado que en el conjunto edificado existen defectos localizados básicamente en los revestimientos de yeso de paredes y techos y defectos puntuales en la cubierta del edificio, aunque la inspección no permitió acceder a todas las zonas, por lo que podría existir afectación no visible en elementos no inspeccionables. El origen de las fisuras se atribuye principalmente a la incompatibilidad de deformaciones de los materiales, si bien no se han realizado mediciones que permitan descartar por completo afectaciones más profundas.\n\nNo se ha detectado indicio evidente de que existan problemas a nivel estructural, si bien la completitud de la inspección visual tiene limitaciones. También se ha considerado que es poco probable que aparezcan nuevas fisuras al haber transcurrido más de 10 años desde la finalización del edificio, aunque teoricamente no puede descartarse esta posibilidad de forma absoluta.\n\nSe ha detallado y justificado cada actuación de reparación propuesta; la valoración se ha desglosado con rendimientos para ofrecer una visión del tiempo estimado, aunque el coste final podría variar según las condiciones reales encontradas."
         },
         "fechas": {
-            "inicio": ["## 1.- INTRODUCCIÓN:"],
-            "fin": ["Se han realizado 4 asistencias a la finca a fin"],
+            "inicio": [
+                "En fecha 24-4-08 se visitó el local junto con una persona responsable del mismo."
+            ],
+            "fin": [
+                "Al hacerle mención del objetivo de la visita del perito"
+            ],
             "categoria_original": "correcto",
-
             "correcto": [],
-            "incorrecto": ["## 1.- INTRODUCCIÓN:\n\nPara la redacción del presente dictamen, además de las visitas de reconocimiento pericial realizadas a las viviendas, aparcamiento y otros elementos comunes, se han estudiado los documentos aportados a los autos. De esta manera, teniendo en cuenta que la demanda hace referencia al informe aportado con ésta del Arquitecto Sr. ____________, se han reconocido las zonas indicadas a fecha de 2350 en el informe mencionado."],
-            "original": ["## 1.- INTRODUCCIÓN:\n\nPara la redacción del presente dictamen, además de las visitas de reconocimiento pericial realizadas a las viviendas, aparcamiento y otros elementos comunes, se han estudiado los documentos aportados a los autos. De esta manera, teniendo en cuenta que la demanda hace referencia al informe aportado con ésta del Arquitecto Sr. ____________, se han reconocido las zonas indicadas en el informe mencionado."]
+            "incorrecto": [
+                "En fecha 24-5-08 se visitó el local junto con una persona responsable del mismo."
+            ],
+            "original": [
+                "En fecha 24-4-08 se visitó el local junto con una persona responsable del mismo."
+            ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "Para la redacción del presente dictamen, además de las visitas de reconocimiento pericial"
+            ],
+            "fin": [
+                "Se han realizado 4 asistencias a la finca a fin"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Para la redacción del presente dictamen, además de las visitas de reconocimiento pericial realizadas a las viviendas, aparcamiento y otros elementos comunes, se han estudiado los documentos aportados a los autos. De esta manera, teniendo en cuenta que la demanda hace referencia al informe aportado con ésta del Arquitecto Sr. ____________, se han reconocido las zonas indicadas en el informe mencionado."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Para preparar este dictamen, además de visitar las viviendas, el aparcamiento y las zonas comunes, se han revisado los documentos incluidos en el procedimiento. También se ha tenido en cuenta el informe del arquitecto mencionado en la demanda y se han inspeccionado las zonas que aparecen señaladas en él."
+            ],
+            "no se puede determinar": "Para elaborar este dictamen se han realizado visitas a distintas partes del edificio y se ha revisado documentación del procedimiento, incluido un informe de otro arquitecto mencionado en la demanda. No obstante, la información disponible en este fragmento no permite concretar todos los documentos examinados ni el alcance completo de las zonas inspeccionadas."
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "manifestando que promete haber realizado el presente dictamen",
+                "A continuación se analizaran las deficiencias detectadas",
+                "Se realiza la visita de reconocimiento del interior de las viviendas y espacios comunes.",
+                "Ninguna de las fisuras observadas, atendiendo al escaso alcance que muestran",
+                "En las visitas de inspección se ha podido constatar unos aspectos detallados",
+                "A continuación se valoran las actuaciones de reparación necesarias"
+            ],
+            "fin": [
+                "## 1.- INTRODUCCIÓN:",
+                "## 2.- DESCRIPCIÓN DE LAS ANOMALÍAS DETECTADAS EN EL EDIFICIO DE LA CALLE _________ DE BARCELONA.",
+                "### Viviendas",
+                "De la inspección realizada y una vez efectuado el análisis entidad a entidad",
+                "A continuación se relacionan y se argumenta por qué no se han tenido en cuenta.",
+                "- Punto 3.1"
+            ],
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "manifestando que se compromete a elaborar este dictamen con la mayor objetividad posible, tanto en los aspectos que puedan beneficiar como en los que puedan perjudicar a cualquiera de las partes. También declara conocer las sanciones penales que podría afrontar si incumple sus obligaciones como perito, según el artículo 335, apartado 2.º, de la L.E.C. Asimismo, el perito declara que no es familiar del actor ni de ninguna de las partes dentro de los grados establecidos por la ley, que no tiene intereses enfrentados con ellas y que no mantiene una relación de amistad íntima o enemistad manifiesta con ninguna de las partes, sus abogados o procuradores. Por último, indica que no conoce ninguna otra circunstancia que pueda poner en duda su profesionalidad.",
+                "A continuación se revisan los problemas detectados para intentar averiguar de dónde vienen y calcular cuánto costaría repararlos.",
+                "Se inspeccionan las viviendas y las zonas comunes del edificio. A continuación se explican los problemas que se han encontrado en cada una de las viviendas.",
+                "Las fisuras observadas son de poca importancia y, por sus características, no indican que exista ningún daño ni defecto estructural. Se trata de pequeñas imperfecciones. Aun así, en este apartado se estudia dónde aparecen, qué elementos afectan y cómo se distribuyen, además de revisar el proyecto de obra para justificar que son defectos menores que pueden repararse fácilmente.",
+                "Durante las visitas se han observado algunos aspectos que aparecen en el informe de la parte demandante, pero que no se han considerado defectos. A continuación se explica cada uno de ellos y por qué no se han incluido como tales.",
+                "A continuación se explican las reparaciones necesarias para corregir los problemas descritos en este dictamen. Se incluyen tanto las actuaciones en las zonas comunes como las de las viviendas que se han podido visitar. Los trabajos se agrupan por tipo de oficio, ya que un mismo profesional puede encargarse de varios puntos durante una misma visita. Si se calculara el coste por separado para cada vivienda, los desplazamientos y los tiempos de trabajo aumentarían mucho y el resultado no reflejaría cómo se realizaría realmente una reparación conjunta."
+            ],
+            "original": [
+                "manifestando que promete haber realizado el presente dictamen con la mayor objetividad posible, tanto lo que puede favorecer como lo que sea susceptible de causar perjuicio a cualquiera de las partes, y que conoce las sanciones penales en que puede concurrir en caso de incumplimiento de su deber según dispone el artículo 335 apartado 2º de la L.E.C. Asimismo el suscrito manifiesta no ser pariente por consanguinidad o afinidad dentro del cuarto grado civil, del actor, ni de ninguna de las partes, no haber estado en situación de dependencia o de comunidad o de contraposición de intereses, no tener amistad íntima o enemistad manifiesta con ninguna de las partes o con sus Abogados o sus Procuradores, no creyendo exista ninguna otra circunstancia que le haga desmerecer en el concepto profesional.",
+                "A continuación se analizaran las deficiencias detectadas procurando determinar el origen de las mismas y se valorará el coste de su subsanación.",
+                "Se realiza la visita de reconocimiento del interior de las viviendas y espacios comunes. A continuación se detallan las anomalías observadas en cada entidad:",
+                "Ninguna de las fisuras observadas, atendiendo al escaso alcance que muestran, indican que exista ningún daño ni defecto estructural sino que son meras imperfecciones. Aún así, en este apartado del dictamen se realiza un estudio de la localización, afectación y distribución de las fisuras así como examen del proyecto de obras que justifican que se trata de pequeños defectos fácilmente subsanables.",
+                "En las visitas de inspección se ha podido constatar unos aspectos detallados y reclamadas en el informe de la actora que no se han considerado como defectos.",
+                "A continuación se valoran las actuaciones de reparación necesarias que se han descrito en el presente dictamen. Se valorarán las reparaciones de las deficiencias existentes en los elementos comunes y en los pisos que se han podido visitar. Se agruparan por ramos ya que un mismo industrial puede actuar sobre varios de los puntos analizados en un mismo desplazamiento. De otra manera, si se valoraran piso por piso, según la relación detallada en el dictamen, la repercusión de desplazamientos y rendimientos sería muy elevada y no se correspondería con la realidad de una actuación global."
+            ]
         }
     }
 }

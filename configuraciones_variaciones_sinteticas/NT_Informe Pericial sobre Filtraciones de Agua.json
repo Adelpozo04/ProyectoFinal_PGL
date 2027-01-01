@@ -54,6 +54,41 @@
                 "## 5.1. Primera inspección y necesidad de apertura de instalaciones\n\nDurante la primera visita, realizada el 27 de agosto de 2024, se comprobaron filtraciones en los departamentos afectados.",
                 "## 5.5. Persistencia de las pérdidas después de la reparación\n\nEn la inspección del 26 de septiembre de 2024 se comprobó que, después de sustituir las cañerías del departamento 2 del segundo piso, todavía existían pérdidas de agua en los departamentos inferiores."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "El presente procedimiento judicial tiene su origen en una reclamación por daños y perjuicios relacionada con la aparición de humedades y filtraciones de agua en diferentes departamentos de un edificio residencial identificado como Monoblock B2, acceso C."
+            ],
+            "fin": [
+                "En el expediente constaban diferentes antecedentes documentales relacionados con la reclamación, entre ellos: • Demanda judicial presentada por la parte actora."
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "El presente procedimiento judicial tiene su origen en una reclamación por daños y perjuicios relacionada con la aparición de humedades y filtraciones de agua en diferentes departamentos de un edificio residencial identificado como Monoblock B2, acceso C.\n\nEl inmueble se encuentra situado en la esquina noroeste de la intersección de calle Lyon y avenida Maipú. Se trata de un edificio compuesto por planta baja y tres plantas superiores, con diferentes unidades funcionales distribuidas en cada nivel.\n\nLa parte actora, propietaria u ocupante del departamento 2 de planta baja, manifestó la existencia de importantes filtraciones de agua en las zonas de cocina y lavadero. Las pérdidas habían provocado deterioros en paredes, techos, revestimientos y mobiliario, además de afectar a las instalaciones eléctricas.\n\nLos daños no se limitaban al departamento de planta baja, sino que también se habían identificado manifestaciones de humedad en otras viviendas situadas en los niveles superiores del edificio.\n\nEntre las unidades afectadas se encontraban los departamentos situados en el primer y segundo piso, especialmente aquellos correspondientes a las zonas de cocina y lavadero.\n\nLa antigüedad de la construcción, estimada entre mediados y finales de la década de 1980, constituía un factor importante para el análisis de las instalaciones sanitarias. Las cañerías existentes estaban ejecutadas con materiales antiguos, principalmente plomo, hierro fundido e hidrobronz, cuya conservación dependía de las condiciones de utilización y mantenimiento."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "El procedimiento judicial tiene su origen en una reclamación por daños relacionados con filtraciones de agua en un edificio residencial situado en la intersección de calle Lyon y avenida Maipú. Sin embargo, los daños se limitaban al departamento 2 de la tercera planta y no afectaban a otras viviendas.\n\nEl inmueble estaba compuesto por planta baja y dos plantas superiores. La vivienda afectada presentaba problemas principalmente en los dormitorios y el salón, sin daños en la cocina ni en el lavadero.\n\nLas filtraciones no habían provocado deterioros en las instalaciones eléctricas ni en el mobiliario. Además, el edificio era de construcción reciente y disponía de instalaciones sanitarias ejecutadas íntegramente con PVC, por lo que no existían problemas relacionados con el envejecimiento de las cañerías."
+            ],
+            "no se puede determinar": [
+                "El procedimiento judicial tiene su origen en una reclamación por daños y perjuicios relacionada con la aparición de humedades y filtraciones de agua en un edificio residencial identificado como Monoblock B2, acceso C.\n\nEl inmueble se encuentra situado en la intersección de calle Lyon y avenida Maipú y dispone de varias unidades funcionales distribuidas en diferentes plantas. La parte actora manifestó la existencia de filtraciones en una vivienda de planta baja, con daños en paredes, techos, revestimientos y mobiliario.\n\nTambién se identificaron manifestaciones de humedad en otras viviendas del edificio. No obstante, la documentación disponible no permite precisar con seguridad el número total de unidades afectadas ni la distribución exacta de todos los daños.\n\nLa construcción presenta cierta antigüedad y sus instalaciones sanitarias incluyen conducciones de materiales tradicionales. Sin embargo, no se dispone de información suficiente para determinar el estado de conservación de todos los tramos ni la proporción exacta de cada material."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "La corrosión del acero puede provocar un aumento de volumen de los productos de oxidación, generando tensiones internas que favorecen la fisuración y el desprendimiento del hormigón."
+            ],
+            "fin": [
+                "# 7. EVALUACIÓN DE LAS INSTALACIONES Y VIDA ÚTIL DE LOS MATERIALES"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "La corrosión del acero puede provocar un aumento de volumen de los productos de oxidación, generando tensiones internas que favorecen la fisuración y el desprendimiento del hormigón.\n\nPor tanto, resulta necesario reparar la zona afectada y comprobar el estado real de las armaduras antes de ejecutar los nuevos revestimientos."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Cuando el acero se oxida, el óxido ocupa más espacio que el metal original. Esto genera presión dentro del hormigón y puede hacer que aparezcan grietas o que se desprendan trozos. Por eso, hay que reparar la zona dañada y revisar cómo están las barras de acero antes de volver a cubrirlas."
+            ]
         }
     }
 }
