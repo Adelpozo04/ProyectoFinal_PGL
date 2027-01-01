@@ -45,6 +45,41 @@
             "correcto": "",
             "incorrecto": "## 4. Conclusiones\n\nEl colapso se produjo cuando la excavación eliminó el apoyo lateral del muro de barrera sobre un terreno granular de tipo C. Archer Western no proporcionó apuntalamiento, arriostramiento ni recalce continuo y la persona competente no documentó con suficiente detalle las inspecciones exigidas. El muro habría podido conservar una estabilidad temporal si la excavación se hubiera limitado a paneles muy cortos, pero la longitud abierta no quedó justificadamente controlada. Por ello, la principal desviación fue la organización del trabajo por tramos, además de la falta de un registro formal de inspección.",
             "no se puede determinar": "## 4. Conclusiones\n\nLa apertura de la trinchera eliminó apoyo al muro de barrera sobre un suelo granular tipo C y requirió un sistema que mantuviera su estabilidad. La inspección posterior confirma que no se dispuso apuntalamiento, arriostramiento ni recalce. A falta de un registro completo de la longitud excavada en cada momento, no puede determinarse si la medida alternativa más adecuada habría sido un apuntalamiento continuo o una ejecución más breve por tramos; esta incertidumbre no altera que el sistema aplicado no protegía suficientemente el muro."
+        },
+        "antecedentes": {
+            "inicio": [
+                "## 1. Proyecto"
+            ],
+            "fin": [
+                "## 3. Análisis y discusión"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## 1. Proyecto\n\nEl proyecto consistía en la rehabilitación de la I-95 en Miami, Florida. Archer Western Contractors, Ltd. era el contratista. Incluía la retirada y sustitución del pavimento de hormigón, el reemplazo de los arcenes asfálticos por arcenes de hormigón de espesor completo, modificaciones de drenaje y nuevos muros de barrera en la mediana central de la I-95.\n\nTras instalar la tubería de drenaje, una inspección con cámara indicó que estaba dañada o había sido mal colocada. Archer Western decidió abrir una trinchera para repararla o sustituirla y ordenó excavarla manualmente a lo largo del muro de barrera. La trinchera tenía aproximadamente 3,5 pies de profundidad, 2 pies 10 pulgadas de ancho y más de 130 pies de longitud.\n\n## 2. Incidente\n\nEl 4 de febrero de 2018, alrededor de las 3:00 de la madrugada, dos empleados trabajaban dentro de la trinchera. El muro de barrera, de aproximadamente 121 pies de longitud, se desplomó sobre la excavación y causó la muerte de ambos trabajadores."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Proyecto\n\nEl proyecto consistía en rehabilitar la I-95 en Miami, Florida. Archer Western Contractors, Ltd. era el contratista encargado de los trabajos, que incluían la sustitución del pavimento, mejoras en el drenaje y la construcción de nuevos muros de barrera.\n\nDespués de instalar una tubería de drenaje, una inspección detectó que estaba dañada o mal colocada. El contratista decidió abrir una trinchera para repararla, pero la excavación se realizó con maquinaria y sin afectar al muro de barrera.\n\n## 2. Incidente\n\nEl 4 de febrero de 2018, alrededor de las 3:00 de la madrugada, un empleado trabajaba dentro de la trinchera cuando el muro de barrera se desplomó sobre la excavación y le causó la muerte."
+            ],
+            "no se puede determinar": [
+                "## 1. Proyecto\n\nEl proyecto consistía en rehabilitar la I-95 en Miami, Florida, e incluía trabajos sobre el pavimento, el drenaje y los muros de barrera. Archer Western Contractors, Ltd. participaba como contratista.\n\nTras detectarse un problema en una tubería de drenaje, se decidió abrir una trinchera para intervenir sobre ella. La excavación se realizó junto al muro de barrera.\n\n## 2. Incidente\n\nEl 4 de febrero de 2018 se produjo un colapso del muro de barrera sobre una trinchera en la que se estaban realizando trabajos. El incidente provocó la muerte de trabajadores, aunque esta descripción no concreta cuántas personas se encontraban en la excavación."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Las cargas impuestas sobre el suelo subgrado desde el muro de barrera de hormigón"
+            ],
+            "fin": [
+                "Durante la visita, el terreno excavado se clasificó como suelo OSHA Tipo C."
+            ],
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "El peso del muro de hormigón no afectaba solo al terreno que tenía justo debajo, sino también a una zona situada a cierta distancia. Esa distancia se puede estimar tomando como referencia la profundidad de la excavación. Por eso, se considera una línea inclinada 45 grados desde el fondo de la zanja hacia el muro. Como la base del muro quedaba por encima de esa línea, la excavación podía dejarlo inestable. La norma OSHA CFR 1926.651(i)(1) exigía colocar apoyos para mantener el muro estable y proteger a los trabajadores que estaban dentro de la zanja."
+            ],
+            "original": [
+                "Las cargas impuestas sobre el suelo subgrado desde el muro de barrera de hormigón no se limitaban al área inmediata del muro, sino que también se extendían a cierta distancia de la pared. Esta distancia se puede estimar como igual a la profundidad de la excavación. Así, se forma un plano crítico que se inclina desde el fondo de la excavación hacia el muro en un ángulo de 45 grados, véase la figura 3. Dado que el pie del muro de barrera de hormigón permaneció completamente por encima del plano crítico, de acuerdo con las discusiones en el preámbulo de las normas de excavación de la OSHA (en el 54 Registro Federal 45924, 31 de octubre de 1989), la estabilidad del muro de barrera de hormigón se puso en peligro por las operaciones de excavación. Por lo tanto, según la norma OSHA CFR 1926.651(i)(1) se deberían haber provisto sistemas de apoyo para garantizar la estabilidad del muro de barrera de hormigón para proteger a los empleados que trabajaban en la trinchera."
+            ]
         }
     }
 }
