@@ -511,45 +511,13 @@ class GeneradorManager:
         handler: DimensionHandler,
         configuracion: dict[str, Any],
     ) -> list[OpcionVarianteDimension]:
-        """Obtiene las opciones concretas de generación de una dimensión.
-
-        Los generadores convencionales ofrecen una opción por categoría.
-        Los generadores con generar_variantes() ofrecen la categoría original
-        y cada una de sus variantes identificadas.
-        """
-
-        generador = handler.variant_generator
-
-        if generador is None:
-            raise RuntimeError(
-                f'La dimensión {handler.spec.id!r} no tiene generador.'
-            )
-
-        generar_variantes = getattr(generador, 'generar_variantes', None)
-
-        if callable(generar_variantes):
-            opciones = [
-                OpcionVarianteDimension(
-                    categoria=configuracion['categoria_original']
-                )
-            ]
-
-            opciones.extend(
-                OpcionVarianteDimension(
-                    categoria=variante['categoria'],
-                    identificador=variante['id'],
-                )
-                for variante in configuracion['variantes']
-            )
-
-            return opciones
+        """Obtiene una opción por cada categoría permitida."""
 
         return [
             OpcionVarianteDimension(categoria=categoria)
             for categoria in handler.spec.valores_permitidos
         ]
-
-
+    
     def _combinaciones_permitidas(
         self,
         configuracion: ConfiguracionGeneracion,
@@ -743,39 +711,29 @@ class GeneradorManager:
         split: str,
         combinaciones: list[Combinacion] | None = None,
     ) -> list[PlanVariante]:
-        """Crea en memoria las variantes de un informe original.
-
-        Genera las combinaciones indicadas o, si se omiten, todas las permitidas.
-        Conserva los identificadores de las variantes que ofrecen múltiples
-        alternativas dentro de una misma categoría.
-        """
+        """Crea en memoria las variantes de un informe original."""
 
         if combinaciones is None:
             combinaciones = self._combinaciones_permitidas(configuracion)
+
         planes = []
 
         for combinacion in combinaciones:
-            opciones = combinacion.opciones
             handlers = [
                 self._handlers_por_id[dimension_id]
                 for dimension_id in combinacion.dimension_ids
             ]
+
             contenido = configuracion.contenido_original
 
             evaluacion_dimensiones = {
                 handler.spec.id: opcion.categoria
-                for handler, opcion in zip(handlers, opciones)
-            }
-
-            identificadores_variantes = {
-                handler.spec.id: opcion.identificador
-                for handler, opcion in zip(handlers, opciones)
-                if opcion.identificador is not None
+                for handler, opcion in zip(handlers, combinacion.opciones)
             }
 
             es_original = True
 
-            for handler, opcion in zip(handlers, opciones):
+            for handler, opcion in zip(handlers, combinacion.opciones):
                 dimension_id = handler.spec.id
                 configuracion_dimension = configuracion.dimensiones[dimension_id]
                 generador = handler.variant_generator
@@ -786,81 +744,11 @@ class GeneradorManager:
                     )
 
                 try:
-                    generar_variantes = getattr(
-                        generador,
-                        'generar_variantes',
-                        None,
+                    contenido = generador.generar(
+                        contenido,
+                        configuracion_dimension,
+                        opcion.categoria,
                     )
-
-                    """
-                    if callable(generar_variantes):
-                        if opcion.identificador is not None:
-                            variantes = generar_variantes(
-                                contenido,
-                                configuracion_dimension,
-                            )
-
-                            variante_seleccionada = next(
-                                (
-                                    variante
-                                    for variante in variantes
-                                    if variante['id'] == opcion.identificador
-                                ),
-                                None,
-                            )
-
-                            if variante_seleccionada is None:
-                                raise ValueError(
-                                    f'No se encontró la variante '
-                                    f'{opcion.identificador!r}.'
-                                )
-
-                            contenido = variante_seleccionada['contenido']
-                    """
-                    if callable(generar_variantes):
-                        if opcion.identificador is not None:
-                            variantes = generar_variantes(
-                                contenido,
-                                configuracion_dimension,
-                            )
-
-                            variante_seleccionada = next(
-                                (
-                                    variante
-                                    for variante in variantes
-                                    if variante['id'] == opcion.identificador
-                                ),
-                                None,
-                            )
-
-                            if variante_seleccionada is None:
-                                raise ValueError(
-                                    f'No se encontró la variante '
-                                    f'{opcion.identificador!r}.'
-                                )
-
-                            if variante_seleccionada['categoria'] != opcion.categoria:
-                                raise ValueError(
-                                    f'La variante {opcion.identificador!r} pertenece a la '
-                                    f'categoría {variante_seleccionada["categoria"]!r}, '
-                                    f'pero se esperaba {opcion.categoria!r}.'
-                                )
-
-                            contenido = variante_seleccionada['contenido']
-
-                        elif opcion.categoria != configuracion_dimension['categoria_original']:
-                            raise ValueError(
-                                f'La opción de la dimensión {dimension_id!r} no tiene '
-                                f'identificador, pero su categoría {opcion.categoria!r} '
-                                'no coincide con la categoría original.'
-                            )
-                    else:
-                        contenido = generador.generar(
-                            contenido,
-                            configuracion_dimension,
-                            opcion.categoria,
-                        )
-
                 except (TypeError, ValueError) as error:
                     raise ValueError(
                         f'{configuracion.ruta_configuracion}, dimensión '
@@ -868,16 +756,12 @@ class GeneradorManager:
                         f'{error}'
                     ) from error
 
-                if (
-                    opcion.categoria != configuracion_dimension['categoria_original']
-                    or opcion.identificador is not None
-                ):
+                if opcion.categoria != configuracion_dimension['categoria_original']:
                     es_original = False
 
             uid = self._uid(
                 configuracion.archivo_original,
                 evaluacion_dimensiones,
-                identificadores_variantes,
             )
 
             nombre = f'{Path(configuracion.archivo_original).stem}__{uid}.md'
@@ -890,7 +774,7 @@ class GeneradorManager:
                     contenido=contenido,
                     tipo='original' if es_original else 'sintetico',
                     evaluacion_dimensiones=evaluacion_dimensiones,
-                    identificadores_variantes=identificadores_variantes,
+                    identificadores_variantes={},
                 )
             )
 
