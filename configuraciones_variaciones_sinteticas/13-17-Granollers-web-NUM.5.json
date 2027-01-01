@@ -40,6 +40,31 @@
             "original": [
                 "1.- INTRODUCCIÓN \n \nPara la redacción del presente informe se ha realizado una visita de reconocimiento pericial a la vivienda en fecha 3 de noviembre de 2017. Se ha llevado a cabo acompañado por el Sr. X y un agente que comercializa el activo."
             ]
+        },
+        "antecedentes": {
+            "inicio": "Según se ha requerido al perito, el encargo consiste en la emisión de un informe del estado general de la vivienda en base a una inspección de reconocimiento visual.",
+            "fin": "2.- DESCRIPCIÓN DEL ESTADO DE LA VIVIENDA DE LA CALLE X DE GRANOLLERS",
+            "categoria_original": "correcto",
+            "original": "Según se ha requerido al perito, el encargo consiste en la emisión de un informe del estado general de la vivienda en base a una inspección de reconocimiento visual. Se pretende ofrecer información técnica para tener en cuenta de cara a una posible adquisición del inmueble.   \n\nEn el siguiente apartado se versará sobre la envolvente de la edificación, estructura, particiones interiores e instalaciones.  \n\nSe aporta una vista cenital general de la parcela con indicación de las edificaciones principales, ya que se hará referencia a las mismas en los diferentes puntos tratados.",
+            "correcto": "",
+            "incorrecto": "Según se ha requerido al perito, el encargo consiste en realizar una inspección técnica completa de la vivienda, incluyendo ensayos sobre los elementos estructurales, comprobaciones de las instalaciones y pruebas para determinar el estado de conservación de todos sus componentes. El objetivo es certificar su aptitud para ser habitada y establecer las obras necesarias antes de su adquisición.",
+            "no se puede determinar": "Según se ha requerido al perito, el encargo consiste en emitir un informe sobre el estado general de la vivienda a partir de una inspección visual. Se pretende ofrecer información técnica para valorar una posible adquisición del inmueble, aunque no se especifica si el solicitante dispone de documentación técnica adicional ni qué comprobaciones previas se han realizado."
+        },
+        "registro_linguistico": {
+            "categoria_original": "correcto",
+            "inicio": [
+                "La tipología constructiva de los paredes medianeras y caja de escalera"
+            ],
+            "fin": [
+                "En el cuerpo posterior, las paredes longitudinales son de carga."
+            ],
+            "original": [
+                "La tipología constructiva de los paredes medianeras y caja de escalera ha podido intuirse en algunas zonas y se ha podido observar en bajo cubierta, patio posterior y zona sobresaliente de las medianeras (por encima de la cubierta a dos aguas). También se ha observado en una habitación de planta baja. Esta tipología esa base de muros de piedra en determinadas zonas y cerámica en otras."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "La forma en que están construidas las paredes medianeras y la caja de la escalera se ha podido deducir en algunas zonas y ver directamente en el espacio bajo cubierta, el patio trasero y las partes de las medianeras que sobresalen por encima de la cubierta a dos aguas. También se ha podido observar en una habitación de la planta baja. En algunas zonas, estas paredes están hechas con muros de piedra y, en otras, con cerámica."
+            ]
         }
     }
 }

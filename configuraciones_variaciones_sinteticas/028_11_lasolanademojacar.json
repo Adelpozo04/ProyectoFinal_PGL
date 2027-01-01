@@ -45,6 +45,31 @@
             "original": ["- Examen del certificado final de la dirección de obra, expedido \npor el Arquitecto José M. Villar Alarcón y el Arquitecto Técnico \nVíctor Pérez López con fecha veintiocho de octubre de dos mil \ncinco. \n- Examen in situ de la edificación, en visita de reconocimiento \nrealizada durante los meses de agosto, septiembre y octubre."],
             "correcto": [],
             "incorrecto": ["- Examen del certificado final de la dirección de obra, expedido \npor el Arquitecto José M. Villar Alarcón y el Arquitecto Técnico \nVíctor Pérez López con fecha veintiocho de noviembre de dos mil \ncinco. \n- Examen in situ de la edificación, en visita de reconocimiento \nrealizada durante los meses de septiembre, octubre, noviembre y diciembre."]
+        },
+        "antecedentes": {
+            "inicio": "## 2. Antecedentes",
+            "fin": "## 3. Descripción de la edificación",
+            "categoria_original": "correcto",
+            "original": "## 2. Antecedentes \n \nEl presente informe pericial tiene como objetivo la descripción de \nlos daños existentes en viviendas y en zonas comunes de la comunidad, \nformada por “semisótano y 214 apartamentos en La Solana de Mojácar, \ndentro del término municipal de Mojácar”.  Los datos de la edificación \nson los siguientes: \n \nPromotora: LA SOLANA DE MOJACAR S.A. \n \nArquitecto: JOSE M. VILLAR ALARCÓN \n \nArquitectos Técnicos: VICTOR PEREZ LOPEZ \n \nConstructor: PRODELOR S.L. Y OTRO",
+            "correcto": "",
+            "incorrecto": "## 2. Antecedentes\n\nEl presente informe pericial tiene como objetivo evaluar los daños de las viviendas y las zonas comunes de una comunidad residencial formada por un semisótano y 214 apartamentos en Mojácar. La promotora fue LA SOLANA DE MOJACAR S.A., el proyecto fue redactado por el arquitecto José M. Villar Alarcón y los arquitectos técnicos Víctor Pérez López y otro profesional. La construcción corrió a cargo de PRODELOR S.L., que actuó como único constructor.",
+            "no se puede determinar": "## 2. Antecedentes\n\nEl informe tiene como objetivo describir los daños existentes en las viviendas y zonas comunes de la comunidad residencial La Solana de Mojácar, formada por un semisótano y 214 apartamentos. Se identifica a LA SOLANA DE MOJACAR S.A. como promotora, a José M. Villar Alarcón como arquitecto, a Víctor Pérez López como arquitecto técnico y a PRODELOR S.L. y otro como constructores. No se aportan más datos sobre el proceso de encargo ni sobre las intervenciones previas realizadas."
+        },
+        "registro_linguistico": {
+            "categoria_original": "correcto",
+            "inicio": [
+                "A continuación paso a describir una a una las patologías"
+            ],
+            "fin": [
+                "HUMEDADES EN VIVIENDAS DE PLANTA BAJA:"
+            ],
+            "original": [
+                "A continuación paso a describir una a una las patologías \nencontradas, intentando explicar la causa y la posible reparación."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Ahora voy a explicar los problemas que he encontrado, uno por uno, contando por qué pueden haberse producido y cómo se podrían arreglar."
+            ]
         }
     }
 }

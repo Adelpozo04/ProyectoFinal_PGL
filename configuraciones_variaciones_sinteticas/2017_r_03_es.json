@@ -47,6 +47,31 @@
             "correcto": "",
             "incorrecto": "## 5. Conclusiones\n\nLas dos plataformas colapsaron mientras se elevaban con aproximadamente 6.500 libras de materiales entre plantas cuya separación superaba la considerada en el detalle típico. El transporte de carga durante el reposicionamiento redujo notablemente el margen estructural y exigía una comprobación específica, aunque el manual del fabricante no excluía expresamente esa operación cuando ambos sistemas hidráulicos funcionaban de forma coordinada. La altura atípica fue el factor principal, mientras que la elevación sincronizada pudo generar una distribución adicional de esfuerzos. El viento no se considera causal.",
             "no se puede determinar": "## 5. Conclusiones\n\nLas plataformas se elevaron con aproximadamente 6.500 libras de materiales, en una altura de planta superior a la considerada por el detalle típico y sin conexión al forjado de destino. Esa combinación redujo su capacidad disponible y resulta incompatible con la elevación indicada por el fabricante. No puede precisarse, sin reconstruir la secuencia de cada sistema hidráulico, si la primera pérdida de capacidad se produjo en el perfil vertical por la longitud atípica o en una conexión por la carga transportada. El viento queda descartado como factor principal."
+        },
+        "antecedentes": {
+            "inicio": "## 1. Antecedentes",
+            "fin": "## 2. Proyecto",
+            "categoria_original": "correcto",
+            "original": "## 1. Antecedentes\n\nEn la tarde del 19 de octubre de 2016, dos plataformas de carga Doka Xclimb 60 se derrumbaron y cayeron escombros desde la planta 48 de un edificio residencial de gran altura en construcción en el centro de Miami. Las plataformas se utilizaban para trasladar materiales, mesas de encofrado y equipos dentro y fuera del edificio. El incidente ocurrió mientras se reposicionaban desde la planta 47 a la 48. Cuatro personas resultaron heridas. Un quinto implicado, un transeúnte, sufrió un ataque al corazón mortal mientras huía de los escombros. Entre los trabajadores lesionados hubo una lesión en la cabeza y otra en la rótula.\n\nUno de los heridos fue un conductor en un automóvil, en la calle adyacente, que fue aplastado por los materiales que caían. Los escombros del incidente obligaron a las autoridades a cerrar las calles cercanas al tráfico. El Administrador Regional de la OSHA, Región IV en Atlanta, pidió a la Dirección de Construcción (DOC), Oficina Nacional de la OSHA, en Washington, D.C., que proporcionara asistencia técnica en su investigación del incidente. Un ingeniero estructural del DOC visitó el sitio para examinar las plataformas de carga fallidas y obtener documentos de construcción. Un oficial de cumplimiento de la seguridad de la Oficina del Área de Fort Lauderdale también estuvo presente durante la visita.",
+            "correcto": "",
+            "incorrecto": "## 1. Antecedentes\n\nEn la tarde del 19 de octubre de 2016, dos plataformas de carga Doka Xclimb 60 se derrumbaron mientras se reposicionaban desde la planta 47 a la 48 de un edificio residencial en construcción en el centro de Miami. Las plataformas se utilizaban para trasladar materiales y equipos dentro y fuera del edificio. El incidente dejó tres personas heridas. Un quinto implicado, un transeúnte, sufrió un ataque al corazón mortal mientras huía de los escombros. Entre los trabajadores lesionados hubo una lesión en la cabeza y otra en la rótula.\n\nUno de los heridos era un conductor que se encontraba en un automóvil en la calle adyacente, que fue aplastado por los materiales que caían. Los escombros obligaron a cerrar las calles cercanas. La OSHA solicitó asistencia técnica a la Dirección de Construcción de su Oficina Nacional para investigar el incidente. Un ingeniero estructural del DOC visitó el lugar para examinar las plataformas y obtener documentación. También estuvo presente un responsable de seguridad de la Oficina del Área de Fort Lauderdale.",
+            "no se puede determinar": "## 1. Antecedentes\n\nEn la tarde del 19 de octubre de 2016 se produjo el derrumbe de dos plataformas de carga Doka Xclimb 60 durante su reposicionamiento entre las plantas 47 y 48 de un edificio residencial en construcción en el centro de Miami. Las plataformas se utilizaban para transportar materiales, mesas de encofrado y equipos. El incidente causó lesiones a varias personas y un transeúnte falleció tras sufrir un ataque al corazón mientras huía de los escombros.\n\nLos materiales que cayeron alcanzaron un automóvil que circulaba por una calle cercana y obligaron a cerrar las vías de la zona. La OSHA solicitó asistencia técnica para investigar el suceso. Un ingeniero estructural del DOC visitó el lugar y también participó un oficial de cumplimiento de seguridad de la Oficina del Área de Fort Lauderdale."
+        },
+        "registro_linguistico": {
+            "categoria_original": "correcto",
+            "inicio": [
+                "Durante el posicionamiento hidráulico, el perno del zapato de losa"
+            ],
+            "fin": [
+                "en uso en el sitio desde hace más de un año"
+            ],
+            "original": [
+                "Durante el posicionamiento hidráulico, el perno del zapato de losa se libera del haz de perfil vertical y la plataforma se eleva hasta que el perno se bloquea con el siguiente gancho. Esto se repite hasta que la plataforma alcanza el nivel deseado del suelo y luego la plataforma se asegura con zapatos de losa."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Para subir la plataforma con el sistema hidráulico, primero se suelta el perno que fija el apoyo de losa a la viga vertical. Después se eleva la plataforma hasta que el perno encaja en el siguiente gancho. Se repite el proceso hasta llegar a la altura deseada y, al terminar, se fija la plataforma con los apoyos de losa."
+            ]
         }
     }
 }

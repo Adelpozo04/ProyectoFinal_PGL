@@ -45,6 +45,31 @@
             "correcto": "",
             "incorrecto": "## 5. Conclusiones\n\nLa pérdida de estabilidad de la mesa se produjo por la combinación de la ráfaga de viento, el voladizo de su geometría y la falta de continuidad del diafragma superior. Las fijaciones de las patas habían sido instaladas de acuerdo con la práctica habitual, aunque su capacidad frente a fuerzas laterales no quedó convenientemente documentada. CECO comprobó la estabilidad para la fase de hormigonado, pero no para todas las configuraciones temporales del montaje. La cuerda autorretráctil del trabajador se enredó con el encofrado durante la caída, agravando el resultado del accidente.",
             "no se puede determinar": "## 5. Conclusiones\n\nLa configuración en voladizo, las fijaciones de las patas y la falta de continuidad del diafragma crearon una solución sensible a las cargas laterales, y el desprendimiento durante la ráfaga de viento confirma la pérdida de estabilidad del encofrado. La documentación disponible permite atribuir el fallo al conjunto de esas condiciones, pero no fija qué conexión cedió primero ni en qué proporción contribuyó la ráfaga frente al error de montaje. Sí queda acreditado que la cuerda autorretráctil se vio implicada durante la caída; debe verificarse el punto exacto del enganche para establecer su función en el resultado mortal."
+        },
+        "antecedentes": {
+            "inicio": "## 1. Antecedentes",
+            "fin": "## 2. El proyecto",
+            "categoria_original": "correcto",
+            "original": "## 1. Antecedentes\n\nEl 1 de septiembre de 2016, alrededor de las 13:45 p.m., una mesa de encofrado que se estaba instalando para verter hormigón para la construcción de un edificio residencial de varios pisos fracasó y se derrumbó en el centro de West Palm Beach, Florida. La mesa de encofrado se estaba instalando en el nivel 15 y tres empleados se dedicaron a la instalación de esta mesa de encofrado. Uno de los empleados cayó junto con la mesa de encofrado y resultó fatalmente herido. El edificio de encofrado en construcción estaba adyacente a una carretera estatal y varios almacenes cercanos. No hubo vehículos ni peatones golpeados por la mesa de encofrado caída. La Administradora Regional de la OSHA, Región IV en Atlanta, solicitó a la Dirección de Construcción (DOC), Oficina Nacional de la OSHA, en Washington, D.C., que proporcionara asistencia técnica en su investigación del incidente.\n\nUn ingeniero estructural del Departamento de Comercio visitó el sitio para examinar el formulario de la tabla fallida y obtener documentos de construcción. Oficiales de seguridad de la Oficina del Área de Fort Lauderdale también estuvieron presentes durante la visita.",
+            "correcto": "",
+            "incorrecto": "## 1. Antecedentes\n\nEl 1 de septiembre de 2016, alrededor de las 13:45 p.m., una mesa de encofrado que se estaba instalando para la construcción de un edificio residencial de varios pisos se derrumbó en el centro de West Palm Beach, Florida. La instalación se realizaba en el nivel 15 y cuatro empleados participaban en los trabajos. Uno de ellos cayó junto con la mesa de encofrado y resultó fatalmente herido. El edificio estaba junto a una carretera estatal y varios almacenes. No hubo vehículos ni peatones afectados por la caída. La Administradora Regional de la OSHA, Región IV en Atlanta, solicitó asistencia técnica a la Oficina Nacional de la OSHA para investigar el incidente.\n\nUn ingeniero estructural del Departamento de Comercio visitó el lugar para examinar la mesa derrumbada y obtener documentación de la construcción. También estuvieron presentes responsables de seguridad de la Oficina del Área de Fort Lauderdale.",
+            "no se puede determinar": "## 1. Antecedentes\n\nEl 1 de septiembre de 2016 se produjo el derrumbe de una mesa de encofrado durante los trabajos de instalación de un edificio residencial de varios pisos en el centro de West Palm Beach, Florida. La mesa se encontraba en el nivel 15 y tres empleados participaban en su instalación. Uno de ellos falleció tras caer junto con la estructura. La OSHA solicitó asistencia técnica para investigar el suceso.\n\nEl informe indica que un ingeniero estructural del Departamento de Comercio visitó el lugar y que también estuvieron presentes responsables de seguridad de la Oficina del Área de Fort Lauderdale. No se detallan en este apartado las causas técnicas del derrumbe ni la secuencia concreta de los fallos que lo provocaron."
+        },
+        "registro_linguistico": {
+            "categoria_original": "correcto",
+            "inicio": [
+                "El incidente ocurrió antes de que el hormigón se vertiera;"
+            ],
+            "fin": [
+                "El informe identifica las siguientes deficiencias:"
+            ],
+            "original": [
+                "El incidente ocurrió antes de que el hormigón se vertiera; por lo tanto, no se habían instalado los tres apoyos adicionales ni se habían establecido las conexiones con las mesas adyacentes necesarias para proporcionar un diafragma continuo. En el momento del incidente, la mesa estaba aislada de cualquier soporte lateral. La carga de viento hizo que los anclajes de la correa de trinquete se aflojaran y que la mesa se levantara."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "El accidente pasó antes de echar el hormigón, así que todavía no se habían colocado los tres apoyos extra ni se habían unido las mesas de al lado para formar una estructura continua. Cuando ocurrió, la mesa no tenía ningún apoyo lateral. El viento aflojó los anclajes de las correas de trinquete y levantó la mesa."
+            ]
         }
     }
 }

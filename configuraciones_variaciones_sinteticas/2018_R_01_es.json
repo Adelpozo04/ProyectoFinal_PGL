@@ -49,6 +49,31 @@
             "correcto": "",
             "incorrecto": "## 6. Conclusiones\n\nLa conexión de brida del gin pole tenía una capacidad insuficiente para las fuerzas reales y los cálculos de Stainless se basaban en supuestos que redujeron dichas fuerzas. El plan de aparejo también omitía datos de las eslingas y el alcance de la revisión de ingeniería no cubría los medios y métodos. La modificación de la longitud y del peso del gin pole no fue comunicada al ingeniero y elevó los esfuerzos sobre la brida hasta convertir esta modificación en una contribución directa al colapso. La desviación de la tag line y la falta de verificación de los anclajes de protección no explican la pérdida inicial de capacidad.",
             "no se puede determinar": "## 6. Conclusiones\n\nLos cálculos de Stainless subestimaron las cargas y el plan no definió ni revisó íntegramente las conexiones del aparejo. La conexión de brida no ofrecía el factor de seguridad exigible y el cambio no comunicado del gin pole agravó esa situación. Los datos permiten localizar el mecanismo de fallo en el conjunto de conexión de la brida, pero los ensayos forenses no permiten establecer con igual precisión si la pérdida inicial ocurrió en el acero base, en un perno o por la progresión de varias partes. La tag line y los anclajes de protección no explican el inicio del colapso."
+        },
+        "antecedentes": {
+            "inicio": "El 27 de septiembre de 2017, tres empleados de Tower King II, Inc. (Tower King) fallecieron debido al fracaso del aparejo del gin pole",
+            "fin": "Una elevación parcial de Apex C, el poste contrapeso y su pedestal se muestra en la Figura 5.",
+            "categoria_original": "correcto",
+            "original": "El 27 de septiembre de 2017, tres empleados de Tower King II, Inc. (Tower King) fallecieron debido al fracaso del aparejo del gin pole mientras trabajaban en un proyecto de reenvasado en Miami Gardens, FL. La ubicación del sitio y la torre se muestran en la Figura 1 y la Figura 2 respectivamente. La altura de la torre de acero (de grado a la parte superior del marco de acero candelabra) es de 951 pies (1.042 pies de altura de grado a la parte superior de la antena) y está compuesta por marcos triangulares de 12 pies de ancho. La sección típica de la torre es de 30 pies de alto con bahías de 7’–6”. Una elevación de la torre y una sección típica de la torre se muestran en la Figura 3. En el pico de la torre había tres arbores (véase la Figura 4). En dos de los arbores funcionan antenas de televisión. En el tercer arbor, Apex C, se colocó un poste contrapeso para contrapesar el peso de las otras dos antenas.",
+            "correcto": "",
+            "incorrecto": "El 27 de septiembre de 2017, dos empleados de Tower King II, Inc. (Tower King) fallecieron debido al fallo del aparejo del gin pole mientras trabajaban en un proyecto de instalación de una antena en Miami Gardens, Florida. La torre tenía una altura de 951 pies hasta la parte superior de la antena y estaba formada por estructuras triangulares de 12 pies de ancho. Su sección típica tenía 30 pies de altura y bahías de 7 pies y 6 pulgadas. En la parte superior había tres estructuras de soporte, dos de ellas destinadas a antenas de televisión y la tercera utilizada para instalar un nuevo equipo de transmisión.",
+            "no se puede determinar": "El 27 de septiembre de 2017 se produjo un accidente mortal durante los trabajos de modificación de una torre de antena en Miami Gardens, Florida. En el proyecto participaba la empresa Tower King II, Inc. y se utilizaba un gin pole para realizar operaciones de elevación. La torre tenía una altura aproximada de 951 pies hasta la parte superior de su estructura de acero y contaba con tres estructuras superiores de soporte. En este apartado no se especifican todos los detalles de la planificación de los trabajos ni las condiciones exactas en las que se produjo el fallo."
+        },
+        "registro_linguistico": {
+            "categoria_original": "correcto",
+            "inicio": [
+                "Tower King no contrató a ningún otro ingeniero calificado para evaluar la capacidad y la idoneidad de las eslingas"
+            ],
+            "fin": [
+                "La torre King decidió utilizar un gin pole para lograr la eliminación del poste contrapeso e instalar una nueva antena."
+            ],
+            "original": [
+                "Tower King no contrató a ningún otro ingeniero calificado para evaluar la capacidad y la idoneidad de las eslingas y los arneses utilizados para fijar el gin pole al arbor en el brida o en las ubicaciones de la canasta. La participación de Stainless en el proyecto continuó incluso después del incidente. Miami Tower pidió a Stainless después del incidente que realizara una “evaluación de las condiciones” de la torre para evaluar si se había producido algún daño grave durante el incidente."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Tower King no contrató a otro ingeniero para comprobar si las eslingas y los arneses que sujetaban el gin pole a la torre eran adecuados y podían soportar las cargas. Stainless siguió participando en el proyecto incluso después del accidente. Después del incidente, Miami Tower pidió a Stainless que revisara el estado de la torre para ver si había sufrido daños importantes."
+            ]
         }
     }
 }
