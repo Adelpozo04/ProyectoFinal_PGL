@@ -53,6 +53,55 @@
             "correcto": "",
             "incorrecto": "## 8. Conclusiones\n\nLas cerchas fallaron por pandeo fuera del plano al quedar insuficientemente estabilizadas durante el montaje. El montador no consultó a un ingeniero para dimensionar y situar los arriostramientos temporales, pese a que las piezas fallidas tenían 70 pies. La disposición ejecutada se aproximaba a la prevista para cerchas de menor luz, pero la retirada o modificación localizada de tirantes durante los trabajos redujo su sujeción lateral y desencadenó el desplazamiento. Los muros portantes y el viento no fueron factores causales.",
             "no se puede determinar": "## 8. Conclusiones\n\nLas cerchas fallaron por pandeo fuera del plano y los arriostramientos temporales ejecutados no proporcionaban la estabilidad necesaria para piezas de 70 pies. Los muros portantes y el viento no explican el colapso. La secuencia de montaje y la información fotográfica no permiten identificar con certeza si el fallo se inició por una fila de tirantes omitida, por el desplazamiento de una conexión o por la pérdida simultánea de varios estabilizadores, aunque todas esas condiciones responden a la insuficiencia común del sistema temporal."
+        },
+        "antecedentes": {
+            "inicio": [
+                "## 1. Introducción"
+            ],
+            "fin": [
+                "## 2. Proyecto de construcción"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## 1. Introducción\n\nEl 19 de octubre de 2021, aproximadamente a la 1:30 p.m., las cerchas de madera del techo se derrumbaron y cayeron en la planta baja en 1550 South Volusia Avenue, Orange City, Florida, donde se estaba construyendo una tienda de Dollar General (véase la Figura 1). Debido al colapso, dos empleados resultaron heridos después de caer aproximadamente 12 pies. Un tercer empleado que cortaba madera en la planta baja dentro del edificio, falleció al ser aplastado por las vigas que caían.\n\nLa policía local y los departamentos de bomberos inmediatamente respondieron y participaron en el rescate. Personal de la Oficina del Área Jacksonville de la OSHA (AO) llegó al lugar después del incidente. En noviembre de 2021, el administrador regional de la OSHA Federal para la Región IV solicitó asistencia de la Oficina Nacional de la OSHA, Dirección de Construcción (DOC) en Washington, DC, para ayudar en la evaluación técnica del colapso y determinar la causa del incidente.\n\nUn ingeniero estructural de la Oficina de Servicios de Ingeniería (OES) del DOC revisó los documentos de construcción y los cálculos de apoyo y realizó un análisis independiente para determinar la causa del colapso."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## 1. Introducción\n\nEl 19 de octubre de 2021 se produjo un derrumbe de las cerchas de madera del techo de una tienda Dollar General que estaba en construcción en Orange City, Florida. El accidente causó daños personales y motivó la intervención de los servicios de emergencia y de la OSHA.\n\nDespués del incidente, la OSHA inició una investigación para averiguar qué había ocurrido. Para ello, solicitó apoyo técnico a su oficina nacional, que revisó los documentos de construcción y los cálculos estructurales y realizó un análisis independiente."
+            ],
+            "no se puede determinar": "## 1. Introducción\n\nEl informe analiza el colapso de las cerchas de madera de un edificio comercial en construcción en Orange City, Florida. Tras el incidente intervinieron los servicios de emergencia y personal de la OSHA, que posteriormente solicitó apoyo técnico para investigar las causas. La documentación disponible describe la revisión de planos, cálculos y otros antecedentes, aunque no permite reconstruir por completo todas las actuaciones iniciales."
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "El proyecto consistía en construir un edificio comercial de una sola planta",
+                "Las paredes de encuadre de cuatro lados y todas las cerchas de la base de cerdito",
+                "En septiembre de 2021, comenzó la construcción del piso de hormigón.",
+                "El 28 de octubre de 2021 se entregaron todas las trusses.",
+                "Top Rank instaló tanto llaves diagonales como laterales"
+            ],
+            "fin": [
+                "Las paredes de encuadre de cuatro lados y todas las cerchas de la base de cerdito",
+                "Los principales participantes en el proyecto se enumeran a continuación",
+                "El 28 de octubre de 2021 se entregaron todas las trusses.",
+                "Debido a las inclemencias del tiempo",
+                "Después de revisar las fotografías de progreso de la construcción tomadas por WW Build"
+            ],
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "El proyecto consistía en construir un edificio comercial de una sola planta, de 70 pies de ancho y 130 pies de largo (véase la figura 2). La planta baja tenía una losa de hormigón de 6 pulgadas de espesor. Las paredes de los cuatro lados estaban formadas por montantes de madera de 2x6, colocados cada 16 pulgadas, con placas superiores también de 2x6 (véase la figura 3). Todas las paredes se apoyaban sobre una placa inferior de 2x6, colocada encima de una cimentación continua de hormigón de 2 pies de ancho. Las paredes norte y sur sostenían las cerchas del techo. La estructura de la cubierta estaba formada por 66 cerchas de madera de 70 pies, orientadas de norte a sur y separadas 2 pies entre sí en dirección este-oeste (véase la figura 4).",
+                "Antes del colapso ya se habían construido las paredes de los cuatro lados y se habían instalado todas las cerchas principales de madera. Sin embargo, las cerchas más pequeñas todavía no se habían colocado cuando ocurrió el incidente (véanse las figuras 4 y 5).",
+                "La construcción de la losa de hormigón comenzó en septiembre de 2021 y, en octubre, se empezaron a levantar las paredes portantes. Estas paredes se apoyaban sobre placas inferiores de 2x6, ancladas a la losa mediante barras de anclaje separadas normalmente 32 pulgadas. La parte inferior de las paredes se reforzó lateralmente con madera contrachapada de media pulgada de espesor.",
+                "Todas las cerchas se entregaron el 28 de octubre de 2021. El montaje de las cerchas principales comenzó el 3 de noviembre. Ese mismo día se colocó la primera cercha y se sujetó lateralmente en seis puntos mediante dos piezas de madera de 2x4 que conectaban los postes verticales con la pared este (véanse las figuras 7 y 8). El 4 de noviembre se levantó la última cercha principal, cerca de la pared oeste, y se colocaron varios refuerzos en dirección a esa pared (véase la figura 9).",
+                "Top Rank colocó refuerzos diagonales y laterales, formados por piezas cortas de madera, en los lados norte y sur de las cerchas. La figura 12 muestra los refuerzos instalados el 4 de noviembre de 2021, después de terminar el montaje de las cerchas principales. Durante la inspección de campo posterior al incidente, OSHA observó refuerzos diagonales temporales de distintas longitudes en el lado norte de las cerchas (véase la figura 13). También comprobó que antes del colapso no se habían instalado los refuerzos de los cordones inferiores ni de las diagonales internas (véase la figura 14)."
+            ],
+            "original": [
+                "El proyecto consistía en construir un edificio comercial de una sola planta de 70 pies de ancho y 130 pies de largo (véase la figura 2). La planta baja era una losa de hormigón de 6 pulgadas de espesor en grado. Las paredes de encuadre (paredes de porte) en cuatro lados consistían en tacos de madera de 2x6 a 16 pulgadas en el centro con placas de 2x6 en la parte superior (véase la figura 3). Todas las paredes de encuadre estaban apoyadas en una placa de fondo de 2x6 sobre una base de hormigón continuo de 2 pies de ancho. Las paredes de encuadre norte y sur sostenían las cerchas de techo. El encuadre de la cubierta consistía en 66 cerchas de base de madera de 70 pies en la dirección norte-sur y espaciadas a 2 pies en el centro en la dirección este-oeste (véase la figura 4).",
+                "Las paredes de encuadre de cuatro lados y todas las cerchas de la base de cerdito habían sido construidas antes del colapso. Las cerchas más pequeñas no fueron instaladas en el momento del incidente (ver Figuras 4 y 5).",
+                "En septiembre de 2021, comenzó la construcción del piso de hormigón. La construcción de las paredes de rodamiento comenzó en octubre de 2021. Las paredes de rodamiento se instalaron en placas de fondo de 2\"x6\" ancladas a la losa de hormigón utilizando barras de anclaje a 32 pulgadas típicas en el centro. La porción inferior de las paredes de rodamiento fue envainada utilizando madera contrachapada de 1⁄2 pulgadas de espesor y fue sujetada lateralmente.",
+                "El 28 de octubre de 2021 se entregaron todas las trusses. El 3 de noviembre de 2021 se inició el montaje de las trusses de base de cerdito. El mismo día (3 de noviembre), aproximadamente 9'-4\" de la pared este (ver Figura 7). La primera truss fue sujetada lateralmente en seis ubicaciones utilizando dos llaves x4\" desde los postes verticales hasta la pared este (ver Figura 8). El 4 de noviembre de 2021, la última truss de base de cerquero cerca de la pared oeste fue erigida y arqueada en múltiples ubicaciones hacia la pared oeste (ver Figura 9).",
+                "Top Rank instaló tanto llaves diagonales como laterales (piezas cortas de madera) en el lado norte y sur de las trusses. La Figura 12 muestra el soporte de la cercha instalado el 4 de noviembre de 2021, después de completar la erección de la cercha base de la cerda. Se observaron frenos laterales temporales de larga diagonal y corta dimensión instalados en el lado norte de las trusses antes del colapso después del incidente durante la investigación de campo de la OSHA (véase la Figura 13). Además, la OSHA encontró que el refuerzo de la corda inferior y de la tela no se instaló antes del colapso (véase la Figura 14)."
+            ]
         }
     }
 }
