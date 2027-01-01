@@ -8,7 +8,6 @@ from .registro_linguistico_data import (
     REGISTRO_LINGUISTICO_BASE_FIELDS,
     REGISTRO_LINGUISTICO_CONFIG_FIELDS,
     REGISTRO_LINGUISTICO_VALUES,
-    REGISTRO_LINGUISTICO_VARIANT_FIELDS,
 )
 
 
@@ -23,61 +22,6 @@ class RegistroLinguisticoConfigValidator(ConfigValidator):
             campos_permitidos=REGISTRO_LINGUISTICO_CONFIG_FIELDS,
         )
 
-    @staticmethod
-    def _validar_variante(variante: Any) -> dict:
-        """Valida una modificación independiente del informe."""
-
-        if not isinstance(variante, dict):
-            raise ValueError('Cada variante debe ser un objeto JSON.')
-
-        ausentes = set(REGISTRO_LINGUISTICO_VARIANT_FIELDS) - set(variante)
-        desconocidos = set(variante) - set(REGISTRO_LINGUISTICO_VARIANT_FIELDS)
-
-        if ausentes:
-            raise ValueError(
-                f'Faltan campos de variante: {", ".join(sorted(ausentes))}.'
-            )
-
-        if desconocidos:
-            raise ValueError(
-                f'Campos de variante no permitidos: '
-                f'{", ".join(sorted(desconocidos))}.'
-            )
-
-        resultado = dict(variante)
-
-        identificador = resultado['id']
-        if not isinstance(identificador, str) or not identificador.strip():
-            raise ValueError('id debe ser texto no vacío.')
-
-        categoria = resultado['categoria']
-        if (
-            not isinstance(categoria, str)
-            or categoria not in REGISTRO_LINGUISTICO_VALUES
-        ):
-            raise ValueError(f'Categoría no permitida: {categoria!r}.')
-
-        if categoria != 'incorrecto':
-            raise ValueError(
-                'Las variantes de registro lingüístico deben tener '
-                "la categoría 'incorrecto'."
-            )
-
-        texto_original = resultado['texto_original']
-        if not isinstance(texto_original, str) or not texto_original.strip():
-            raise ValueError('texto_original debe ser texto no vacío.')
-
-        texto_modificado = resultado['texto_modificado']
-        if not isinstance(texto_modificado, str) or not texto_modificado.strip():
-            raise ValueError('texto_modificado debe ser texto no vacío.')
-
-        if texto_original == texto_modificado:
-            raise ValueError(
-                'texto_original y texto_modificado deben ser diferentes.'
-            )
-
-        return resultado
-
     def validar(self, datos: Any) -> dict:
         """Valida y devuelve una configuración normalizada."""
 
@@ -86,31 +30,79 @@ class RegistroLinguisticoConfigValidator(ConfigValidator):
         categoria_original = configuracion['categoria_original']
         if (
             not isinstance(categoria_original, str)
-            or categoria_original != 'correcto'
+            or categoria_original not in REGISTRO_LINGUISTICO_VALUES
         ):
             raise ValueError(
-                "categoria_original debe ser 'correcto'."
+                f'categoria_original no permitida: {categoria_original!r}.'
             )
 
-        variantes = configuracion['variantes']
-        if not isinstance(variantes, list) or not variantes:
-            raise ValueError('variantes debe ser una lista no vacía.')
+        inicios = configuracion['inicio']
+        finales = configuracion['fin']
 
-        variantes_validadas = []
-        identificadores = set()
+        if not isinstance(inicios, list) or not inicios:
+            raise ValueError('inicio debe ser una lista no vacía.')
 
-        for variante in variantes:
-            variante_validada = self._validar_variante(variante)
-            identificador = variante_validada['id']
+        if not isinstance(finales, list):
+            raise ValueError('fin debe ser una lista.')
 
-            if identificador in identificadores:
+        if len(inicios) != len(finales):
+            raise ValueError(
+                'inicio y fin deben contener el mismo número de elementos.'
+            )
+
+        for inicio in inicios:
+            if not isinstance(inicio, str) or not inicio.strip():
                 raise ValueError(
-                    f'Identificador de variante duplicado: {identificador!r}.'
+                    'Cada elemento de inicio debe ser texto no vacío.'
                 )
 
-            identificadores.add(identificador)
-            variantes_validadas.append(variante_validada)
+        for fin in finales:
+            if fin is not None and (
+                not isinstance(fin, str) or not fin.strip()
+            ):
+                raise ValueError(
+                    'Cada elemento de fin debe ser texto no vacío o None.'
+                )
 
-        configuracion['variantes'] = variantes_validadas
+        numero_bloques = len(inicios)
+
+        for campo in (*REGISTRO_LINGUISTICO_VALUES, 'original'):
+            if campo not in configuracion:
+                continue
+
+            textos = configuracion[campo]
+
+            if not isinstance(textos, list):
+                raise ValueError(f'{campo} debe ser una lista.')
+
+            if campo == categoria_original and not textos:
+                continue
+
+            if len(textos) != numero_bloques:
+                raise ValueError(
+                    f'{campo} debe contener {numero_bloques} elementos '
+                    'para corresponder con los bloques delimitados.'
+                )
+
+            for indice, texto in enumerate(textos):
+                if not isinstance(texto, str):
+                    raise ValueError(
+                        f'El elemento {indice} de {campo} debe ser texto.'
+                    )
+
+                if campo != categoria_original and not texto.strip():
+                    raise ValueError(
+                        f'El elemento {indice} de {campo} no puede estar vacío.'
+                    )
+
+        categorias_alternativas = (
+            set(REGISTRO_LINGUISTICO_VALUES) - {categoria_original}
+        )
+
+        for categoria in categorias_alternativas:
+            if categoria not in configuracion:
+                raise ValueError(
+                    f'Falta la lista de textos para la categoría {categoria!r}.'
+                )
 
         return configuracion

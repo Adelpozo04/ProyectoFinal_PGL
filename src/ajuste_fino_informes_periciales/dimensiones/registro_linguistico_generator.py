@@ -1,102 +1,131 @@
 
-"""Generación de variantes sintéticas independientes de registro lingüístico."""
+"""Generación sintética de registro lingüístico mediante sustitución de bloques."""
+
+from typing import Any
 
 from ..core import SinteticGenerator
 from .registro_linguistico_data import REGISTRO_LINGUISTICO_VALUES
 
 
 class RegistroLinguisticoSinteticGenerator(SinteticGenerator):
-    """Aplica sustituciones independientes de fragmentos del informe."""
+    """Sustituye varios bloques delimitados según la categoría solicitada."""
 
     @staticmethod
-    def _aplicar_variante(
+    def limites(
         contenido: str,
-        variante: dict,
-    ) -> str:
-        """Aplica una única sustitución sin modificar el contenido original."""
+        configuracion: dict[str, Any],
+    ) -> tuple[list[int], list[int]]:
+        """Localiza los inicios y finales de todos los bloques."""
 
-        texto_original = variante['texto_original']
-        texto_modificado = variante['texto_modificado']
+        inicios = []
+        finales = []
 
-        posicion = contenido.find(texto_original)
+        for marcador_inicio, marcador_fin in zip(
+            configuracion['inicio'],
+            configuracion['fin'],
+        ):
+            inicio = contenido.rfind(marcador_inicio)
 
-        if posicion < 0:
-            raise ValueError(
-                f'No se encontró texto_original para la variante '
-                f'{variante["id"]!r}.'
-            )
+            if inicio < 0:
+                raise ValueError(
+                    f'No se encontró el inicio {marcador_inicio!r}.'
+                )
 
-        if contenido.find(texto_original, posicion + len(texto_original)) >= 0:
-            raise ValueError(
-                f'texto_original aparece más de una vez para la variante '
-                f'{variante["id"]!r}.'
-            )
+            if inicios and inicio <= inicios[-1]:
+                raise ValueError(
+                    'Los bloques de registro lingüístico no aparecen '
+                    'en el orden esperado.'
+                )
 
-        return (
-            contenido[:posicion]
-            + texto_modificado
-            + contenido[posicion + len(texto_original):]
-        )
+            if marcador_fin is None:
+                fin = len(contenido)
+            else:
+                fin = contenido.find(
+                    marcador_fin,
+                    inicio + len(marcador_inicio),
+                )
 
-    def generar_variantes(
-        self,
-        contenido: str,
-        configuracion: dict,
-    ) -> list[dict[str, str]]:
-        """Genera todas las variantes declaradas de forma independiente.
+                if fin < 0:
+                    raise ValueError(
+                        f'No se encontró el final {marcador_fin!r}.'
+                    )
 
-        Cada variante parte del mismo contenido original recibido.
-        """
+            if fin < inicio + len(marcador_inicio):
+                raise ValueError(
+                    f'El final {marcador_fin!r} aparece antes del '
+                    f'contenido delimitado por {marcador_inicio!r}.'
+                )
 
-        resultados = []
+            if inicios and inicio < finales[-1]:
+                raise ValueError(
+                    'Los bloques delimitados de registro lingüístico '
+                    'se solapan.'
+                )
 
-        for variante in configuracion['variantes']:
-            contenido_generado = self._aplicar_variante(
-                contenido,
-                variante,
-            )
+            inicios.append(inicio)
+            finales.append(fin)
 
-            resultados.append({
-                'id': variante['id'],
-                'categoria': variante['categoria'],
-                'contenido': contenido_generado,
-            })
+        return inicios, finales
 
-        return resultados
+    @staticmethod
+    def _normalizar_bloque(texto: str) -> str:
+        """Normaliza los saltos y espacios exteriores al comparar bloques."""
+
+        return '\n'.join(texto.splitlines()).strip()
 
     def generar(
         self,
         contenido: str,
-        configuracion: dict,
+        configuracion: dict[str, Any],
         categoria: str,
     ) -> str:
-        """Genera una categoría cuando existe una única variante asociada."""
+        """Genera el documento sustituyendo todos los bloques de la categoría."""
 
         if categoria not in REGISTRO_LINGUISTICO_VALUES:
             raise ValueError(
                 f'Categoría de registro lingüístico no permitida: {categoria!r}.'
             )
 
+        inicios, finales = self.limites(contenido, configuracion)
+
+        originales = configuracion.get('original')
+
+        if originales is not None:
+            for indice, (inicio, fin) in enumerate(zip(inicios, finales)):
+                bloque_actual = contenido[inicio:fin]
+
+                if self._normalizar_bloque(originales[indice]) != (
+                    self._normalizar_bloque(bloque_actual)
+                ):
+                    raise ValueError(
+                        f'El bloque original de registro lingüístico '
+                        f'{indice} no coincide con el informe.'
+                    )
+
         if categoria == configuracion['categoria_original']:
             return contenido
 
-        variantes = [
-            variante
-            for variante in configuracion['variantes']
-            if variante['categoria'] == categoria
-        ]
+        sustituciones = configuracion[categoria]
 
-        if not variantes:
+        if len(sustituciones) != len(inicios):
             raise ValueError(
-                f'No hay ninguna variante de registro lingüístico '
-                f'para la categoría {categoria!r}.'
+                f'La categoría {categoria!r} no contiene una sustitución '
+                'para cada bloque delimitado.'
             )
 
-        if len(variantes) > 1:
-            raise ValueError(
-                f'Hay varias variantes de registro lingüístico para la categoría '
-                f'{categoria!r}. Debe utilizarse generar_variantes() '
-                'para conservar sus identificadores.'
+        contenido_procesado = contenido
+
+        # Se sustituyen de derecha a izquierda para conservar los índices.
+        for indice in reversed(range(len(inicios))):
+            inicio = inicios[indice]
+            fin = finales[indice]
+            sustitucion = sustituciones[indice].strip()
+
+            contenido_procesado = (
+                contenido_procesado[:inicio]
+                + sustitucion
+                + '\n\n'
+                + contenido_procesado[fin:]
             )
 
-        return self._aplicar_variante(contenido, variantes[0])
+        return contenido_procesado

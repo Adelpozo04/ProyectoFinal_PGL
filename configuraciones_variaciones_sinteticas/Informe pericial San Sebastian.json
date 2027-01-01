@@ -67,87 +67,11 @@
             ]
         },
         "antecedentes": {
+            "inicio": "## 4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA",
+            "fin": "## 5. DESCRIPCIÓN DEL CONJUNTO",
             "categoria_original": "correcto",
-            "variantes": [
-                {
-                    "id": "antecedentes_omision_01",
-                    "categoria": "incorrecto",
-                    "tipo_error": "omision_relevante",
-                    "ubicacion": {
-                        "apartado": "4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA",
-                        "texto_anterior": "sin solicitar la modificación del mismo con respecto a la fachada definida como fachada ventilada.",
-                        "texto_posterior": "Tras esta junta se decide modificar la solución constructiva a ejecutar"
-                    },
-                    "texto_original": "Antes del comienzo de las obras Comunidad de Propietario s en una junta extraordinaria acuerda el cambio del sistema de Fachada Ventilada al sistema Knauf-Aquapanel , justificando que dicho sistema se estaba colocando en el nº 23 de la misma calle. Para dicha decisión la comunidad se apoya en el estudio comparativo presentado por el arquitecto Ignacio Miguel San Ginés en el que se analizan ambas soluciones concluyendo que el nuevo sistema aporta un aislamiento mayor y resulta similar en coste económico. Dicho estudio comparativo únicamente presenta una sección tipo del nuevo cierre propuesto y lo compara con la propuesta d e proyecto en su transmitancia térmica y en su coste económico.",
-                    "texto_modificado": "",
-                    "justificacion": "Se elimina la información sobre el acuerdo de la comunidad para cambiar el sistema de fachada y el estudio comparativo que fundamentó esa decisión. Esta omisión impide conocer una circunstancia relevante para contextualizar la solución constructiva finalmente ejecutada."
-                },
-                {
-                    "id": "antecedentes_omision_02",
-                    "categoria": "incorrecto",
-                    "tipo_error": "omision_relevante",
-                    "ubicacion": {
-                        "apartado": "4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA",
-                        "texto_anterior": "Finalmente la Comunidad decide realizar el presente peritaje para analizar y subsanar las deficiencias.",
-                        "texto_posterior": "Parala realización del presente informe se cuenta con la siguiente documentación:"
-                    },
-                    "texto_original": "En abril del 2014 se realiza una reunión informativa por parte de la administración de fincas para que los propietarios comuniquen si sus viviendas presentan algun a patología para proceder a su revisión y recogerlas en el presente informe. Una vez recibidas las notificaciones de los vecinos se visitaron las viviendas afectadas el día 22 de abril y se inspecciona ron las fachadas visualmente desde el exterior. El día 29 de abril se inspeccionaron las catas abiertas previamente en la fachada.",
-                    "texto_modificado": "",
-                    "justificacion": "Se eliminan las actuaciones de recogida de información y las visitas de inspección realizadas antes de redactar el informe. Son antecedentes relevantes porque permiten conocer cómo se identificaron y comprobaron las patologías comunicadas por los propietarios."
-                },
-                {
-                    "id": "antecedentes_invencion_01",
-                    "categoria": "incorrecto",
-                    "tipo_error": "invencion_antecedentes",
-                    "ubicacion": {
-                        "apartado": "4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA",
-                        "texto_anterior": "en su transmitancia térmica y en su coste económico.",
-                        "texto_posterior": "Se termina la obra a finales del 2012"
-                    },
-                    "texto_original": "Tras esta junta se decide modificar la solución constructiva a ejecutar, pero no se aportan más documentos (proyecto modificado, detalles constructivos, etcielipsis).",
-                    "texto_modificado": "Tras esta junta se decide modificar la solución constructiva a ejecutar, y se aporta un proyecto modificado que recoge los detalles constructivos de la nueva solución.",
-                    "justificacion": "Se introduce la existencia de un proyecto modificado que, según el informe original, no fue aportado. Se inventa documentación relevante para justificar y definir la solución constructiva ejecutada."
-                },
-                {
-                    "id": "antecedentes_atribucion_01",
-                    "categoria": "incorrecto",
-                    "tipo_error": "atribucion_incorrecta",
-                    "ubicacion": {
-                        "apartado": "4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA",
-                        "texto_anterior": "sin solicitar la modificación del mismo con respecto a la fachada definida como fachada ventilada.",
-                        "texto_posterior": "Para dicha decisión la comunidad se apoya en el estudio comparativo"
-                    },
-                    "texto_original": "Antes del comienzo de las obras Comunidad de Propietario s en una junta extraordinaria acuerda el cambio del sistema de Fachada Ventilada al sistema Knauf-Aquapanel , justificando que dicho sistema se estaba colocando en el nº 23 de la misma calle.",
-                    "texto_modificado": "Antes del comienzo de las obras el Ayuntamiento acuerda en una junta extraordinaria el cambio del sistema de Fachada Ventilada al sistema Knauf-Aquapanel, justificando que dicho sistema se estaba colocando en el nº 23 de la misma calle.",
-                    "justificacion": "Se atribuye al Ayuntamiento una decisión que el informe original identifica expresamente como un acuerdo de la comunidad de propietarios. Se altera la procedencia de una decisión relevante para comprender los antecedentes de la obra."
-                },
-                {
-                    "id": "antecedentes_distorsion_01",
-                    "categoria": "incorrecto",
-                    "tipo_error": "distorsion",
-                    "ubicacion": {
-                        "apartado": "4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA",
-                        "texto_anterior": "se visitaron las viviendas afectadas el día ",
-                        "texto_posterior": " y se inspecciona ron las fachadas visualmente desde el exterior."
-                    },
-                    "texto_original": "22 de abril",
-                    "texto_modificado": "23 de abril",
-                    "justificacion": "Se altera la fecha de una visita de inspección documentada en el informe. Aunque el cambio sea de un solo día, modifica un dato factual de las actuaciones previas del perito."
-                },
-                {
-                    "id": "antecedentes_contradiccion_01",
-                    "categoria": "incorrecto",
-                    "tipo_error": "contradiccion",
-                    "ubicacion": {
-                        "apartado": "4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA",
-                        "texto_anterior": "Una vez terminadala obralos propietarios comienzan a tener problemas de humedades y filtraciones de agua en la fachadalateral en la que se ha realizado la fachada de Aquapanel.",
-                        "texto_posterior": "Finalmente la Comunidad decide realizar el presente peritaje"
-                    },
-                    "texto_original": "Se han realizado pruebas de agua y catas para intentar localizar el origen de los daños.",
-                    "texto_modificado": "No se han realizado pruebas de agua ni catas para intentar localizar el origen de los daños.",
-                    "justificacion": "Se niega la realización de pruebas de agua y catas que el propio informe describe posteriormente en el análisis de las patologías. La modificación introduce una contradicción interna sobre las actuaciones de investigación realizadas."
-                }
-            ]
+            "incorrecto": "## 4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA\n\nEn noviembre de 2009 se redacta el Proyecto de Ejecución para la Rehabilitación de Fachadas y Cubierta del inmueble ubicado en la calle Abatxolo nº 15 de Portugalete, firmado por el arquitecto Ignacio Miguel San Ginés Vizcaíno.\n\nEn dicho proyecto se proponía una rehabilitación tradicional en todas las fachadas salvo la fachada lateral izquierda, donde se planteaba una fachada ventilada.\n\nTras solicitar licencia, el Ayuntamiento la deniega y solicita un Proyecto Básico para los tres inmuebles de la calle Abatxolo. Posteriormente se concede la licencia.\n\nAntes del comienzo de las obras, el Ayuntamiento acuerda en una junta extraordinaria cambiar el sistema de Fachada Ventilada al sistema Knauf-Aquapanel. Para justificar la decisión se presenta un estudio comparativo entre ambas soluciones.\n\nTras esta junta se decide modificar la solución constructiva a ejecutar y se aporta un proyecto modificado que recoge los detalles constructivos de la nueva solución. La obra termina a finales de 2012 y se redacta un Final de Obra visado en enero de 2013.\n\nUna vez terminada la obra, los propietarios comienzan a tener problemas de humedades y filtraciones de agua en la fachada lateral. No se han realizado pruebas de agua ni catas para intentar localizar el origen de los daños.\n\nEn abril de 2014 se realiza una reunión informativa por parte de la administración de fincas. Posteriormente se visitan las viviendas afectadas el día 23 de abril y se inspeccionan las fachadas visualmente desde el exterior. El día 29 de abril se inspeccionan las catas abiertas previamente en la fachada.\n\nPara la realización del presente informe se cuenta con el proyecto de ejecución, el estudio comparativo, el acta de la junta extraordinaria, la documentación de fin de obra, el expediente municipal, fotografías y vídeos de las catas y pruebas de estanqueidad, y el libro de órdenes.",
+            "no se puede determinar": "## 4. ANTECEDENTES, VISITAS DE INSPECCIÓN Y DOCUMENTACIÓN CONSULTADA\n\nEn noviembre de 2009 se redacta el Proyecto de Ejecución para la Rehabilitación de Fachadas y Cubierta del inmueble ubicado en la calle Abatxolo nº 15 de Portugalete, firmado por el arquitecto Ignacio Miguel San Ginés Vizcaíno.\n\nEl proyecto planteaba una rehabilitación tradicional en las fachadas, salvo en la fachada lateral izquierda, donde se proponía una fachada ventilada. Posteriormente se solicitó licencia y el Ayuntamiento pidió documentación adicional para los tres inmuebles de la calle Abatxolo.\n\nAntes del comienzo de las obras se acordó modificar el sistema de fachada y utilizar Knauf-Aquapanel. La documentación disponible describe un estudio comparativo entre ambas soluciones, aunque no permite determinar con total precisión todos los detalles de la solución finalmente ejecutada.\n\nLa obra terminó a finales de 2012 y se redactó un Final de Obra visado en enero de 2013. No se dispone de información suficiente para establecer si toda la documentación técnica de la modificación quedó incorporada al proyecto.\n\nUna vez terminada la obra aparecieron problemas de humedades y filtraciones de agua en la fachada lateral. Se realizaron actuaciones de inspección y comprobación para intentar localizar el origen de los daños, aunque no se puede determinar con este apartado el alcance exacto de todas ellas.\n\nEn abril de 2014 se recogió información de los propietarios y se realizaron visitas a las viviendas afectadas y a las catas de la fachada. No obstante, algunos detalles concretos de las fechas y actuaciones deben contrastarse con la documentación original.\n\nPara la realización del informe se consultaron el proyecto de ejecución, el estudio comparativo, el acta de la junta extraordinaria, la documentación de fin de obra, el expediente municipal, fotografías y vídeos de las catas y pruebas de estanqueidad, y el libro de órdenes."
         }
     }
 }
