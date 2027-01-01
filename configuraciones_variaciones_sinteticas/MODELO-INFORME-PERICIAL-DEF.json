@@ -40,6 +40,41 @@
             "correcto": [],
             "incorrecto": ["### 1.1. El encargo y la documentación consultada\n\nPor encargo de la Comunidad de Propietarios, situada en la Calle ………………, perteneciente al municipio de …………..(). Se efectúa el presente informe, a fin de detectar las deficiencias constructivas en la edificación, según visitas efectuadas los días …………. de Enero, …. y …. de Febrero, …. de Marzo, 132..."],
             "original": ["### 1.1. El encargo y la documentación consultada\n\nPor encargo de la Comunidad de Propietarios, situada en la Calle ………………, perteneciente al municipio de …………..(). Se efectúa el presente informe, a fin de detectar las deficiencias constructivas en la edificación, según visitas efectuadas los días …………. de Enero, …. y …. de Febrero, …. de Marzo, 202..."]
+        },
+        "antecedentes": {
+            "inicio": [
+                "### 1.3. Plano 1. Plano de situación."
+            ],
+            "fin": [
+                "## 2. LEVANTAMIENTO DE DAÑOS"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "### 1.3. Plano 1. Plano de situación.\n\nEl inmueble se trata de un edificio residencial de 6 alturas, compuesto de 64 viviendas, locales comerciales , zonas comunes , piscina , zonas infantiles y pista de pádel, divididos en 4 portales , con dos plantas de sótano bajo rasante, con 100 plazas de aparcamiento y trasteros. Proyectado con cimentación de losa armada, y 5 forjados, con tejado a dos aguas, y fachada de ladrillo visto.\n\n"
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "### 1.3. Plano 1. Plano de situación.\n\nEl inmueble se trata de un edificio residencial de 4 alturas, compuesto de 32 viviendas y sin locales comerciales, zonas comunes, piscina ni zonas infantiles. Está dividido en 2 portales, dispone de una única planta de sótano con 50 plazas de aparcamiento y no cuenta con trasteros. Su cimentación es superficial mediante zapatas aisladas, con cubierta plana y fachada revestida con paneles metálicos.\n\n"
+            ],
+            "no se puede determinar": [
+                "### 1.3. Plano 1. Plano de situación.\n\nEl inmueble se trata de un edificio residencial, compuesto de viviendas, locales comerciales, zonas comunes, piscina, zonas infantiles y pista de pádel. Está dividido en varios portales y dispone de plantas de sótano con plazas de aparcamiento y trasteros. No se puede determinar con la información disponible el número exacto de alturas, viviendas, portales y plazas de aparcamiento. Tampoco se dispone de información suficiente para confirmar todos los detalles de su sistema constructivo y de su cubierta.\n\n"
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "La sintomatología de la humedad de condensación, por frecuente, es muy conocida y fácil de reconocer."
+            ],
+            "fin": [
+                "En la vivienda que estamos analizando la causa de la condensación es la disminución de la temperatura del cerramiento debido a la falta de aislamiento térmico en puntos concretos de los mismos."
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "La sintomatología de la humedad de condensación, por frecuente, es muy conocida y fácil de reconocer. El síntoma propio de este tipo de humedad es la mancha de color pardo oscuro que pasa a negro intenso con la formación de un hongo de gran población y de característico olor.\n\n"
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "La humedad por condensación es fácil de identificar porque suele producir manchas oscuras en las paredes y techos. Estas manchas pueden llegar a ser casi negras y suelen ir acompañadas de moho, que además puede generar un olor desagradable.\n\n"
+            ]
         }
     }
 }
