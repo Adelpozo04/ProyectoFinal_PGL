@@ -17,6 +17,41 @@
             "original": ["3) La forma de presupuestar, por considerar valores de mercado, se ajusta a los precios reales en plaza (Fuente: Precios de Abril de 2006,\nwww.arquitectuba.com.ar/precios.asp). Los rendimientos considerados son\naplicables a obras de la Capital Federal y alrededores. Los costos de los rubros son\nindicativos y sirven para elaborar presupuestos estimativos de viviendas unifamiliares y edificios de propiedad horizontal."],
             "correcto": [],
             "incorrecto": ["3) La forma de presupuestar, por considerar valores de mercado, se ajusta a los precios reales en plaza (Fuente: Precios de Abril de 2006,\nwww.arquitectuba.com.ar/precios.asp), actualizados a los importes vigentes en marzo de 2006. Los rendimientos considerados son\naplicables a obras de la Capital Federal y alrededores. Los costos de los rubros son\nindicativos y sirven para elaborar presupuestos estimativos de viviendas unifamiliares y edificios de propiedad horizontal."]
+        },
+        "antecedentes": {
+            "inicio": [
+                "Que conforme lo establecido en la audiencia del día 23-3-06 (inspección a las"
+            ],
+            "fin": [
+                "La inspección en las unidades 1 y 2 de la calle Moliere N* 1535/37 se realizó el"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Que conforme lo establecido en la audiencia del día 23-3-06 (inspección a las\nunidades funcionales por parte de los consultores técnico), y conforme el art. 473 del CPCCN, viene a presentar informe pericial, para lo cual se ha procedido a la inspección ocular de la finca objeto de autos, sita en la calle Moliere N* 98735/37 de esta Ciudad, tras examinar el presente expediente."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Que, sin haberse celebrado ninguna audiencia ni realizado una inspección de las unidades funcionales, y sin examinar el expediente judicial, se presenta este informe pericial. La evaluación se ha realizado exclusivamente a partir de fotografías facilitadas por una de las partes, sin visitar el inmueble objeto del procedimiento."
+            ],
+            "no se puede determinar": [
+                "Que se presenta un informe pericial relacionado con el procedimiento judicial y que se ha realizado una inspección del inmueble. Sin embargo, no se dispone de información suficiente para confirmar las condiciones concretas en las que se acordó la inspección, la documentación examinada ni el alcance de las actuaciones realizadas antes de emitir el informe."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Respecto de las causas, este profesional entiende que en ambos sectores (tanto"
+            ],
+            "fin": [
+                "Foto 12"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Respecto de las causas, este profesional entiende que en ambos sectores (tanto\nde una unidad como de la otra) la causa es la misma: el techo de la unidad 2 es de\nchapa zincada sinusoidal, y no presenta una adecuada unión con el muro que\ndivide las unidades 1 y 2. Se halla simplemente adosada la chapa al muro (o al\nmenos con una parte de dicha chapa penetrando el muro, lo cual no puede\nobservarse a simple vista), y con un aditamento de material de revoque (que se\nestima es un mortero de cemento9 que haría las veces de elemento que una la\nchapa con el muro, pero que dada la naturaleza de ambos materiales (mortero y\nmetal), y en virtud de las respuestas a factores climáticos, dicha disposición\nconstructiva es totalmente deficiente, y por ende, favorecedora de los pasajes de\nagua proveniente de precipitaciones pluviales. Dicha disposición se observa en las\nfotos Nº 9 a 12."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Según el perito, las filtraciones de las dos unidades tienen el mismo origen: la cubierta de la unidad 2 está hecha con chapas metálicas onduladas y no está bien unida a la pared que separa ambas viviendas. La chapa está colocada junto al muro y parece que se ha intentado sellar la unión con mortero de cemento. Sin embargo, como el metal y el mortero reaccionan de forma diferente a los cambios de temperatura y a las condiciones meteorológicas, esta solución no es adecuada. Por eso, el agua de lluvia puede entrar por esa unión. Esta situación se muestra en las fotografías de la 9 a la 12."
+            ]
         }
     }
 }

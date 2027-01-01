@@ -46,6 +46,41 @@
             "original": [
                 "# 2. ANTECEDENTES\n\nLa empresa Corporación Inmobiliaria Sudamericana S.A.C. era responsable de la ejecución de las obras correspondientes al proyecto denominado Condominio Alameda Las Gaviotas, situado en la avenida Las Gaviotas 246, distrito de Chorrillos, Lima.\n\nUno de los linderos de dicha construcción colindaba directamente con una vivienda residencial existente, situada en la avenida Las Gaviotas, número 266, casa 34, urbanización La Campiña.\n\nCon anterioridad al comienzo de los trabajos de construcción, la empresa inmobiliaria realizó una verificación del estado de conservación de la propiedad colindante. Dicha actuación quedó recogida en un acta de verificación previa del estado del inmueble, realizada el día 12 de junio de 2017.\n\nPosteriormente, mediante carta notarial número 27899, fechada el 26 de julio de 2017, se hizo referencia a la entrega de dicha acta, en la que se indicaba que los distintos ambientes de la vivienda se encontraban en buen estado."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "Entre las lesiones aparecidas se encontraban fisuras, rajaduras y alteraciones en los pavimentos, así como manifestaciones de humedad y aparición de salitre en paredes y techos."
+            ],
+            "fin": [
+                "# 3. IDENTIFICACIÓN Y CARACTERÍSTICAS DEL INMUEBLE"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Entre las lesiones aparecidas se encontraban fisuras, rajaduras y alteraciones en los pavimentos, así como manifestaciones de humedad y aparición de salitre en paredes y techos.\n\nEl propietario manifestó que los daños se habían producido coincidiendo con las actividades desarrolladas en el solar vecino, atribuyendo su aparición a las vibraciones generadas por las excavaciones y los trabajos de construcción.\n\nDebido a la evolución de las lesiones y a la preocupación por los posibles efectos sobre la estabilidad del inmueble, el propietario comenzó a remitir comunicaciones notariales a la empresa constructora, solicitando que asumiera la responsabilidad de las reparaciones necesarias.\n\nAnte esta situación, se consideró necesario realizar una inspección técnica independiente que permitiera identificar las patologías, determinar las zonas afectadas y analizar su posible relación con las obras colindantes.\n\nEl inmueble objeto de estudio había sido construido originalmente en el año 2007 y posteriormente ampliado en el año 2009."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Entre las lesiones aparecidas se encontraban únicamente pequeñas manchas de pintura en las paredes, sin fisuras, rajaduras ni alteraciones en los pavimentos. Tampoco se detectaron problemas de humedad ni presencia de salitre.\n\nEl propietario manifestó que los daños eran anteriores al comienzo de las obras del solar vecino y que no existía ninguna relación con las excavaciones ni con los trabajos de construcción.\n\nDebido a que las lesiones no habían evolucionado y no existía preocupación por la estabilidad del inmueble, el propietario no remitió comunicaciones a la empresa constructora ni solicitó reparaciones.\n\nAnte esta situación, no se consideró necesario realizar una inspección técnica independiente.\n\nEl inmueble objeto de estudio había sido construido originalmente en el año 2010 y no había experimentado ninguna ampliación posterior."
+            ],
+            "no se puede determinar": [
+                "Entre las lesiones aparecidas se encontraban fisuras, rajaduras y alteraciones en los pavimentos, así como manifestaciones de humedad y aparición de salitre en paredes y techos.\n\nEl propietario manifestó que los daños se habían producido coincidiendo con las actividades desarrolladas en el solar vecino, aunque no se había podido determinar si las vibraciones generadas por las excavaciones y los trabajos de construcción eran su causa.\n\nDebido a la evolución de las lesiones y a la preocupación por los posibles efectos sobre la estabilidad del inmueble, el propietario comenzó a remitir comunicaciones a la empresa constructora, solicitando que se estudiara la responsabilidad de las reparaciones necesarias.\n\nAnte esta situación, se consideró necesario realizar una inspección técnica independiente para identificar las patologías y determinar las zonas afectadas, aunque su relación con las obras colindantes seguía pendiente de confirmación.\n\nNo se dispone de información suficiente para determinar con certeza el año de construcción original del inmueble ni si se realizaron ampliaciones posteriores."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Las excavaciones profundas pueden modificar las condiciones de confinamiento del terreno y producir movimientos del suelo en las zonas próximas a la excavación."
+            ],
+            "fin": [
+                "En este caso, la mayor concentración de daños en la ampliación de la vivienda y su proximidad a la obra constituyen elementos que el perito considera relevantes para explicar las patologías detectadas."
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Las excavaciones profundas pueden modificar las condiciones de confinamiento del terreno y producir movimientos del suelo en las zonas próximas a la excavación.\n\nAsimismo, los trabajos de ejecución pueden generar vibraciones y variaciones en las condiciones de apoyo de las cimentaciones existentes.\n\nCuando una edificación colindante se encuentra sometida a movimientos diferenciales del terreno, pueden producirse deformaciones que se manifiestan mediante fisuras en paredes, techos y pavimentos."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Cuando se hacen excavaciones profundas, el terreno puede perder parte del apoyo que lo mantiene estable y moverse en las zonas cercanas a la obra.\n\nAdemás, los trabajos de construcción pueden generar vibraciones y cambiar la forma en que el suelo sostiene los cimientos de los edificios cercanos.\n\nSi el terreno se mueve de manera diferente bajo distintas partes de un edificio, este puede deformarse y aparecer grietas en las paredes, los techos y los suelos."
+            ]
         }
     }
 }

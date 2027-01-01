@@ -33,6 +33,41 @@
             "correcto": "",
             "incorrecto": "# 7. CONSIDERACIONES FINALES.\n\nLos daños y defectos observados son menores, no afectan al uso profesional del frontón y pueden mantenerse indefinidamente sin riesgo para sus usuarios. Las características de la construcción se ajustan plenamente a la normativa y no requieren actuaciones de adecuación.",
             "no se puede determinar": "# 7. CONSIDERACIONES FINALES.\n\nLos daños y defectos observados parecen relevantes para el uso profesional del frontón, pero su alcance operativo completo no puede determinarse sin contrastar todos los ensayos y valorar la evolución de las patologías. Existen aspectos que podrían incumplir la normativa vigente, aunque la necesidad y urgencia de adecuación deben confirmarse mediante una revisión técnica complementaria."
+        },
+        "antecedentes": {
+            "inicio": [
+                "## 3. ANTECEDENTES."
+            ],
+            "fin": [
+                "## 4. DESCRIPCION DEL EDIFICIO."
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "## 3. ANTECEDENTES.\n\nEl edificio objeto de este informe es un edificio municipal con uso de frontón y otros ligados al mismo, que se encuentra situado en el barrio Mimetiz en el municipio de Zalla (Bizkaia).\n\nEs importante destacar que dicho frontón se concibió para la práctica deportiva profesional.\n\nEl proyecto de dicho edificio se encuentra firmado por el arquitecto D. Antxon Maestre y por el ingeniero de caminos, canales y puertos D. Cesar Gabiola, realizando este mismo arquitecto e ingeniero de caminos la dirección de obra. La dirección de ejecución material corrió a cargo del arquitecto técnico D. Juan Luis Arresti. La promotora fue el Ayuntamiento de Zalla y la empresa constructora fue la mercantil Construcciones Olabarri, S.L.\n\nEl día 18 de Noviembre del 2011 este técnico realiza una primera visita al edificio en la que se realiza una inspección visual del mismo, efectuando una primera toma de datos que incluye las mediciones y fotografías necesarias para la realización de este informe.\n\nEl día 19 de Diciembre del 2011 este técnico realiza una segunda visita para la realización de una cata en el frontis del edificio. La misma se realiza junto a un equipo de trabajadores y representantes del ayuntamiento, llevándose a cabo la retirada de una pieza del frontis principal del frontón para poder comprobar su composición, sistema constructivo y puesta en obra.\n\nEl pasado 25 de Enero del 2012, se realiza una nueva visita al edificio, pudiéndose acceder a la cubierta del mismo y por último el día 3 de Febrero del 2012 se realiza una nueva visita junto al personal del laboratorio Saiatek para efectuar los ensayos de resbaladicidad del suelo del frontón, a los que luego nos referiremos.\n\nPara la redacción del presente informe el técnico que suscribe ha contado con la documentación obrante en el expediente municipal, incluida la documentación final de obra, así como también las actas de resultados de los ensayos realizados por Laboratorios Saiatek, que aportamos como anexo a este informe."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "## 3. ANTECEDENTES.\n\nEl edificio objeto de este informe es una instalación privada destinada exclusivamente a actividades comerciales, situada en Bilbao.\n\nEl edificio no fue concebido para la práctica deportiva profesional.\n\nEl proyecto fue firmado por un equipo de arquitectos diferente y la dirección de obra correspondió a una empresa externa. La promotora fue una entidad privada y la empresa constructora no fue Construcciones Olabarri, S.L.\n\nEl técnico no realizó ninguna visita al edificio antes de redactar el informe y no llevó a cabo inspecciones visuales, mediciones ni fotografías.\n\nTampoco se realizó ninguna cata en el frontis ni se retiraron piezas para comprobar su composición o sistema constructivo.\n\nNo se accedió a la cubierta ni se realizaron ensayos de resistencia al deslizamiento del suelo.\n\nEl informe se redactó sin consultar documentación municipal ni resultados de ensayos de laboratorio."
+            ],
+            "no se puede determinar": [
+                "## 3. ANTECEDENTES.\n\nEl edificio objeto de este informe es un edificio municipal situado en el municipio de Zalla (Bizkaia), destinado a albergar un frontón y otros usos relacionados con él.\n\nNo se dispone de información suficiente para determinar si el frontón fue concebido específicamente para la práctica deportiva profesional.\n\nEl proyecto fue elaborado por técnicos cuya identidad y funciones concretas no pueden confirmarse con la información disponible. Tampoco se puede determinar con certeza qué entidades participaron en la promoción y construcción del edificio.\n\nSe tiene constancia de que el técnico realizó visitas al edificio durante el periodo de elaboración del informe, aunque no se dispone de información suficiente para confirmar todos los trabajos efectuados en cada visita.\n\nNo puede determinarse con precisión si se realizó una cata en el frontis ni el alcance de las comprobaciones sobre su composición y sistema constructivo.\n\nTampoco se dispone de información suficiente para confirmar las actuaciones realizadas en la cubierta ni las condiciones de los ensayos de resistencia al deslizamiento del suelo.\n\nPara la redacción del informe se consultó documentación relacionada con el edificio, aunque no se puede determinar con exactitud qué documentos y resultados de laboratorio se utilizaron."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Durante el juego, la pelota con gran cantidad de energía cinética derivada precisamente de la velocidad de su movimiento choca contra una pared rígida, rebotando sobre la superficie del frontis de tal manera que si la planeidad no es adecuada, la variación entre los ángulos de incidencia y rebote produce una importante desviación de la trayectoria haciendo imprevisible y difícil calcular su nueva dirección."
+            ],
+            "fin": [
+                "Esta trayectoria que no es la lógica y esperada durante la práctica deportiva hace que el frontis en el estado actual no permita el uso para el cual se ha destinado."
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Durante el juego, la pelota con gran cantidad de energía cinética derivada precisamente de la velocidad de su movimiento choca contra una pared rígida, rebotando sobre la superficie del frontis de tal manera que si la planeidad no es adecuada, la variación entre los ángulos de incidencia y rebote produce una importante desviación de la trayectoria haciendo imprevisible y difícil calcular su nueva dirección."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Durante el juego, la pelota llega a la pared con mucha energía porque se mueve a gran velocidad. Cuando rebota contra el frontis, si la pared no está bien nivelada, puede salir desviada en una dirección distinta a la esperada. Esto hace que sea difícil prever hacia dónde irá la pelota después del rebote."
+            ]
         }
     }
 }

@@ -46,6 +46,41 @@
             "original": [
                 "## 2. ANTECEDENTES\n\nEl propietario del despacho profesional solicita la intervención de un técnico debido a la aparición de numerosas filtraciones de agua en el techo de su local. Según la información facilitada por la propiedad, el agua procede de una fuga localizada en el baño de la vivienda situada inmediatamente encima del despacho. Las filtraciones han provocado daños en diferentes elementos del inmueble, especialmente en las paredes, el falso techo de escayola y el pavimento de parquet flotante laminado. Ante la aparición de estas lesiones, se solicita una inspección técnica para determinar su alcance y establecer las actuaciones necesarias para recuperar las condiciones originales del local. La primera visita de inspección se realiza el día 10 de octubre de 2013, a petición de la propiedad. Durante esta visita se identifican varias zonas con manchas de humedad en paredes, techo y suelo. En el pavimento se observa un abombamiento del parquet flotante laminado, compatible con la absorción de humedad por parte del material. La propiedad manifiesta que los daños se han producido como consecuencia de una fuga de agua procedente del baño de la vivienda superior. Sin embargo, el origen exacto de la fuga no puede comprobarse directamente durante la primera inspección.\n\nComo documentación complementaria se toma como referencia un acta notarial levantada por un notario, cuya fecha y datos personales aparecen ocultos en la documentación consultada. Posteriormente, el 6 de noviembre de 2013, se realiza una segunda visita para comprobar la evolución de las lesiones detectadas inicialmente. La comparación entre ambas inspecciones permite comprobar que las manchas de humedad han aumentado de extensión y que en algunas zonas ha comenzado a aparecer moho. También se constata que el abombamiento del pavimento laminado continúa presente."
             ]
+        },
+        "antecedentes": {
+            "inicio": [
+                "El inmueble objeto de inspección corresponde a un despacho profesional situado en la planta entresuelo de un edificio."
+            ],
+            "fin": [
+                "### 3.1. Tabiques de placas de yeso laminado"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "El inmueble objeto de inspección corresponde a un despacho profesional situado en la planta entresuelo de un edificio. En su interior existen diferentes espacios destinados a actividades profesionales, entre ellos un distribuidor y una zona de archivo. Durante el reconocimiento se identifican dos tipologías principales de particiones interiores."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "El inmueble objeto de inspección corresponde a una vivienda situada en la última planta de un edificio. En su interior existen diferentes espacios destinados a actividades residenciales, entre ellos varios dormitorios y una cocina. Durante el reconocimiento se identifican tres tipologías principales de particiones interiores."
+            ],
+            "no se puede determinar": [
+                "El inmueble objeto de inspección corresponde a un despacho profesional situado en un edificio. En su interior existen diferentes espacios destinados a actividades profesionales. No se dispone de información suficiente para determinar la planta exacta en la que se encuentra, la distribución de sus espacios ni las tipologías de particiones interiores existentes."
+            ]
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Este tipo de pavimento está compuesto por un soporte derivado de madera, formado por partículas o fibras aglomeradas mediante resinas, y una capa superficial decorativa que reproduce el aspecto de la madera."
+            ],
+            "fin": [
+                "### 3.4. Falso techo de escayola"
+            ],
+            "categoria_original": "correcto",
+            "original": [
+                "Este tipo de pavimento está compuesto por un soporte derivado de madera, formado por partículas o fibras aglomeradas mediante resinas, y una capa superficial decorativa que reproduce el aspecto de la madera. Las distintas piezas se colocan mediante un sistema de ensamblaje machihembrado o de unión mecánica, formando una superficie continua. El contacto con el agua puede provocar el hinchamiento del soporte, la pérdida de adherencia de las capas superficiales y la deformación de las piezas. En este caso, la humedad ha provocado un abombamiento visible del pavimento."
+            ],
+            "correcto": [],
+            "incorrecto": [
+                "Este suelo está formado por una base de madera prensada con resinas y una capa exterior decorativa que imita la madera. Las piezas se unen entre sí mediante un sistema de encaje, formando una superficie continua. Cuando entra en contacto con el agua, la base puede hincharse, las capas exteriores pueden despegarse y las piezas pueden deformarse. En este caso, la humedad ha hecho que el suelo se abombe de forma visible."
+            ]
         }
     }
 }
