@@ -1,380 +1,89 @@
 [
   {
-    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__9f33a49824ace20a.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__bdd9292d47ef4677.md",
     "tipo": "original",
     "evaluacion_dimensiones": {
-      "fechas": "correcto"
+      "registro_linguistico": "correcto"
     }
   },
   {
-    "path": "sinteticos/01-17-Rector-Ubach-web-NUM.4__72d326f395fef892.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__bb3b81f48bd19a8c.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
+      "registro_linguistico": "incorrecto"
+    },
+    "identificadores_variantes": {
+      "registro_linguistico": "registro_coloquial_01"
     }
   },
   {
-    "path": "sinteticos/028_11_lasolanademojacar__c8811f4ee6f906e1.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/028_11_lasolanademojacar__45960eb9896c6f20.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__f4639cde3a18f619.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
+      "registro_linguistico": "incorrecto"
+    },
+    "identificadores_variantes": {
+      "registro_linguistico": "registro_coloquial_02"
     }
   },
   {
-    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__f9cf7de974d940ed.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/03-18-St.-Joan-web-NUM.2__2da2e4f203417c70.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__1627431138ec9276.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
+      "registro_linguistico": "incorrecto"
+    },
+    "identificadores_variantes": {
+      "registro_linguistico": "registro_coloquial_03"
     }
   },
   {
-    "path": "sinteticos/08-15-Manresa-web-NUM.3__0280b50699bf2df2.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/08-15-Manresa-web-NUM.3__eaccea0a704c2ed9.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__436dfb6e425b1221.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
+      "registro_linguistico": "incorrecto"
+    },
+    "identificadores_variantes": {
+      "registro_linguistico": "registro_coloquial_04"
     }
   },
   {
-    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__3f865acedf4805dd.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/11-18-Valldoreix-web-NUM.1__4f8d25107a25653e.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__dd5ad49b14c6122d.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
+      "registro_linguistico": "incorrecto"
+    },
+    "identificadores_variantes": {
+      "registro_linguistico": "registro_coloquial_05"
     }
   },
   {
-    "path": "sinteticos/13-17-Granollers-web-NUM.5__d5c618d1969c6e3d.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/13-17-Granollers-web-NUM.5__375b57f4f5a7f0c4.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__b4da9405facb6bde.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
+      "registro_linguistico": "incorrecto"
+    },
+    "identificadores_variantes": {
+      "registro_linguistico": "registro_coloquial_06"
     }
   },
   {
-    "path": "sinteticos/2017_r_02_es__b438a8c52309ccdf.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/2017_r_02_es__72bf14693a692523.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__2519968a0503d675.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
+      "registro_linguistico": "incorrecto"
+    },
+    "identificadores_variantes": {
+      "registro_linguistico": "registro_coloquial_07"
     }
   },
   {
-    "path": "sinteticos/2017_r_03_es__b3df9a73ccf46a99.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/2017_r_03_es__d9e110ad4bde92eb.md",
+    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__0972f1dccdc5e705.md",
     "tipo": "sintetico",
     "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/2018_R_01_es__bc6c8b52554760d6.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/2018_R_01_es__20e1993b2ab804aa.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/2018_r_02_es__60608120f8dcc147.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/2018_r_02_es__bb85b097ac75023c.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/2018_r_04_es__7cc332302510dafe.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/2018_r_04_es__e4f136bce0581f81.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/2020_r_01_es__44077341ea39363e.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/2020_r_01_es__9193b8aca0ac8d5f.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/2021_r_01_es__bc50bad53a7f3f45.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/2021_r_01_es__69f4f8b3ea749096.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/2021_r_02_es__936ba7048db3a999.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/2021_r_02_es__e65e8bbe23c2710e.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__47d269a4d276288b.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/3-Anexo-II_1_ Informe pericial identificación fincas__5a65fa402a9685c4.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/COL_26192_Dictamen_pericial_E-2025-343492__22f8358b91a9ce48.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/COL_26192_Dictamen_pericial_E-2025-343492__6c64886d90c7931b.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__519cc23fe77cbeaa.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/EJEMPLO-IFORME-PERICIAL__0d620fefa03c738d.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__015f8a59b82e5bb0.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-1__5d5a5f097b1dceb4.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__e9c2ff7cca9ea5a2.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/Ejemplo-Informe-Dictamen-2__1a8d7b671f5be26f.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/INFORME MANCOMUNIDAD__8dfef9ba816ced3f.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/INFORME MANCOMUNIDAD__319b68a1692d5836.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe pericial de asiento colindante__cb63dd611d599871.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe pericial de asiento colindante__94a521cf59adf7f6.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe pericial San Sebastian__a06c68d9e03b5903.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe pericial San Sebastian__72babcbaac2e471e.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe-pericial-mayo-2022__3b50a6720abf320e.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe-pericial-mayo-2022__02dfc735f18ebe41.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__489254854ebc9251.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/INFORME-PERICIAL-TEATRO-PRINCIPAL__51a49f34806d994e.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/informe-pericial__8f08d1e2fbe08c54.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/informe-pericial__4c3333ef692694c0.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__b5e9945848cf8638.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/informe_pericial_2dic2014_completo.pdf_2063069299__aabf96b3a09196a2.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe_Técnico_Pericial_Ximnasio_Rubiáns__7c7a6d60e5564667.md",
-    "tipo": "original",
-    "evaluacion_dimensiones": {
-      "fechas": "correcto"
-    }
-  },
-  {
-    "path": "sinteticos/Informe_Técnico_Pericial_Ximnasio_Rubiáns__d2d9408576008a0a.md",
-    "tipo": "sintetico",
-    "evaluacion_dimensiones": {
-      "fechas": "incorrecto"
+      "registro_linguistico": "incorrecto"
+    },
+    "identificadores_variantes": {
+      "registro_linguistico": "registro_coloquial_08"
     }
   }
 ]

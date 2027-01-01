@@ -1,0 +1,215 @@
+{
+  "generado_en": "2027-01-01T12:19:31.390773+00:00",
+  "experiment_name": "base_10_conclusion",
+  "experiment_id": "base_10_conclusion-5b900a88",
+  "config_hash": "5b900a88",
+  "description": "Solo inferencia base (max 10 validacion) con Qwen 2.5 0.5B - dimension conclusion.",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "config": {
+    "experiment_name": "base_10_conclusion",
+    "description": "Solo inferencia base (max 10 validacion) con Qwen 2.5 0.5B - dimension conclusion.",
+    "dimensions": [
+      "conclusion"
+    ],
+    "executions": {
+      "evaluate_base": true,
+      "train_lora": false,
+      "evaluate_lora": false,
+      "max_validation_data": 10
+    },
+    "model": {
+      "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+      "prompt_tokens_desired": 20000,
+      "prompt_tokens_min": 8000,
+      "output_tokens": 200,
+      "model_temperature": 0.0,
+      "fail_on_token_limit": false
+    },
+    "training": {
+      "epochs": 10,
+      "learning_rate": 0.0001,
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.0,
+      "offload_activations": true
+    },
+    "generation": {
+      "regenerate_synthetic_data": true,
+      "train_ratio": 0.8,
+      "validation_ratio": 0.2,
+      "test_ratio": 0.0,
+      "combinations": {
+        "mixing": "none",
+        "groups": [],
+        "max_train": null,
+        "max_validation": null,
+        "max_test": null,
+        "min_per_change": 1,
+        "seed": 1
+      }
+    },
+    "output": {
+      "show_confusion_matrices": false,
+      "generate_html_report": true
+    }
+  },
+  "metricas_rendimiento": {
+    "tiempo_preparacion_datos_s": 1.2154,
+    "tiempo_carga_modelo_s": 2.3595,
+    "inferencia": {
+      "total_s": 12.1209,
+      "casos": 10,
+      "por_caso_s": {
+        "min": 0.8878,
+        "max": 1.6935,
+        "media": 1.2117,
+        "p1": 0.8887,
+        "p5": 0.8924,
+        "p25": 0.9514,
+        "p50": 1.1301,
+        "p75": 1.4825,
+        "p95": 1.6096,
+        "p99": 1.6767
+      },
+      "vram_pico_mb": 1634.0
+    }
+  },
+  "dimensiones": [
+    {
+      "id": "conclusion",
+      "valores_permitidos": [
+        "correcto",
+        "incorrecto",
+        "no se puede determinar"
+      ]
+    }
+  ],
+  "modelos": [
+    {
+      "nombre_completo": "Modelo base con prompt engineering",
+      "abreviatura": "BASE",
+      "resultados": [
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__8e6f43f77c292ddb.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.6935
+        },
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__2f36ae19ca783daa.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.1967
+        },
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__99506e12030c579c.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.0635
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__ea75d045b75528ed.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.8878
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__a0d1103acf9ef13a.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.898
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__c1ca458dfb49ae34.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.938
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__45da8bad05163907.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.507
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__30f845bb220135a4.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.4461
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__660e3b939ad12007.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.4946
+        },
+        {
+          "id": "sinteticos/NT_Informe pericial sobre humedades__fd3c050d1c52f01a.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.9915
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "generado_en": "2027-01-01T12:22:08.318518+00:00",
+  "experiment_name": "base_all_fechas",
+  "experiment_id": "base_all_fechas-4d797721",
+  "config_hash": "4d797721",
+  "description": "Solo inferencia base (toda la validacion) con Qwen 2.5 0.5B - dimension fechas.",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "config": {
+    "experiment_name": "base_all_fechas",
+    "description": "Solo inferencia base (toda la validacion) con Qwen 2.5 0.5B - dimension fechas.",
+    "dimensions": [
+      "fechas"
+    ],
+    "executions": {
+      "evaluate_base": true,
+      "train_lora": false,
+      "evaluate_lora": false,
+      "max_validation_data": null
+    },
+    "model": {
+      "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+      "prompt_tokens_desired": 20000,
+      "prompt_tokens_min": 8000,
+      "output_tokens": 200,
+      "model_temperature": 0.0,
+      "fail_on_token_limit": false
+    },
+    "training": {
+      "epochs": 10,
+      "learning_rate": 0.0001,
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.0,
+      "offload_activations": true
+    },
+    "generation": {
+      "regenerate_synthetic_data": true,
+      "train_ratio": 0.8,
+      "validation_ratio": 0.2,
+      "test_ratio": 0.0,
+      "combinations": {
+        "mixing": "none",
+        "groups": [],
+        "max_train": null,
+        "max_validation": null,
+        "max_test": null,
+        "min_per_change": 1,
+        "seed": 1
+      }
+    },
+    "output": {
+      "show_confusion_matrices": false,
+      "generate_html_report": true
+    }
+  },
+  "metricas_rendimiento": {
+    "tiempo_preparacion_datos_s": 0.549,
+    "tiempo_carga_modelo_s": 2.3807,
+    "inferencia": {
+      "total_s": 17.8265,
+      "casos": 14,
+      "por_caso_s": {
+        "min": 0.6658,
+        "max": 2.7755,
+        "media": 1.2729,
+        "p1": 0.6936,
+        "p5": 0.8048,
+        "p25": 0.9214,
+        "p50": 1.0552,
+        "p75": 1.3786,
+        "p95": 2.6177,
+        "p99": 2.7439
+      },
+      "vram_pico_mb": 1790.0
+    }
+  },
+  "dimensiones": [
+    {
+      "id": "fechas",
+      "valores_permitidos": [
+        "correcto",
+        "incorrecto"
+      ]
+    }
+  ],
+  "modelos": [
+    {
+      "nombre_completo": "Modelo base con prompt engineering",
+      "abreviatura": "BASE",
+      "resultados": [
+        {
+          "id": "sinteticos/MODELO-INFORME-PERICIAL-DEF__797934111042efc8.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 2.7755
+        },
+        {
+          "id": "sinteticos/MODELO-INFORME-PERICIAL-DEF__620e840478c47951.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 2.5327
+        },
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__4737b075e47aa355.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 1.0844
+        },
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__374d368913058a0d.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 1.1191
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__89c378e84dd31b44.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.8796
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__e243a54dc1072200.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "{\"fechas\": \"correcto\"}",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.6658
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__eff527daf1efa31d.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 1.4798
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__986ec1d7d8b5065c.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 1.4651
+        },
+        {
+          "id": "sinteticos/NT_Informe pericial sobre humedades__ff6b76fb7fdcd0eb.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 0.9127
+        },
+        {
+          "id": "sinteticos/NT_Informe pericial sobre humedades__3de595171d4972d5.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 0.8951
+        },
+        {
+          "id": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__fe20c9b1da2b050d.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.047
+        },
+        {
+          "id": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__5258f3abd6f388eb.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.0634
+        },
+        {
+          "id": "sinteticos/Peritaje-oficial-ejemplo__28196701b2a8be00.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 0.9474
+        },
+        {
+          "id": "sinteticos/Peritaje-oficial-ejemplo__8c1adebd18746355.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 0.9533
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "generado_en": "2027-01-01T12:19:04.833629+00:00",
+  "experiment_name": "base_10_antecedentes",
+  "experiment_id": "base_10_antecedentes-c2ac343f",
+  "config_hash": "c2ac343f",
+  "description": "Solo inferencia base (max 10 validacion) con Qwen 2.5 0.5B - dimension antecedentes.",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "config": {
+    "experiment_name": "base_10_antecedentes",
+    "description": "Solo inferencia base (max 10 validacion) con Qwen 2.5 0.5B - dimension antecedentes.",
+    "dimensions": [
+      "antecedentes"
+    ],
+    "executions": {
+      "evaluate_base": true,
+      "train_lora": false,
+      "evaluate_lora": false,
+      "max_validation_data": 10
+    },
+    "model": {
+      "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+      "prompt_tokens_desired": 20000,
+      "prompt_tokens_min": 8000,
+      "output_tokens": 200,
+      "model_temperature": 0.0,
+      "fail_on_token_limit": false
+    },
+    "training": {
+      "epochs": 10,
+      "learning_rate": 0.0001,
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.0,
+      "offload_activations": true
+    },
+    "generation": {
+      "regenerate_synthetic_data": true,
+      "train_ratio": 0.8,
+      "validation_ratio": 0.2,
+      "test_ratio": 0.0,
+      "combinations": {
+        "mixing": "none",
+        "groups": [],
+        "max_train": null,
+        "max_validation": null,
+        "max_test": null,
+        "min_per_change": 1,
+        "seed": 1
+      }
+    },
+    "output": {
+      "show_confusion_matrices": false,
+      "generate_html_report": true
+    }
+  },
+  "metricas_rendimiento": {
+    "tiempo_preparacion_datos_s": 0.1073,
+    "tiempo_carga_modelo_s": 3.2034,
+    "inferencia": {
+      "total_s": 0.0,
+      "casos": 0,
+      "por_caso_s": {
+        "min": null,
+        "max": null,
+        "media": null,
+        "p1": null,
+        "p5": null,
+        "p25": null,
+        "p50": null,
+        "p75": null,
+        "p95": null,
+        "p99": null
+      },
+      "vram_pico_mb": 956.0
+    }
+  },
+  "dimensiones": [
+    {
+      "id": "antecedentes",
+      "valores_permitidos": [
+        "correcto",
+        "incorrecto",
+        "no se puede determinar"
+      ]
+    }
+  ],
+  "modelos": [
+    {
+      "nombre_completo": "Modelo base con prompt engineering",
+      "abreviatura": "BASE",
+      "resultados": []
+    }
+  ]
+}

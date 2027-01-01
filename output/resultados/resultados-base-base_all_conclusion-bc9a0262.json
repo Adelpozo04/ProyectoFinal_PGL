@@ -1,0 +1,341 @@
+{
+  "generado_en": "2027-01-01T12:21:37.238757+00:00",
+  "experiment_name": "base_all_conclusion",
+  "experiment_id": "base_all_conclusion-bc9a0262",
+  "config_hash": "bc9a0262",
+  "description": "Solo inferencia base (toda la validacion) con Qwen 2.5 0.5B - dimension conclusion.",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "config": {
+    "experiment_name": "base_all_conclusion",
+    "description": "Solo inferencia base (toda la validacion) con Qwen 2.5 0.5B - dimension conclusion.",
+    "dimensions": [
+      "conclusion"
+    ],
+    "executions": {
+      "evaluate_base": true,
+      "train_lora": false,
+      "evaluate_lora": false,
+      "max_validation_data": null
+    },
+    "model": {
+      "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+      "prompt_tokens_desired": 20000,
+      "prompt_tokens_min": 8000,
+      "output_tokens": 200,
+      "model_temperature": 0.0,
+      "fail_on_token_limit": false
+    },
+    "training": {
+      "epochs": 10,
+      "learning_rate": 0.0001,
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.0,
+      "offload_activations": true
+    },
+    "generation": {
+      "regenerate_synthetic_data": true,
+      "train_ratio": 0.8,
+      "validation_ratio": 0.2,
+      "test_ratio": 0.0,
+      "combinations": {
+        "mixing": "none",
+        "groups": [],
+        "max_train": null,
+        "max_validation": null,
+        "max_test": null,
+        "min_per_change": 1,
+        "seed": 1
+      }
+    },
+    "output": {
+      "show_confusion_matrices": false,
+      "generate_html_report": true
+    }
+  },
+  "metricas_rendimiento": {
+    "tiempo_preparacion_datos_s": 0.8429,
+    "tiempo_carga_modelo_s": 2.3779,
+    "inferencia": {
+      "total_s": 34.3598,
+      "casos": 21,
+      "por_caso_s": {
+        "min": 0.8415,
+        "max": 6.7312,
+        "media": 1.6357,
+        "p1": 0.8441,
+        "p5": 0.8543,
+        "p25": 0.8959,
+        "p50": 1.0408,
+        "p75": 1.3909,
+        "p95": 4.3614,
+        "p99": 6.2572
+      },
+      "vram_pico_mb": 2234.0
+    }
+  },
+  "dimensiones": [
+    {
+      "id": "conclusion",
+      "valores_permitidos": [
+        "correcto",
+        "incorrecto",
+        "no se puede determinar"
+      ]
+    }
+  ],
+  "modelos": [
+    {
+      "nombre_completo": "Modelo base con prompt engineering",
+      "abreviatura": "BASE",
+      "resultados": [
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__8e6f43f77c292ddb.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.4932
+        },
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__2f36ae19ca783daa.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.0574
+        },
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__99506e12030c579c.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.0408
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__ea75d045b75528ed.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.8959
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__a0d1103acf9ef13a.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.8415
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__c1ca458dfb49ae34.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.8578
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__45da8bad05163907.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.4901
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__30f845bb220135a4.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.3696
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__660e3b939ad12007.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.3909
+        },
+        {
+          "id": "sinteticos/NT_Informe pericial sobre humedades__fd3c050d1c52f01a.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.9004
+        },
+        {
+          "id": "sinteticos/NT_Informe pericial sobre humedades__ec10c66777ab58a9.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.8599
+        },
+        {
+          "id": "sinteticos/NT_Informe pericial sobre humedades__f9137e6aef679b53.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.8543
+        },
+        {
+          "id": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__5f36d65a90965166.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.0572
+        },
+        {
+          "id": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__bb21673799c67b3c.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.0358
+        },
+        {
+          "id": "sinteticos/NT_Peritaje Técnico de Edificación Afectada__e4bdda86280f873d.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 1.0436
+        },
+        {
+          "id": "sinteticos/Peritaje-oficial-ejemplo__44a972118bde3bc7.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.9534
+        },
+        {
+          "id": "sinteticos/Peritaje-oficial-ejemplo__2babca5981bd46cb.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.9035
+        },
+        {
+          "id": "sinteticos/Peritaje-oficial-ejemplo__02ab73201640a15d.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "conclusion": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.8873
+        },
+        {
+          "id": "sinteticos/zalla-fronton__e6cb6735136ac638.md",
+          "esperada": {
+            "conclusion": "correcto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"incorrecto\",\n  \"incorrect_reason\": \"La solución propuesta no se corresponde con la normativa vigente y de obligado cumplimiento en el momento de la redacción del proyecto, que establece que en edificios públicos concurrencia, como es el que nos ocupa, las barreras de protección no pueden ser fácilmente escalatas por los niños.\"\n}\n```",
+          "evaluacion": null,
+          "error": "La salida debe contener exactamente las claves ['conclusion'].",
+          "tiempo_s": 6.7312
+        },
+        {
+          "id": "sinteticos/zalla-fronton__4ebf8c7f65518bf7.md",
+          "esperada": {
+            "conclusion": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\",\n  \"incorrecto\": false,\n  \"no se puede determinar\": false\n}\n```",
+          "evaluacion": null,
+          "error": "La salida debe contener exactamente las claves ['conclusion'].",
+          "tiempo_s": 4.325
+        },
+        {
+          "id": "sinteticos/zalla-fronton__007533b2999b9c65.md",
+          "esperada": {
+            "conclusion": "no se puede determinar"
+          },
+          "texto": "```json\n{\n  \"conclusion\": \"correcto\",\n  \"incorrecto\": false,\n  \"no se puede determinar\": false\n}\n```",
+          "evaluacion": null,
+          "error": "La salida debe contener exactamente las claves ['conclusion'].",
+          "tiempo_s": 4.3614
+        }
+      ]
+    }
+  ]
+}

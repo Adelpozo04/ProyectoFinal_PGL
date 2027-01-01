@@ -46,15 +46,15 @@ from .config.settings import settings
 # cuando se invoca el script sin argumentos por consola.
 DIRECTORIOS_EXPERIMENTOS: list[Path] = [
     Path('assets/experimentos/qwen_2_5_05B/base_10'),
-    Path('assets/experimentos/qwen_2_5_05B/base_all'),
-    Path('assets/experimentos/qwen_2_5_05B/train_all'),
+    Path('assets/experimentos/qwen_2_5_05B/base_all')
+    #Path('assets/experimentos/qwen_2_5_05B/train_all'),
 ]
 
 # Rutas concretas a archivos .json que también se ejecutan por defecto cuando
 # se invoca el script sin argumentos por consola.
 RUTAS_EXPERIMENTOS: list[Path] = [
-    Path('assets/experimentos/qwen_2_5_05B/train_all_dimensions.json'),
-    Path('assets/experimentos/qwen_2_5_05B/train_all_fechas_conclusion_indices.json'),
+    #Path('assets/experimentos/qwen_2_5_05B/train_all_dimensions.json'),
+    #Path('assets/experimentos/qwen_2_5_05B/train_all_fechas_conclusion_indices.json'),
 ]
 
 

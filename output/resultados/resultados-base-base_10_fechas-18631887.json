@@ -1,0 +1,214 @@
+{
+  "generado_en": "2027-01-01T12:19:58.830523+00:00",
+  "experiment_name": "base_10_fechas",
+  "experiment_id": "base_10_fechas-18631887",
+  "config_hash": "18631887",
+  "description": "Solo inferencia base (max 10 validacion) con Qwen 2.5 0.5B - dimension fechas.",
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "config": {
+    "experiment_name": "base_10_fechas",
+    "description": "Solo inferencia base (max 10 validacion) con Qwen 2.5 0.5B - dimension fechas.",
+    "dimensions": [
+      "fechas"
+    ],
+    "executions": {
+      "evaluate_base": true,
+      "train_lora": false,
+      "evaluate_lora": false,
+      "max_validation_data": 10
+    },
+    "model": {
+      "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+      "prompt_tokens_desired": 20000,
+      "prompt_tokens_min": 8000,
+      "output_tokens": 200,
+      "model_temperature": 0.0,
+      "fail_on_token_limit": false
+    },
+    "training": {
+      "epochs": 10,
+      "learning_rate": 0.0001,
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.0,
+      "offload_activations": true
+    },
+    "generation": {
+      "regenerate_synthetic_data": true,
+      "train_ratio": 0.8,
+      "validation_ratio": 0.2,
+      "test_ratio": 0.0,
+      "combinations": {
+        "mixing": "none",
+        "groups": [],
+        "max_train": null,
+        "max_validation": null,
+        "max_test": null,
+        "min_per_change": 1,
+        "seed": 1
+      }
+    },
+    "output": {
+      "show_confusion_matrices": false,
+      "generate_html_report": true
+    }
+  },
+  "metricas_rendimiento": {
+    "tiempo_preparacion_datos_s": 0.581,
+    "tiempo_carga_modelo_s": 2.4498,
+    "inferencia": {
+      "total_s": 13.9764,
+      "casos": 10,
+      "por_caso_s": {
+        "min": 0.6618,
+        "max": 2.8314,
+        "media": 1.3972,
+        "p1": 0.6856,
+        "p5": 0.7806,
+        "p25": 0.9844,
+        "p50": 1.1155,
+        "p75": 1.4394,
+        "p95": 2.6723,
+        "p99": 2.7996
+      },
+      "vram_pico_mb": 1790.0
+    }
+  },
+  "dimensiones": [
+    {
+      "id": "fechas",
+      "valores_permitidos": [
+        "correcto",
+        "incorrecto"
+      ]
+    }
+  ],
+  "modelos": [
+    {
+      "nombre_completo": "Modelo base con prompt engineering",
+      "abreviatura": "BASE",
+      "resultados": [
+        {
+          "id": "sinteticos/MODELO-INFORME-PERICIAL-DEF__797934111042efc8.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 2.8314
+        },
+        {
+          "id": "sinteticos/MODELO-INFORME-PERICIAL-DEF__620e840478c47951.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 2.4778
+        },
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__4737b075e47aa355.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 1.0975
+        },
+        {
+          "id": "sinteticos/NT_Daños por Filtración de Agua en Vivienda__374d368913058a0d.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 1.1334
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__89c378e84dd31b44.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"correcto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.9838
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial Daños en Vivienda Chiclayo__e243a54dc1072200.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "{\"fechas\": \"correcto\"}",
+          "evaluacion": {
+            "fechas": "correcto"
+          },
+          "error": null,
+          "tiempo_s": 0.6618
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__eff527daf1efa31d.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 1.4329
+        },
+        {
+          "id": "sinteticos/NT_Informe Pericial sobre Filtraciones de Agua__986ec1d7d8b5065c.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 1.4416
+        },
+        {
+          "id": "sinteticos/NT_Informe pericial sobre humedades__ff6b76fb7fdcd0eb.md",
+          "esperada": {
+            "fechas": "correcto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 0.9257
+        },
+        {
+          "id": "sinteticos/NT_Informe pericial sobre humedades__3de595171d4972d5.md",
+          "esperada": {
+            "fechas": "incorrecto"
+          },
+          "texto": "```json\n{\n  \"fechas\": \"incorrecto\"\n}\n```",
+          "evaluacion": {
+            "fechas": "incorrecto"
+          },
+          "error": null,
+          "tiempo_s": 0.9862
+        }
+      ]
+    }
+  ]
+}
