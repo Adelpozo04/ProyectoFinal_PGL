@@ -44,6 +44,35 @@
             "original": [
                 "Solicitante: X \nEmplazamiento: Passeig X Valldoreix. 08197 Sant Cugat del Vallés \nFecha: Julio 2018 "
             ]
+        },
+        "antecedentes": {
+            "inicio": "1.- INTRODUCCIÓN Y ANTECEDENTES",
+            "fin": "2.- DESCRIPCIÓN, ANÁLISIS, Y PROPUESTA DE INTERVENCIÓN EN RELACIÓN CON LAS OBRAS REALIZADAS EN LA PARCELA DEL PASSEIG X DE VALLDOREIX.",
+            "categoria_original": "correcto",
+            "correcto": "",
+            "incorrecto": "1.- INTRODUCCIÓN Y ANTECEDENTES\n\nEl presente dictamen analiza unas obras que se están realizando en los exteriores de la parcela del Passeig X de Valldoreix. Para ello, el perito dispone de tres presupuestos de la empresa X, que se adjuntan en el Anexo 1, identificados como Oferta Paletería, Oferta Anexo Paletería y Oferta Anexo 3 Paletería.\n\nTambién se dispone de un plano y un documento sobre el muro de cerramiento de la parcela, situado en el límite con una propiedad vecina. Esta documentación fue redactada por el arquitecto X y se incluye en el Anexo 2.\n\nEl 8 de junio de 2018 se realizó una visita de reconocimiento acompañado por el Sr. X.\n\nSegún explica el solicitante, la empresa X estaba realizando las obras incluidas en los presupuestos citados. El Sr. X manifestó que no estaba conforme con la calidad de los trabajos, por lo que la empresa no llegó a terminarlos.\n\nEl perito debe analizar los trabajos realizados, valorar las posibles reparaciones necesarias y revisar también los trabajos que quedan pendientes de los presupuestos de X.",
+            "no se puede determinar": "1.- INTRODUCCIÓN Y ANTECEDENTES\n\nEl presente dictamen analiza unas obras realizadas en los exteriores de la parcela del Passeig X de Valldoreix. Se dispone de tres presupuestos de la empresa X, incluidos en el Anexo 1, y de documentación relativa a un muro de cerramiento, aportada en el Anexo 2.\n\nSe realizó una visita de reconocimiento el 8 de junio de 2018, acompañado por el Sr. X. Según la información facilitada por el solicitante, existían discrepancias sobre la calidad de los trabajos y la empresa no llegó a terminar las obras previstas.\n\nEl alcance del análisis comprende los trabajos ejecutados, las posibles reparaciones y las actuaciones pendientes. No se dispone aquí de información suficiente para concretar otros antecedentes sobre la contratación o el desarrollo de las obras.",
+            "original": "1.- INTRODUCCIÓN Y ANTECEDENTES \n \nEl presente dictamen pretende analizar unas obras que se están realizando en los exteriores de la parcela del Passeig X de Valldoreix. Se ha facilitado al perito, tres presupuestos de la empresa X que se adjuntan en el Anexo 1. Éstos, están identificados como: Oferta Paletería; Oferta Anexo Paletería; Oferta Anexo 3 Paletería.\n\nTambién se ha podido disponer de un plano y un documento referente a un muro de cerramiento de la parcela, en el límite con una propiedad vecina. Esta documentación está redactada por el arquitecto X. Se aporta como Anexo 2.  \n \nSe ha realizado una visita de reconocimiento, en fecha 8 de junio de 2018, acompañado por el Sr. X   \n \nSegún relata el solicitante, la empresa X estaba realizando las obras recogidas en los presupuestos citados. El Sr. X manifestó su disconformidad con la calidad de los trabajos que se estaban haciendo, por lo que la empresa encargada no llegó a terminar los trabajos previstos.  \n \nSe ha requerido al perito para dictaminar en relación con los trabajos realizados y para  valorar, si se requiriese, las obras de reparación necesarias. También en relación con los trabajos pendientes de ejecución de los presupuestos de X  \n \nEn el siguiente apartado se hará una descripción de lo que se ha podido reconocer el día de la visi ta y se tendrá en cuenta la literatura de los presupuestos, así como la documentación técnica que se ha dispuesto."
+        },
+        "registro_linguistico": {
+            "inicio": [
+                "Descripción: Puede comprobarse que en la fachada principal y lateral",
+                "Análisis: \nLa acera  ejecutada ha de servir de base"
+            ],
+            "fin": [
+                "Se realiza medición del espesor de la acera",
+                "Propuesta de intervención:"
+            ],
+            "categoria_original": "correcto",
+            "correcto": [],
+            "incorrecto": [
+                "Descripción: Se observa que se ha construido una acera de hormigón en las fachadas principal y lateral, junto a la calle. Tiene unos 1,5 metros de ancho en casi todo el recorrido. En la zona de acceso a la sala de estar y en la fachada lateral es algo más ancha.",
+                "Análisis: \nLa acera construida debería servir de base para colocar un pavimento de gres. El presupuesto 18/0378 de X describe el acabado que debía tener.\n\nEl acabado previsto tenía que permitir colocar directamente las baldosas de gres. Como apenas hay 1,5 cm entre el hormigón y la altura final, las piezas tendrían que colocarse directamente con mortero cola.\n\nPor tanto, la superficie de la acera debería estar preparada para recibir la cerámica. Sin embargo, no está en condiciones: hay zonas con grava suelta y otras en las que el material se desprende incluso al tocarlo con la mano."
+            ],
+            "original": [
+                "Descripción: Puede comprobarse que en la fachada principal y lateral (próxima a la calle), se ha realizado una acera de hormigón. Tiene un ancho de 1,5 metros a lo largo de prácticamente la totalidad de la fachada principal y lateral. Est a dimensión es mayor en la zona de acceso a la sala de estar, pues la fachada está reculada, y en la fachada lateral.",
+                "Análisis: \nLa acera  ejecutada ha de servir de base para un pavimento de gres de acabado superficial. La descripción de la partida de obra, recogida en el presupuesto 18/0378 de X dice textualmente:\n\nEl acabado regleado que estaba previsto, debería permitir la colocación directa de un pavimento de gres . Y dado el escaso espesor existente entre el hormigón y la supuesta línea de terminación, de tan solo 1,5 cms., la colocación de l pavimento ha de ser directamente con mortero cola.\n\nDe esta manera, la acera debería tener un acabado adecuado para colocar directamente la cerámica. Sin embargo, este acabado no reúne las condiciones necesarias para colocar un pavimento cerámico. Se ha comprobado que existen varias zonas donde el acabado superficial tiene grava suelta o con tan poca cohesión que incluso con la mano puede desprenderse."
+            ]
         }
     }
 }
