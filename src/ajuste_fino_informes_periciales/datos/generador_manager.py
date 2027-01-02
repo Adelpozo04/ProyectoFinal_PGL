@@ -735,6 +735,10 @@ class GeneradorManager:
 
             for handler, opcion in zip(handlers, combinacion.opciones):
                 dimension_id = handler.spec.id
+                # Las dimensiones sin alterar se validan contra el original en la
+                # combinación sin cambios; otro cambio puede haber reescrito su bloque.
+                if combinacion.alteradas and dimension_id not in combinacion.alteradas:
+                    continue
                 configuracion_dimension = configuracion.dimensiones[dimension_id]
                 generador = handler.variant_generator
 

@@ -45,7 +45,7 @@
             ],
             "categoria_original": "correcto",
             "original": [
-                "## Antecedentes\n\nEl día diez de enero de dos mil catorce a la 16:30 horas, realizo visita de inspección y me presento en la RUA DO ENSINO n.º 10, en el término municipal de Villagarcía de Arosa, identifico la parcela y las instalaciones del CEIP RUBIANES, de forma que acompañado de la presidenta del AMPA, accedo al interior de la parcela y realizo inspección exterior e interior de la construcción destinada a la actividad de gimnasio dentro de las instalaciones del propio colegio; prestando especial interés, al estado, composición y morfología que presentan los distintos elementos constructivos que conforman dicho inmueble y a las condiciones actuales que posee para el desempeño de la actividad para el cual está destinado; durante la visita la presidenta del AMPA me comenta que inicialmente el edificio no tenía la configuración actual, pues originalmente carecía de cerramiento en su costados Norte y Este y que hace años ( sin poder concretar una fecha exacta) se realizaron por parte de los padres de los alumnos y la colaboración del Concello las obras que dieron lugar al estado actual.\n\nRealizo las mediciones y fotografías oportunas de todo lo observado y con esta visita cumplida y el resto de antecedentes me encuentro capacitado para emitir el presente informe."
+                "## Antecedentes\n\nEl día diez de enero de dos mil catorce a la 16:30 horas, realizo visita de\ninspección y me presento en la RUA DO ENSINO n.º 10, en el término\nmunicipal de Villagarcía de Arosa, identifico la parcela y las instalaciones\ndel CEIP RUBIANES, de forma que acompañado de la presidenta del\nAMPA, accedo al interior de la parcela y realizo inspección exterior e\ninterior de la construcción destinada a la actividad de gimnasio dentro\nde las instalaciones del propio colegio; prestando especial interés, al\nestado, composición y morfología que presentan los distintos elementos\nconstructivos que conforman dicho inmueble y a las condiciones\nactuales que posee para el desempeño de la actividad para el cual está\ndestinado; durante la visita la presidenta del AMPA me comenta que\ninicialmente el edificio no tenía la configuración actual, pues\noriginalmente carecía de cerramiento en su costados Norte y Este y que\nhace años ( sin poder concretar una fecha exacta) se realizaron por\nparte de los padres de los alumnos y la colaboración del Concello las\nobras que dieron lugar al estado actual.\n\nRealizo las mediciones y fotografías oportunas de todo lo observado y\ncon esta visita cumplida y el resto de antecedentes me encuentro\ncapacitado para emitir el presente informe."
             ],
             "correcto": [],
             "incorrecto": [
@@ -57,14 +57,14 @@
         },
         "registro_linguistico": {
             "inicio": [
-                "Por el inexistente aislamiento térmico y la deficiente instalación eléctrica"
+                "Por el inexistente aislamiento térmico y la deficiente"
             ],
             "fin": [
-                "A todo ello le añadimos"
+                "A\ntodo ello le añadimos"
             ],
             "categoria_original": "correcto",
             "original": [
-                "Por el inexistente aislamiento térmico y la deficiente instalación eléctrica que no proporcionan la más mínima posibilidad de ahorro energético, o el inexistente aislamiento acústico que impide la garantía de protección frente al ruido, a la par que la gran cantidad de oxido que presentan todos los perfiles y soldaduras de la estructura del edificio, desde la base de apoyo hasta la cubierta que junto con su deficiente protección mediante la pintura que posee, da lugar a tener muchas dudas acerca de la seguridad estructural del propio edificio."
+                "Por el inexistente aislamiento térmico y la deficiente\ninstalación eléctrica que no proporcionan la más mínima posibilidad de\nahorro energético, o el inexistente aislamiento acústico que impide la\ngarantía de protección frente al ruido, a la par que la gran cantidad de\noxido que presentan todos los perfiles y soldaduras de la estructura del\nedificio, desde la base de apoyo hasta la cubierta que junto con su\ndeficiente protección mediante la pintura que posee, da lugar a tener\nmuchas dudas acerca de la seguridad estructural del propio edificio."
             ],
             "correcto": [],
             "incorrecto": [

@@ -34,7 +34,7 @@
         },
         "fechas": {
             "inicio": ["### 1.1. El encargo y la documentación consultada"],
-            "fin": ["Dicho dictamen es realizado por el perito, arquitecto superior , "],
+            "fin": ["Dicho dictamen es realizado por el perito, arquitecto superior ,"],
             "categoria_original": "correcto",
 
             "correcto": [],

@@ -27,6 +27,12 @@ class AntecedentesConfigValidator(ConfigValidator):
 
         configuracion = super().validar(datos)
 
+        # Se admiten listas de un elemento, el formato de las dimensiones multibloque.
+        for campo in ('inicio', 'fin'):
+            valor = configuracion[campo]
+            if isinstance(valor, list) and len(valor) == 1:
+                configuracion[campo] = valor[0]
+
         inicio = configuracion['inicio']
         if not isinstance(inicio, str) or not inicio.strip():
             raise ValueError('inicio debe ser un texto no vacío.')
